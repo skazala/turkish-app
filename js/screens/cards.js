@@ -3,7 +3,7 @@ import { cardsOf, addOwn, removeNote, resolve, KIND_NAMES } from '../cards.js';
 import { header, playButtons, unreviewed } from '../parts.js';
 import { buildQueue, formatInterval, State, isDue } from '../srs.js';
 import { state } from '../state.js';
-import { allPacks } from '../content.js';
+import { allPacks, getPack } from '../content.js';
 import * as S from '../session.js';
 import { launch } from './lesson.js';
 import { normalize, plural } from '../text.js';
@@ -11,7 +11,7 @@ import { go } from '../router.js';
 
 export async function cards() {
   const pid = state.profile.id;
-  await allPacks();
+  await Promise.all([allPacks(), getPack('daily').catch(() => null)]);
   const all = await cardsOf(pid);
   const due = buildQueue(all, Date.now()).queue.length;
   const groups = new Map();

@@ -1,0 +1,433 @@
+{
+  "format": 1,
+  "phrases": {
+    "d1": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Aynen!",
+      "uk": "Саме так! Точно!",
+      "note": "Коротка згода з другом. Замінює довге «я теж так думаю».",
+      "ex": {
+        "tr": "— Bugün çok sıcak. — Aynen!",
+        "uk": "— Сьогодні дуже спекотно. — І не кажи!"
+      },
+      "reviewed": false
+    },
+    "d2": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Kolay gelsin!",
+      "uk": "Легкої роботи!",
+      "note": "Кажуть кожному, хто зараз працює: касирці, майстрові, сусідові з лопатою.",
+      "ex": {
+        "tr": "Merhaba, kolay gelsin!",
+        "uk": "Добрий день, легкої роботи!"
+      },
+      "reviewed": false
+    },
+    "d3": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Naber?",
+      "uk": "Як воно?",
+      "note": "Скорочення від «ne haber?», дослівно «які новини?». Лише для своїх.",
+      "ex": {
+        "tr": "Naber, iyi misin?",
+        "uk": "Як воно, все добре?"
+      },
+      "reviewed": false
+    },
+    "d4": {
+      "kind": "meme",
+      "level": "A1",
+      "tr": "Diyet yarın başlıyor.",
+      "uk": "Дієта починається завтра.",
+      "note": "yarın — «завтра». Дієта, звісно, теж завжди завтра.",
+      "pic": "🍰",
+      "reviewed": false
+    },
+    "d5": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Eline sağlık!",
+      "uk": "Дуже смачно, дякую!",
+      "note": "Дослівно «здоров’я твоїй руці». Кажуть тому, хто приготував їжу. На «ви»: Elinize sağlık!",
+      "ex": {
+        "tr": "Çorba çok güzel, eline sağlık!",
+        "uk": "Суп дуже смачний, дякую!"
+      },
+      "reviewed": false
+    },
+    "d6": {
+      "kind": "rhyme",
+      "level": "A1",
+      "tr": "Leylek leylek havada,\nyumurtası tavada.",
+      "uk": "Лелека, лелека в небі,\nа яйце його на пательні.",
+      "note": "Народний дитячий віршик. Дві форми місцевого відмінка поспіль: havada, tavada.",
+      "reviewed": false
+    },
+    "d7": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Yok artık!",
+      "uk": "Та ну! Не може бути!",
+      "note": "Подив або обурення. Дослівно «вже немає».",
+      "ex": {
+        "tr": "Bir kahve iki yüz lira mı? Yok artık!",
+        "uk": "Кава за двісті лір? Та ну!"
+      },
+      "reviewed": false
+    },
+    "d8": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Boş ver!",
+      "uk": "Не переймайся!",
+      "note": "Дослівно «дай порожнє». Так радять не зважати на дрібниці.",
+      "ex": {
+        "tr": "Boş ver, sorun değil.",
+        "uk": "Не переймайся, це не біда."
+      },
+      "reviewed": false
+    },
+    "d9": {
+      "kind": "meme",
+      "level": "A1",
+      "tr": "Pazartesi: Çok yorgunum.\nCuma: Parti nerede?",
+      "uk": "Понеділок: я без сил.\nП’ятниця: де вечірка?",
+      "note": "yorgunum — «я втомлений, я втомлена»: -um означає «я є».",
+      "pic": "😴 → 💃",
+      "reviewed": false
+    },
+    "d10": {
+      "kind": "sentence",
+      "level": "A1",
+      "tr": "Bir çay daha, lütfen.",
+      "uk": "Ще один чай, будь ласка.",
+      "note": "daha — «ще». Замість çay підстав будь-що: bir su daha, bir ekmek daha.",
+      "reviewed": false
+    },
+    "d11": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Valla",
+      "uk": "Чесно, їй-богу",
+      "note": "Розмовне слово, щоб підсилити сказане. Повна форма vallahi.",
+      "ex": {
+        "tr": "Valla çok güzel!",
+        "uk": "Чесно, дуже гарно!"
+      },
+      "reviewed": false
+    },
+    "d12": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Hoşça kal!",
+      "uk": "Бувай!",
+      "note": "Каже той, хто йде. Той, хто лишається, відповідає Güle güle!",
+      "ex": {
+        "tr": "Ben gidiyorum, hoşça kal!",
+        "uk": "Я йду, бувай!"
+      },
+      "reviewed": false
+    },
+    "d13": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Hadi ya!",
+      "uk": "Та невже!",
+      "note": "Здивування від новини, доброї чи поганої.",
+      "ex": {
+        "tr": "— Bugün benim doğum günüm. — Hadi ya!",
+        "uk": "— Сьогодні в мене день народження. — Та невже!"
+      },
+      "reviewed": false
+    },
+    "d14": {
+      "kind": "meme",
+      "level": "A1",
+      "tr": "Kedim çalışmıyor.\nBen çalışıyorum.\nPatron kim?",
+      "uk": "Моя кішка не працює.\nПрацюю я.\nХто тут начальник?",
+      "note": "çalışmıyor — «не працює», çalışıyorum — «працюю».",
+      "pic": "🐈‍⬛👑",
+      "reviewed": false
+    },
+    "d15": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "Kanka",
+      "uk": "Друзяко",
+      "note": "Від kan kardeşi, «кровний брат». Так звертаються до близьких друзів, старшим не кажуть.",
+      "ex": {
+        "tr": "Kanka, hadi gidelim!",
+        "uk": "Друзяко, ходімо!"
+      },
+      "reviewed": false
+    },
+    "d16": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Damlaya damlaya göl olur.",
+      "uk": "Крапля по краплі, і вийде озеро.",
+      "note": "Прислів’я про малі кроки. Про картки теж.",
+      "reviewed": false
+    },
+    "d17": {
+      "kind": "meme",
+      "level": "A2",
+      "tr": "Alarm: Kalk!\nBen: Beş dakika daha uyuyayım.",
+      "uk": "Будильник: вставай!\nЯ: посплю ще п’ять хвилин.",
+      "note": "uyuyayım — «посплю-но я», форма -(y)AyIm.",
+      "pic": "⏰😴",
+      "reviewed": false
+    },
+    "d18": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "takılmak",
+      "uk": "тусуватися, проводити час разом",
+      "note": "Дослівно «зачепитися». У розмові про друзів означає просто бути разом.",
+      "ex": {
+        "tr": "Akşam bizde takılalım mı?",
+        "uk": "Потусуємося ввечері в нас?"
+      },
+      "reviewed": false
+    },
+    "d19": {
+      "kind": "rhyme",
+      "level": "A2",
+      "tr": "Yağ yağ yağmur,\nteknede hamur.\nVer Allah’ım ver,\nsicim gibi yağmur.",
+      "uk": "Лий, лий, дощику,\nтісто в діжі.\nДай, Боже, дай\nдощу, як мотузка.",
+      "note": "Народна дитяча закличка. sicim gibi — «як мотузка», так кажуть про зливу.",
+      "reviewed": false
+    },
+    "d20": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Keyfine bak!",
+      "uk": "Відпочивай і насолоджуйся!",
+      "note": "Дослівно «дивися на своє задоволення».",
+      "ex": {
+        "tr": "Bugün tatil, keyfine bak!",
+        "uk": "Сьогодні вихідний, насолоджуйся!"
+      },
+      "reviewed": false
+    },
+    "d21": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "kafa dinlemek",
+      "uk": "відпочити в тиші",
+      "note": "Дослівно «слухати голову». Відпочинок від людей і шуму.",
+      "ex": {
+        "tr": "Bu hafta sonu evde kafa dinleyelim.",
+        "uk": "Відпочиньмо ці вихідні в тиші вдома."
+      },
+      "reviewed": false
+    },
+    "d22": {
+      "kind": "meme",
+      "level": "A2",
+      "tr": "Ben: Mamanı ye.\nKedi: Başka mama getir.",
+      "uk": "Я: їж свій корм.\nКіт: принеси інший корм.",
+      "note": "Дві форми наказу: ye і getir. Командує, як завжди, кіт.",
+      "pic": "🐈🥣",
+      "reviewed": false
+    },
+    "d23": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Gözün aydın!",
+      "uk": "Вітаю з доброю новиною!",
+      "note": "Кажуть, коли сталося те, на що довго чекали: приїхав син, прийшов дозвіл.",
+      "ex": {
+        "tr": "Oğlun gelmiş, gözün aydın!",
+        "uk": "Кажуть, твій син приїхав, вітаю!"
+      },
+      "reviewed": false
+    },
+    "d24": {
+      "kind": "rhyme",
+      "level": "A2",
+      "tr": "Şu köşe yaz köşesi,\nşu köşe kış köşesi,\nortada su şişesi.",
+      "uk": "Той кут літній,\nтой кут зимовий,\nпосередині пляшка води.",
+      "note": "Народна скоромовка на ş і s. Спробуй тричі поспіль.",
+      "reviewed": false
+    },
+    "d25": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "Üşendim.",
+      "uk": "Мені ліньки.",
+      "note": "Турецькою це дієслово: üşenmek, «лінуватися щось зробити». Не плутай з üşümek, «мерзнути».",
+      "ex": {
+        "tr": "Dışarı çıkmaya üşendim.",
+        "uk": "Мені ліньки виходити надвір."
+      },
+      "reviewed": false
+    },
+    "d26": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Sakla samanı, gelir zamanı.",
+      "uk": "Бережи солому, настане її час.",
+      "note": "Прислів’я для всіх, хто не викидає коробок.",
+      "reviewed": false
+    },
+    "d27": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "Saçmalama!",
+      "uk": "Не мели дурниць!",
+      "note": "Лише для близьких, бо звучить різко. Від saçma, «нісенітниця».",
+      "ex": {
+        "tr": "Saçmalama, tabii ki gel!",
+        "uk": "Не мели дурниць, звісно, приходь!"
+      },
+      "reviewed": false
+    },
+    "d28": {
+      "kind": "rhyme",
+      "level": "A2",
+      "tr": "Portakalı soydum,\nbaş ucuma koydum.\nBen bir yalan uydurdum.",
+      "uk": "Почистив апельсин,\nпоклав біля подушки.\nЯ вигадав неправду.",
+      "note": "Народна лічилка. Усі дієслова в минулому: -dum.",
+      "reviewed": false
+    },
+    "d29": {
+      "kind": "meme",
+      "level": "A2",
+      "tr": "Bir bölüm daha izleyelim.\nSaat: 03.00",
+      "uk": "Подивімося ще одну серію.\nГодина: 03:00",
+      "note": "izleyelim — «подивімося». bölüm — серія.",
+      "pic": "📺🦉",
+      "reviewed": false
+    },
+    "d30": {
+      "kind": "sentence",
+      "level": "A2",
+      "tr": "Bana biraz zaman ver.",
+      "uk": "Дай мені трохи часу.",
+      "note": "Згодиться всюди: у крамниці, на роботі, у розмові турецькою.",
+      "reviewed": false
+    },
+    "d31": {
+      "kind": "slang",
+      "level": "B1",
+      "tr": "Kafayı yemek",
+      "uk": "з’їхати з глузду",
+      "note": "Дослівно «з’їсти голову».",
+      "ex": {
+        "tr": "Sıcaktan kafayı yiyeceğim.",
+        "uk": "Я від цієї спеки з глузду з’їду."
+      },
+      "reviewed": false
+    },
+    "d32": {
+      "kind": "meme",
+      "level": "B1",
+      "tr": "Annem üşüdüğü için\nhırkayı ben giyiyorum.",
+      "uk": "Мама змерзла,\nтому кофту вдягаю я.",
+      "note": "üşüdüğü için — «через те, що вона змерзла».",
+      "pic": "🥶🧥",
+      "reviewed": false
+    },
+    "d33": {
+      "kind": "saying",
+      "level": "B1",
+      "tr": "Armut piş, ağzıma düş!",
+      "uk": "Грушо, достигни й впади мені в рот!",
+      "note": "Про того, хто чекає, що все станеться саме.",
+      "reviewed": false
+    },
+    "d34": {
+      "kind": "slang",
+      "level": "B1",
+      "tr": "Çaktırma!",
+      "uk": "Не подавай виду!",
+      "note": "Кажуть пошепки, коли поруч той, кому знати не треба.",
+      "ex": {
+        "tr": "Çaktırma, sürpriz yapacağız.",
+        "uk": "Не подавай виду, ми готуємо сюрприз."
+      },
+      "reviewed": false
+    },
+    "d35": {
+      "kind": "saying",
+      "level": "B1",
+      "tr": "Dilimin ucunda.",
+      "uk": "Крутиться на язиці.",
+      "note": "Дослівно «на кінчику мого язика». Рятує, коли забуваєш слово.",
+      "ex": {
+        "tr": "Adı dilimin ucunda ama hatırlayamıyorum.",
+        "uk": "Його ім’я крутиться на язиці, але не можу згадати."
+      },
+      "reviewed": false
+    },
+    "d36": {
+      "kind": "rhyme",
+      "level": "B1",
+      "tr": "Bir berber bir berbere\ngel beraber bir berber dükkânı açalım demiş.",
+      "uk": "Один перукар сказав іншому:\nходімо разом відкриємо перукарню.",
+      "note": "Найвідоміша турецька скоромовка. demiş — «сказав, кажуть».",
+      "reviewed": false
+    },
+    "d37": {
+      "kind": "slang",
+      "level": "B1",
+      "tr": "trip atmak",
+      "uk": "ображатися напоказ",
+      "note": "Від англійського trip. Коли людина мовчить, але всім видно, що ображена.",
+      "ex": {
+        "tr": "Bana trip atma, ne olduğunu söyle.",
+        "uk": "Не роби ображеного вигляду, скажи, що сталося."
+      },
+      "reviewed": false
+    },
+    "d38": {
+      "kind": "saying",
+      "level": "B1",
+      "tr": "Ne ekersen onu biçersin.",
+      "uk": "Що посієш, те й пожнеш.",
+      "note": "ekersen — «якщо посієш»: -sen тут означає умову.",
+      "reviewed": false
+    },
+    "d39": {
+      "kind": "meme",
+      "level": "B1",
+      "tr": "Türkçe öğrenirken üç kez ağladım,\notuz kez çay içtim.",
+      "uk": "Поки вчу турецьку, я тричі плачу\nі тридцять разів п’ю чай.",
+      "note": "öğrenirken — «коли вчу, поки вчу». Дієслова тут у минулому.",
+      "pic": "📚🫖",
+      "reviewed": false
+    },
+    "d40": {
+      "kind": "saying",
+      "level": "B1",
+      "tr": "İki arada bir derede kaldım.",
+      "uk": "Я між двох вогнів.",
+      "note": "Дослівно «я лишився між двома, в одному струмку».",
+      "ex": {
+        "tr": "Annemle babam tartışınca iki arada bir derede kaldım.",
+        "uk": "Коли мама й тато сперечалися, я був між двох вогнів."
+      },
+      "reviewed": false
+    },
+    "d41": {
+      "kind": "saying",
+      "level": "B1",
+      "tr": "Sabreden derviş muradına ermiş.",
+      "uk": "Терплячий дервіш досяг мети.",
+      "note": "Про терпіння. sabreden — «той, хто терпить».",
+      "reviewed": false
+    },
+    "d42": {
+      "kind": "sentence",
+      "level": "B1",
+      "tr": "Yanlış anlamayın ama katılmıyorum.",
+      "uk": "Не зрозумійте хибно, але я не погоджуюся.",
+      "note": "Ввічливий спосіб заперечити.",
+      "reviewed": false
+    }
+  }
+}

@@ -11,15 +11,16 @@ import test from './screens/test.js';
 import { profileNew, setup, chooseTopics } from './screens/start.js';
 import { topics, pack } from './screens/topics.js';
 import { reference, rule } from './screens/reference.js';
+import daily from './screens/daily.js';
 import { cards, cardNew } from './screens/cards.js';
 import { more, profiles } from './screens/more.js';
 
 const SCREENS = {
-  home, lesson, test, setup, topics, pack, reference, rule, cards, more, profiles,
+  home, daily, lesson, test, setup, topics, pack, reference, rule, cards, more, profiles,
   'profile-new': profileNew, 'choose-topics': chooseTopics, 'card-new': cardNew,
 };
 const TABS = [['home', 'Сьогодні', 'home'], ['topics', 'Теми', 'topics'], ['reference', 'Довідник', 'book'], ['cards', 'Картки', 'cards'], ['more', 'Ще', 'more']];
-const PARENT = { pack: 'topics', rule: 'reference', 'card-new': 'cards' };
+const PARENT = { daily: 'home', pack: 'topics', rule: 'reference', 'card-new': 'cards' };
 const NO_TABS = ['lesson', 'test', 'setup', 'profile-new', 'choose-topics', 'profiles'];
 
 const main = document.getElementById('app');
@@ -93,6 +94,6 @@ async function start() {
   await render();
   // Тексти всіх розділів маленькі: зберігаємо їх одразу, щоб довідник працював без мережі.
   allPacks();
-  getPack('leveltest').catch(() => {});
+  for (const id of ['leveltest', 'daily']) getPack(id).catch(() => {});
 }
 start();

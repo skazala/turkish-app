@@ -14,6 +14,7 @@ function snapshot(item) {
     const p = lookup(`${item.pack}/${item.phrase}`);
     if (p) snap.ex = { tr: p.tr, uk: p.uk, ...(p.audio && { audio: p.audio }) };
   }
+  if (item.ex) snap.ex = item.ex;
   if (item.gap) snap.gap = item.gap;
   if (!item.reviewed) snap.unreviewed = true;
   return snap;

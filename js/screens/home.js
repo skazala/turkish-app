@@ -36,6 +36,7 @@ export default async function home() {
       pack && h('p', units[0].title),
       seg, btn('primary', 'Почати урок', () => launch(() => S.createLesson(p, minutes))), later,
       h('a.link', { href: '#/topics' }, 'Вибрати інше')),
+    h('a.daily-btn', { href: '#/daily' }, h('span', h('b', 'Фраза дня'), 'Сленг, вислів, віршик або мем'), icon('next')),
     h('div.quick',
       h('button.quick-btn', { type: 'button', disabled: !hasPast, onclick: () => launch(() => S.createLesson(p, 7)) }, h('b', 'Мало часу?'), h('span', hasPast ? '7 хвилин повторення' : 'Відкриється після першого уроку')),
       h('button.quick-btn', { type: 'button', disabled: !due, onclick: () => launch(() => S.createCardsOnly(p)) }, h('b', 'Лише картки'), h('span', due ? `${due} ${plural(due, 'картка', 'картки', 'карток')} на сьогодні` : 'На сьогодні немає'))));

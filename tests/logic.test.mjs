@@ -7,6 +7,7 @@ import { PLANS, planLesson, begin, advance, currentItem, requeue, cardLimit, MIN
 import { expandSuffix, matchRule, compareAnswer, parseMarkup, normalize } from '../js/text.js';
 import { startTest, nextQuestion, answer, result, isDone, MIN_QUESTIONS, MAX_QUESTIONS } from '../js/leveltest.js';
 import { pickVariant } from '../js/dialogue.js';
+import { pickDaily, dayKey } from '../js/daily.js';
 import { seeded } from '../js/random.js';
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../content/${f}`, import.meta.url), 'utf8'));
@@ -148,6 +149,23 @@ test('порівняння відповідей враховує турецьк�
 test('співрозмовник не повторює попередню відповідь', () => {
   for (let last = 0; last < 3; last++) for (let i = 0; i < 50; i++) assert.notEqual(pickVariant(3, last), last);
   assert.equal(pickVariant(1, 0), 0);
+});
+
+test('фраза дня: стала протягом дня, без повторів, не складніша за рівень', () => {
+  const items = Object.entries(read('daily.json').phrases).map(([id, x]) => ({ id, ...x }));
+  for (const level of ['A1', 'A2', 'B1']) {
+    const fit = items.filter((x) => x.level <= level).length;
+    const days = {};
+    for (let i = 0; i < fit; i++) {
+      const day = dayKey(new Date(2027, 0, 1 + i));
+      days[day] = pickDaily(items, level, days, day, 5);
+      assert.equal(pickDaily(items, level, days, day, 9), days[day]);
+      assert.ok(items.find((x) => x.id === days[day]).level <= level);
+    }
+    assert.equal(new Set(Object.values(days)).size, fit);
+    assert.equal(items.find((x) => x.id === days['2027-01-01']).level, level, 'спершу свій рівень');
+    assert.equal(pickDaily(items, level, days, '2028-01-01', 5), days['2027-01-01'], 'далі найдавніша');
+  }
 });
 
 // --- Тест рівня на вигаданих учнях ---

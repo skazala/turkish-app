@@ -85,6 +85,15 @@ function checkPack(p, bad) {
   (p.phrasebook ?? []).forEach((x) => phrase(x, 'phrasebook'));
 }
 
+const daily = read('daily.json').phrases;
+for (const [id, x] of Object.entries(daily)) {
+  const bad = (m) => errors.push(`фраза дня ${id}: ${m}`);
+  if (!x.tr || !x.uk || !x.note) bad('потрібні текст, переклад і пояснення');
+  if (!['slang', 'saying', 'rhyme', 'meme', 'sentence'].includes(x.kind)) bad(`невідомий вид ${x.kind}`);
+  if (!LEVELS.includes(x.level)) bad('невідомий рівень');
+  if (typeof x.reviewed !== 'boolean') bad('немає позначки reviewed');
+}
+
 const { questions } = read('leveltest.json');
 const qids = new Set();
 for (const q of questions) {

@@ -3,6 +3,9 @@
 const ROOT = new URL('../content/', import.meta.url);
 const hasCaches = 'caches' in globalThis;
 
+// Окремі файли поза блоками й темами.
+const SINGLE = ['leveltest', 'daily'];
+
 let index = null;
 const packs = new Map();
 
@@ -67,7 +70,7 @@ function prepare(raw, e) {
 
 export async function getPack(id) {
   if (packs.has(id)) return packs.get(id);
-  const e = id === 'leveltest' ? { id, ...index.leveltest } : entry(id);
+  const e = SINGLE.includes(id) ? { id, title: '', ...index[id] } : entry(id);
   if (!e?.file) return null;
   const raw = await fetchPack(e);
   const p = id === 'leveltest' ? raw : prepare(raw, e);

@@ -4,6 +4,10 @@
     "file": "leveltest.json",
     "rev": "c3190b17c9"
   },
+  "daily": {
+    "file": "daily.json",
+    "rev": "b397756c3b"
+  },
   "blocks": [
     {
       "id": "a1-1",
@@ -60,7 +64,7 @@
       "title": "Прохання й пропозиції",
       "about": "Наказовий, -(y)AyIm / -(y)AlIm, lütfen",
       "file": "blocks/a2-1.json",
-      "rev": "c0a6372a69"
+      "rev": "3a355815ad"
     },
     {
       "id": "a2-2",
@@ -156,7 +160,8 @@
       "id": "veteriner",
       "title": "У ветеринара",
       "about": "Запис, огляд, ліки, щеплення",
-      "file": null
+      "file": "topics/veteriner.json",
+      "rev": "a970ac0d3e"
     },
     {
       "id": "devlet",

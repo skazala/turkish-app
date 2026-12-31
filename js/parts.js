@@ -61,13 +61,12 @@ export function showFull(item) {
 }
 
 export function phraseRow(item, { markup, hideUk = false, who } = {}) {
-  const uk = h('p.uk', { hidden: hideUk }, item.uk);
   const harder = levelMark(item);
+  const uk = h('div', { hidden: hideUk }, h('p.uk', item.uk), harder && item.note && h('p.note', item.note));
   return h('div.phrase', { 'data-ref': item.ref },
     who && h('p.who', who, item.reviewed === false && unreviewed()),
     h('p.phrase-tr', markup || item.mark ? colored(markup ?? item.mark) : tr(item.tr), harder),
     uk,
-    harder && item.note && h('p.note', item.note),
     h('div.phrase-tools',
       playButtons(item),
       item.ref && addButton(item),

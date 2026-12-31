@@ -1,0 +1,1796 @@
+{
+  "format": 1,
+  "phrases": {
+    "a1": {
+      "tr": "Alo, veteriner kliniği, buyurun.",
+      "uk": "Алло, ветеринарна клініка, слухаю вас.",
+      "reviewed": false
+    },
+    "a3": {
+      "tr": "Geçmiş olsun. Randevunuz var mı?",
+      "uk": "Нехай одужує. У вас є запис?",
+      "reviewed": false
+    },
+    "a4": {
+      "tr": "Hayır, yok. Bugün boş saat var mı?",
+      "uk": "Ні, немає. Чи є сьогодні вільний час?",
+      "reviewed": false
+    },
+    "a5": {
+      "tr": "Saat dörtte yer var.",
+      "uk": "Є місце о четвертій.",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Tamam, saat dörtte geliyorum.",
+      "uk": "Добре, прийду о четвертій.",
+      "reviewed": false
+    },
+    "a7": {
+      "tr": "Kedinizin adı ne?",
+      "uk": "Як звати вашу кішку?",
+      "reviewed": false
+    },
+    "a8": {
+      "tr": "Adı Mia. Üç yaşında.",
+      "uk": "Її звати Міа. Їй три роки.",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "Nesi var?",
+      "uk": "Що з нею?",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Ne zamandan beri?",
+      "uk": "Відколи?",
+      "reviewed": false
+    },
+    "b4": {
+      "tr": "İki gündür.",
+      "uk": "Уже два дні.",
+      "reviewed": false
+    },
+    "b5": {
+      "tr": "Kusuyor mu?",
+      "uk": "Її нудить, вона блює?",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Evet, çok kusuyor.",
+      "uk": "Так, дуже блює.",
+      "reviewed": false
+    },
+    "b8": {
+      "tr": "Ciddi mi?",
+      "uk": "Це серйозно?",
+      "reviewed": false
+    },
+    "b9": {
+      "tr": "Hayır, ciddi değil.",
+      "uk": "Ні, нічого серйозного.",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Merhaba, kedim hasta.",
+      "uk": "Добрий день, моя кішка хвора.",
+      "reviewed": false,
+      "gap": "Merhaba, kedi{m} hasta."
+    },
+    "b2": {
+      "tr": "Yemek yemiyor, su içmiyor.",
+      "uk": "Вона не їсть і не п’є води.",
+      "reviewed": false,
+      "gap": "Yemek yemiyor, su iç{miyor}."
+    },
+    "b7": {
+      "tr": "Ateşi var. Ama merak etmeyin.",
+      "uk": "У неї температура. Але не хвилюйтеся.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "merak etmeyin — «не хвилюйтеся»: -me заперечує, -yin звертається на «ви»."
+    },
+    "c1": {
+      "tr": "Bu ilacı günde iki kez verin.",
+      "uk": "Давайте ці ліки двічі на день.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "verin — прохання на «ви» від vermek, «давати». günde iki kez — «двічі на день»."
+    },
+    "c2": {
+      "tr": "Aç karnına mı vereyim, tok karnına mı?",
+      "uk": "Давати натще чи після їжі?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "vereyim mi? — «мені дати?». aç karnına — натще, tok karnına — на повний шлунок."
+    },
+    "c3": {
+      "tr": "Yemekten sonra verin.",
+      "uk": "Давайте після їжі.",
+      "reviewed": false,
+      "gap": "Yemekten sonra ver{in}.",
+      "level": "A2",
+      "note": "-ten sonra — «після»: yemekten sonra, «після їжі»."
+    },
+    "c4": {
+      "tr": "İlacı istemiyor. Ne yapayım?",
+      "uk": "Вона не хоче ліків. Що мені робити?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ne yapayım? — «що мені робити?», прохання поради."
+    },
+    "c5": {
+      "tr": "Mamaya karıştırın.",
+      "uk": "Змішайте з кормом.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "karıştırın — прохання на «ви» від karıştırmak, «змішувати»."
+    },
+    "c6": {
+      "tr": "Bir hafta sonra kontrole gelin.",
+      "uk": "Приходьте на контроль через тиждень.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bir hafta sonra — «через тиждень». gelin — «приходьте»."
+    },
+    "c7": {
+      "tr": "Evde nelere dikkat edeyim?",
+      "uk": "На що мені зважати вдома?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "dikkat etmek — «зважати», перед ним стоїть -e / -a: nelere."
+    },
+    "c8": {
+      "tr": "Bol su verin, dışarı çıkarmayın.",
+      "uk": "Давайте багато води, не випускайте надвір.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çıkarmayın — «не випускайте»: çıkar-ma-yın."
+    },
+    "d1": {
+      "tr": "Köpeğime aşı yaptırmak istiyorum.",
+      "uk": "Хочу зробити щеплення своєму собаці.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yaptırmak — «зробити» чужими руками, тут руками лікаря. -mak istiyorum — «хочу»."
+    },
+    "d2": {
+      "tr": "Aşı karnesi yanınızda mı?",
+      "uk": "Паспорт щеплень у вас із собою?",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Evet, buyurun. Son aşısı geçen yıldı.",
+      "uk": "Так, прошу. Останнє щеплення було торік.",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Kuduz aşısının zamanı gelmiş.",
+      "uk": "Виходить, уже час щеплення від сказу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-miş показує, що лікар щойно це побачив у паспорті."
+    },
+    "d5": {
+      "tr": "Bugün yapalım mı?",
+      "uk": "Зробімо сьогодні?",
+      "reviewed": false,
+      "gap": "Bugün yap{alım} mı?",
+      "level": "A2",
+      "note": "yapalım mı? — пропозиція зробити разом."
+    },
+    "d6": {
+      "tr": "Olur. Onu masaya koyun ve tutun.",
+      "uk": "Гаразд. Поставте собаку на стіл і тримайте.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "koyun, tutun — прохання на «ви» від koymak «ставити» і tutmak «тримати»."
+    },
+    "d7": {
+      "tr": "Bugün yormayın, banyo yaptırmayın.",
+      "uk": "Сьогодні не втомлюйте й не купайте.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Обидва слова з -ma: «не робіть»."
+    },
+    "d8": {
+      "tr": "Borcum ne kadar?",
+      "uk": "Скільки з мене?",
+      "reviewed": false
+    },
+    "g2": {
+      "tr": "Merhaba, köpeğim hasta.",
+      "uk": "Добрий день, мій собака хворий.",
+      "reviewed": false
+    },
+    "g3": {
+      "tr": "Geçmiş olsun. Acil mi?",
+      "uk": "Нехай одужує. Це терміново?",
+      "reviewed": false
+    },
+    "g4": {
+      "tr": "Evet, acil.",
+      "uk": "Так, терміново.",
+      "reviewed": false
+    },
+    "g5": {
+      "tr": "Hayır, acil değil.",
+      "uk": "Ні, не терміново.",
+      "reviewed": false
+    },
+    "g8": {
+      "tr": "Doktor yarım saat sonra burada.",
+      "uk": "Лікар буде тут за пів години.",
+      "reviewed": false
+    },
+    "g9": {
+      "tr": "Tamam, geliyorum.",
+      "uk": "Добре, прийду.",
+      "reviewed": false
+    },
+    "g10": {
+      "tr": "O saat olmaz. Başka saat var mı?",
+      "uk": "Той час не підходить. Чи є інший?",
+      "reviewed": false
+    },
+    "g11": {
+      "tr": "Tamam. Adresiniz ne?",
+      "uk": "Добре. Яка у вас адреса?",
+      "reviewed": false
+    },
+    "g12": {
+      "tr": "Akşam altıda yer var.",
+      "uk": "Є місце ввечері о шостій.",
+      "reviewed": false
+    },
+    "g13": {
+      "tr": "Cumartesi sabah yer var.",
+      "uk": "Є місце в суботу вранці.",
+      "reviewed": false
+    },
+    "g14": {
+      "tr": "Postanenin yanında.",
+      "uk": "Поруч із поштою.",
+      "reviewed": false
+    },
+    "g15": {
+      "tr": "Parkın karşısında.",
+      "uk": "Навпроти парку.",
+      "reviewed": false
+    },
+    "g16": {
+      "tr": "Tamam, teşekkürler.",
+      "uk": "Добре, дякую.",
+      "reviewed": false
+    },
+    "i1": {
+      "tr": "Buyurun, sorun ne?",
+      "uk": "Слухаю, у чому проблема?",
+      "reviewed": false
+    },
+    "i2": {
+      "tr": "Yemek yemiyor.",
+      "uk": "Не їсть.",
+      "reviewed": false
+    },
+    "i3": {
+      "tr": "Çok kaşınıyor.",
+      "uk": "Дуже чухається.",
+      "reviewed": false
+    },
+    "i4": {
+      "tr": "Ayağı ağrıyor.",
+      "uk": "Болить лапа.",
+      "reviewed": false
+    },
+    "i5": {
+      "tr": "Ne zaman başladı?",
+      "uk": "Коли це почалося?",
+      "reviewed": false
+    },
+    "i6": {
+      "tr": "Dün akşam başladı.",
+      "uk": "Почалося вчора ввечері.",
+      "reviewed": false
+    },
+    "i7": {
+      "tr": "İlaç alıyor mu?",
+      "uk": "Чи приймає якісь ліки?",
+      "reviewed": false
+    },
+    "i8": {
+      "tr": "Evet, bazen.",
+      "uk": "Так, іноді.",
+      "reviewed": false
+    },
+    "i9": {
+      "tr": "Hayır, hiç.",
+      "uk": "Ні, зовсім.",
+      "reviewed": false
+    },
+    "i13": {
+      "tr": "Tamam, teşekkür ederim.",
+      "uk": "Добре, дякую.",
+      "reviewed": false
+    },
+    "j9": {
+      "tr": "Anladım, teşekkür ederim.",
+      "uk": "Зрозуміло, дякую.",
+      "reviewed": false
+    },
+    "j4": {
+      "tr": "Beş gün yeter.",
+      "uk": "П’яти днів вистачить.",
+      "reviewed": false
+    },
+    "k1": {
+      "tr": "Kedimin aşı zamanı geldi.",
+      "uk": "Моїй кішці час робити щеплення.",
+      "reviewed": false
+    },
+    "k2": {
+      "tr": "Daha önce aşı oldu mu?",
+      "uk": "Раніше щеплення були?",
+      "reviewed": false
+    },
+    "k3": {
+      "tr": "Buyurun, karnesi burada.",
+      "uk": "Прошу, ось паспорт.",
+      "reviewed": false
+    },
+    "k5": {
+      "tr": "Evet, geçen yıl oldu.",
+      "uk": "Так, торік.",
+      "reviewed": false
+    },
+    "k6": {
+      "tr": "Hayır, bu ilk aşısı.",
+      "uk": "Ні, це перше щеплення.",
+      "reviewed": false
+    },
+    "k10": {
+      "tr": "Telefonda fotoğrafı var mı?",
+      "uk": "Чи є фото в телефоні?",
+      "reviewed": false
+    },
+    "k12": {
+      "tr": "Sekiz yüz lira. Kart olur.",
+      "uk": "Вісімсот лір. Можна карткою.",
+      "reviewed": false
+    },
+    "k14": {
+      "tr": "Tamam, kolay gelsin!",
+      "uk": "Добре, легкої вам роботи!",
+      "reviewed": false
+    },
+    "g6": {
+      "tr": "Bugün yer yok. Yarın onda gelin.",
+      "uk": "Сьогодні місць немає. Приходьте завтра о десятій.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelin — «приходьте», прохання на «ви» від gelmek."
+    },
+    "g7": {
+      "tr": "Hemen gelin, bekliyoruz.",
+      "uk": "Приїздіть одразу, чекаємо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hemen — «одразу». gelin — прохання на «ви»."
+    },
+    "i10": {
+      "tr": "Merak etmeyin, ciddi değil.",
+      "uk": "Не хвилюйтеся, нічого серйозного.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "merak etmeyin — «не хвилюйтеся»."
+    },
+    "i11": {
+      "tr": "Kan testi yapalım.",
+      "uk": "Зробімо аналіз крові.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapalım — «зробімо». Так лікар м’яко пропонує дію."
+    },
+    "i12": {
+      "tr": "Bu gece burada kalsın.",
+      "uk": "Нехай цю ніч побуде тут.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-sın — «нехай»: kalsın, «нехай залишиться»."
+    },
+    "j1": {
+      "tr": "Bu damlayı sabah akşam damlatın.",
+      "uk": "Закрапуйте ці краплі вранці та ввечері.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sabah akşam — «вранці та ввечері», тобто двічі на день."
+    },
+    "j2": {
+      "tr": "Kaç gün devam edeyim?",
+      "uk": "Скільки днів продовжувати?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "devam etmek — «продовжувати». edeyim — «мені робити»."
+    },
+    "j3": {
+      "tr": "Fark etmez, ama su verin.",
+      "uk": "Байдуже, але дайте води.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "fark etmez — сталий вислів «без різниці»."
+    },
+    "j5": {
+      "tr": "On gün, hiç ara vermeyin.",
+      "uk": "Десять днів, зовсім без перерв.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ara vermek — «робити перерву». vermeyin — «не робіть»."
+    },
+    "j6": {
+      "tr": "Tekrar ne zaman gelelim?",
+      "uk": "Коли нам прийти знову?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelelim — «нам прийти», питання про спільну дію."
+    },
+    "j7": {
+      "tr": "Ağzını açın, ilacı dile koyun.",
+      "uk": "Відкрийте пащу й покладіть ліки на язик.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "açın, koyun — прохання на «ви»."
+    },
+    "j8": {
+      "tr": "Gerek yok, telefonla arayın.",
+      "uk": "Не треба, зателефонуйте.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gerek yok — «немає потреби». arayın — «зателефонуйте»."
+    },
+    "k4": {
+      "tr": "Evde kaldı. Sonra getireyim mi?",
+      "uk": "Лишився вдома. Принести потім?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getireyim mi? — «мені принести?»"
+    },
+    "k7": {
+      "tr": "Tamam, şimdi yapalım.",
+      "uk": "Добре, зробімо зараз.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapalım — «зробімо»."
+    },
+    "k8": {
+      "tr": "Önce muayene edelim.",
+      "uk": "Спершу проведімо огляд.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "muayene etmek — «оглядати». edelim — «зробімо»."
+    },
+    "k9": {
+      "tr": "Sorun değil, yarın getirin.",
+      "uk": "Не біда, принесіть завтра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getirin — «принесіть»."
+    },
+    "k11": {
+      "tr": "Evet, göstereyim.",
+      "uk": "Так, зараз покажу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "göstereyim — «покажу я», пропозиція своєї дії."
+    },
+    "k13": {
+      "tr": "Kasaya sorun, lütfen.",
+      "uk": "Запитайте на касі, будь ласка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sorun тут — «запитайте» від sormak. Іменник sorun означає «проблема»."
+    },
+    "h1": {
+      "tr": "Acil! Yardım edin!",
+      "uk": "Терміново! Допоможіть!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "edin — прохання на «ви» від etmek."
+    },
+    "h2": {
+      "tr": "En yakın veteriner nerede?",
+      "uk": "Де найближчий ветеринар?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "en — «най-»: en yakın, «найближчий»."
+    },
+    "h3": {
+      "tr": "Köpeğime araba çarptı.",
+      "uk": "Мого собаку збила машина.",
+      "reviewed": false
+    },
+    "h4": {
+      "tr": "Zehirli bir şey yedi.",
+      "uk": "Тварина з’їла щось отруйне.",
+      "reviewed": false
+    },
+    "h5": {
+      "tr": "Nefes alamıyor.",
+      "uk": "Тварина не може дихати.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-amıyor — «не може»: alamıyor від almak."
+    },
+    "h6": {
+      "tr": "Kısırlaştırma ne kadar?",
+      "uk": "Скільки коштує стерилізація?",
+      "reviewed": false
+    },
+    "h7": {
+      "tr": "Türkçem az. Yavaş konuşun, lütfen.",
+      "uk": "Я погано знаю турецьку. Говоріть повільно, будь ласка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "konuşun — «говоріть», прохання на «ви»."
+    },
+    "h8": {
+      "tr": "Buraya yazar mısınız?",
+      "uk": "Напишете це тут?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-ar mısınız? — ввічливе прохання."
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "kedi",
+      "uk": "кішка, кіт",
+      "phrase": "a2",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "hasta",
+      "uk": "хворий",
+      "phrase": "a2",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "randevu",
+      "uk": "запис на прийом",
+      "phrase": "a3",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "boş",
+      "uk": "вільний, порожній",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "geçmiş olsun",
+      "uk": "нехай одужує, одужуйте",
+      "phrase": "a3",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "yemek yemek",
+      "uk": "їсти",
+      "phrase": "b2",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "su içmek",
+      "uk": "пити воду",
+      "phrase": "b2",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "kusmak",
+      "uk": "блювати",
+      "phrase": "b5",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "ateş",
+      "uk": "температура; вогонь",
+      "phrase": "b7",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "ciddi",
+      "uk": "серйозний",
+      "phrase": "b8",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "ilaç",
+      "uk": "ліки",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "vermek",
+      "uk": "давати",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "mama",
+      "uk": "корм для тварин",
+      "phrase": "c5",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "karıştırmak",
+      "uk": "змішувати",
+      "phrase": "c5",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "kontrol",
+      "uk": "контрольний огляд",
+      "phrase": "c6",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "dışarı",
+      "uk": "надвір, назовні",
+      "phrase": "c8",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "köpek",
+      "uk": "собака",
+      "phrase": "d1",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "aşı",
+      "uk": "щеплення",
+      "phrase": "d1",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "aşı karnesi",
+      "uk": "паспорт щеплень",
+      "phrase": "d2",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "kuduz",
+      "uk": "сказ",
+      "phrase": "d4",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "tutmak",
+      "uk": "тримати",
+      "phrase": "d6",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "borç",
+      "uk": "борг; сума до сплати",
+      "phrase": "d8",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "v1",
+      "title": "Запис на прийом",
+      "level": "A1",
+      "scene": "Марко телефонує в клініку.",
+      "minutes": 3,
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "lines": [
+        {
+          "who": "Клініка",
+          "phrase": "a1"
+        },
+        {
+          "who": "Марко",
+          "phrase": "a2"
+        },
+        {
+          "who": "Клініка",
+          "phrase": "a3"
+        },
+        {
+          "who": "Марко",
+          "phrase": "a4"
+        },
+        {
+          "who": "Клініка",
+          "phrase": "a5"
+        },
+        {
+          "who": "Марко",
+          "phrase": "a6"
+        },
+        {
+          "who": "Клініка",
+          "phrase": "a7"
+        },
+        {
+          "who": "Марко",
+          "phrase": "a8"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "title": "На огляді",
+      "level": "A1",
+      "scene": "Лікар питає, що сталося з кішкою.",
+      "minutes": 3,
+      "words": [
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10"
+      ],
+      "lines": [
+        {
+          "who": "Лікар",
+          "phrase": "b1"
+        },
+        {
+          "who": "Марко",
+          "phrase": "b2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "b3"
+        },
+        {
+          "who": "Марко",
+          "phrase": "b4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "b5"
+        },
+        {
+          "who": "Марко",
+          "phrase": "b6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "b7"
+        },
+        {
+          "who": "Марко",
+          "phrase": "b8"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "b9"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "title": "Ліки вдома",
+      "level": "A2",
+      "scene": "Лікар пояснює, як лікувати кішку.",
+      "minutes": 3,
+      "words": [
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+      ],
+      "lines": [
+        {
+          "who": "Лікар",
+          "phrase": "c1"
+        },
+        {
+          "who": "Марко",
+          "phrase": "c2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "c3"
+        },
+        {
+          "who": "Марко",
+          "phrase": "c4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "c5"
+        },
+        {
+          "who": "Марко",
+          "phrase": "c7"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "c8"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "c6"
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "title": "Щеплення",
+      "level": "A2",
+      "scene": "Ірина привела собаку на щеплення.",
+      "minutes": 3,
+      "words": [
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22"
+      ],
+      "lines": [
+        {
+          "who": "Ірина",
+          "phrase": "d1"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "d2"
+        },
+        {
+          "who": "Ірина",
+          "phrase": "d3"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "d4"
+        },
+        {
+          "who": "Ірина",
+          "phrase": "d5"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "d6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "d7"
+        },
+        {
+          "who": "Ірина",
+          "phrase": "d8"
+        }
+      ]
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "x1",
+      "type": "choice",
+      "q": "Тебе питають: «Randevunuz var mı?» Про що це?",
+      "phrase": "a3",
+      "options": [
+        "Про запис на прийом",
+        "Про ім’я кішки",
+        "Про адресу"
+      ],
+      "optionsLang": "uk",
+      "unit": "v1"
+    },
+    {
+      "id": "x2",
+      "type": "order",
+      "phrase": "a6",
+      "unit": "v1"
+    },
+    {
+      "id": "x3",
+      "type": "listen",
+      "phrase": "a5",
+      "options": [
+        "Є місце о п’ятій.",
+        "О четвертій місць немає."
+      ],
+      "unit": "v1"
+    },
+    {
+      "id": "x4",
+      "type": "listen",
+      "phrase": "g6",
+      "options": [
+        "Сьогодні є місце о десятій.",
+        "Завтра місць немає. Приходьте сьогодні."
+      ],
+      "unit": "v1"
+    },
+    {
+      "id": "x5",
+      "type": "type",
+      "phrase": "a2",
+      "accept": [
+        "Kedim hasta"
+      ],
+      "unit": "v1"
+    },
+    {
+      "id": "x6",
+      "type": "say",
+      "q": "Запису немає. Запитай про вільний час сьогодні.",
+      "phrase": "a4",
+      "unit": "v1"
+    },
+    {
+      "id": "x7",
+      "type": "say",
+      "q": "Назви ім’я та вік своєї кішки.",
+      "phrase": "a8",
+      "unit": "v1"
+    },
+    {
+      "id": "x8",
+      "type": "gap",
+      "phrase": "a2",
+      "options": [
+        "n",
+        "si",
+        "ler"
+      ],
+      "why": "-m означає «мій, моя»: kedim.",
+      "unit": "v1"
+    },
+    {
+      "id": "x9",
+      "type": "choice",
+      "q": "Що кажуть, коли хтось хворіє?",
+      "phrase": "a3",
+      "options": [
+        "Geçmiş olsun.",
+        "Afiyet olsun.",
+        "Kolay gelsin."
+      ],
+      "unit": "v1"
+    },
+    {
+      "id": "x10",
+      "type": "listen",
+      "phrase": "b5",
+      "options": [
+        "Вона кашляє?",
+        "Вона багато спить?"
+      ],
+      "unit": "v2"
+    },
+    {
+      "id": "x11",
+      "type": "listen",
+      "phrase": "b7",
+      "options": [
+        "Температури немає. Не хвилюйтеся.",
+        "У неї температура. Це серйозно."
+      ],
+      "unit": "v2"
+    },
+    {
+      "id": "x12",
+      "type": "order",
+      "phrase": "b2",
+      "accept": [
+        "Su içmiyor yemek yemiyor"
+      ],
+      "unit": "v2"
+    },
+    {
+      "id": "x13",
+      "type": "gap",
+      "phrase": "b2",
+      "options": [
+        "mıyor",
+        "müyor",
+        "mek"
+      ],
+      "why": "Після i в основі йде i: iç-mi-yor.",
+      "unit": "v2"
+    },
+    {
+      "id": "x14",
+      "type": "choice",
+      "q": "Лікар питає: «Nesi var?» Що треба розповісти?",
+      "phrase": "b1",
+      "options": [
+        "Що з твариною",
+        "Чи є в тебе запис",
+        "Скільки років тварині"
+      ],
+      "optionsLang": "uk",
+      "unit": "v2"
+    },
+    {
+      "id": "x15",
+      "type": "say",
+      "q": "Скажи, що це триває вже два дні.",
+      "phrase": "b4",
+      "unit": "v2"
+    },
+    {
+      "id": "x16",
+      "type": "say",
+      "q": "Собака весь час чухається. Скажи про це.",
+      "phrase": "i3",
+      "unit": "v2"
+    },
+    {
+      "id": "x17",
+      "type": "type",
+      "phrase": "i2",
+      "unit": "v2"
+    },
+    {
+      "id": "x18",
+      "type": "choice",
+      "q": "Лікар каже: «Ciddi değil». Що це означає?",
+      "phrase": "b9",
+      "options": [
+        "Нічого серйозного",
+        "Справа серйозна",
+        "Потрібна операція"
+      ],
+      "optionsLang": "uk",
+      "unit": "v2"
+    },
+    {
+      "id": "x19",
+      "type": "listen",
+      "phrase": "c1",
+      "options": [
+        "Давайте ці ліки раз на два дні.",
+        "Давайте ці ліки тричі на день."
+      ],
+      "unit": "v3"
+    },
+    {
+      "id": "x20",
+      "type": "listen",
+      "phrase": "c6",
+      "options": [
+        "Приходьте на контроль завтра.",
+        "Приходьте на контроль через місяць."
+      ],
+      "unit": "v3"
+    },
+    {
+      "id": "x21",
+      "type": "gap",
+      "phrase": "c3",
+      "options": [
+        "ın",
+        "iyor",
+        "mek"
+      ],
+      "why": "«Ви» після e в основі: ver-in.",
+      "unit": "v3"
+    },
+    {
+      "id": "x22",
+      "type": "order",
+      "phrase": "c6",
+      "accept": [
+        "Kontrole bir hafta sonra gelin"
+      ],
+      "unit": "v3"
+    },
+    {
+      "id": "x23",
+      "type": "choice",
+      "q": "Коли давати ліки: «aç karnına»?",
+      "phrase": "c2",
+      "options": [
+        "Натще",
+        "Після їжі",
+        "Перед сном"
+      ],
+      "optionsLang": "uk",
+      "unit": "v3"
+    },
+    {
+      "id": "x24",
+      "type": "say",
+      "q": "Запитай, давати ліки натще чи після їжі.",
+      "phrase": "c2",
+      "unit": "v3"
+    },
+    {
+      "id": "x25",
+      "type": "say",
+      "q": "Кішка випльовує ліки. Попроси поради.",
+      "phrase": "c4",
+      "unit": "v3"
+    },
+    {
+      "id": "x26",
+      "type": "type",
+      "phrase": "j2",
+      "unit": "v3"
+    },
+    {
+      "id": "x27",
+      "type": "listen",
+      "phrase": "d2",
+      "options": [
+        "Собака зараз із вами?",
+        "У вас є запис на щеплення?"
+      ],
+      "unit": "v4"
+    },
+    {
+      "id": "x28",
+      "type": "listen",
+      "phrase": "d7",
+      "options": [
+        "Сьогодні погуляйте й викупайте.",
+        "Сьогодні не годуйте й не купайте."
+      ],
+      "unit": "v4"
+    },
+    {
+      "id": "x29",
+      "type": "choice",
+      "q": "Що таке «kuduz aşısı»?",
+      "phrase": "d4",
+      "options": [
+        "Щеплення від сказу",
+        "Щеплення від грипу",
+        "Засіб від бліх"
+      ],
+      "optionsLang": "uk",
+      "unit": "v4"
+    },
+    {
+      "id": "x30",
+      "type": "order",
+      "phrase": "d5",
+      "accept": [
+        "Yapalım mı bugün"
+      ],
+      "unit": "v4"
+    },
+    {
+      "id": "x31",
+      "type": "gap",
+      "phrase": "d5",
+      "options": [
+        "elim",
+        "ın",
+        "ılım"
+      ],
+      "why": "Після a в основі йде a: yap-alım.",
+      "unit": "v4"
+    },
+    {
+      "id": "x32",
+      "type": "say",
+      "q": "Поясни, що собаці потрібне щеплення.",
+      "phrase": "d1",
+      "unit": "v4"
+    },
+    {
+      "id": "x33",
+      "type": "say",
+      "q": "Прийом закінчено. Запитай, скільки платити.",
+      "phrase": "d8",
+      "unit": "v4"
+    },
+    {
+      "id": "x34",
+      "type": "type",
+      "phrase": "d8",
+      "unit": "v4"
+    },
+    {
+      "id": "x35",
+      "type": "choice",
+      "q": "«Sorun değil, yarın getirin.» Що робити з паспортом?",
+      "phrase": "k9",
+      "options": [
+        "Принести завтра",
+        "Принести негайно",
+        "Купити новий"
+      ],
+      "optionsLang": "uk",
+      "unit": "v4"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dv1",
+      "unit": "v1",
+      "level": "A1",
+      "title": "Дзвінок у клініку",
+      "scene": "Тварина захворіла. Домовся про прийом.",
+      "partner": "Клініка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a2",
+              "next": "n2"
+            },
+            {
+              "phrase": "g2",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a3",
+              "next": "n3"
+            },
+            {
+              "phrase": "g3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Скільки років вашій тварині?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g4",
+              "next": "n6"
+            },
+            {
+              "phrase": "g5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a5",
+              "next": "n7"
+            },
+            {
+              "phrase": "g6",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Сьогодні ми не працюємо."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g7",
+              "next": "n8"
+            },
+            {
+              "phrase": "g8",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Лікаря сьогодні немає."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g9",
+              "next": null
+            },
+            {
+              "phrase": "g10",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g11",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g12",
+              "next": "n11"
+            },
+            {
+              "phrase": "g13",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Є місце в неділю вдень."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g14",
+              "next": "n11"
+            },
+            {
+              "phrase": "g15",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "За автовокзалом."
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g16",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dv2",
+      "unit": "v2",
+      "level": "A1",
+      "title": "Що сталося?",
+      "scene": "Лікар оглядає твою тварину й ставить запитання.",
+      "partner": "Лікар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b1",
+              "next": "n2"
+            },
+            {
+              "phrase": "i1",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Як звати вашу тварину?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i2",
+              "next": "n3"
+            },
+            {
+              "phrase": "i3",
+              "next": "n3"
+            },
+            {
+              "phrase": "i4",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b3",
+              "next": "n4"
+            },
+            {
+              "phrase": "i5",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Скільки їй років?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b4",
+              "next": "n5"
+            },
+            {
+              "phrase": "i6",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b5",
+              "next": "n6"
+            },
+            {
+              "phrase": "i7",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Чи п’є воду?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i8",
+              "next": "n7"
+            },
+            {
+              "phrase": "i9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "i10",
+              "next": "n8"
+            },
+            {
+              "phrase": "i11",
+              "next": "n8"
+            },
+            {
+              "phrase": "i12",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i13",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dv3",
+      "unit": "v3",
+      "level": "A2",
+      "title": "Як давати ліки",
+      "scene": "Лікар призначив лікування. З’ясуй подробиці.",
+      "partner": "Лікар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c1",
+              "next": "n2"
+            },
+            {
+              "phrase": "j1",
+              "next": "n2b"
+            }
+          ],
+          "distractors": [
+            "Ліки сьогодні не потрібні."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c2",
+              "next": "n3"
+            },
+            {
+              "phrase": "j2",
+              "next": "n4"
+            }
+          ]
+        },
+        "n2b": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j2",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c3",
+              "next": "n5"
+            },
+            {
+              "phrase": "j3",
+              "next": "n5b"
+            }
+          ],
+          "distractors": [
+            "Давайте на ніч."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j4",
+              "next": "n5b"
+            },
+            {
+              "phrase": "j5",
+              "next": "n5b"
+            }
+          ],
+          "distractors": [
+            "Два тижні, щодня."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c4",
+              "next": "n6"
+            },
+            {
+              "phrase": "j6",
+              "next": "n7"
+            }
+          ]
+        },
+        "n5b": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j6",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c5",
+              "next": "n8"
+            },
+            {
+              "phrase": "j7",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Спробуйте завтра."
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c6",
+              "next": "n8"
+            },
+            {
+              "phrase": "j8",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Приходьте завтра вранці."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j9",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dv4",
+      "unit": "v4",
+      "level": "A2",
+      "title": "Щеплення й оплата",
+      "scene": "Ти хочеш зробити тварині щеплення.",
+      "partner": "Лікар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            },
+            {
+              "phrase": "k1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d2",
+              "next": "n3"
+            },
+            {
+              "phrase": "k2",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Скільки років тварині?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k3",
+              "next": "n5"
+            },
+            {
+              "phrase": "k4",
+              "next": "n6"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k5",
+              "next": "n5"
+            },
+            {
+              "phrase": "k6",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k7",
+              "next": "n7"
+            },
+            {
+              "phrase": "k8",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Сьогодні вакцини немає."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k9",
+              "next": "n5"
+            },
+            {
+              "phrase": "k10",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Без паспорта не можна."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d8",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k11",
+              "next": "n5"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k12",
+              "next": "n10"
+            },
+            {
+              "phrase": "k13",
+              "next": "n10"
+            }
+          ],
+          "distractors": [
+            "Сьогодні безкоштовно."
+          ]
+        },
+        "n10": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k14",
+              "next": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "phrasebook": [
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "h6",
+    "h7",
+    "h8"
+  ]
+}

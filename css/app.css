@@ -70,6 +70,11 @@ button { cursor: pointer; touch-action: manipulation; }
 .quick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .quick-btn { text-align: left; padding: 14px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); min-height: 84px; display: flex; flex-direction: column; gap: 4px; }
 .quick-btn span { color: var(--soft); font-size: .9rem; } .quick-btn:disabled { opacity: .65; }
+.daily-btn { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px; border-radius: var(--r); border: 1px solid var(--line); border-left: 6px solid var(--c2); background: var(--surface); color: var(--soft); text-decoration: none; font-size: .9rem; } .daily-btn b { display: block; color: var(--ink); font-size: 1.05rem; }
+.daily { display: flex; flex-direction: column; gap: 14px; padding: 18px; border-radius: 20px; border: 1px solid var(--line); background: var(--surface); }
+.daily-kind { display: flex; align-items: center; color: var(--soft); font-size: .92rem; } .daily-pic { font-size: 3.4rem; line-height: 1.2; text-align: center; }
+.daily-tr { font-size: 1.7rem; line-height: 1.25; font-weight: 700; } .daily-uk { font-size: 1.1rem; color: var(--soft); } .daily.meme .daily-tr, .daily.meme .daily-uk { text-align: center; }
+.daily-tr, .daily-uk, .lines, .phrase-tr, .uk, .big, .full-text, .full-uk { white-space: pre-line; }
 .resume { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-radius: var(--r); background: var(--wash); color: var(--ink); text-decoration: none; } .resume b { display: block; }
 
 .list { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }

@@ -25,7 +25,7 @@ update('sw.js', sw.replace(/\/\* stamp \*\/[\s\S]*\/\* \/stamp \*\//, () =>
   `/* stamp */\nconst VERSION = '${version}';\nconst SHELL = ${JSON.stringify(shell, null, 2).replaceAll('"', "'")};\n/* /stamp */`));
 
 const index = JSON.parse(readFileSync(join(root, 'content/index.json'), 'utf8'));
-for (const e of [index.leveltest, ...index.blocks, ...index.topics]) if (e.file) e.rev = hash(readFileSync(join(root, 'content', e.file)));
+for (const e of [index.leveltest, index.daily, ...index.blocks, ...index.topics]) if (e.file) e.rev = hash(readFileSync(join(root, 'content', e.file)));
 update('content/index.json', JSON.stringify(index, null, 2) + '\n');
 
 if (check && stale) { console.error('Версії застаріли. Запусти: npm run stamp'); process.exit(1); }

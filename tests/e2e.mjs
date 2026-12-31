@@ -14,7 +14,7 @@ const pw = require('playwright');
 const name = process.argv[2] ?? 'chromium';
 const part = process.argv[3] ?? 'all';
 const shots = process.argv[4];
-const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet'];
+const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet'];
 if (part === 'all') {
   const codes = await Promise.all(PARTS.map((x) => new Promise((ok) => {
     spawn(process.execPath, [import.meta.filename, name, x, ...(shots ? [shots] : [])], { stdio: 'inherit' }).once('exit', ok);
@@ -115,6 +115,23 @@ async function play(page, opts = {}) {
   throw new Error(`урок не завершився: ${log.slice(-12)}`);
 }
 const dbAll = (page, store) => page.evaluate(async (s) => (await import('./js/db.js')).all(s), store);
+
+// Проходить кожну частину й кожну розмову розділу (розмови двічі: відповіді різні).
+async function walkPack(page, id) {
+  step(`усі частини й розмови: ${id}`);
+  const open = async (list, i, wait) => {
+    await nav(page, `pack/${id}`);
+    await page.waitForSelector('.list-row');
+    await page.locator('.list').nth(list).locator('.list-row').nth(i).click();
+    await page.waitForSelector(wait);
+  };
+  await nav(page, `pack/${id}`);
+  await page.waitForSelector('.list-row');
+  const [units, talks] = [await page.locator('.list').nth(0).locator('.list-row').count(), await page.locator('.list').nth(1).locator('.list-row').count()];
+  assert.ok(units >= 4 && talks >= 3);
+  for (let i = 0; i < units; i++) { await open(0, i, '.unit'); if (i === 2) await shot(page, `23-${id}`); await play(page); }
+  for (let i = 0; i < talks * 2; i++) { await open(1, i % talks, '.dialogue'); await play(page); }
+}
 
 const RUN = {
   async lesson() {
@@ -224,7 +241,12 @@ const RUN = {
   await page.waitForTimeout(100);
   await page.fill('.search', '-ın');
   await page.waitForTimeout(100);
-  assert.equal(await page.locator('.list-row').count(), 1);
+  assert.ok(await page.locator('.list-row').count() >= 1);
+  await page.fill('.search', '-elim');
+  await page.waitForTimeout(100);
+  assert.match(await page.locator('.list-row').first().textContent(), /разом/);
+  await page.fill('.search', 'наказ');
+  await page.waitForTimeout(100);
   await click(page, 'Наказовий');
   await page.waitForSelector('.rule table');
   await shot(page, '13-rule');
@@ -233,6 +255,33 @@ const RUN = {
   await shot(page, '14-show');
   await page.locator('.full [aria-label="Закрити"]').click();
 
+  },
+  async texts() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('фраза дня');
+  await nav(page, 'home');
+  await click(page, 'Фраза дня');
+  await page.waitForSelector('.daily');
+  const phrase = await page.locator('.daily').getAttribute('data-ref');
+  await shot(page, '19-daily');
+  await page.locator('.daily [aria-label="Додати в картки"]').click();
+  await page.waitForTimeout(150);
+  await page.reload();
+  await page.waitForSelector('.daily');
+  assert.equal(await page.locator('.daily').getAttribute('data-ref'), phrase);
+  assert.ok((await dbAll(page, 'cards')).some((x) => x.src === phrase));
+
+  await walkPack(page, 'a2-1');
+  },
+  async vet() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший', /^А1/);
+  await walkPack(page, 'veteriner');
   },
   async profiles() {
   const { page } = await context();
@@ -348,7 +397,7 @@ const RUN = {
   await nav(page, 'home');
   await page.reload();
   await page.waitForSelector('.home', { timeout: 15000 });
-  for (const h of ['topics', 'pack/a2-1', 'reference', 'rule/a2-1/r1', 'cards', 'more', 'test']) {
+  for (const h of ['topics', 'pack/a2-1', 'pack/veteriner', 'daily', 'reference', 'rule/a2-1/r3', 'cards', 'more', 'test']) {
     await nav(page, h);
     await page.waitForTimeout(150);
     assert.equal(await page.getByText('Не вдалося').count() + await page.getByText('ще немає на пристрої').count(), 0, `без мережі не відкрився ${h}`);
