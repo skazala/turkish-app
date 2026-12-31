@@ -55,11 +55,14 @@ export default {
   // Вправи й розмови
   'Правильно': 'Correct', 'Ще ні': 'Not yet', 'Правильно, але зверни увагу на літери': 'Correct, but watch the letters',
   'Встав пропущене': 'Fill the gap', 'Склади речення': 'Build the sentence', 'Твоє речення': 'Your sentence', 'Послухай і вибери значення': 'Listen and choose the meaning',
-  'Відповідь турецькою': 'Answer in Turkish', 'Напиши турецькою': 'Write it in Turkish', 'Скажи вголос': 'Say it aloud', 'Показати зразок': 'Show the model',
+  'Відповідь турецькою': 'Answer in Turkish', 'Напиши турецькою': 'Write it in Turkish', 'Скажи це турецькою вголос': 'Say this aloud in Turkish', 'Показати зразок': 'Show the model',
   'Повтори вголос. Як вийшло?': 'Repeat it aloud. How did it go?', 'Ще потренувати': 'Practise more', 'Вийшло': 'Got it', 'пропуск': 'blank',
   'Ти': 'You', 'Розмову завершено': 'Conversation complete', 'Зрозуміло на слух: {a} з {b}': 'Understood by ear: {a} of {b}',
   'Наступного разу співрозмовник відповість інакше.': 'Next time the other person will answer differently.',
-  '{who} відповідає. Що ти чуєш?': '{who} answers. What do you hear?', '{who} відповідає:': '{who} answers:', 'Показати текст': 'Show the text', 'Сказати інше': 'Say something else', 'Що скажеш?': 'What will you say?',
+  'Це розмова по черзі. Ти вибираєш, що сказати, і кажеш це турецькою. Потім слухаєш відповідь і вибираєш, що вона означає.': 'You take turns in this conversation. Choose what to say and say it in Turkish. Then listen to the answer and choose what it means.',
+  'Твоя черга': 'Your turn', 'Вибери, що хочеш сказати': 'Choose what you want to say', 'Не знаєш, як сказати? Подивись зразок і повтори.': 'Not sure how? Look at the model and repeat it.', 'Порівняй зі своїм варіантом і повтори': 'Compare with your version and repeat',
+  '{who} відповідає': '{who} answers', 'Послухай і вибери, що це означає': 'Listen and choose what it means', 'Прочитай і вибери, що це означає': 'Read and choose what it means',
+  'Правильно!': 'Correct!', 'Ні, правильний варіант зелений.': 'No, the correct option is green.', 'Показати турецький текст': 'Show the Turkish text', 'Сказати інше': 'Say something else',
 
   // Теми
   'Теми і програма': 'Topics and course', 'Порядок вільний: будь-яку тему можна почати зараз.': 'Any order works: you can start any topic now.',

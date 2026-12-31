@@ -116,6 +116,25 @@ async function play(page, opts = {}) {
 }
 const dbAll = (page, store) => page.evaluate(async (s) => (await import('./js/db.js')).all(s), store);
 
+// Кожен крок розмови каже, що робити; підказка про хід розмови є лише на початку.
+async function walkSteps(page, id) {
+  await page.locator('.how').waitFor();
+  const seen = new Set();
+  for (let i = 0; i < 12 && seen.size < 4; i++) {
+    const does = page.locator('.dlg-stage .do');
+    if (await does.count()) {
+      const text = await does.first().textContent();
+      if (!seen.has(text)) { seen.add(text); await shot(page, `24-${id}-talk${seen.size}`); }
+    }
+    const primary = page.locator('.dlg-stage .btn.primary').filter({ hasNotText: 'Слухати' });
+    if (await primary.count()) await primary.last().click(); else await page.locator('.dlg-stage .option:enabled').first().click();
+    await page.waitForTimeout(30);
+  }
+  // У першій розмові А2.1 репліка на початку одна, тому кроку з вибором немає.
+  assert.equal(seen.size, id === 'a2-1' ? 3 : 4, [...seen].join('; '));
+  assert.equal(await page.locator('.how').count(), 0);
+}
+
 // Проходить кожну частину й кожну розмову розділу (розмови двічі: відповіді різні).
 async function walkPack(page, id) {
   step(`усі частини й розмови: ${id}`);
@@ -130,7 +149,7 @@ async function walkPack(page, id) {
   const [units, talks] = [await page.locator('.list').nth(0).locator('.list-row').count(), await page.locator('.list').nth(1).locator('.list-row').count()];
   assert.ok(units >= 4 && talks >= 3);
   for (let i = 0; i < units; i++) { await open(0, i, '.unit'); if (i === 2) await shot(page, `23-${id}`); await play(page); }
-  for (let i = 0; i < talks * 2; i++) { await open(1, i % talks, '.dialogue'); await play(page); }
+  for (let i = 0; i < talks * 2; i++) { await open(1, i % talks, '.dialogue'); if (!i) await walkSteps(page, id); await play(page); }
 }
 
 const RUN = {

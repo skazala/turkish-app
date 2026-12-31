@@ -114,7 +114,7 @@ const TYPES = {
   say(root, ex, done) {
     const p = phraseOf(ex);
     const box = h('div.stack');
-    add(root, task(t('Скажи вголос')), h('p.big', ex.q ?? p.uk), ex.hint && h('p.note', ex.hint), box);
+    add(root, task(t('Скажи це турецькою вголос')), h('p.big', ex.q ?? p.uk), ex.hint && h('p.note', ex.hint), box);
     replace(box, btn('primary', t('Показати зразок'), () => {
       autoplay(p);
       replace(box, phraseRow(p), h('p.task', t('Повтори вголос. Як вийшло?')),

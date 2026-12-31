@@ -107,7 +107,7 @@ button { cursor: pointer; touch-action: manipulation; }
 .progress { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; } .progress i { display: block; height: 100%; width: 0; background: var(--cobalt); }
 .lesson-body { flex: 1; display: flex; flex-direction: column; gap: 14px; }
 .exercise, .unit, .flash, .dialogue, .dlg-log, .dlg-stage, .finish { display: flex; flex-direction: column; gap: 12px; }
-.task { color: var(--soft); } .scene { font-style: normal; color: var(--soft); }
+.task { color: var(--soft); } .do { font-size: 1.15rem; font-weight: 650; } .task + .do { margin-top: -8px; } .how { padding: 12px 14px; border-radius: var(--r); background: var(--wash); } .scene { font-style: normal; color: var(--soft); }
 .big { font-size: 1.5rem; line-height: 1.35; font-weight: 600; text-wrap: balance; }
 .lesson-foot { position: sticky; bottom: 0; margin-top: auto; padding: 10px 0 calc(12px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, var(--ground) 12px); box-shadow: 0 12px 0 var(--ground); display: flex; gap: 10px; }
 .with-tabs .lesson-foot { position: static; box-shadow: none; }
