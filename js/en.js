@@ -115,6 +115,8 @@ export default {
   'Натисни обидві кнопки. «Голос» читає турецькою, «сигнал» грає звичайний звук.': 'Tap both buttons. The voice reads Turkish, the beep plays an ordinary sound.',
   'Турецький голос: {name}': 'Turkish voice: {name}', 'Телефон не повідомив, які голоси має.': 'The phone didn’t report which voices it has.',
   'Турецького голосу немає, тому вправи на слух пропускаються.': 'There is no Turkish voice, so listening exercises are skipped.', 'Цей браузер не вміє читати вголос.': 'This browser can’t read aloud.',
+  'Голос': 'Voice', 'Кнопка «Повільно»': 'The Slow button', 'Трохи повільніше': 'A bit slower', 'По словах, з паузами': 'Word by word, with pauses', 'Послухати повільно': 'Listen slowly',
+  'Інші турецькі голоси можна завантажити в налаштуваннях телефона. Якщо телефон дозволить, вони з’являться тут після перезапуску додатка.': 'You can download other Turkish voices in the phone settings. If the phone allows it, they will appear here after you restart the app.',
   'Запускаю…': 'Starting…',
   'Голос: телефон прочитав фразу. Якщо її не чути, переглянь поради нижче.': 'Voice: the phone read the phrase. If you didn’t hear it, see the tips below.',
   'Голос не запустився. Переглянь поради нижче.': 'The voice didn’t start. See the tips below.',

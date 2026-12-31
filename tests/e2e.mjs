@@ -512,6 +512,32 @@ const RUN = {
   await click(page, 'Test the voice');
   await page.getByText('The voice didn’t start').waitFor();
 
+  step('вибір голосу й повільного темпу');
+  await page.reload();
+  await page.waitForSelector('.map');
+  await page.evaluate(() => { speechSynthesis.getVoices().push({ lang: 'tr-TR', name: 'Cem', voiceURI: 'cem', localService: true }); });
+  await nav(page, 'home');
+  await nav(page, 'more');
+  await page.waitForSelector('.map');
+  await pick('cem');
+  await click(page, 'Listen slowly');
+  await page.waitForTimeout(100);
+  let said = (await page.evaluate(() => window.spoken)).at(-1);
+  assert.equal(said.rate, 0.4);
+  await pick('words');
+  const count = await page.evaluate(() => window.spoken.length);
+  await click(page, 'Listen slowly');
+  await page.waitForFunction((n) => window.spoken.length === n + 6, count);
+  assert.equal(await page.evaluate(() => localStorage.getItem('voice')), 'cem');
+  await click(page, 'Listen slowly');
+  await page.waitForTimeout(80);
+  await click(page, 'Test the voice');
+  await page.waitForTimeout(700);
+  said = (await page.evaluate(() => window.spoken)).at(-1);
+  assert.equal(said.rate, 0.95, 'нова фраза зупиняє читання по словах');
+  await page.locator('.tips').scrollIntoViewIfNeeded();
+  await shot(page, '35-sound');
+
   step('назад на українську');
   await Promise.all([page.waitForEvent('load'), pick('uk')]);
   await page.waitForSelector('.map');

@@ -16,10 +16,23 @@ let token = 0;
 const listeners = new Set();
 const notify = () => listeners.forEach((f) => f());
 
+// Голос і повільний темп вибирають у розділі «Ще». Вибір діє на весь пристрій.
+const pref = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+const setPref = (k, v) => { try { localStorage.setItem(k, v); } catch { /* приватний режим */ } };
+// words: кожне слово окремо, з паузами. Працює, навіть якщо голос не зважає на швидкість.
+const TEMPOS = { mild: 0.6, slow: 0.4, words: 0.6 };
+export const slowTempo = () => (pref('slow-tempo') in TEMPOS ? pref('slow-tempo') : 'slow');
+export const setSlowTempo = (v) => setPref('slow-tempo', v);
+
+const turkish = () => (synth?.getVoices() ?? []).filter((v) => /^tr([-_]|$)/i.test(v.lang));
+export const voices = () => turkish().map((v) => ({ id: v.voiceURI, name: v.name }));
+export const voiceId = () => voice?.voiceURI;
+export function setVoice(id) { setPref('voice', id); pickVoice(); }
+
 function pickVoice() {
   const voices = synth?.getVoices() ?? [];
-  const tr = voices.filter((v) => /^tr([-_]|$)/i.test(v.lang));
-  const score = (v) => (v.localService ? 4 : 0) + (/premium|enhanced|gelişmiş|покращен/i.test(v.name + v.voiceURI) ? 2 : 0) + (v.default ? 1 : 0);
+  const tr = turkish();
+  const score = (v) => (v.voiceURI === pref('voice') ? 100 : 0) + (v.localService ? 4 : 0) + (/premium|enhanced|gelişmiş|покращен/i.test(v.name + v.voiceURI) ? 2 : 0) + (v.default ? 1 : 0);
   const next = tr.sort((a, b) => score(b) - score(a))[0] ?? null;
   if (next?.voiceURI !== voice?.voiceURI || (voices.length && !next)) { voice = next; notify(); }
 }
@@ -76,7 +89,7 @@ function utter(text, slow, my, chosen) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'tr-TR';
     if (chosen) u.voice = chosen;
-    u.rate = slow ? 0.6 : 0.95;
+    u.rate = slow ? TEMPOS[slowTempo()] : 0.95;
     let started = false;
     u.onstart = () => { started = true; };
     u.onend = () => ok('ok');
@@ -90,6 +103,19 @@ function utter(text, slow, my, chosen) {
 }
 
 async function speak(text, slow, my, interrupted) {
+  if (!slow || slowTempo() !== 'words') return speakOnce(text, slow, my, interrupted);
+  let r = 'ok';
+  for (const w of text.split(/\s+/).filter((x) => /\p{L}|\d/u.test(x))) {
+    r = await speakOnce(w, true, my, interrupted);
+    if (r !== 'ok') return r;
+    interrupted = false;
+    await pause(250);
+    if (my !== token) return 'stopped';
+  }
+  return r;
+}
+
+async function speakOnce(text, slow, my, interrupted) {
   if (['none', 'missing'].includes(voiceStatus())) return 'no-voice';
   // Safari губить фразу, сказану відразу після cancel().
   if (interrupted) { await pause(80); if (my !== token) return 'stopped'; }

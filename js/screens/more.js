@@ -6,7 +6,7 @@ import * as P from '../profiles.js';
 import * as db from '../db.js';
 import * as C from '../content.js';
 import { saveToFile, readFile, restore } from '../backup.js';
-import { voiceStatus, voiceName, play, beep, stop, onVoiceChange } from '../audio.js';
+import { voiceStatus, voiceName, voices, voiceId, setVoice, slowTempo, setSlowTempo, play, beep, stop, onVoiceChange } from '../audio.js';
 import { blockMap, levelSelect } from './test.js';
 import { installHint } from './start.js';
 import { selectProfile } from '../app.js';
@@ -39,10 +39,14 @@ export async function more() {
     replace(voice,
       h('p', { ok: t('Турецький голос: {name}', { name: voiceName() }), unknown: t('Телефон не повідомив, які голоси має.'), missing: t('Турецького голосу немає, тому вправи на слух пропускаються.'), none: t('Цей браузер не вміє читати вголос.') }[status]),
       tests && h('p.note', t('Натисни обидві кнопки. «Голос» читає турецькою, «сигнал» грає звичайний звук.')),
+      voices().length > 1 && choice(t('Голос'), voices().map((v) => [v.id, v.name]), voiceId(), setVoice),
+      tests && choice(t('Кнопка «Повільно»'), [['mild', t('Трохи повільніше')], ['slow', t('Повільно')], ['words', t('По словах, з паузами')]], slowTempo(), setSlowTempo),
+      tests && btn('quiet', t('Послухати повільно'), check(() => play({ tr: 'Yarın sabah birlikte kahvaltı yapalım mı?' }, { slow: true }), '', t('Голос не запустився. Переглянь поради нижче.'))),
       h('div.row',
-        tests && btn('quiet', t('Перевірити голос'), check(() => play({ tr: 'Merhaba! Nasılsın?' }), t('Голос: телефон прочитав фразу. Якщо її не чути, переглянь поради нижче.'), t('Голос не запустився. Переглянь поради нижче.'))),
+        tests && btn('quiet', t('Перевірити голос'), check(() => play({ tr: 'Yarın sabah birlikte kahvaltı yapalım mı?' }), t('Голос: телефон прочитав фразу. Якщо її не чути, переглянь поради нижче.'), t('Голос не запустився. Переглянь поради нижче.'))),
         btn('quiet', t('Перевірити сигнал'), check(beep, t('Сигнал зіграно.'), t('Сигнал не запустився.')))),
       outcome,
+      tests && h('p.note', t('Інші турецькі голоси можна завантажити в налаштуваннях телефона. Якщо телефон дозволить, вони з’являться тут після перезапуску додатка.')),
       h('b', t('Якщо не чути')),
       h('ul.tips', (isIOS() ? [
         t('Вимкни беззвучний режим: перемикач або кнопка дії збоку, чи дзвіночок у Центрі керування.'),
