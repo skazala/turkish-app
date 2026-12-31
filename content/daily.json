@@ -428,6 +428,332 @@
       "uk": "Не зрозумійте хибно, але я не погоджуюся.",
       "note": "Ввічливий спосіб заперечити.",
       "reviewed": false
+    },
+    "d43": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Geçmiş olsun!",
+      "uk": "Одужуй! Хай минеться!",
+      "note": "Кажуть хворому, а також після будь-якої неприємності.",
+      "ex": {
+        "tr": "Hasta mısın? Geçmiş olsun!",
+        "uk": "Ти хворієш? Одужуй!"
+      },
+      "reviewed": false
+    },
+    "d44": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Afiyet olsun!",
+      "uk": "Смачного!",
+      "note": "Можна сказати до їжі, під час і після неї.",
+      "ex": {
+        "tr": "Çorba hazır, afiyet olsun!",
+        "uk": "Суп готовий, смачного!"
+      },
+      "reviewed": false
+    },
+    "d45": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Güle güle!",
+      "uk": "Щасливо! Бувай!",
+      "note": "Каже той, хто лишається. Той, хто йде, каже «hoşça kal».",
+      "ex": {
+        "tr": "— Hoşça kal! — Güle güle!",
+        "uk": "— Бувай! — Щасливо!"
+      },
+      "reviewed": false
+    },
+    "d46": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Çok yaşa!",
+      "uk": "Будь здоров!",
+      "note": "Кажуть, коли хтось чхнув. Дослівно «живи довго». Відповідають «Sen de gör!» — «І ти це побач!».",
+      "ex": {
+        "tr": "— Hapşu! — Çok yaşa!",
+        "uk": "— Апчхи! — Будь здоров!"
+      },
+      "reviewed": false
+    },
+    "d47": {
+      "kind": "saying",
+      "level": "A1",
+      "tr": "Hoş geldiniz!",
+      "uk": "Ласкаво просимо!",
+      "note": "Гість відповідає «Hoş bulduk!».",
+      "ex": {
+        "tr": "— Hoş geldiniz! — Hoş bulduk!",
+        "uk": "— Ласкаво просимо! — Дякую!"
+      },
+      "reviewed": false
+    },
+    "d48": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Süper!",
+      "uk": "Супер! Чудово!",
+      "note": "Проста відповідь на добру новину.",
+      "ex": {
+        "tr": "— Yarın tatil. — Süper!",
+        "uk": "— Завтра вихідний. — Супер!"
+      },
+      "reviewed": false
+    },
+    "d49": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Tamamdır!",
+      "uk": "Домовилися! Зроблено!",
+      "note": "Жвавіше за звичайне «tamam».",
+      "ex": {
+        "tr": "— Saat beşte, tamam mı? — Tamamdır!",
+        "uk": "— О п’ятій, добре? — Домовилися!"
+      },
+      "reviewed": false
+    },
+    "d50": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Çüş!",
+      "uk": "Ого! Ну це вже занадто!",
+      "note": "Грубувате: так зупиняють віслюка. Розуміти варто, а казати лише близьким друзям.",
+      "ex": {
+        "tr": "Bir çay yüz lira mı? Çüş!",
+        "uk": "Чай за сто лір? Ну це вже занадто!"
+      },
+      "reviewed": false
+    },
+    "d51": {
+      "kind": "slang",
+      "level": "A1",
+      "tr": "Of ya!",
+      "uk": "Ох! Та ну!",
+      "note": "Зітхання, коли щось набридло або не вийшло.",
+      "ex": {
+        "tr": "Of ya, otobüs yok!",
+        "uk": "Та ну, автобуса немає!"
+      },
+      "reviewed": false
+    },
+    "d52": {
+      "kind": "meme",
+      "level": "A1",
+      "tr": "Kedi: Miyav.\nBen: Ne var?\nKedi: Miyav.",
+      "uk": "Кіт: Няв.\nЯ: Що таке?\nКіт: Няв.",
+      "note": "Ne var? — «що таке?», дослівно «що є?». Змістовна розмова о п’ятій ранку.",
+      "pic": "🐈",
+      "reviewed": false
+    },
+    "d53": {
+      "kind": "meme",
+      "level": "A1",
+      "tr": "Param yok ama çayım var.",
+      "uk": "Грошей у мене немає, зате є чай.",
+      "note": "param — «мої гроші», çayım — «мій чай». Отже, усе гаразд.",
+      "pic": "🫖",
+      "reviewed": false
+    },
+    "d54": {
+      "kind": "meme",
+      "level": "A1",
+      "tr": "Bugün spor yok.\nDün de yoktu.",
+      "uk": "Сьогодні спорту немає.\nВчора теж не було.",
+      "note": "yok — «немає», yoktu — «не було». Зате стабільність.",
+      "pic": "🛋️",
+      "reviewed": false
+    },
+    "d55": {
+      "kind": "rhyme",
+      "level": "A1",
+      "tr": "— Komşu komşu! — Hu hu!\n— Oğlun geldi mi?\n— Geldi. — Ne getirdi?\n— İnci boncuk.",
+      "uk": "— Сусідко, сусідко! — Агу!\n— Син приїхав?\n— Приїхав. — Що привіз?\n— Перли й намисто.",
+      "note": "Початок народної дитячої гри: двоє перегукуються, мов сусідки з вікон.",
+      "reviewed": false
+    },
+    "d56": {
+      "kind": "rhyme",
+      "level": "A1",
+      "tr": "Uçtu uçtu, kuş uçtu!",
+      "uk": "Полетів, полетів, птах полетів!",
+      "note": "Народна гра. Руки піднімають лише тоді, коли назване справді літає. На «слон полетів» піднімати не можна.",
+      "ex": {
+        "tr": "Uçtu uçtu, fil uçtu!",
+        "uk": "Полетів, полетів, слон полетів!"
+      },
+      "reviewed": false
+    },
+    "d57": {
+      "kind": "sentence",
+      "level": "A1",
+      "tr": "Yavaş konuşur musunuz?",
+      "uk": "Можете говорити повільніше?",
+      "note": "Ввічливе прохання. Дослівно «чи говорите повільно?».",
+      "ex": {
+        "tr": "Pardon, yavaş konuşur musunuz?",
+        "uk": "Перепрошую, можете говорити повільніше?"
+      },
+      "reviewed": false
+    },
+    "d58": {
+      "kind": "sentence",
+      "level": "A1",
+      "tr": "Türkçem az ama öğreniyorum.",
+      "uk": "Я трохи знаю турецьку, але вчуся.",
+      "note": "Türkçem — «моя турецька», az — «мало».",
+      "reviewed": false
+    },
+    "d59": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Başın sağ olsun.",
+      "uk": "Прийми мої співчуття.",
+      "note": "Кажуть, коли в людини хтось помер. До старших і незнайомих: «Başınız sağ olsun».",
+      "ex": {
+        "tr": "Çok üzüldüm, başın sağ olsun.",
+        "uk": "Мені дуже шкода, прийми мої співчуття."
+      },
+      "reviewed": false
+    },
+    "d60": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Sıhhatler olsun!",
+      "uk": "З легкою парою! З новою стрижкою!",
+      "note": "Кажуть після душу, лазні, гоління або перукарні. sıhhat — «здоров’я».",
+      "ex": {
+        "tr": "Saçını kestirmişsin, sıhhatler olsun!",
+        "uk": "О, ти підстриглася! З новою стрижкою!"
+      },
+      "reviewed": false
+    },
+    "d61": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Güle güle kullan!",
+      "uk": "Користуйся на здоров’я!",
+      "note": "Кажуть тому, хто купив щось нове. Дослівно «користуйся сміючись».",
+      "ex": {
+        "tr": "Yeni telefonun çok güzelmiş, güle güle kullan!",
+        "uk": "Який гарний новий телефон, користуйся на здоров’я!"
+      },
+      "reviewed": false
+    },
+    "d62": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Üzüm üzüme baka baka kararır.",
+      "uk": "З ким поведешся, від того й наберешся.",
+      "note": "Дослівно «виноград темніє, дивлячись на виноград».",
+      "reviewed": false
+    },
+    "d63": {
+      "kind": "saying",
+      "level": "A2",
+      "tr": "Bir taşla iki kuş.",
+      "uk": "Одним пострілом двох зайців.",
+      "note": "У турецькій це один камінь і дві пташки.",
+      "ex": {
+        "tr": "Hem yürüdük hem alışveriş yaptık: bir taşla iki kuş.",
+        "uk": "І прогулялися, і скупилися: одним пострілом двох зайців."
+      },
+      "reviewed": false
+    },
+    "d64": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "Kafam karıştı.",
+      "uk": "Я заплуталася. Я заплутався.",
+      "note": "Дослівно «моя голова перемішалася».",
+      "ex": {
+        "tr": "Çok hızlı anlattın, kafam karıştı.",
+        "uk": "Ти пояснюєш дуже швидко, у мене все сплуталося."
+      },
+      "reviewed": false
+    },
+    "d65": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "Canım çekti.",
+      "uk": "Мені теж захотілося.",
+      "note": "Про їжу, яку побачили або згадали. Дослівно «моя душа потягла».",
+      "ex": {
+        "tr": "Baklavayı görünce canım çekti.",
+        "uk": "Побачила баклаву, і мені захотілося."
+      },
+      "reviewed": false
+    },
+    "d66": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "Bana uyar.",
+      "uk": "Мені підходить.",
+      "note": "Невимушена згода на план або час.",
+      "ex": {
+        "tr": "— Altıda buluşalım mı? — Bana uyar.",
+        "uk": "— Зустрінемося о шостій? — Мені підходить."
+      },
+      "reviewed": false
+    },
+    "d67": {
+      "kind": "slang",
+      "level": "A2",
+      "tr": "Abartma!",
+      "uk": "Не перебільшуй!",
+      "note": "Від abartmak — «перебільшувати». Другові, не начальникові.",
+      "ex": {
+        "tr": "Abartma, o kadar soğuk değil!",
+        "uk": "Не перебільшуй, не так уже й холодно!"
+      },
+      "reviewed": false
+    },
+    "d68": {
+      "kind": "meme",
+      "level": "A2",
+      "tr": "Beş dakikaya oradayım.\n(Henüz evden çıkmadı.)",
+      "uk": "Буду за п’ять хвилин.\n(Ще не вийшла з дому.)",
+      "note": "beş dakikaya — «за п’ять хвилин». henüz — «ще».",
+      "pic": "🏃",
+      "reviewed": false
+    },
+    "d69": {
+      "kind": "meme",
+      "level": "A2",
+      "tr": "Sadece ekmek alacaktım.\nToplam: 1.250 lira.",
+      "uk": "Я хотіла купити лише хліб.\nРазом: 1250 лір.",
+      "note": "alacaktım — «я збиралася купити». toplam — «разом».",
+      "pic": "🛒",
+      "reviewed": false
+    },
+    "d70": {
+      "kind": "meme",
+      "level": "A2",
+      "tr": "Ben: Bugün erken yatacağım.\nSaat 02.00: Penguenler nasıl uyur?",
+      "uk": "Я: Сьогодні ляжу рано.\n02:00: Як сплять пінгвіни?",
+      "note": "erken yatmak — «рано лягати». uyur — аорист: як вони сплять узагалі.",
+      "pic": "🐧",
+      "reviewed": false
+    },
+    "d71": {
+      "kind": "rhyme",
+      "level": "A2",
+      "tr": "El el üstünde,\nkimin eli var?",
+      "uk": "Рука на руці,\nчия рука зверху?",
+      "note": "Народна гра: той, хто нахилився із заплющеними очима, вгадує, чия рука лежить зверху.",
+      "reviewed": false
+    },
+    "d72": {
+      "kind": "sentence",
+      "level": "A2",
+      "tr": "Bunun Türkçesi ne?",
+      "uk": "Як це буде турецькою?",
+      "note": "Дослівно «яка його турецька?». Покажи на річ і спитай.",
+      "ex": {
+        "tr": "Pardon, bunun Türkçesi ne?",
+        "uk": "Перепрошую, як це буде турецькою?"
+      },
+      "reviewed": false
     }
   }
 }
