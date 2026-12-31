@@ -1,0 +1,1079 @@
+{
+  "format": 1,
+  "questions": [
+    {
+      "id": "a1-1-g1",
+      "block": "a1-1",
+      "skill": "grammar",
+      "q": "Як утворити множину від «ev»?",
+      "options": [
+        "evler",
+        "evlar",
+        "evlır"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-1-g2",
+      "block": "a1-1",
+      "skill": "grammar",
+      "q": "«Ти студент?»",
+      "options": [
+        "Öğrenci misin?",
+        "Öğrenci mısın?",
+        "Öğrenci musun?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-1-w1",
+      "block": "a1-1",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "Memnun oldum.",
+      "options": [
+        "Приємно познайомитися",
+        "До побачення",
+        "Вибачте"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-1-l1",
+      "block": "a1-1",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Merhaba, benim adım Elif.",
+      "options": [
+        "Людина називає своє ім’я",
+        "Людина питає, як тебе звати",
+        "Людина прощається"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-2-g1",
+      "block": "a1-2",
+      "skill": "grammar",
+      "q": "«Я вдома»",
+      "options": [
+        "Evdeyim.",
+        "Evdayım.",
+        "Eveyim."
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-2-g2",
+      "block": "a1-2",
+      "skill": "grammar",
+      "q": "«На столі немає книжки»",
+      "tr": "Masada kitap ___.",
+      "options": [
+        "yok",
+        "değil",
+        "var"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-2-w1",
+      "block": "a1-2",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "pencere",
+      "options": [
+        "вікно",
+        "двері",
+        "стілець"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-2-l1",
+      "block": "a1-2",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Banka nerede?",
+      "options": [
+        "Питають, де банк",
+        "Питають, чи відчинено банк",
+        "Питають, скільки це коштує"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-3-g1",
+      "block": "a1-3",
+      "skill": "grammar",
+      "q": "«Я зараз п’ю каву»",
+      "tr": "Ben şimdi kahve ___.",
+      "options": [
+        "içiyorum",
+        "içiyorsun",
+        "içiyor"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-3-g2",
+      "block": "a1-3",
+      "skill": "grammar",
+      "q": "«Я не працюю»",
+      "options": [
+        "Çalışmıyorum.",
+        "Çalışıyorum değil.",
+        "Çalışmayorum."
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-3-w1",
+      "block": "a1-3",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "kahvaltı",
+      "options": [
+        "сніданок",
+        "обід",
+        "вечеря"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-3-l1",
+      "block": "a1-3",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Saat beş buçuk.",
+      "options": [
+        "5:30",
+        "4:30",
+        "5:15"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-4-g1",
+      "block": "a1-4",
+      "skill": "grammar",
+      "q": "«машина мого батька»",
+      "options": [
+        "babamın arabası",
+        "babam arabası",
+        "babamı araba"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-4-g2",
+      "block": "a1-4",
+      "skill": "grammar",
+      "q": "«твоя книжка»",
+      "options": [
+        "kitabın",
+        "kitabım",
+        "kitabı"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-4-w1",
+      "block": "a1-4",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "teyze",
+      "options": [
+        "тітка, мамина сестра",
+        "бабуся",
+        "двоюрідна сестра"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-4-w2",
+      "block": "a1-4",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "evli",
+      "options": [
+        "у шлюбі",
+        "розлучений",
+        "старший"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-4-l1",
+      "block": "a1-4",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "İki kardeşim var.",
+      "options": [
+        "У людини двоє братів чи сестер",
+        "У людини двоє дітей",
+        "У людини дві машини"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-5-g1",
+      "block": "a1-5",
+      "skill": "grammar",
+      "q": "«Щодня я ходжу до школи»",
+      "tr": "Her gün ___ gidiyorum.",
+      "options": [
+        "okula",
+        "okulda",
+        "okulu"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-5-g2",
+      "block": "a1-5",
+      "skill": "grammar",
+      "q": "«Я беру цю сумку»",
+      "tr": "Bu ___ alıyorum.",
+      "options": [
+        "çantayı",
+        "çantaya",
+        "çantadan"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-5-w1",
+      "block": "a1-5",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "indirim",
+      "options": [
+        "знижка",
+        "чек",
+        "решта"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-5-w2",
+      "block": "a1-5",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "bilet",
+      "options": [
+        "квиток",
+        "гаманець",
+        "пошта"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-5-l1",
+      "block": "a1-5",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Buradan sağa dönün.",
+      "options": [
+        "Треба повернути праворуч",
+        "Треба повернути ліворуч",
+        "Треба йти прямо"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-5-l2",
+      "block": "a1-5",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Bu kaç lira?",
+      "options": [
+        "Питають про ціну",
+        "Питають, котра година",
+        "Питають, скільки людей"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-6-g1",
+      "block": "a1-6",
+      "skill": "grammar",
+      "q": "«Учора ми ходили в кіно»",
+      "tr": "Dün sinemaya ___.",
+      "options": [
+        "gittik",
+        "gidiyoruz",
+        "gideceğiz"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-6-g2",
+      "block": "a1-6",
+      "skill": "grammar",
+      "q": "«Учора було дуже холодно»",
+      "tr": "Dün hava çok ___.",
+      "options": [
+        "soğuktu",
+        "soğuk olacak",
+        "soğuk var"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a1-6-w1",
+      "block": "a1-6",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "geçen hafta",
+      "options": [
+        "минулого тижня",
+        "наступного тижня",
+        "щотижня"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-6-w2",
+      "block": "a1-6",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "doğum günü",
+      "options": [
+        "день народження",
+        "вихідний день",
+        "річниця весілля"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-6-l1",
+      "block": "a1-6",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Dün akşam evdeydim.",
+      "options": [
+        "Учора ввечері людина була вдома",
+        "Сьогодні ввечері людина буде вдома",
+        "Учора ввечері людина працювала"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a1-6-l2",
+      "block": "a1-6",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Toplantı salı günü saat ondaydı.",
+      "options": [
+        "Нарада була у вівторок о десятій",
+        "Нарада була в четвер о десятій",
+        "Нарада буде у вівторок о дев’ятій"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-1-g1",
+      "block": "a2-1",
+      "skill": "grammar",
+      "q": "Ввічливо: «Зачекайте тут»",
+      "options": [
+        "Burada bekleyin.",
+        "Burada bekliyorsunuz.",
+        "Burada bekle."
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-1-g2",
+      "block": "a2-1",
+      "skill": "grammar",
+      "q": "Запропонуй разом: «Ходімо!»",
+      "options": [
+        "Gidelim!",
+        "Gideyim!",
+        "Gidin!"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-1-w1",
+      "block": "a2-1",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "yardım etmek",
+      "options": [
+        "допомагати",
+        "шукати",
+        "чекати"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-1-w2",
+      "block": "a2-1",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "acele etmek",
+      "options": [
+        "поспішати",
+        "відпочивати",
+        "мовчати"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-1-l1",
+      "block": "a2-1",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Kapıyı kapat, lütfen.",
+      "options": [
+        "Просять зачинити двері",
+        "Просять відчинити двері",
+        "Просять зачинити вікно"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-1-l2",
+      "block": "a2-1",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Acele etme, vaktimiz var.",
+      "options": [
+        "Можна не поспішати, час є",
+        "Треба поспішати, часу мало",
+        "Треба зачекати надворі"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-2-g1",
+      "block": "a2-2",
+      "skill": "grammar",
+      "q": "«Завтра я тобі зателефоную»",
+      "tr": "Yarın seni ___.",
+      "options": [
+        "arayacağım",
+        "aradım",
+        "arıyordum"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-2-g2",
+      "block": "a2-2",
+      "skill": "grammar",
+      "q": "«Після їжі вип’ємо кави»",
+      "tr": "Yemekten ___ kahve içelim.",
+      "options": [
+        "sonra",
+        "önce",
+        "beri"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-2-w1",
+      "block": "a2-2",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "karar vermek",
+      "options": [
+        "вирішувати",
+        "обіцяти",
+        "позичати"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-2-w2",
+      "block": "a2-2",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "tatil",
+      "options": [
+        "відпустка, канікули",
+        "робочий день",
+        "заняття"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-2-l1",
+      "block": "a2-2",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Gelecek ay taşınacağız.",
+      "options": [
+        "Вони переїдуть наступного місяця",
+        "Вони переїхали минулого місяця",
+        "Вони поїдуть у гори наступного тижня"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-2-l2",
+      "block": "a2-2",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Yemekten önce ellerini yıka.",
+      "options": [
+        "Треба помити руки перед їжею",
+        "Треба помити посуд після їжі",
+        "Треба поїсти перед дорогою"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-3-g1",
+      "block": "a2-3",
+      "skill": "grammar",
+      "q": "«Цей дім більший за той»",
+      "tr": "Bu ev o evden ___ büyük.",
+      "options": [
+        "daha",
+        "en",
+        "gibi"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-3-g2",
+      "block": "a2-3",
+      "skill": "grammar",
+      "q": "«кава без цукру»",
+      "options": [
+        "şekersiz kahve",
+        "şekerli kahve",
+        "şekerlik kahve"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-3-w1",
+      "block": "a2-3",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "ucuz",
+      "options": [
+        "дешевий",
+        "дорогий",
+        "важкий"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-3-w2",
+      "block": "a2-3",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "beden",
+      "options": [
+        "розмір одягу",
+        "колір",
+        "ціна"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-3-l1",
+      "block": "a2-3",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Bunun daha küçüğü var mı?",
+      "options": [
+        "Питають, чи є менший",
+        "Питають, чи є дешевший",
+        "Питають, чи є інший колір"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-4-g1",
+      "block": "a2-4",
+      "skill": "grammar",
+      "q": "Ввічливо: «Ви мені допоможете?»",
+      "options": [
+        "Bana yardım eder misiniz?",
+        "Bana yardım ettiniz mi?",
+        "Bana yardım etmiş misiniz?"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-4-g2",
+      "block": "a2-4",
+      "skill": "grammar",
+      "q": "«Я взагалі не їм м’яса»",
+      "options": [
+        "Et yemem.",
+        "Et yemezim.",
+        "Et yemedim."
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-4-w1",
+      "block": "a2-4",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "genellikle",
+      "options": [
+        "зазвичай",
+        "ніколи",
+        "раптом"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-4-w2",
+      "block": "a2-4",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "bazen",
+      "options": [
+        "іноді",
+        "завжди",
+        "відразу"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-4-l1",
+      "block": "a2-4",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Bir çay daha alır mısınız?",
+      "options": [
+        "Пропонують ще один чай",
+        "Просять рахунок",
+        "Питають, чи сподобався чай"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-4-l2",
+      "block": "a2-4",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Sabahları genellikle kahve içerim.",
+      "options": [
+        "Людина зазвичай п’є каву вранці",
+        "Людина пила каву сьогодні вранці",
+        "Людина не п’є кави"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-5-g1",
+      "block": "a2-5",
+      "skill": "grammar",
+      "q": "Ти знаєш лише з чужих слів, що Алі переїхав",
+      "options": [
+        "Ali taşınmış.",
+        "Ali taşınacak.",
+        "Ali taşınsın."
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-5-g2",
+      "block": "a2-5",
+      "skill": "grammar",
+      "q": "«Я їду автобусом»",
+      "options": [
+        "Otobüsle gidiyorum.",
+        "Otobüste gidiyorum.",
+        "Otobüsü gidiyorum."
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-5-w1",
+      "block": "a2-5",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "haber",
+      "options": [
+        "новина",
+        "звичка",
+        "помилка"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-5-l1",
+      "block": "a2-5",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Uçak gecikmiş.",
+      "options": [
+        "Кажуть, що літак запізнюється",
+        "Кажуть, що літак уже сів",
+        "Кажуть, що квитків немає"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-6-g1",
+      "block": "a2-6",
+      "skill": "grammar",
+      "q": "«Я вмію плавати»",
+      "options": [
+        "Yüzebilirim.",
+        "Yüzmeliyim.",
+        "Yüzecektim."
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-6-g2",
+      "block": "a2-6",
+      "skill": "grammar",
+      "q": "«Я прийшов додому й відпочив»",
+      "tr": "Eve ___ dinlendim.",
+      "options": [
+        "gelip",
+        "gelen",
+        "gelmek"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "a2-6-w1",
+      "block": "a2-6",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "çünkü",
+      "options": [
+        "тому що",
+        "хоча",
+        "отже"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "a2-6-l1",
+      "block": "a2-6",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Bugün gelemem, hastayım.",
+      "options": [
+        "Людина не прийде, бо хворіє",
+        "Людина прийде, хоч і хворіє",
+        "Людина вчора ходила до лікаря"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-1-g1",
+      "block": "b1-1",
+      "skill": "grammar",
+      "q": "Що це означає?",
+      "tr": "Yemek yaparken müzik dinliyorum.",
+      "options": [
+        "Я готую й водночас слухаю музику",
+        "Я слухаю музику, коли поїм",
+        "Я слухаю музику замість того, щоб готувати"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-1-g2",
+      "block": "b1-1",
+      "skill": "grammar",
+      "q": "«О десятій я ще спав»",
+      "tr": "Saat onda hâlâ ___.",
+      "options": [
+        "uyuyordum",
+        "uyurum",
+        "uyuyacağım"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "b1-1-w1",
+      "block": "b1-1",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "aniden",
+      "options": [
+        "раптово",
+        "поступово",
+        "зазвичай"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-1-l1",
+      "block": "b1-1",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Buraya koşarak geldim.",
+      "options": [
+        "Людина прибігла сюди",
+        "Людина приїхала сюди автобусом",
+        "Людина прийшла сюди повільно"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-2-g1",
+      "block": "b1-2",
+      "skill": "grammar",
+      "q": "«Мама сказала мені купити хліба»",
+      "tr": "Annem ekmek ___ söyledi.",
+      "options": [
+        "almamı",
+        "almayı",
+        "aldığımı"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "b1-2-w1",
+      "block": "b1-2",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "toplantı",
+      "options": [
+        "нарада",
+        "відпустка",
+        "зарплата"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-2-l1",
+      "block": "b1-2",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Müdür raporu bitirmemi istedi.",
+      "options": [
+        "Керівник попросив закінчити звіт",
+        "Керівник сам закінчив звіт",
+        "Керівник загубив звіт"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-3-g1",
+      "block": "b1-3",
+      "skill": "grammar",
+      "q": "«Ти мусиш приймати ліки щодня»",
+      "tr": "İlacı her gün ___.",
+      "options": [
+        "almalısın",
+        "alabilirsin",
+        "almışsın"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "b1-3-w1",
+      "block": "b1-3",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "zorunda kalmak",
+      "options": [
+        "бути змушеним",
+        "залишатися вдома",
+        "забувати"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-3-l1",
+      "block": "b1-3",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Yarın erken kalkmam lazım.",
+      "options": [
+        "Завтра треба рано встати",
+        "Завтра можна довше поспати",
+        "Учора довелося рано встати"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-4-g1",
+      "block": "b1-4",
+      "skill": "grammar",
+      "q": "«Попри дощ ми вийшли надвір»",
+      "tr": "Yağmur ___ dışarı çıktık.",
+      "options": [
+        "yağmasına rağmen",
+        "yağdığı için",
+        "yağması için"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "b1-4-w1",
+      "block": "b1-4",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "sebep",
+      "options": [
+        "причина",
+        "мета",
+        "порада"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-4-l1",
+      "block": "b1-4",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Trafik olduğu için geç kaldım.",
+      "options": [
+        "Людина запізнилася через затори",
+        "Людина приїхала раніше, бо не було заторів",
+        "Людина не поїхала, бо зламалася машина"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-5-g1",
+      "block": "b1-5",
+      "skill": "grammar",
+      "q": "«Якщо матиму час, прийду»",
+      "tr": "Vaktim ___ gelirim.",
+      "options": [
+        "olursa",
+        "olduğu",
+        "olarak"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "b1-5-w1",
+      "block": "b1-5",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "keşke",
+      "options": [
+        "якби ж то",
+        "нарешті",
+        "мабуть"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-5-l1",
+      "block": "b1-5",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Eve varınca beni ara.",
+      "options": [
+        "Треба зателефонувати, коли будеш удома",
+        "Треба зателефонувати перед виходом з дому",
+        "Телефонувати не треба"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-6-g1",
+      "block": "b1-6",
+      "skill": "grammar",
+      "q": "«Відколи я приїхав до Туреччини, працюю»",
+      "tr": "Türkiye’ye ___ beri çalışıyorum.",
+      "options": [
+        "geldiğimden",
+        "gelmekten",
+        "gelenden"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "b1-6-g2",
+      "block": "b1-6",
+      "skill": "grammar",
+      "q": "«чоловік, який живе тут»",
+      "options": [
+        "burada yaşayan adam",
+        "burada yaşadığı adam",
+        "burada yaşayıp adam"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "b1-6-w1",
+      "block": "b1-6",
+      "skill": "words",
+      "q": "Що це означає?",
+      "tr": "tecrübe",
+      "options": [
+        "досвід",
+        "випадок",
+        "мрія"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    },
+    {
+      "id": "b1-6-l1",
+      "block": "b1-6",
+      "skill": "listening",
+      "q": "Послухай. Про що йдеться?",
+      "say": "Üç yıldır burada yaşıyorum.",
+      "options": [
+        "Людина живе тут уже три роки",
+        "Людина жила тут три роки тому",
+        "Людина житиме тут ще три роки"
+      ],
+      "optionsLang": "uk",
+      "reviewed": false
+    }
+  ]
+}

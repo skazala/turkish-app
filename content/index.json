@@ -1,0 +1,186 @@
+{
+  "format": 1,
+  "leveltest": {
+    "file": "leveltest.json",
+    "rev": "c3190b17c9"
+  },
+  "blocks": [
+    {
+      "id": "a1-1",
+      "code": "А1.1",
+      "level": "A1",
+      "title": "Знайомство",
+      "about": "Гармонія голосних і множина -lAr, «я є…», питання mI",
+      "file": null
+    },
+    {
+      "id": "a1-2",
+      "code": "А1.2",
+      "level": "A1",
+      "title": "Дім і місто",
+      "about": "Місцевий -DA, var / yok, порядок слів",
+      "file": null
+    },
+    {
+      "id": "a1-3",
+      "code": "А1.3",
+      "level": "A1",
+      "title": "Мій день",
+      "about": "Теперішній -(I)yor, заперечення, час на годиннику",
+      "file": null
+    },
+    {
+      "id": "a1-4",
+      "code": "А1.4",
+      "level": "A1",
+      "title": "Родина",
+      "about": "Присвійні суфікси, родовий -(n)In, пари «чийсь + щось»",
+      "file": null
+    },
+    {
+      "id": "a1-5",
+      "code": "А1.5",
+      "level": "A1",
+      "title": "Дорога і покупки",
+      "about": "Напрямний -(y)A, вихідний -DAn, знахідний -(y)I",
+      "file": null
+    },
+    {
+      "id": "a1-6",
+      "code": "А1.6",
+      "level": "A1",
+      "title": "Учора",
+      "about": "Минулий -DI, idi, дати й числа",
+      "file": null
+    },
+    {
+      "id": "a2-1",
+      "code": "А2.1",
+      "level": "A2",
+      "title": "Прохання й пропозиції",
+      "about": "Наказовий, -(y)AyIm / -(y)AlIm, lütfen",
+      "file": "blocks/a2-1.json",
+      "rev": "c0a6372a69"
+    },
+    {
+      "id": "a2-2",
+      "code": "А2.2",
+      "level": "A2",
+      "title": "Плани",
+      "about": "Майбутній -(y)AcAk, -mAk istemek, -DAn önce / sonra",
+      "file": null
+    },
+    {
+      "id": "a2-3",
+      "code": "А2.3",
+      "level": "A2",
+      "title": "Порівняння, вибір товару",
+      "about": "daha / en, gibi / kadar, -lI, -sIz, -lIk",
+      "file": null
+    },
+    {
+      "id": "a2-4",
+      "code": "А2.4",
+      "level": "A2",
+      "title": "Звички, сервіс",
+      "about": "Аорист -(A/I)r, його заперечення, ввічливе прохання",
+      "file": null
+    },
+    {
+      "id": "a2-5",
+      "code": "А2.5",
+      "level": "A2",
+      "title": "Новини від інших",
+      "about": "Минулий -mIş, відмінність від -DI, ile",
+      "file": null
+    },
+    {
+      "id": "a2-6",
+      "code": "А2.6",
+      "level": "A2",
+      "title": "Що я можу",
+      "about": "Можливість -(y)Abil, -(y)Ip, сполучники",
+      "file": null
+    },
+    {
+      "id": "b1-1",
+      "code": "В1.1",
+      "level": "B1",
+      "title": "Одночасні дії",
+      "about": "-(y)ken, -(y)ArAk, -(I)yordu",
+      "file": null
+    },
+    {
+      "id": "b1-2",
+      "code": "В1.2",
+      "level": "B1",
+      "title": "Робота, інструкції",
+      "about": "-mAk і -mA, -(y)Iş, переказ прохання",
+      "file": null
+    },
+    {
+      "id": "b1-3",
+      "code": "В1.3",
+      "level": "B1",
+      "title": "Обов’язки, здоров’я",
+      "about": "-mAlI, lazım / gerek, zorunda",
+      "file": null
+    },
+    {
+      "id": "b1-4",
+      "code": "В1.4",
+      "level": "B1",
+      "title": "Мета, причина, поступка",
+      "about": "-mAk için, -DIğI için, -mAsInA rağmen",
+      "file": null
+    },
+    {
+      "id": "b1-5",
+      "code": "В1.5",
+      "level": "B1",
+      "title": "Умови й побажання",
+      "about": "-sA, умова, -(y)IncA",
+      "file": null
+    },
+    {
+      "id": "b1-6",
+      "code": "В1.6",
+      "level": "B1",
+      "title": "Досвід, тривалі події",
+      "about": "-DIğIndAn beri, -(y)AlI, дієприкметники -(y)An / -DIk",
+      "file": null
+    }
+  ],
+  "topics": [
+    {
+      "id": "veteriner",
+      "title": "У ветеринара",
+      "about": "Запис, огляд, ліки, щеплення",
+      "file": null
+    },
+    {
+      "id": "devlet",
+      "title": "Держустанови",
+      "about": "Дозвіл на проживання, газова компанія",
+      "file": null
+    },
+    {
+      "id": "doktor",
+      "title": "У лікаря",
+      "about": "Терапевт, окуліст, невролог",
+      "file": null
+    },
+    {
+      "id": "seramik",
+      "title": "Курс кераміки",
+      "about": "Матеріали, техніки, розмови в майстерні",
+      "file": null
+    },
+    {
+      "id": "okul",
+      "title": "Школа й друзі",
+      "about": "Уроки, перерва, запрошення",
+      "file": null
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Mert, misafirler geliyor!",
+      "uk": "Мерте, гості йдуть!",
+      "reviewed": false
+    },
+    "p2": {
+      "tr": "Lütfen masayı hazırla.",
+      "uk": "Накрий, будь ласка, на стіл.",
+      "reviewed": false
+    },
+    "p3": {
+      "tr": "Tamam. Bardaklar nerede?",
+      "uk": "Добре. Де склянки?",
+      "reviewed": false
+    },
+    "p4": {
+      "tr": "Dolapta. Dikkat et, kırma!",
+      "uk": "У шафі. Обережно, не розбий!",
+      "reviewed": false,
+      "mark": "Dolapta. Dikkat et, kır{ma:2}!"
+    },
+    "p5": {
+      "tr": "Kapıyı aç, lütfen!",
+      "uk": "Відчини двері, будь ласка!",
+      "reviewed": false
+    },
+    "p6": {
+      "tr": "Hoş geldiniz! Buyurun, oturun.",
+      "uk": "Ласкаво просимо! Прошу, сідайте.",
+      "reviewed": false,
+      "mark": "Hoş geldiniz! Buyur{un:1}, otur{un:1}."
+    },
+    "p7": {
+      "tr": "Hoş bulduk! Lütfen zahmet etmeyin.",
+      "uk": "Дякуємо! Не турбуйтеся, будь ласка.",
+      "reviewed": false,
+      "mark": "Hoş bulduk! Lütfen zahmet et{me:2}{yin:1}."
+    },
+    "p8": {
+      "tr": "Mert, çay getir lütfen.",
+      "uk": "Мерте, принеси чай, будь ласка.",
+      "reviewed": false
+    },
+    "x1": {
+      "tr": "Burada bekleyin, lütfen.",
+      "uk": "Зачекайте тут, будь ласка.",
+      "reviewed": false,
+      "gap": "Burada bekle{yin}, lütfen."
+    },
+    "x2": {
+      "tr": "Beni akşam ara.",
+      "uk": "Зателефонуй мені ввечері.",
+      "reviewed": false
+    },
+    "x3": {
+      "tr": "Geç kalma!",
+      "uk": "Не запізнюйся!",
+      "reviewed": false,
+      "gap": "Geç kal{ma:2}!"
+    },
+    "x4": {
+      "tr": "Pencereyi kapat, lütfen.",
+      "uk": "Зачини вікно, будь ласка.",
+      "reviewed": false
+    },
+    "x5": {
+      "tr": "Buraya park etmeyin.",
+      "uk": "Не паркуйтеся тут.",
+      "reviewed": false,
+      "mark": "Buraya park et{me:2}{yin:1}."
+    },
+    "x6": {
+      "tr": "Çocuklar, sessiz olun!",
+      "uk": "Діти, тихіше!",
+      "reviewed": false,
+      "gap": "Çocuklar, sessiz ol{un}!"
+    },
+    "x7": {
+      "tr": "Adınızı buraya yazın.",
+      "uk": "Напишіть тут своє ім’я.",
+      "reviewed": false,
+      "gap": "Adınızı buraya yaz{ın}."
+    },
+    "d1": {
+      "tr": "Hoş bulduk! Eviniz çok güzel.",
+      "uk": "Дякую! У вас дуже гарний дім.",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Hoş bulduk! Ayakkabılar nereye?",
+      "uk": "Дякую! Куди поставити взуття?",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Teşekkürler. Buyurun, çay için.",
+      "uk": "Дякую. Прошу, пийте чай.",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Buraya koyun. Buyurun, çay için.",
+      "uk": "Поставте сюди. Прошу, пийте чай.",
+      "reviewed": false
+    },
+    "d5": {
+      "tr": "Çok teşekkür ederim. Şeker var mı?",
+      "uk": "Дуже дякую. А цукор є?",
+      "reviewed": false
+    },
+    "d6": {
+      "tr": "Sağ olun, çay içmiyorum.",
+      "uk": "Дякую, я не п’ю чаю.",
+      "reviewed": false
+    },
+    "d7": {
+      "tr": "Tabii, buyurun.",
+      "uk": "Звісно, прошу.",
+      "reviewed": false
+    },
+    "d8": {
+      "tr": "O zaman su için.",
+      "uk": "Тоді випийте води.",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "misafir",
+      "uk": "гість",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "bardak",
+      "uk": "склянка",
+      "phrase": "p3",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "dolap",
+      "uk": "шафа",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "hazırlamak",
+      "uk": "готувати, підготувати",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "kapı",
+      "uk": "двері",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "getirmek",
+      "uk": "приносити",
+      "phrase": "p8",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "oturmak",
+      "uk": "сідати, сидіти",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "dikkat etmek",
+      "uk": "бути уважним",
+      "phrase": "p4",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Гості йдуть",
+      "level": "A2",
+      "scene": "Селін і Мерт чекають на гостей.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p6",
+        "p4",
+        "p7"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Селін",
+          "phrase": "p1"
+        },
+        {
+          "who": "Селін",
+          "phrase": "p2"
+        },
+        {
+          "who": "Мерт",
+          "phrase": "p3"
+        },
+        {
+          "who": "Селін",
+          "phrase": "p4"
+        },
+        {
+          "who": "Селін",
+          "phrase": "p5"
+        },
+        {
+          "who": "Селін",
+          "phrase": "p6"
+        },
+        {
+          "who": "Гості",
+          "phrase": "p7"
+        },
+        {
+          "who": "Селін",
+          "phrase": "p8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Наказовий спосіб",
+      "suffixes": [
+        "-(y)In",
+        "-(y)InIz",
+        "-mA"
+      ],
+      "keywords": [
+        "прохання",
+        "наказ",
+        "lütfen",
+        "emir"
+      ],
+      "short": "Основа дієслова вже є проханням до «ти»: gel — «приходь». Для «ви» додай -(y)In: gelin.",
+      "gist": "Щоб попросити когось на «ти», візьми дієслово без -mek / -mak. Для «ви», тобто ввічливо або до кількох людей, додай -(y)In.",
+      "formula": [
+        "gel",
+        "gel{in:1}",
+        "gel{me:2}",
+        "gel{me:2}{yin:1}"
+      ],
+      "formulaNote": "gel — приходь, gelin — приходьте, gelme — не приходь, gelmeyin — не приходьте.",
+      "tables": [
+        {
+          "caption": "Прохання",
+          "head": [
+            "Дієслово",
+            "ти",
+            "ви",
+            "ви, офіційно"
+          ],
+          "rows": [
+            [
+              "gelmek",
+              "gel",
+              "gel{in:1}",
+              "gel{iniz:1}"
+            ],
+            [
+              "almak",
+              "al",
+              "al{ın:1}",
+              "al{ınız:1}"
+            ],
+            [
+              "oturmak",
+              "otur",
+              "otur{un:1}",
+              "otur{unuz:1}"
+            ],
+            [
+              "görmek",
+              "gör",
+              "gör{ün:1}",
+              "gör{ünüz:1}"
+            ],
+            [
+              "beklemek",
+              "bekle",
+              "bekle{yin:1}",
+              "bekle{yiniz:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Заперечення",
+          "head": [
+            "Дієслово",
+            "ти",
+            "ви"
+          ],
+          "rows": [
+            [
+              "gelmek",
+              "gel{me:2}",
+              "gel{me:2}{yin:1}"
+            ],
+            [
+              "almak",
+              "al{ma:2}",
+              "al{ma:2}{yın:1}"
+            ],
+            [
+              "oturmak",
+              "otur{ma:2}",
+              "otur{ma:2}{yın:1}"
+            ],
+            [
+              "beklemek",
+              "bekle{me:2}",
+              "bekle{me:2}{yin:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "gitmek: git, але gid{in:1}",
+        "etmek: et, але ed{in:1}",
+        "yemek: ye, але yi{yin:1}"
+      ],
+      "examples": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "confused": [
+        {
+          "text": "Суфікс -mA заперечує дію: gelme — «не приходь». Закінчення -mAk дає словникову форму: gelmek — «приходити»."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "q": "Тебе просять: «Kapıyı aç». Що зробити?",
+      "options": [
+        "Відчинити двері",
+        "Зачинити двері",
+        "Принести склянку"
+      ],
+      "optionsLang": "uk",
+      "phrase": "p5",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "x1",
+      "options": [
+        "in",
+        "ın",
+        "yun"
+      ],
+      "why": "Основа закінчується на голосну, тому перед суфіксом стоїть y.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "phrase": "p2",
+      "accept": [
+        "Masayı hazırla lütfen",
+        "Masayı lütfen hazırla"
+      ],
+      "why": "Дієслово зазвичай стоїть наприкінці.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "q": "Як сказати другові «не розбий»?",
+      "options": [
+        "Kırma!",
+        "Kır!",
+        "Kırmak!"
+      ],
+      "why": "Заперечення -ma стоїть одразу після основи.",
+      "phrase": "p4",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "phrase": "x7",
+      "options": [
+        "in",
+        "un",
+        "yın"
+      ],
+      "why": "Після а в основі йде ı: yaz-ın.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "type",
+      "phrase": "x3",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "listen",
+      "phrase": "p8",
+      "options": [
+        "Мерте, випий чаю, будь ласка.",
+        "Мерте, принеси воду, будь ласка."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "listen",
+      "phrase": "p4",
+      "options": [
+        "На столі. Візьми, будь ласка!",
+        "У шафі. Відчини, будь ласка!"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "say",
+      "phrase": "p6",
+      "q": "Гості на порозі. Привітай їх і запроси сісти.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "say",
+      "phrase": "x1",
+      "q": "Попроси незнайому людину зачекати тут.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "phrase": "x5",
+      "extra": [
+        "etme"
+      ],
+      "why": "Форма для «ви»: etme-yin.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "q": "До кого звертаються: «Çocuklar, sessiz olun!»?",
+      "options": [
+        "До кількох дітей",
+        "До однієї дитини",
+        "До гостя, якого чекають"
+      ],
+      "optionsLang": "uk",
+      "phrase": "x6",
+      "why": "Суфікс -un показує «ви».",
+      "unit": "u1",
+      "rule": "r1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A2",
+      "title": "Гостя на порозі",
+      "scene": "До тебе прийшла сусідка. Запроси її та пригости чаєм.",
+      "partner": "Сусідка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "p6",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d1",
+              "next": "n3"
+            },
+            {
+              "phrase": "d2",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Дякую! Я ненадовго."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d3",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d5",
+              "next": "n6"
+            },
+            {
+              "phrase": "d6",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Дякую. А молоко є?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d7",
+              "next": null
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d8",
+              "next": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

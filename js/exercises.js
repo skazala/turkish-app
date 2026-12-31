@@ -1,0 +1,130 @@
+import { h, btn, replace, add } from './ui.js';
+import { shuffle } from './random.js';
+import { compareAnswer, parseMarkup } from './text.js';
+import { lookup } from './content.js';
+import { phraseRow, playItem, autoplay, colored } from './parts.js';
+import { canHear } from './audio.js';
+
+// Вправи з однозначною відповіддю: з них складається перевірка теми.
+export const CHECKABLE = ['choice', 'gap', 'order', 'listen', 'type'];
+export const TALK = ['listen', 'say'];
+export const SECONDS = { choice: 20, gap: 20, order: 35, listen: 25, type: 45, say: 45 };
+
+const phraseOf = (ex) => lookup(`${ex.pack}/${ex.phrase}`);
+export const playable = (ex) => ex.type !== 'listen' || canHear(phraseOf(ex));
+
+// done(true | false) — відповідь дано. Кнопку «Далі» малює сама вправа.
+export function renderExercise(ex, done) {
+  const root = h('section.exercise', { 'data-type': ex.type, 'data-ref': ex.ref });
+  TYPES[ex.type](root, ex, done);
+  return root;
+}
+
+function verdict(root, ok, { why, phrase, text, done }) {
+  add(root, h('div.verdict', { class: ok ? 'ok' : 'bad', role: 'status' },
+    h('p.verdict-title', text ?? (ok ? 'Правильно' : 'Ще ні')),
+    phrase && phraseRow(phrase),
+    why && h('p', why),
+    btn('primary', 'Далі', () => done(ok))));
+  root.querySelector('.verdict').scrollIntoView({ block: 'end', behavior: 'smooth' });
+}
+
+// Варіанти: у файлі першим завжди стоїть правильний, на екрані вони перемішані.
+export function options(list, onPick, { lang } = {}) {
+  const box = h('div.options');
+  for (const o of shuffle(list.map((text, i) => ({ text, ok: i === 0 })))) {
+    const b = btn('option', o.text, () => {
+      for (const x of box.children) { x.disabled = true; if (x.dataset.ok) x.classList.add('right'); }
+      if (!o.ok) b.classList.add('wrong');
+      onPick(o.ok);
+    }, { lang });
+    if (o.ok) b.dataset.ok = '1';
+    box.append(b);
+  }
+  return box;
+}
+
+const task = (text) => h('p.task', text);
+
+const TYPES = {
+  choice(root, ex, done) {
+    const phrase = ex.phrase && phraseOf(ex);
+    add(root, task(ex.q), ex.tr && h('p.big', { lang: 'tr' }, ex.tr),
+      options(ex.options, (ok) => verdict(root, ok, { why: ex.why, phrase, done }), { lang: ex.optionsLang ?? 'tr' }));
+  },
+
+  gap(root, ex, done) {
+    const p = phraseOf(ex);
+    const right = parseMarkup(p.gap).find((x) => x.c).text;
+    add(root, task('Встав пропущене'), gapLine(p.gap), h('p.uk', p.uk),
+      options([right, ...ex.options], (ok) => verdict(root, ok, { why: ex.why, phrase: { ...p, mark: p.gap }, done }), { lang: 'tr' }));
+  },
+
+  order(root, ex, done) {
+    const p = phraseOf(ex);
+    const words = p.tr.replace(/[.,!?…]/g, '').split(/\s+/);
+    const line = h('div.order-line', { lang: 'tr', 'aria-label': 'Твоє речення' });
+    const bank = h('div.order-bank', { lang: 'tr' });
+    const check = btn('primary', 'Перевірити', () => {
+      const got = [...line.children].map((x) => x.textContent).join(' ');
+      const ok = [p.tr, ...(ex.accept ?? [])].some((a) => compareAnswer(got, a) === 'exact');
+      for (const x of [...line.children, ...bank.children]) x.disabled = true;
+      check.remove();
+      verdict(root, ok, { why: ex.why, phrase: p, done });
+    }, { disabled: true });
+    for (const w of shuffle([...words, ...(ex.extra ?? [])])) {
+      const chip = btn('chip', w, () => {
+        (chip.parentNode === bank ? line : bank).append(chip);
+        check.disabled = !line.children.length;
+      });
+      bank.append(chip);
+    }
+    add(root, task('Склади речення'), h('p.big', p.uk), line, bank, check);
+  },
+
+  listen(root, ex, done) {
+    const p = phraseOf(ex);
+    add(root, task('Послухай і вибери значення'), listenButtons(p),
+      options([p.uk, ...ex.options], (ok) => verdict(root, ok, { why: ex.why, phrase: p, done })));
+    autoplay(p);
+  },
+
+  type(root, ex, done) {
+    const p = phraseOf(ex);
+    const input = h('input.answer', { lang: 'tr', autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'done', 'aria-label': 'Відповідь турецькою' });
+    const letters = h('div.letters', { lang: 'tr' }, ['ç', 'ğ', 'ı', 'ö', 'ş', 'ü'].map((c) => btn('chip', c, () => {
+      input.setRangeText(c, input.selectionStart, input.selectionEnd, 'end');
+      input.focus();
+    })));
+    const form = h('form.stack', {
+      onsubmit: (e) => {
+        e.preventDefault();
+        if (!input.value.trim()) return;
+        const r = compareAnswer(input.value, [p.tr, ...(ex.accept ?? [])]);
+        input.disabled = true;
+        for (const el of form.querySelectorAll('button')) el.disabled = true;
+        verdict(root, r !== 'wrong', { why: ex.why, phrase: p, done, text: r === 'letters' ? 'Правильно, але зверни увагу на літери' : null });
+      },
+    }, input, letters, h('button.btn.primary', { type: 'submit' }, 'Перевірити'));
+    add(root, task('Напиши турецькою'), h('p.big', p.uk), form);
+  },
+
+  // Мовлення без оцінки: скажи вголос і порівняй зі зразком.
+  say(root, ex, done) {
+    const p = phraseOf(ex);
+    const box = h('div.stack');
+    add(root, task('Скажи вголос'), h('p.big', ex.q ?? p.uk), ex.hint && h('p.note', ex.hint), box);
+    replace(box, btn('primary', 'Показати зразок', () => {
+      autoplay(p);
+      replace(box, phraseRow(p), h('p.task', 'Повтори вголос. Як вийшло?'),
+        h('div.row', btn('quiet', 'Ще потренувати', () => done(false)), btn('primary', 'Вийшло', () => done(true))));
+    }));
+  },
+};
+
+export function gapLine(markup, reveal = false) {
+  if (reveal) return h('p.big', colored(markup));
+  return h('p.big', { lang: 'tr' }, parseMarkup(markup).map((x) => (x.c ? h('span.blank', { 'aria-label': 'пропуск' }, '\u00a0') : x.text)));
+}
+
+export const listenButtons = (item) => h('div.listen', btn('primary', 'Слухати', () => playItem(item)), btn('quiet', 'Повільно', () => playItem(item, { slow: true })));

@@ -1,0 +1,76 @@
+import { h, btn, toast, icon } from '../ui.js';
+import * as C from '../content.js';
+import * as S from '../session.js';
+import * as db from '../db.js';
+import { launch } from './lesson.js';
+import { state } from '../state.js';
+import { header, wordRow, phraseRow, STATUS_NAMES } from '../parts.js';
+import { loadProgress, saveProfile, levelName, isKnown, progressRow } from '../profiles.js';
+import { CHECKABLE } from '../exercises.js';
+import { go } from '../router.js';
+
+export async function topics() {
+  const p = state.profile;
+  const progress = await loadProgress(p.id);
+  const idx = C.getIndex();
+  const row = (e) => {
+    const done = Object.keys(progress.unit).filter((r) => r.startsWith(`${e.id}/`)).length;
+    const status = !e.file ? 'готується' : isKnown(progress.block[e.id]) ? STATUS_NAMES.known : done ? `пройдено частин: ${done}` : '';
+    return h('a.list-row', { href: `#/pack/${e.id}`, class: e.file ? '' : 'soon' }, h('span', h('b', e.code ? `${e.code}  ${e.title}` : e.title), h('small', e.about)), h('span.status', status), icon('next'));
+  };
+  const mine = idx.topics.filter((t) => p.topics.includes(t.id));
+  const rest = idx.topics.filter((t) => !p.topics.includes(t.id));
+  return h('div.screen', header('Теми і програма'),
+    h('p.note', 'Порядок вільний: будь-яку тему можна почати зараз.'),
+    mine.length > 0 && [h('h2', 'Мої теми'), h('div.list', mine.map(row))],
+    h('h2', mine.length ? 'Інші теми' : 'Теми'), h('div.list', rest.map(row)),
+    h('a.btn.quiet', { href: '#/choose-topics' }, 'Змінити мої теми'),
+    h('h2', 'Програма А1–В1'), h('div.list', idx.blocks.map(row)));
+}
+
+export async function pack(id) {
+  const p = state.profile;
+  const e = C.entry(id);
+  if (!e) return h('div.screen', header('Не знайдено', '#/topics'));
+  const title = e.code ? `${e.code} ${e.title}` : e.title;
+  if (!e.file) return h('div.screen', header(title, '#/topics'), h('p', e.about), h('p.note', 'Цей розділ ще готується.'));
+  const pk = await C.getPack(id).catch(() => null);
+  if (!pk) return h('div.screen', header(title, '#/topics'), h('p', 'Цього розділу ще немає на пристрої. Відкрий його один раз із мережею.'));
+  const progress = await loadProgress(p.id);
+  const status = progress.block[id];
+  const known = isKnown(status);
+
+  const focus = btn(p.focus === id ? 'quiet' : 'primary', p.focus === id ? 'Це твій поточний матеріал' : 'Вчити в уроках', async () => {
+    p.focus = id;
+    await saveProfile(p);
+    toast('Нове в уроках буде звідси');
+    go('home');
+  }, { disabled: p.focus === id });
+  const checks = pk.exercises.filter((x) => CHECKABLE.includes(x.type)).length;
+
+  return h('div.screen', header(title, '#/topics'), h('p', e.about),
+    h('div.stack', focus,
+      known ? btn('quiet', 'Відкрити знову', async () => {
+        await db.put('progress', progressRow(p.id, 'block', id, { grammar: 'new', words: 'new', listening: 'new', source: 'manual', at: Date.now() }));
+        go(`pack/${id}`);
+      }) : checks >= S.CHECK_SIZE && btn('quiet', 'Уже знаю: перевірка з 5 запитань', () => launch(() => S.createCheck(p, id)))),
+    h('h2', 'Частини'),
+    h('div.list', pk.units.map((u) => h('button.list-row', {
+      type: 'button',
+      onclick: () => launch(() => startUnit(p, u, pk)),
+    }, h('span', h('b', u.title), h('small', u.scene ?? '')), h('span.status', progress.unit[u.ref] ? 'пройдено' : levelName(u.level ?? e.level)), icon('next')))),
+    pk.dialogues.length > 0 && [h('h2', 'Розмови'), h('div.list', pk.dialogues.map((d) => h('button.list-row', { type: 'button', onclick: () => launch(() => S.createPractice(p, [d.ref], d.title)) },
+      h('span', h('b', d.title), h('small', d.scene)), h('span.status', levelName(d.level ?? e.level)), icon('next'))))],
+    pk.rules.length > 0 && [h('h2', 'Граматика'), h('div.list', pk.rules.map((r) => h('a.list-row', { href: `#/rule/${r.ref}` }, h('span', h('b', r.title)), icon('next'))))],
+    pk.phrasebook?.length > 0 && [h('h2', 'Фрази напохваті'), pk.phrasebook.map((x) => phraseRow(pk.phrases[x]))],
+    h('h2', 'Слова'), Object.values(pk.words).map(wordRow));
+}
+
+// Окрема частина поза уроком: історія, потім її вправи.
+async function startUnit(p, u, pk) {
+  const { begin } = await import('../plan.js');
+  const { playable } = await import('../exercises.js');
+  const ex = pk.exercises.filter((x) => x.unit === u.id && playable(x)).map((x) => x.ref);
+  const session = begin({ id: p.id, profileId: p.id, kind: 'practice', title: u.title, startedAt: Date.now(), stats: { right: 0, wrong: 0, cards: 0 }, sections: [{ type: 'new', items: [u.ref] }, { type: 'exercises', items: ex }] });
+  return S.save(session);
+}

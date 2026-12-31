@@ -1,0 +1,192 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { FORMAT_VERSION, makeBackup, parseBackup, upgradeStores } from '../js/format.js';
+import { newState, rate, buildQueue, isDue, intervals, Rating, State } from '../js/srs.js';
+import { PLANS, planLesson, begin, advance, currentItem, requeue, cardLimit, MIN } from '../js/plan.js';
+import { expandSuffix, matchRule, compareAnswer, parseMarkup, normalize } from '../js/text.js';
+import { startTest, nextQuestion, answer, result, isDone, MIN_QUESTIONS, MAX_QUESTIONS } from '../js/leveltest.js';
+import { pickVariant } from '../js/dialogue.js';
+import { seeded } from '../js/random.js';
+
+const read = (f) => JSON.parse(readFileSync(new URL(`../content/${f}`, import.meta.url), 'utf8'));
+const DAY = 86400000;
+const NOW = +new Date(2026, 11, 30, 10);
+
+const profile = (id) => ({ id, name: id, level: 'A1', topics: [], settings: {} });
+const stores = (n) => {
+  const ids = Array.from({ length: n }, (_, i) => `p${i}`);
+  return { meta: [], profiles: ids.map(profile), cards: ids.map((id) => ({ id: `${id}|c`, profileId: id, due: 1, fsrs: {}, snap: {} })), progress: [], sessions: [], reviews: [] };
+};
+
+test('копія зберігає будь-яку кількість профілів', () => {
+  const back = parseBackup(JSON.stringify(makeBackup(stores(50))));
+  assert.equal(back.profiles.length, 50);
+  assert.equal(back.cards.length, 50);
+});
+
+test('чужий, пошкоджений і новіший файл не приймається', () => {
+  assert.throws(() => parseBackup('abc'), /не вдалося прочитати/);
+  assert.throws(() => parseBackup('{"a":1}'), /не файл копії/);
+  assert.throws(() => parseBackup(JSON.stringify({ ...makeBackup(stores(1)), format: FORMAT_VERSION + 1 })), /новішою/);
+  const orphan = stores(1);
+  orphan.cards.push({ id: 'x', profileId: 'нема', due: 1, fsrs: {}, snap: {} });
+  assert.throws(() => parseBackup(JSON.stringify(makeBackup(orphan))), /без профілю/);
+});
+
+test('оновлення формату проходить усі кроки по черзі', () => {
+  const up = { 2: (d) => ({ ...d, log: ['2'] }), 4: (d) => ({ ...d, log: [...d.log, '4'] }) };
+  assert.deepEqual(upgradeStores({}, 1, 4, up).log, ['2', '4']);
+  assert.deepEqual(upgradeStores({ log: ['2'] }, 3, 4, up).log, ['2', '4']);
+});
+
+const mk = (id, over = {}) => ({ id, note: over.note ?? id, due: NOW, createdAt: 0, fsrs: newState(NOW), ...over });
+const learned = (id, daysAgo, over) => {
+  const at = NOW - daysAgo * DAY;
+  const fsrs = rate(newState(at), Rating.Good, at, { fuzz: false });
+  return mk(id, { fsrs, due: fsrs.due, ...over });
+};
+
+test('FSRS: забуте повертається за хвилини, знайоме за дні', () => {
+  const iv = intervals(newState(NOW), NOW);
+  assert.ok(iv[Rating.Again] <= 10 * MIN);
+  assert.ok(iv[Rating.Good] >= DAY);
+  assert.ok(iv[Rating.Easy] > iv[Rating.Good]);
+  const s = rate(newState(NOW), Rating.Good, NOW, { fuzz: false });
+  assert.deepEqual(JSON.parse(JSON.stringify(s)), s, 'стан переживає збереження у файл');
+  const later = rate(s, Rating.Good, s.due, { fuzz: false });
+  assert.ok(later.due - s.due > s.due - NOW, 'проміжки ростуть');
+});
+
+test('картка на сьогоднішній вечір доступна зранку, завтрашня ні', () => {
+  const c = learned('a', 1);
+  assert.ok(isDue({ ...c, due: +new Date(2026, 11, 30, 23) }, NOW));
+  assert.ok(!isDue({ ...c, due: +new Date(2026, 11, 31, 0, 5) }, NOW));
+});
+
+test('черга: обмеження, один вид слова за день, решта відкладається', () => {
+  const cards = Array.from({ length: 100 }, (_, i) => learned(`c${i}`, 20));
+  const { queue, postponed } = buildQueue(cards, NOW, cardLimit(15));
+  assert.equal(queue.length, cardLimit(15));
+  assert.equal(postponed, 100 - queue.length);
+  const pair = [learned('w|tr', 20, { note: 'w' }), learned('w|uk', 20, { note: 'w' })];
+  assert.equal(buildQueue(pair, NOW).queue.length, 1);
+  const reviewed = { ...pair[0], fsrs: { ...pair[0].fsrs, last_review: NOW - 1000 }, due: NOW + 5 * DAY };
+  assert.equal(buildQueue([reviewed, pair[1]], NOW).queue.length, 0);
+});
+
+test('розподіл хвилин збігається з тривалістю, картки не більше третини', () => {
+  for (const [m, p] of Object.entries(PLANS)) {
+    assert.equal(p.cards + p.new + p.exercises + p.talk, Number(m));
+    if (m >= 15) assert.ok(planLesson({ minutes: Number(m), queue: [] })[0].budget <= (m * MIN) / 3);
+  }
+});
+
+const ex = (n, unit, done) => Array.from({ length: n }, (_, i) => ({ ref: `${unit}-${i}`, unit, est: 25, done }));
+
+test('вправи беруться лише до вивченого або до нового в цьому уроці', () => {
+  const units = [{ ref: 'u1', minutes: 3 }, { ref: 'u2', minutes: 3 }];
+  const exercises = [...ex(5, 'u1', false), ...ex(5, 'u2', false), ...ex(5, 'u0', true)];
+  const long = planLesson({ minutes: 15, queue: [], units, exercises, rng: seeded(1) });
+  assert.deepEqual(long.map((s) => s.type), ['cards', 'new', 'exercises', 'talk']);
+  assert.deepEqual(long[1].items, ['u1']);
+  assert.ok(long[2].items.every((r) => !r.startsWith('u2')));
+  assert.ok(long[2].items[0].startsWith('u1'), 'спершу вправи до нового');
+  const short = planLesson({ minutes: 7, queue: [], units, exercises, rng: seeded(1) });
+  assert.deepEqual(short.map((s) => s.type), ['cards', 'exercises']);
+  assert.ok(short[1].items.every((r) => r.startsWith('u0')));
+});
+
+function run(session, seconds) {
+  let s = session, spent = {}, guard = 0;
+  while (!s.finished && guard++ < 1000) {
+    const { type } = currentItem(s);
+    s = { ...s, elapsed: s.elapsed + seconds(type) * 1000 };
+    spent[type] = (spent[type] ?? 0) + seconds(type);
+    s = advance(s);
+  }
+  return { s, spent };
+}
+
+test('урок тримається часу, картки зупиняються на своїй межі', () => {
+  for (const minutes of [15, 20, 30]) {
+    const sections = planLesson({ minutes, queue: ex(200, 'c', true).map((x) => ({ id: x.ref })), units: [{ ref: 'u', minutes: 3 }], exercises: ex(200, 'a', true), talks: ex(200, 't', true), rng: seeded(2) });
+    const { s, spent } = run(begin({ sections }), (t) => (t === 'new' ? 180 : 25));
+    assert.ok(s.finished);
+    assert.ok(spent.cards <= (minutes * 60) / 3 + 25, `картки ${spent.cards}`);
+    assert.ok(s.elapsed / MIN <= minutes * 1.15, `урок ${s.elapsed / MIN}`);
+  }
+});
+
+test('порожні розділи пропускаються, забута картка повертається пізніше', () => {
+  let s = begin({ sections: [{ type: 'cards', items: [] }, { type: 'exercises', items: ['a'] }] });
+  assert.equal(currentItem(s).ref, 'a');
+  assert.ok(advance(s).finished);
+  assert.ok(begin({ sections: [{ type: 'cards', items: [] }] }).finished);
+  s = advance(requeue(begin({ sections: [{ type: 'cards', items: ['a', 'b', 'c'] }] }), 'a'));
+  assert.deepEqual(s.sections[0].items, ['a', 'b', 'c', 'a']);
+  assert.equal(currentItem(s).ref, 'b');
+});
+
+test('суфікси: розгортання і пошук', () => {
+  assert.deepEqual(expandSuffix('-(y)Abil').sort(), ['abil', 'ebil', 'yabil', 'yebil']);
+  assert.ok(expandSuffix('-DAn').includes('ten'));
+  const rule = { title: 'Можливість', suffixes: ['-(y)Abil'] };
+  for (const q of ['-ebil', 'ebil', '-yabil', '-ebilirim', 'можлив']) assert.ok(matchRule(rule, q) > 0, q);
+  assert.equal(matchRule(rule, '-iyor'), 0);
+  assert.ok(matchRule(read('blocks/a2-1.json').rules[0], '-ın') > 0);
+});
+
+test('порівняння відповідей враховує турецькі літери', () => {
+  assert.equal(normalize('IŞIK İyi'), 'ışık iyi');
+  assert.equal(compareAnswer('geç kalma', 'Geç kalma!'), 'exact');
+  assert.equal(compareAnswer('gec kalma', 'Geç kalma!'), 'letters');
+  assert.equal(compareAnswer('geç kal', 'Geç kalma!'), 'wrong');
+  assert.deepEqual(parseMarkup('ev{im:1}{de:2}').map((p) => p.c), [0, 1, 2]);
+});
+
+test('співрозмовник не повторює попередню відповідь', () => {
+  for (let last = 0; last < 3; last++) for (let i = 0; i < 50; i++) assert.notEqual(pickVariant(3, last), last);
+  assert.equal(pickVariant(1, 0), 0);
+});
+
+// --- Тест рівня на вигаданих учнях ---
+const { blocks } = read('index.json');
+const { questions } = read('leveltest.json');
+function simulate(edge, rng, skills = ['grammar', 'words', 'listening']) {
+  let t = startTest(blocks, skills);
+  let first;
+  for (let q; (q = nextQuestion(t, questions, rng));) {
+    first ??= q;
+    const i = blocks.findIndex((b) => b.id === q.block);
+    t = answer(t, q, i < edge ? rng() < 0.95 : rng() < 0.15);
+  }
+  return { t, first, r: result(t) };
+}
+
+test('тест рівня: 20–30 запитань, без повторів, старт на межі А1 і А2', () => {
+  const rng = seeded(7);
+  for (let edge = 0; edge <= blocks.length; edge++) for (const skills of [['grammar', 'words', 'listening'], ['grammar', 'words']]) {
+    const { t, first } = simulate(edge, rng, skills);
+    assert.ok(t.asked.length >= MIN_QUESTIONS && t.asked.length <= MAX_QUESTIONS, `${edge}: ${t.asked.length}`);
+    assert.equal(new Set(t.asked.map((a) => a.id)).size, t.asked.length);
+    assert.ok(['a1-5', 'a1-6', 'a2-1', 'a2-2'].includes(first.block), first.block);
+    assert.ok(isDone(t));
+  }
+});
+
+test('тест рівня знаходить межу з точністю близько двох блоків', () => {
+  const rng = seeded(11);
+  let miss = 0, n = 0;
+  for (let edge = 0; edge <= blocks.length; edge++) for (let k = 0; k < 20; k++) {
+    const { r } = simulate(edge, rng);
+    const found = blocks.findIndex((b) => b.id === r.startBlock);
+    miss += Math.abs(found - Math.min(edge, blocks.length - 1));
+    n++;
+  }
+  console.log('середня похибка, блоків:', (miss / n).toFixed(2));
+  assert.ok(miss / n < 1.5);
+  assert.equal(simulate(0, seeded(3)).r.level, 'A1');
+  assert.equal(simulate(18, seeded(3)).r.level, 'B1');
+  assert.equal(simulate(8, seeded(3), ['grammar', 'words']).r.map['a1-1'].listening, 'unchecked');
+});

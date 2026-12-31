@@ -1,0 +1,405 @@
+// Повний прохід у браузері. Потрібен Playwright (у репозиторій не входить):
+// PLAYWRIGHT_DIR=/шлях/до/папки/з/node_modules node tests/e2e.mjs chromium|webkit [частина|all] [папка для знімків]
+// Частини незалежні: у кожної свій сервер, своя копія сайту й чистий браузер. «all» запускає їх разом.
+import { createRequire } from 'node:module';
+import { spawn } from 'node:child_process';
+import { cpSync, rmSync, mkdtempSync, writeFileSync, readFileSync, mkdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import assert from 'node:assert/strict';
+
+const require = createRequire(join(process.env.PLAYWRIGHT_DIR ?? process.cwd(), 'x.js'));
+const pw = require('playwright');
+const name = process.argv[2] ?? 'chromium';
+const part = process.argv[3] ?? 'all';
+const shots = process.argv[4];
+const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet'];
+if (part === 'all') {
+  const codes = await Promise.all(PARTS.map((x) => new Promise((ok) => {
+    spawn(process.execPath, [import.meta.filename, name, x, ...(shots ? [shots] : [])], { stdio: 'inherit' }).once('exit', ok);
+  })));
+  process.exit(codes.some(Boolean) ? 1 : 0);
+}
+if (shots) mkdirSync(shots, { recursive: true });
+
+// Працюємо з копією, щоб перевірити й оновлення додатка.
+const site = mkdtempSync(join(tmpdir(), 'turkish-app-'));
+cpSync(join(import.meta.dirname, '..'), site, { recursive: true, filter: (p) => !/(\/\.git|node_modules|\/export)(\/|$)/.test(p) });
+const port = (name === 'webkit' ? 8190 : 8090) + PARTS.indexOf(part);
+let server;
+const up = () => new Promise((ok) => { server = spawn('node', [join(site, 'tools/serve.mjs')], { env: { ...process.env, PORT: port } }); server.stdout.once('data', ok); server.stderr.once('data', (d) => { console.error(String(d)); process.exit(1); }); });
+process.on('exit', () => { server?.kill(); rmSync(site, { recursive: true, force: true }); });
+const down = () => new Promise((ok) => { server.once('exit', ok); server.kill(); });
+await up();
+const URL0 = `http://localhost:${port}/turkish-app/`;
+
+const browser = await pw[name].launch({ timeout: 15000 });
+const errors = [];
+async function context({ voice = true, ...opts } = {}) {
+  const c = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, locale: 'uk-UA', ...opts });
+  await c.addInitScript((voice) => {
+    // Підставний голос: записує, що й коли просили прочитати.
+    window.spoken = [];
+    const list = voice ? [{ lang: 'en-US', name: 'Eng', voiceURI: 'en', localService: true }, { lang: 'tr-TR', name: 'Yelda', voiceURI: 'tr', localService: true }] : [{ lang: 'en-US', name: 'Eng', voiceURI: 'en', localService: true }];
+    const synth = { speaking: false, pending: false, getVoices: () => list, addEventListener() {}, resume() {}, cancel() {}, speak(u) { window.spoken.push({ text: u.text, rate: u.rate, voice: u.voice?.lang, active: navigator.userActivation?.hasBeenActive }); setTimeout(() => { u.onstart?.(); u.onend?.(); }, 5); } };
+    Object.defineProperty(window, 'speechSynthesis', { value: synth });
+    window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+  }, voice);
+  c.setDefaultTimeout(6000);
+  const page = await c.newPage();
+  page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
+  page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|cannot load|ERR_|FetchEvent|Could not connect/.test(m.text())) errors.push(`console: ${m.text()}`); });
+  return { c, page };
+}
+const step = (t) => console.log(`[${name}/${part}] ${t}`);
+const clean = async (page, n) => {
+  const text = await page.locator('body').innerText();
+  assert.ok(!/undefined|\bnull\b|NaN|\[object/.test(text), `${n}: зайвий напис на екрані\n${text.slice(0, 300)}`);
+};
+const shot = async (page, n) => {
+  const wide = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  assert.ok(wide <= 0, `${n}: ширше за екран на ${wide}px`);
+  await clean(page, n);
+  if (shots) await page.screenshot({ path: join(shots, `${name}-${n}.png`) });
+};
+const click = (page, text, scope = '') => page.locator(`${scope} button:visible, ${scope} a:visible`).filter({ hasText: text }).first().click();
+const nav = async (page, h) => { await page.evaluate((x) => { const t = `#/${x}`; if (location.hash === t) dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = t; }, h); await page.waitForTimeout(250); };
+
+async function newProfile(page, who, level = /^А2/) {
+  await page.fill('#name', who);
+  await click(page, 'Далі');
+  await click(page, level);
+  await page.waitForSelector('.pick');
+  await click(page, 'Готово');
+  await page.waitForSelector('.home');
+}
+
+// Проходить поточну сесію до кінця так, як це робила б людина. until зупиняє раніше.
+async function play(page, opts = {}) {
+  const { until, wrong } = opts;
+  const log = [];
+  let missed = 0;
+  for (let i = 0; i < 300; i++) {
+    if (await page.locator('.finish').count()) return log;
+    if (until && (await until(log))) return log;
+    const kind = await page.evaluate(() => {
+      const q = (s) => document.querySelector(s);
+      if (q('.verdict .btn.primary')) return 'next';
+      if (q('.flash')) return q('.rates') ? 'rate' : 'reveal';
+      if (q('.unit')) return 'unit';
+      if (q('.dialogue')) return 'dialogue';
+      return q('.exercise')?.dataset.type;
+    });
+    const stamp = await page.evaluate(() => document.querySelector('.lesson-body')?.innerHTML.length);
+    log.push(kind);
+    await clean(page, kind);
+    try {
+    if (kind === 'next') await page.locator('.verdict .btn.primary').click();
+    else if (kind === 'reveal') await click(page, 'Показати відповідь');
+    else if (kind === 'rate') await page.locator('.rate.good').click();
+    else if (kind === 'unit') await page.locator('.lesson-foot .btn.primary').click();
+    else if (kind === 'dialogue') {
+      const o = page.locator('.dlg-stage .option:enabled');
+      const primary = page.locator('.dlg-stage .btn.primary').filter({ hasNotText: 'Слухати' });
+      if (await primary.count()) await primary.last().click(); else await o.first().click();
+    } else if (['choice', 'gap', 'listen'].includes(kind)) await page.locator(wrong ? '.option:not([data-ok])' : '.option[data-ok]').first().click();
+    else if (kind === 'order') { while (await page.locator('.order-bank .chip').count()) await page.locator('.order-bank .chip').first().click(); await click(page, 'Перевірити'); }
+    else if (kind === 'type') { await page.fill('.answer', 'gec kalma'); await click(page, 'Перевірити'); }
+    else if (kind === 'say') { await click(page, 'Показати зразок'); await click(page, 'Вийшло'); }
+    else await page.waitForTimeout(40);
+    } catch (e) { if (!/Timeout/.test(e.message) || ++missed > 2) throw e; log.pop(); }
+    // чекаємо, доки екран зміниться
+    await page.waitForFunction((n) => document.querySelector('.lesson-body')?.innerHTML.length !== n, stamp, { timeout: 400 }).catch(() => {});
+  }
+  throw new Error(`урок не завершився: ${log.slice(-12)}`);
+}
+const dbAll = (page, store) => page.evaluate(async (s) => (await import('./js/db.js')).all(s), store);
+
+const RUN = {
+  async lesson() {
+  const { page } = await context();
+  step('перший запуск і профіль');
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await shot(page, '01-start');
+  await newProfile(page, 'Перший');
+  await shot(page, '02-home');
+  assert.ok(await page.locator('.quick-btn').first().isDisabled(), '«Мало часу?» закрито, доки нема що повторювати');
+
+  step('урок на 15 хвилин: нова частина, пауза, продовження');
+  await click(page, 'Почати урок');
+  await page.waitForSelector('.unit');
+  await page.locator('.phrase [aria-label="Слухати"]').first().click();
+  await page.locator('.phrase [aria-label="Слухати повільно"]').first().click();
+  let spoken = (await page.evaluate(() => window.spoken)).filter((x) => x.text.trim());
+  assert.equal(spoken.at(-2).text, 'Mert, misafirler geliyor!');
+  assert.equal(spoken.at(-1).voice, 'tr-TR');
+  assert.ok(spoken.at(-1).rate < spoken.at(-2).rate, 'повільно справді повільніше');
+  await shot(page, '03-story');
+  await click(page, 'Далі', '.lesson-foot');
+  await shot(page, '04-rule');
+  await click(page, 'Далі', '.lesson-foot');
+  for (let i = 0; i < 3; i++) await page.locator('.word [aria-label="Додати в картки"]').first().click();
+  await page.waitForTimeout(150);
+  await shot(page, '05-words');
+  await page.locator('[aria-label="Перервати урок"]').click();
+  await page.waitForSelector('.resume');
+  await page.reload();
+  await click(page, 'Продовжити з того самого місця');
+  await page.waitForSelector('.unit .word');
+  await click(page, 'Готово');
+  await page.waitForSelector('.exercise');
+  await shot(page, '06-exercise');
+  await page.locator('.exercise').waitFor();
+  const before = await page.locator('.exercise').getAttribute('data-ref');
+  await page.locator('[aria-label="Перервати урок"]').click();
+  await page.waitForSelector('.home');
+  await page.reload();
+  await click(page, 'Продовжити з того самого місця');
+  assert.equal(await page.locator('.exercise').getAttribute('data-ref'), before, 'та сама вправа після паузи');
+  await click(page, 'Пропустити');
+  let grabbed = {};
+  const log = await play(page, { until: async (l) => { const k = l.at(-1); if (k && !grabbed[k]) { grabbed[k] = 1; await shot(page, `07-after-${k}`); } return false; } });
+  await shot(page, '08-finish');
+  assert.ok(log.includes('dialogue'), 'у 15-хвилинному уроці є розмова');
+  await click(page, 'На головну');
+
+  },
+  async cards() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('картки');
+  await page.evaluate(async () => {
+    const { getPack } = await import('./js/content.js');
+    const { addItem } = await import('./js/cards.js');
+    const { state } = await import('./js/state.js');
+    const p = await getPack('a2-1');
+    for (const w of ['w1', 'w2', 'w3']) await addItem(state.profile.id, p.words[w]);
+  });
+  await nav(page, 'home');
+  await shot(page, '09-home-after');
+  await click(page, 'Лише картки');
+  await page.waitForSelector('.flash');
+  await click(page, 'Показати відповідь');
+  await shot(page, '10-card');
+  await page.locator('.rate.again').click();
+  const cardsLog = await play(page);
+  assert.equal(cardsLog.filter((x) => x === 'rate').length, 3, 'дві інші картки й забута ще раз');
+  let cards = await dbAll(page, 'cards');
+  assert.equal(cards.length, 9);
+  assert.equal(cards.filter((x) => x.fsrs.reps > 0).length, 3);
+  await click(page, 'На головну');
+
+  step('власна картка й перевірка теми');
+  await nav(page, 'card-new');
+  for (const [k, v] of Object.entries({ tr: 'kedi', uk: 'кішка', exTr: 'Kedi uyuyor.', exUk: 'Кішка спить.' })) await page.fill(`[name=${k}]`, v);
+  await click(page, 'Створити');
+  await page.waitForSelector('.word');
+  await shot(page, '11-cards');
+  await nav(page, 'pack/a2-1');
+  await page.waitForTimeout(200);
+  await shot(page, '12-pack');
+  await click(page, 'Уже знаю');
+  await play(page, { wrong: true });
+  assert.match(await page.locator('.finish h1').textContent(), /варто пройти/);
+  await nav(page, 'pack/a2-1');
+  await click(page, 'Уже знаю');
+  await page.waitForSelector('.exercise');
+  // «order» складається навмання, тому за потреби повторюємо
+  for (let i = 0; i < 12; i++) {
+    await play(page);
+    if (/закрито/.test(await page.locator('.finish h1').textContent())) break;
+    await nav(page, 'pack/a2-1');
+    await click(page, 'Уже знаю');
+    await page.waitForSelector('.exercise');
+  }
+  assert.match(await page.locator('.finish h1').textContent(), /закрито/);
+
+  step('довідник');
+  await nav(page, 'reference');
+  await page.fill('.search', '-meyin');
+  await page.waitForTimeout(100);
+  await page.fill('.search', '-ın');
+  await page.waitForTimeout(100);
+  assert.equal(await page.locator('.list-row').count(), 1);
+  await click(page, 'Наказовий');
+  await page.waitForSelector('.rule table');
+  await shot(page, '13-rule');
+  await page.locator('[aria-label="Показати на весь екран"]').first().click();
+  await page.waitForSelector('.full[open]');
+  await shot(page, '14-show');
+  await page.locator('.full [aria-label="Закрити"]').click();
+
+  },
+  async profiles() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('багато профілів, окремий прогрес');
+  for (let i = 2; i <= 9; i++) {
+    await nav(page, 'profile-new');
+    await newProfile(page, `Профіль ${i}`, /^А1/);
+  }
+  assert.equal((await dbAll(page, 'profiles')).length, 9);
+  await nav(page, 'cards');
+  assert.equal(await page.locator('.word').count(), 0, 'новий профіль не бачить чужих карток');
+  await nav(page, 'profiles');
+  await shot(page, '15-profiles');
+
+  step('тест рівня з перервою');
+  await nav(page, 'test');
+  await click(page, 'зі слуханням');
+  for (let i = 0; i < 40 && !(await page.locator('.map').count()); i++) {
+    if (i === 5) { await shot(page, '16-test'); await page.reload(); await page.waitForSelector('.exercise'); assert.match(await page.locator('.section-name').textContent(), /Запитання 6/); }
+    const block = Number((await page.locator('.exercise').getAttribute('data-q')).replace('b1', '3').replace('a', '').replace(/^(\d)-(\d).*/, '$1$2'));
+    if (block <= 23) await page.locator('.option[data-ok]').click(); else await click(page, 'Не знаю');
+    await page.waitForTimeout(60);
+  }
+  await page.waitForSelector('.map');
+  await shot(page, '17-map');
+  assert.match(await page.locator('.lead').textContent(), /А2/);
+
+  },
+  async backup() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('копія у файл і відновлення');
+  await page.evaluate(async () => {
+    const { getPack } = await import('./js/content.js');
+    const { addItem } = await import('./js/cards.js');
+    const { state } = await import('./js/state.js');
+    const p = await getPack('a2-1');
+    for (const w of ['w1', 'w2', 'w3', 'w4']) await addItem(state.profile.id, p.words[w]);
+  });
+  await nav(page, 'profile-new');
+  await newProfile(page, 'Профіль 2');
+  const backup = await page.evaluate(async () => JSON.stringify(await (await import('./js/backup.js')).exportAll()));
+  const owner = JSON.parse(backup).stores.profiles.find((p) => p.name === 'Перший').id;
+  await nav(page, 'profiles');
+  await click(page, 'Перший');
+  await page.waitForSelector('.home');
+  await nav(page, 'more');
+  await page.waitForTimeout(300);
+  await shot(page, '18-more');
+  await click(page, 'Видалити цей профіль');
+  await click(page, 'Видалити назавжди');
+  await page.waitForTimeout(400);
+  assert.equal((await dbAll(page, 'cards')).length, 0);
+  assert.equal((await dbAll(page, 'profiles')).length, 1);
+  await click(page, 'Профіль 2');
+  await page.waitForSelector('.home');
+  await nav(page, 'more');
+  await page.setInputFiles('input[type=file]', { name: 'copy.json', mimeType: 'application/json', buffer: Buffer.from(backup) });
+  await page.waitForSelector('dialog.ask');
+  assert.match(await page.locator('dialog.ask p').textContent(), /додано: Перший/);
+  await click(page, 'Відновити', 'dialog.ask');
+  await page.waitForSelector('.home');
+  assert.equal((await dbAll(page, 'profiles')).length, 2);
+  assert.equal((await dbAll(page, 'cards')).filter((x) => x.profileId === owner).length, 12);
+  await page.evaluate(() => { location.hash = '#/more'; });
+  await page.waitForSelector('input[type=file]', { state: 'attached' });
+  await page.setInputFiles('input[type=file]', { name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
+  await page.waitForSelector('.toast');
+  assert.match(await page.locator('.toast').textContent(), /не файл копії/);
+
+  step('оновлення формату бази зберігає дані');
+  const kept = await page.evaluate(async () => {
+    const { openDb } = await import('./js/db.js');
+    const wait = (r) => new Promise((ok, no) => { r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+    const a = await openDb({ name: 'probe', version: 1 });
+    await wait(a.transaction('profiles', 'readwrite').objectStore('profiles').put({ id: 'x', name: 'Старе' }));
+    a.close();
+    const b = await openDb({ name: 'probe', version: 2, upgrades: { 2: (d) => ({ ...d, profiles: d.profiles.map((p) => ({ ...p, extra: 1 })) }) } });
+    const row = await wait(b.transaction('profiles').objectStore('profiles').get('x'));
+    b.close();
+    let broken = null;
+    try { await openDb({ name: 'probe', version: 3, upgrades: { 3: () => { throw new Error('зламано'); } } }); } catch (e) { broken = e.name; }
+    const c2 = await openDb({ name: 'probe', version: 2 });
+    const after = await wait(c2.transaction('profiles').objectStore('profiles').get('x'));
+    c2.close();
+    let newer = null;
+    try { await openDb({ name: 'probe', version: 1 }); } catch (e) { newer = e.constructor.name; }
+    indexedDB.deleteDatabase('probe');
+    return { row, broken, after, newer };
+  });
+  assert.deepEqual(kept.row, { id: 'x', name: 'Старе', extra: 1 });
+  assert.ok(kept.broken, 'невдале оновлення скасовано');
+  assert.equal(kept.after.name, 'Старе');
+  assert.equal(kept.newer, 'NewerDataError');
+  errors.splice(0, errors.length, ...errors.filter((e) => !/зламано/.test(e)));
+
+  },
+  async offline() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('без мережі: сервер вимкнено');
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  assert.equal(await page.locator('.update').count(), 0, 'перший запуск не є оновленням');
+  await page.waitForTimeout(500);
+  await down();
+  await nav(page, 'home');
+  await page.reload();
+  await page.waitForSelector('.home', { timeout: 15000 });
+  for (const h of ['topics', 'pack/a2-1', 'reference', 'rule/a2-1/r1', 'cards', 'more', 'test']) {
+    await nav(page, h);
+    await page.waitForTimeout(150);
+    assert.equal(await page.getByText('Не вдалося').count() + await page.getByText('ще немає на пристрої').count(), 0, `без мережі не відкрився ${h}`);
+  }
+  await nav(page, 'pack/a2-1');
+  await click(page, 'Гості йдуть');
+  await page.waitForSelector('.unit');
+  await play(page);
+
+  step('оновлення додатка: пропозиція, згода, дані цілі');
+  writeFileSync(join(site, 'css/app.css'), `${readFileSync(join(site, 'css/app.css'), 'utf8')}\nbody{--updated:1}\n`);
+  execFileSync('node', [join(site, 'tools/stamp.mjs')]);
+  await up();
+  await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
+  await page.waitForSelector('.update', { state: 'attached' });
+  assert.equal(await page.locator('.update').isVisible(), false, 'під час уроку оновлення не пропонуємо');
+  await nav(page, 'home');
+  await Promise.all([page.waitForEvent('load'), click(page, 'Оновити', '.update')]);
+  await page.waitForSelector('.home');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.body).getPropertyValue('--updated').trim()), '1');
+  assert.equal((await dbAll(page, 'profiles')).length, 1);
+
+  },
+  async quiet() {
+  step('без турецького голосу, темна тема, вузький екран');
+  const b = await context({ voice: false, colorScheme: 'dark', viewport: { width: 320, height: 640 } });
+  await b.page.goto(URL0);
+  await b.page.waitForSelector('#name');
+  await newProfile(b.page, 'Тиша');
+  await shot(b.page, '20-dark-home');
+  await click(b.page, 'Почати урок');
+  await b.page.waitForSelector('.unit');
+  await shot(b.page, '21-dark-story');
+  const quiet = await play(b.page);
+  assert.ok(!quiet.includes('listen'), 'без голосу немає вправ на слух');
+  for (const h of ['more', 'rule/a2-1/r1', 'pack/a2-1']) { await nav(b.page, h); await b.page.waitForTimeout(200); await shot(b.page, `22-dark-${h.split('/')[0]}`); }
+  assert.deepEqual((await b.page.evaluate(() => window.spoken)).filter((x) => x.text.trim()), [], 'чужим голосом турецьку не читаємо');
+  await b.c.close();
+
+  },
+};
+
+try {
+  await RUN[part]();
+  assert.deepEqual(errors, []);
+  console.log(`[${name}/${part}] усе гаразд`);
+} catch (e) {
+  console.error(`[${name}/${part}] ПОМИЛКА`, e.message.slice(0, 1500), '\n', e.stack?.split('\n').filter((l) => l.includes('e2e.mjs')).slice(0, 4).join('\n'), '\n', errors);
+  if (shots) for (const c of browser.contexts()) for (const p of c.pages()) await p.screenshot({ path: join(shots, `${name}-${part}-FAIL.png`) }).catch(() => {});
+  process.exitCode = 1;
+} finally {
+  await browser.close();
+  server.kill();
+}
