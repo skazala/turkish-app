@@ -32,7 +32,7 @@ export async function more() {
 
   const voice = h('div.stack');
   const outcome = h('p', { role: 'status' });
-  const check = (run, good, bad) => async () => { outcome.textContent = t('Запускаю…'); outcome.textContent = (await run()) === 'ok' ? good : bad; };
+  const check = (run, good, bad) => async () => { outcome.textContent = t('Запускаю…'); const r = await run(); if (r !== 'stopped') outcome.textContent = r === 'ok' ? good : bad; };
   const paintVoice = () => {
     const status = voiceStatus();
     const tests = ['ok', 'unknown'].includes(status);
@@ -40,7 +40,7 @@ export async function more() {
       h('p', { ok: t('Турецький голос: {name}', { name: voiceName() }), unknown: t('Телефон не повідомив, які голоси має.'), missing: t('Турецького голосу немає, тому вправи на слух пропускаються.'), none: t('Цей браузер не вміє читати вголос.') }[status]),
       tests && h('p.note', t('Натисни обидві кнопки. «Голос» читає турецькою, «сигнал» грає звичайний звук.')),
       voices().length > 1 && choice(t('Голос'), voices().map((v) => [v.id, v.name]), voiceId(), setVoice),
-      tests && choice(t('Кнопка «Повільно»'), [['mild', t('Трохи повільніше')], ['slow', t('Повільно')], ['words', t('По словах, з паузами')]], slowTempo(), setSlowTempo),
+      tests && choice(t('Кнопка «Повільно»'), [['mild', t('Трохи повільніше')], ['slow', t('Повільно')], ['words', t('По словах')]], slowTempo(), setSlowTempo),
       tests && btn('quiet', t('Послухати повільно'), check(() => play({ tr: 'Yarın sabah birlikte kahvaltı yapalım mı?' }, { slow: true }), '', t('Голос не запустився. Переглянь поради нижче.'))),
       h('div.row',
         tests && btn('quiet', t('Перевірити голос'), check(() => play({ tr: 'Yarın sabah birlikte kahvaltı yapalım mı?' }), t('Голос: телефон прочитав фразу. Якщо її не чути, переглянь поради нижче.'), t('Голос не запустився. Переглянь поради нижче.'))),

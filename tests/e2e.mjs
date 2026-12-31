@@ -535,6 +535,7 @@ const RUN = {
   await page.waitForTimeout(700);
   said = (await page.evaluate(() => window.spoken)).at(-1);
   assert.equal(said.rate, 0.95, 'нова фраза зупиняє читання по словах');
+  assert.equal(await page.getByText('didn’t start').count(), 0, 'перерване читання не є помилкою');
   await page.locator('.tips').scrollIntoViewIfNeeded();
   await shot(page, '35-sound');
 
