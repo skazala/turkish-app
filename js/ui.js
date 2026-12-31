@@ -89,3 +89,19 @@ export function frieze() {
   const svg = document.importNode(new DOMParser().parseFromString(SKYLINE, 'image/svg+xml').documentElement, true);
   return h('div.frieze', { 'aria-hidden': 'true' }, svg, h('div.tile-band'));
 }
+
+// Значок наприкінці уроку: щоразу наступний. Кольори ті самі, що в силуеті на головному екрані.
+const BADGES = {
+  moon: `<path d="M70 34a27 27 0 1 0 0 52a28 28 0 0 1 0-52z"/><path class="accent" d="M79 48.500l2.900 7.900 8.400.3-6.600 5.200 2.300 8.100-7-4.700-7 4.700 2.300-8.100-6.600-5.200 8.400-.3z"/>`,
+  minaret: `<circle class="accent" cx="82" cy="42" r="8"/><g transform="translate(-164 18) scale(.9)"><path d="M223 88V70l3-4h14l3 4v18zM227 66V36h12v30zM224 36v-3l2-2h14l2 2v3zM229 31V21h8v10zM228 21l5-14 5 14zM246 88V77h30v11zM248 77a13 12 0 0 1 26 0zM260.300 60h1.400v6h-1.400z"/><path class="cut" d="M230 38v26M233 38v26M236 38v26"/></g>`,
+  cat: `<g transform="translate(64 88) scale(2.1)"><path d="M-8 0C-9-8-6-13-4.500-15-6.500-17-6.500-21-5.500-25.500L-2.500-22.500h5L5.500-25.500C6.500-21 6.500-17 4.500-15 6-13 9-8 8 0z"/><path class="tail" d="M6-1.300C13-1 14-6 11-9"/></g><circle class="accent" cx="36" cy="80" r="8"/><path class="cut" d="M29.500 77c5-2 9 0 13 5M31 73.500c5-1 9 1 12.500 5M30 83c4-1 7 0 9.500 3.500"/>`,
+  tea: `<path class="steam" d="M54 29c-3-4 3-6 0-10M66 29c-3-4 3-6 0-10"/><path class="accent" d="M47 45h26c-2 4-3 7-3 11 0 8 8 12 8 19 0 8-6 12-18 12s-18-4-18-12c0-7 8-11 8-19 0-4-1-7-3-11z"/><path class="glass" d="M44 35h32c0 10-6 13-6 21s8 12 8 19c0 8-6 12-18 12s-18-4-18-12c0-7 8-11 8-19s-6-11-6-21z"/><rect x="33" y="88" width="54" height="5" rx="2.500"/>`,
+};
+export function badge() {
+  const names = Object.keys(BADGES);
+  let n = 0;
+  try { n = Number(localStorage.getItem('badge')) || 0; localStorage.setItem('badge', String(n + 1)); } catch { /* приватний режим */ }
+  const name = names[n % names.length];
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><path class="star" d="M60 3L76.700 19.700H100.300V43.300L117 60L100.300 76.700V100.300H76.700L60 117L43.300 100.300H19.700V76.700L3 60L19.700 43.300V19.700H43.300z"/>${BADGES[name]}</svg>`;
+  return h('div.badge', { 'data-name': name, 'aria-hidden': 'true' }, document.importNode(new DOMParser().parseFromString(svg, 'image/svg+xml').documentElement, true));
+}

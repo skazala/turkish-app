@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "voices": "node --env-file-if-exists=$HOME/.config/turkish-app/tts.env tools/voices.mjs",
     "start": "node tools/serve.mjs",
     "stamp": "node tools/stamp.mjs",
     "check": "node tools/validate.mjs && node tools/stamp.mjs --check",

@@ -1,5 +1,5 @@
 import { t } from '../i18n.js';
-import { h, btn, iconButton, replace, tr, ask } from '../ui.js';
+import { h, btn, iconButton, replace, tr, ask, badge } from '../ui.js';
 import * as S from '../session.js';
 import * as db from '../db.js';
 import { lookup, packOf, getPacks } from '../content.js';
@@ -180,7 +180,7 @@ export default async function lesson() {
   }
 
   async function finish() {
-    skipBtn.hidden = true;
+    root.querySelector('.lesson-top').hidden = true;
     await S.drop(pid);
     const { right, wrong, cards } = s.stats;
     let title = t('Урок завершено'), text = null;
@@ -193,7 +193,7 @@ export default async function lesson() {
       if (pass) await db.put('progress', progressRow(pid, 'block', s.pack, { grammar: 'known', words: 'known', listening: 'known', source: 'check', at: Date.now() }));
     }
     if (!s.sections.some((x) => x.items.length) && s.kind === 'lesson') text = t('Для цього уроку ще немає матеріалу. Почни з уроку на 15 хвилин.');
-    replace(body, h('section.finish', h('div.tile-star'), h('h1', title), text && h('p', text),
+    replace(body, h('section.finish', badge(), h('h1', title), text && h('p', text),
       h('dl.stats', cards > 0 && [h('dt', t('Карток')), h('dd', cards)], right + wrong > 0 && [h('dt', t('Правильних відповідей')), h('dd', t('{a} з {b}', { a: right, b: right + wrong }))], s.elapsed > 30000 && [h('dt', t('Часу')), h('dd', t('{n} хв', { n: Math.max(1, Math.round(s.elapsed / 60000)) }))]),
       btn('primary', t('На головну'), () => go('home'))));
   }

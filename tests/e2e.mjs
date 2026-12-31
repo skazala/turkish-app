@@ -539,6 +539,22 @@ const RUN = {
   await page.locator('.tips').scrollIntoViewIfNeeded();
   await shot(page, '35-sound');
 
+  step('чотири різні значки наприкінці');
+  const seen = await page.evaluate(async () => {
+    const { badge } = await import('./js/ui.js');
+    const box = document.createElement('div');
+    box.id = 'badges';
+    box.style.cssText = 'position:fixed;inset:0;z-index:99;background:var(--ground);display:grid;grid-template-columns:1fr 1fr;align-content:center';
+    for (let i = 0; i < 4; i++) box.append(badge());
+    document.body.append(box);
+    return [...box.children].map((x) => x.dataset.name);
+  });
+  assert.equal(new Set(seen).size, 4);
+  await page.screenshot({ path: join(shots ?? site, `${name}-36-badges.png`) });
+  await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
+  await page.screenshot({ path: join(shots ?? site, `${name}-37-badges-dark.png`) });
+  await page.evaluate(() => { document.getElementById('badges').remove(); });
+
   step('назад на українську');
   await Promise.all([page.waitForEvent('load'), pick('uk')]);
   await page.waitForSelector('.map');

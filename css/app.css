@@ -59,7 +59,8 @@ button { cursor: pointer; touch-action: manipulation; }
 .frieze { opacity: .92; } .frieze svg { display: block; width: 100%; margin-bottom: -1px; fill: var(--cobalt); } .frieze .far { opacity: .2; } .frieze .near { opacity: .38; } .frieze .sun { fill: var(--c2); opacity: .75; }
 .frieze .flute { fill: none; stroke: var(--surface); stroke-width: .8; opacity: .6; } .frieze .tail { fill: none; stroke: var(--cobalt); stroke-width: 2.6; stroke-linecap: round; }
 .frieze .tile-band { opacity: 1; position: relative; border-radius: 0 0 8px 8px; }
-.tile-star { width: 84px; height: 84px; margin: 12px auto; background: var(--cobalt); clip-path: polygon(50% 0, 64.6% 14.6%, 85.4% 14.6%, 85.4% 35.4%, 100% 50%, 85.4% 64.6%, 85.4% 85.4%, 64.6% 85.4%, 50% 100%, 35.4% 85.4%, 14.6% 85.4%, 14.6% 64.6%, 0 50%, 14.6% 35.4%, 14.6% 14.6%, 35.4% 14.6%); }
+.badge { width: 148px; margin: 4px auto 8px; } .badge svg { display: block; fill: var(--cobalt); } .badge .star { fill: var(--wash); stroke: var(--cobalt); stroke-width: 2.500; stroke-linejoin: round; } .badge .accent { fill: var(--c2); }
+.badge .glass, .badge .steam, .badge .tail, .badge .cut { fill: none; stroke: var(--cobalt); stroke-width: 2.500; stroke-linecap: round; stroke-linejoin: round; } .badge .cut { stroke: var(--wash); stroke-width: 1.200; }
 
 .home-top { display: flex; align-items: center; gap: 12px; } .home-top b, .home-top span { display: block; } .home-top div span { color: var(--soft); font-size: .9rem; }
 .avatar { display: grid !important; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 50%; color: #fff; font-weight: 700; text-decoration: none; }
@@ -101,7 +102,7 @@ button { cursor: pointer; touch-action: manipulation; }
 .word { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .word > div:first-child { min-width: 0; } .word .word-tr { display: block; font-weight: 600; } .word small { display: block; } .word .unreviewed { margin-left: 8px; } .word-tools { display: flex; flex: none; }
 
-.lesson { min-height: 100dvh; padding-top: calc(8px + env(safe-area-inset-top)); }
+.lesson { min-height: 100dvh; padding-top: calc(16px + env(safe-area-inset-top)); }
 .lesson-top { display: flex; align-items: center; gap: 8px; } .grow { flex: 1; } .section-name { font-size: .86rem; color: var(--soft); }
 .progress { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; } .progress i { display: block; height: 100%; width: 0; background: var(--cobalt); }
 .lesson-body { flex: 1; display: flex; flex-direction: column; gap: 14px; }
@@ -126,7 +127,7 @@ button { cursor: pointer; touch-action: manipulation; }
 .rates { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; } .rate { min-height: 60px; padding: 6px 2px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); } .rate b, .rate small { display: block; } .rate b { font-size: .95rem; }
 .rate.again { border-color: var(--bad); } .rate.good { background: var(--cobalt); border-color: var(--cobalt); color: var(--on-cobalt); } .rate.good small { color: inherit; }
 .dlg-line.me { padding-left: 28px; } .dlg-line.them { padding-right: 28px; } .dlg-line.me .phrase { background: var(--wash); }
-.finish { text-align: center; padding-top: 24px; } .stats { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; margin: 8px 0; text-align: left; } .stats dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.finish { text-align: center; padding-top: 24px; } .stats { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; margin: 8px 0; text-align: left; } .stats dd { margin: 0; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 
 .formula { display: flex; flex-wrap: wrap; gap: 8px; } .formula p { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 6px 14px; }
 .table { margin: 0; } .table figcaption { color: var(--soft); margin-bottom: 6px; } .table-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
