@@ -45,7 +45,7 @@ export async function pack(id) {
   const focus = btn(p.focus === id ? 'quiet' : 'primary', p.focus === id ? t('Це твій поточний матеріал') : t('Вчити в уроках'), async () => {
     p.focus = id;
     await saveProfile(p);
-    toast(t('Нове в уроках буде звідси'));
+    toast(t('Уроки тепер будуть звідси'));
     go('home');
   }, { disabled: p.focus === id });
   const checks = pk.exercises.filter((x) => CHECKABLE.includes(x.type)).length;

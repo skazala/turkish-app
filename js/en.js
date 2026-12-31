@@ -24,7 +24,7 @@ export default {
   'У цей урок увійде не більше {max} карток, решта {rest} перейде на наступні дні.': 'This lesson takes up to {max} cards. The other {rest} move to the next days.',
   'Фраза дня': 'Phrase of the day', 'Сленг, вислів, віршик або мем': 'Slang, a saying, a rhyme or a meme',
   'Мало часу?': 'Short on time?', '7 хвилин повторення': '7 minutes of review', 'Відкриється після першого уроку': 'Opens after your first lesson',
-  'Лише картки': 'Cards only', '{cards} на сьогодні': '{cards} for today', 'На сьогодні немає': 'None for today',
+  'Лише картки': 'Cards only', '{cards} на сьогодні, з усіх тем': '{cards} for today, from all topics', 'На сьогодні немає': 'None for today',
 
   // Фраза дня
   'Сленг': 'Slang', 'Вислів': 'Saying', 'Віршик': 'Rhyme', 'Мем': 'Meme', 'Речення': 'Sentence', 'Попередні дні': 'Previous days',
@@ -72,7 +72,8 @@ export default {
   'Мої теми': 'My topics', 'Інші теми': 'Other topics', 'Змінити мої теми': 'Change my topics', 'Програма А1–В1': 'Course A1–B1',
   'готується': 'coming soon', 'пройдено частин: {n}': 'parts done: {n}', 'пройдено': 'done', 'Цей розділ ще готується.': 'This section is coming soon.',
   'Цього розділу ще немає на пристрої. Відкрий його один раз із мережею.': 'This section isn’t on your device yet. Open it once while online.',
-  'Це твій поточний матеріал': 'This is your current material', 'Вчити в уроках': 'Study in lessons', 'Нове в уроках буде звідси': 'New material will come from here',
+  'Це твій поточний матеріал': 'This is your current material', 'Вчити в уроках': 'Study in lessons', 'Уроки тепер будуть звідси': 'Lessons will now come from here',
+  'Закріплення: вправи, розмови й історії': 'Consolidation: exercises, conversations and stories',
   'Відкрити знову': 'Reopen', 'Уже знаю: перевірка з 5 запитань': 'I know this: 5-question check',
   'Частини': 'Parts', 'Розмови': 'Conversations', 'Граматика': 'Grammar', 'Фрази напохваті': 'Handy phrases', 'Слова': 'Words',
 

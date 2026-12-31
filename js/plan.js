@@ -42,6 +42,9 @@ export function planLesson({ minutes, queue, units = [], exercises = [], talks =
       chosen.push(u);
       left -= u.minutes;
     }
+    // На початку теми карток і вправ ще обмаль: у довшому уроці беремо другу частину, щоб він не був порожній.
+    const ready = [...exercises, ...talks].filter((x) => x.done || chosen.some((u) => u.ref === x.unit)).reduce((n, x) => n + (x.est ?? 25), 0);
+    if (minutes >= 20 && chosen.length === 1 && units[1] && ready < (p.exercises + p.talk) * 60) chosen.push(units[1]);
     sections.push({ type: 'new', budget: p.new * MIN, items: chosen.map((u) => u.ref) });
   }
   // Вправи до нової частини беремо лише тоді, коли ця частина є в уроці.

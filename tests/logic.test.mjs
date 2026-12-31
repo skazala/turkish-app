@@ -254,6 +254,23 @@ test('опановано: частини, розмови, історії й 80% 
   assert.equal(goals(pack, progress, 'A2', 'A1').mastered, false);
 });
 
+test('урок теми бере матеріал лише з неї, урок програми лише з програми', async () => {
+  const { inScope } = await import('../js/session.js');
+  const refs = ['veteriner/w1', 'seramik/w1', 'a1-1/w1', 'a1-2/w1', 'own/x'];
+  const pick = (pack) => refs.filter(inScope(pack, (id) => ['veteriner', 'seramik'].includes(id)));
+  assert.deepEqual(pick({ id: 'veteriner' }), ['veteriner/w1']);
+  assert.deepEqual(pick({ id: 'a1-2', isBlock: true }), ['a1-1/w1', 'a1-2/w1', 'own/x']);
+  assert.deepEqual(pick(null), refs);
+});
+
+test('перший довгий урок теми бере другу частину, коли вправ обмаль', () => {
+  const units = ['u0', 'u1', 'u2'].map((ref) => ({ ref, minutes: 3 }));
+  const few = units.flatMap((u) => Array.from({ length: 8 }, (_, i) => ({ ref: `${u.ref}/${i}`, unit: u.ref, est: 25 })));
+  const fresh = (minutes, exercises) => planLesson({ minutes, queue: [], units, exercises, rng: seeded(1) })[1].items;
+  assert.deepEqual([15, 20, 30].map((m) => fresh(m, few).length), [1, 2, 2]);
+  assert.deepEqual(fresh(20, [...few, ...ex(60, 'old', true)]), ['u0']);
+});
+
 test('нове береться за рівнем профілю, легші блоки лише за прогалинами', async () => {
   const { sourceOrder } = await import('../js/session.js');
   const blocks = [['a1-1', 'A1'], ['a1-2', 'A1'], ['a2-1', 'A2'], ['a2-2', 'A2'], ['b1-1', 'B1']].map(([id, level]) => ({ id, level }));

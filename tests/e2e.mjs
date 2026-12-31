@@ -17,7 +17,7 @@ const shots = process.argv[4];
 const index = JSON.parse(readFileSync(join(import.meta.dirname, '../content/index.json'), 'utf8'));
 const rest = [...index.blocks, ...index.topics].filter((e) => e.file && !['a2-1', 'veteriner'].includes(e.id)).map((e) => e.id);
 const REST = Array.from({ length: Math.ceil(rest.length / 3) }, (_, i) => rest.slice(i * 3, i * 3 + 3));
-const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look', ...REST.map((_, i) => `rest${i + 1}`)];
+const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look', 'scope', ...REST.map((_, i) => `rest${i + 1}`)];
 if (part === 'all') {
   // Не більше дев'яти браузерів одночасно, щоб не перевантажувати комп'ютер.
   const codes = [], queue = [...PARTS];
@@ -194,6 +194,64 @@ async function walkPack(page, id) {
 }
 
 const RUN = {
+  async scope() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('після кераміки урок ветеринара складається лише з ветеринара');
+  // Наче пройдено частини теми: рядки прогресу й картки з'являються так само, як після уроку.
+  const study = (id, units) => page.evaluate(async ([id, units]) => {
+    const { getPack } = await import('./js/content.js');
+    const { addItem } = await import('./js/cards.js');
+    const { progressRow } = await import('./js/profiles.js');
+    const { state } = await import('./js/state.js');
+    const db = await import('./js/db.js');
+    const p = await getPack(id);
+    for (const u of p.units.slice(0, units)) {
+      await db.put('progress', progressRow(state.profile.id, 'unit', u.ref, { at: Date.now() }));
+      for (const w of u.words.slice(0, 4)) await addItem(state.profile.id, p.words[w]);
+    }
+    return p.units.length;
+  }, [id, units]);
+  const session = async (minutes) => {
+    await nav(page, 'home');
+    if (minutes === 7) await click(page, 'Мало часу?');
+    else { await page.locator(`.segments label:has(input[value="${minutes}"])`).click(); await click(page, 'Почати урок'); }
+    await page.locator('dialog[open], .lesson-body > *').first().waitFor();
+    if (await page.locator('dialog[open]').count()) await click(page, 'Почати новий', 'dialog[open]');
+    await page.waitForSelector('.lesson-body > *');
+    const s = (await dbAll(page, 'sessions')).find((x) => x.kind === 'lesson');
+    const refs = s.sections.flatMap((x) => x.items.map((r) => (x.type === 'cards' ? r.split('|')[1] : r).split('/')[0]));
+    console.log(`  ${minutes} хв: ${s.sections.map((x) => `${x.type} ${x.items.length}`).join(', ')}`);
+    return { s, from: [...new Set(refs)] };
+  };
+  await study('seramik', 2);
+  await nav(page, 'pack/veteriner');
+  await click(page, 'Вчити в уроках');
+  await page.waitForSelector('.home');
+  assert.ok(await page.locator('.quick-btn').first().isDisabled(), 'у новій темі ще нема що повторювати');
+  assert.match(await page.locator('.quick-btn').nth(1).innerText(), /з усіх тем/);
+  await shot(page, '28-home-topic');
+  for (const m of [15, 20, 30]) assert.deepEqual((await session(m)).from, ['veteriner'], `перший урок, ${m} хв`);
+  await study('veteriner', 2);
+  for (const m of [7, 15, 20, 30]) {
+    const { s, from } = await session(m);
+    assert.deepEqual(from, ['veteriner'], `другий урок, ${m} хв`);
+    assert.ok(s.sections[0].items.length, 'картки теми є в уроці');
+  }
+  step('частини пройдено, тему ще не опановано: урок лишається в темі');
+  await study('veteriner', 99);
+  await nav(page, 'home');
+  assert.match(await page.locator('.today').innerText(), /ветеринара[^]*Закріплення/i);
+  await shot(page, '29-home-practice');
+  assert.deepEqual((await session(20)).from, ['veteriner']);
+  step('урок програми не бере нічого з тем');
+  await nav(page, 'pack/a1-1');
+  await click(page, 'Вчити в уроках');
+  await page.waitForSelector('.home');
+  assert.ok((await session(20)).from.every((x) => /^[ab]\d-/.test(x)), 'лише блоки програми');
+  },
   async lesson() {
   const { page } = await context();
   step('перший запуск і профіль');

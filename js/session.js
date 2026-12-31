@@ -5,7 +5,7 @@ import { loadProgress, progressRow, isKnown, levelIndex } from './profiles.js';
 import { cardsOf } from './cards.js';
 import { buildQueue } from './srs.js';
 import { planLesson, begin, cardLimit, pickItems } from './plan.js';
-import { isOpen, STORY_SECONDS, DIALOGUE_SECONDS } from './mastery.js';
+import { goals, isOpen, STORY_SECONDS, DIALOGUE_SECONDS } from './mastery.js';
 import { SECONDS, TALK, CHECKABLE, playable } from './exercises.js';
 
 export const CHECK_SIZE = 5;
@@ -21,6 +21,7 @@ export function sourceOrder(profile, progress, { blocks } = getIndex(), has = (i
 }
 
 // Спершу частини не складніші за рівень профілю (в обраному вручну матеріалі будь-які), потім решта.
+// Тема, де частини вже пройдено, лишається поточною, доки її не опановано: тоді units порожній.
 export async function nextUnits(profile, progress) {
   const packs = await content.getPacks(sourceOrder(profile, progress));
   const fits = (pack, u) => pack.id === profile.focus || levelIndex(u.level ?? entry(pack.id).level) <= levelIndex(profile.level);
@@ -28,10 +29,17 @@ export async function nextUnits(profile, progress) {
     for (const pack of packs) {
       const left = pack.units.filter((u) => !progress.unit[u.ref] && (all || fits(pack, u)));
       if (left.length) return { pack, units: left };
+      if (!all && !pack.isBlock && !goals(pack, progress, profile.level).mastered) return { pack, units: [] };
     }
   }
   return { pack: null, units: [] };
 }
+
+// Межі уроку: урок теми складається лише з неї, урок програми з блоків програми, власних карток і фраз дня.
+export const inScope = (pack, isTopic = (id) => !!entry(id) && getIndex().topics.some((x) => x.id === id)) => (ref) => {
+  const id = ref.split('/')[0];
+  return !pack || (pack.isBlock ? !isTopic(id) : id === pack.id);
+};
 
 const unitOf = (pack, x) => (x.unit ? `${pack.id}/${x.unit}` : null);
 
@@ -65,10 +73,11 @@ function pools(packs, progress, focus) {
 
 export async function createLesson(profile, minutes) {
   const progress = await loadProgress(profile.id);
-  const packs = await allPacks();
   const next = await nextUnits(profile, progress);
-  const { queue } = buildQueue(await cardsOf(profile.id), Date.now(), cardLimit(minutes));
-  const { exercises, talks } = pools(packs, progress, profile.focus);
+  const mine = inScope(next.pack);
+  const packs = (await allPacks()).filter((p) => mine(p.id));
+  const { queue } = buildQueue((await cardsOf(profile.id)).filter((c) => mine(c.src)), Date.now(), cardLimit(minutes));
+  const { exercises, talks } = pools(packs, progress, next.pack?.id);
   // «Мало часу?» не має окремого слухання, тож короткі вправи на слух ідуть разом з іншими.
   const pool = minutes === 7 ? [...exercises, ...talks.filter((t) => t.est < 60)] : exercises;
   const sections = planLesson({
