@@ -1,6 +1,6 @@
 import { t } from '../i18n.js';
 import { h, btn, replace, tr } from '../ui.js';
-import { allPacks, getPack, lookup } from '../content.js';
+import { allPacks, getPack, getIndex, lookup } from '../content.js';
 import { header, colored, phraseRow, unreviewed } from '../parts.js';
 import { matchRule, nb } from '../text.js';
 import * as S from '../session.js';
@@ -11,11 +11,15 @@ let lastQuery = '';
 
 export async function reference() {
   const rules = (await allPacks()).flatMap((p) => p.rules);
-  const list = h('div.list');
+  const list = h('div.stack');
   const paint = (q) => {
     lastQuery = q;
     const found = rules.map((r) => [r, matchRule(r, q)]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).map(([r]) => r);
-    replace(list, found.length ? found.map((r) => h('a.list-row', { href: `#/rule/${r.ref}` }, h('span', h('b', r.title), h('small', nb(r.short))), h('span.status', tr((r.suffixes ?? []).join(', '))))) : h('p.note', t('Нічого не знайдено. Спробуй суфікс, наприклад «-elim», або назву теми.')));
+    const row = (r) => h('a.list-row', { href: `#/rule/${r.ref}` }, h('span', h('b', r.title), h('small', nb(r.short))), h('span.status', tr((r.suffixes ?? []).join(', '))));
+    if (!found.length) return replace(list, h('p.note', t('Нічого не знайдено. Спробуй суфікс, наприклад «-elim», або назву теми.')));
+    // Без запиту сторінки йдуть за програмою, із запитом за збігом.
+    replace(list, q.trim() ? h('div.list', found.map(row)) : getIndex().blocks.map((b) => [b, rules.filter((r) => r.pack === b.id)]).filter(([, rs]) => rs.length)
+      .map(([b, rs]) => [h('h2', `${b.code} ${b.title}`), h('div.list', rs.map(row))]));
   };
   const input = h('input.search', { type: 'search', placeholder: t('Назва або суфікс: -elim'), 'aria-label': t('Пошук у довіднику'), autocapitalize: 'off', autocorrect: 'off', value: lastQuery, oninput: (e) => paint(e.target.value) });
   paint(lastQuery);

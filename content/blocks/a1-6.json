@@ -1,0 +1,2423 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Dün bir pasta yaptım. Pasta nerede?",
+      "uk": "Учора я спекла торт. Де він?",
+      "reviewed": false,
+      "mark": "Dün bir pasta yap{tı:1}{m:3}. Pasta nerede?"
+    },
+    "p2": {
+      "tr": "Ben görmedim!",
+      "uk": "Я його не бачив!",
+      "reviewed": false,
+      "mark": "Ben gör{me:2}{di:1}{m:3}!"
+    },
+    "p3": {
+      "tr": "Can, sen mutfağa girdin mi?",
+      "uk": "Джане, а ти заходив на кухню?",
+      "reviewed": false,
+      "mark": "Can, sen mutfağa gir{di:1}{n:3} mi?"
+    },
+    "p4": {
+      "tr": "Girdim ama sadece su içtim.",
+      "uk": "Заходив, але тільки води випив.",
+      "reviewed": false,
+      "mark": "Gir{di:1}{m:3} ama sadece su iç{ti:1}{m:3}."
+    },
+    "p5": {
+      "tr": "Dedem de gece mutfağa gitti.",
+      "uk": "Дідусь теж ходив уночі на кухню.",
+      "reviewed": false,
+      "mark": "Dedem de gece mutfağa git{ti:1}."
+    },
+    "p6": {
+      "tr": "Ben sadece kapıyı açtım. Kedi ağladı!",
+      "uk": "Я лише відчинив двері. Кіт плакав!",
+      "reviewed": false,
+      "mark": "Ben sadece kapıyı aç{tı:1}{m:3}. Kedi ağla{dı:1}!"
+    },
+    "p7": {
+      "tr": "Paşa mı? Bıyıklarında krema var!",
+      "uk": "Паша? Та в нього вуса в кремі!",
+      "reviewed": false
+    },
+    "p8": {
+      "tr": "Demek pastayı Paşa yedi!",
+      "uk": "Отже, торт з’їв Паша!",
+      "reviewed": false,
+      "mark": "Demek pastayı Paşa ye{di:1}!"
+    },
+    "x1": {
+      "tr": "Dün çok yürüdük.",
+      "uk": "Учора ми багато ходили пішки.",
+      "reviewed": false,
+      "mark": "Dün çok yürü{dü:1}{k:3}.",
+      "gap": "Dün çok yürü{dük}."
+    },
+    "x2": {
+      "tr": "Akşam ne yaptınız?",
+      "uk": "Що ви робили ввечері?",
+      "reviewed": false,
+      "mark": "Akşam ne yap{tı:1}{nız:3}?",
+      "gap": "Akşam ne yap{tınız}?"
+    },
+    "x3": {
+      "tr": "Otobüs gelmedi.",
+      "uk": "Автобус не приїхав.",
+      "reviewed": false,
+      "mark": "Otobüs gel{me:2}{di:1}.",
+      "gap": "Otobüs gel{medi}."
+    },
+    "x4": {
+      "tr": "Filmi beğendin mi?",
+      "uk": "Тобі сподобався фільм?",
+      "reviewed": false,
+      "mark": "Filmi beğen{di:1}{n:3} mi?",
+      "gap": "Filmi beğen{din} mi?"
+    },
+    "x6": {
+      "tr": "Telefonumu evde unuttum.",
+      "uk": "Мій телефон лишився вдома: забулося взяти.",
+      "reviewed": false,
+      "mark": "Telefonumu evde unut{tu:1}{m:3}."
+    },
+    "x7": {
+      "tr": "Anladım, teşekkürler.",
+      "uk": "Зрозуміло, дякую.",
+      "reviewed": false,
+      "mark": "Anla{dı:1}{m:3}, teşekkürler."
+    },
+    "s1": {
+      "tr": "Yusuf Dede, eskiden burası nasıldı?",
+      "uk": "Дідусю Юсуфе, а як тут було колись?",
+      "reviewed": false,
+      "mark": "Yusuf Dede, eskiden burası nasıl{dı:1}?"
+    },
+    "s2": {
+      "tr": "Burada bir bahçe vardı, otopark yoktu.",
+      "uk": "Тут був сад, а стоянки не було.",
+      "reviewed": false,
+      "mark": "Burada bir bahçe var{dı:1}, otopark yok{tu:1}."
+    },
+    "s3": {
+      "tr": "Ben çok zayıftım, saçlarım uzundu.",
+      "uk": "Я був дуже худий, з довгим волоссям.",
+      "reviewed": false,
+      "mark": "Ben çok zayıf{tı:1}{m:3}, saçlarım uzun{du:1}."
+    },
+    "s4": {
+      "tr": "Dede, sen futbolcu muydun?",
+      "uk": "Дідусю, ти був футболістом?",
+      "reviewed": false,
+      "mark": "Dede, sen futbolcu mu{ydu:1}{n:3}?"
+    },
+    "s5": {
+      "tr": "Evet, kaleciydim. Ama topumuz yoktu.",
+      "uk": "Так, воротарем. Але м’яча в нас не було.",
+      "reviewed": false,
+      "mark": "Evet, kaleci{ydi:1}{m:3}. Ama topumuz yok{tu:1}."
+    },
+    "s6": {
+      "tr": "Top yok muydu? Peki, nasıl oynadınız?",
+      "uk": "Як це без м’яча? І чим же ви грали?",
+      "reviewed": false,
+      "mark": "Top yok mu{ydu:1}? Peki, nasıl oyna{dı:1}{nız:3}?"
+    },
+    "s7": {
+      "tr": "Karpuz vardı! Maç kısaydı ama tatlıydı.",
+      "uk": "Був кавун! Матч вийшов короткий, зате солодкий.",
+      "reviewed": false,
+      "mark": "Karpuz var{dı:1}! Maç kısa{ydı:1} ama tatlı{ydı:1}."
+    },
+    "y1": {
+      "tr": "Dün evdeydik.",
+      "uk": "Учора ми були вдома.",
+      "reviewed": false,
+      "mark": "Dün evde{ydi:1}{k:3}.",
+      "gap": "Dün evde{ydik}."
+    },
+    "y2": {
+      "tr": "Hava çok soğuktu.",
+      "uk": "Погода була дуже холодна.",
+      "reviewed": false,
+      "mark": "Hava çok soğuk{tu:1}.",
+      "gap": "Hava çok soğuk{tu}."
+    },
+    "y3": {
+      "tr": "Dün neredeydiniz?",
+      "uk": "Де ви були вчора?",
+      "reviewed": false,
+      "mark": "Dün nerede{ydi:1}{niz:3}?",
+      "gap": "Dün nerede{ydiniz}?"
+    },
+    "y4": {
+      "tr": "Film güzel değildi.",
+      "uk": "Фільм був негарний.",
+      "reviewed": false,
+      "mark": "Film güzel değil{di:1}.",
+      "gap": "Film güzel değil{di}."
+    },
+    "y6": {
+      "tr": "Çok yorgundum.",
+      "uk": "У мене зовсім не було сил.",
+      "reviewed": false,
+      "mark": "Çok yorgun{du:1}{m:3}."
+    },
+    "y7": {
+      "tr": "Müzede çok turist vardı.",
+      "uk": "У музеї було багато туристів.",
+      "reviewed": false,
+      "mark": "Müzede çok turist var{dı:1}.",
+      "gap": "Müzede çok turist var{dı}."
+    },
+    "t1": {
+      "tr": "Siz ne zaman evlendiniz?",
+      "uk": "Коли ви одружилися?",
+      "reviewed": false
+    },
+    "t2": {
+      "tr": "5 Mayıs 1974’te, pazar günü.",
+      "uk": "5 травня 1974 року, у неділю.",
+      "reviewed": false,
+      "mark": "5 Mayıs 1974’{te:1}, pazar günü."
+    },
+    "t3": {
+      "tr": "Hayır, 15 Mayıs’ta evlendik. Çarşambaydı.",
+      "uk": "Ні, ми одружилися 15 травня. Була середа.",
+      "reviewed": false,
+      "mark": "Hayır, 15 Mayıs’{ta:1} evlendik. Çarşambaydı."
+    },
+    "t4": {
+      "tr": "Düğünde tam yüz kişi vardı.",
+      "uk": "На весіллі було рівно сто людей.",
+      "reviewed": false,
+      "mark": "Düğünde tam {yüz:1} kişi vardı."
+    },
+    "t5": {
+      "tr": "Yüz değil, iki yüz elli kişi!",
+      "uk": "Не сто, а двісті п’ятдесят!",
+      "reviewed": false,
+      "mark": "{Yüz:1} değil, {iki yüz elli:1} kişi!"
+    },
+    "t6": {
+      "tr": "Fotoğrafın arkasında tarih var: 25 Mayıs 1974.",
+      "uk": "На звороті фотографії є дата: 25 травня 1974 року.",
+      "reviewed": false
+    },
+    "t7": {
+      "tr": "Doğru, o gün fotoğrafı aldık.",
+      "uk": "Точно, того дня ми забрали фотографію.",
+      "reviewed": false
+    },
+    "t8": {
+      "tr": "Ben sadece pastayı hatırlıyorum.",
+      "uk": "А я пам’ятаю лише торт.",
+      "reviewed": false
+    },
+    "z1": {
+      "tr": "Elif 12 Ekim’de doğdu.",
+      "uk": "Еліф народилася 12 жовтня.",
+      "reviewed": false,
+      "mark": "Elif 12 Ekim’{de:1} doğdu.",
+      "gap": "Elif 12 Ekim’{de} doğdu."
+    },
+    "z2": {
+      "tr": "Kursumuz 2023’te başladı.",
+      "uk": "Наш курс почався 2023 року.",
+      "reviewed": false,
+      "mark": "Kursumuz 2023’{te:1} başladı.",
+      "gap": "Kursumuz 2023’{te} başladı."
+    },
+    "z4": {
+      "tr": "Bilet yüz elli lira.",
+      "uk": "Квиток коштує сто п’ятдесят лір.",
+      "reviewed": false,
+      "mark": "Bilet {yüz elli:1} lira."
+    },
+    "z5": {
+      "tr": "Bugün ayın kaçı?",
+      "uk": "Яке сьогодні число?",
+      "reviewed": false
+    },
+    "z6": {
+      "tr": "Bu okulda bin iki yüz öğrenci var.",
+      "uk": "У цій школі тисяча двісті учнів.",
+      "reviewed": false,
+      "mark": "Bu okulda {bin iki yüz:1} öğrenci var."
+    },
+    "z7": {
+      "tr": "Okul eylülde başladı.",
+      "uk": "Навчання почалося у вересні.",
+      "reviewed": false,
+      "mark": "Okul eylül{de:1} başladı.",
+      "gap": "Okul eylül{de} başladı."
+    },
+    "m1": {
+      "tr": "Can, dün akşam neredeydin? Seni bekledik.",
+      "uk": "Джане, де ти був учора ввечері? Ми на тебе чекали.",
+      "reviewed": false,
+      "mark": "Can, dün akşam nerede{ydi:1}{n:3}? Seni bekle{di:1}{k:3}."
+    },
+    "m2": {
+      "tr": "Evdeydim. Yemek cumartesi günüydü.",
+      "uk": "Удома. Вечеря ж була в суботу.",
+      "reviewed": false,
+      "mark": "Evde{ydi:1}{m:3}. Yemek cumartesi günü{ydü:1}."
+    },
+    "m3": {
+      "tr": "Hayır, pazar günüydü, 9 Haziran’da!",
+      "uk": "Ні, у неділю, 9 червня!",
+      "reviewed": false,
+      "mark": "Hayır, pazar günü{ydü:1}, 9 Haziran’da!"
+    },
+    "m4": {
+      "tr": "Eyvah! Ben cumartesi günü restorana gittim.",
+      "uk": "Лишенько! А я ходив у ресторан у суботу.",
+      "reviewed": false,
+      "mark": "Eyvah! Ben cumartesi günü restorana git{ti:1}{m:3}."
+    },
+    "m5": {
+      "tr": "Peki, orada ne yaptın?",
+      "uk": "І що ти там робив?",
+      "reviewed": false,
+      "mark": "Peki, orada ne yap{tı:1}{n:3}?"
+    },
+    "m6": {
+      "tr": "Doksan dakika bekledim, sonra dört porsiyon yedim.",
+      "uk": "Чекав дев’яносто хвилин, а потім з’їв чотири порції.",
+      "reviewed": false,
+      "mark": "Doksan dakika bekle{di:1}{m:3}, sonra dört porsiyon ye{di:1}{m:3}."
+    },
+    "m7": {
+      "tr": "Bizim porsiyonları da mı yedin?",
+      "uk": "Ти з’їв і наші порції?",
+      "reviewed": false,
+      "mark": "Bizim porsiyonları da mı ye{di:1}{n:3}?"
+    },
+    "m8": {
+      "tr": "Evet. Çok güzeldi, teşekkür ederim!",
+      "uk": "Так. Було дуже смачно, дякую!",
+      "reviewed": false,
+      "mark": "Evet. Çok güzel{di:1}, teşekkür ederim!"
+    },
+    "g1": {
+      "tr": "2020’de Ankara’daydık.",
+      "uk": "У 2020 році ми були в Анкарі.",
+      "reviewed": false,
+      "mark": "2020’{de:1} Ankara’da{ydı:1}{k:3}.",
+      "gap": "2020’{de} Ankara’daydık."
+    },
+    "g2": {
+      "tr": "Dün pazartesiydi.",
+      "uk": "Учора був понеділок.",
+      "reviewed": false,
+      "mark": "Dün pazartesi{ydi:1}.",
+      "gap": "Dün pazartesi{ydi}."
+    },
+    "g3": {
+      "tr": "Seni üç kez aradık.",
+      "uk": "Ми тобі тричі телефонували.",
+      "reviewed": false,
+      "mark": "Seni üç kez ara{dı:1}{k:3}.",
+      "gap": "Seni üç kez ara{dık}."
+    },
+    "g4": {
+      "tr": "Kafede yer yoktu, eve döndük.",
+      "uk": "У кафе не було місць, і ми повернулися додому.",
+      "reviewed": false,
+      "mark": "Kafede yer yok{tu:1}, eve dön{dü:1}{k:3}."
+    },
+    "g5": {
+      "tr": "Konser saat kaçta başladı?",
+      "uk": "О котрій почався концерт?",
+      "reviewed": false,
+      "mark": "Konser saat kaçta başla{dı:1}?",
+      "gap": "Konser saat kaçta başla{dı}?"
+    },
+    "g6": {
+      "tr": "Dün kursa gelmedin.",
+      "uk": "Тебе вчора не було на курсі.",
+      "reviewed": false,
+      "mark": "Dün kursa gel{me:2}{di:1}{n:3}.",
+      "gap": "Dün kursa gel{medin}."
+    },
+    "k1": {
+      "tr": "Hafta sonu ne yaptın?",
+      "uk": "Як минули вихідні?",
+      "reviewed": false
+    },
+    "k2": {
+      "tr": "Hafta sonu dinlendin mi?",
+      "uk": "Вдалося відпочити на вихідних?",
+      "reviewed": false
+    },
+    "k3": {
+      "tr": "Denize gittim.",
+      "uk": "Була поїздка на море.",
+      "reviewed": false
+    },
+    "k4": {
+      "tr": "Evde kaldım.",
+      "uk": "Увесь час удома.",
+      "reviewed": false
+    },
+    "k5": {
+      "tr": "Evet, çok uyudum.",
+      "uk": "Так, вдалося добре виспатися.",
+      "reviewed": false
+    },
+    "k6": {
+      "tr": "Ne güzel! Yüzdün mü?",
+      "uk": "Чудово! А поплавати вдалося?",
+      "reviewed": false
+    },
+    "k7": {
+      "tr": "Ne güzel! Fotoğraf çektin mi?",
+      "uk": "Чудово! А фотографії є?",
+      "reviewed": false
+    },
+    "k8": {
+      "tr": "Evet, çok yüzdüm.",
+      "uk": "Так, досхочу.",
+      "reviewed": false
+    },
+    "k10": {
+      "tr": "Evet, çok fotoğraf çektim.",
+      "uk": "Так, фотографій багато.",
+      "reviewed": false
+    },
+    "k11": {
+      "tr": "Film izledin mi?",
+      "uk": "А фільм якийсь удалося подивитися?",
+      "reviewed": false
+    },
+    "k12": {
+      "tr": "Kitap okudun mu?",
+      "uk": "А до книжки руки дійшли?",
+      "reviewed": false
+    },
+    "k13": {
+      "tr": "Evet, çok beğendim.",
+      "uk": "Так, мені дуже сподобалося.",
+      "reviewed": false
+    },
+    "k14": {
+      "tr": "Hayır, sadece müzik dinledim.",
+      "uk": "Ні, була тільки музика.",
+      "reviewed": false
+    },
+    "k15": {
+      "tr": "Harika! Ben de çok dinlendim.",
+      "uk": "Чудово! Я теж добре відпочив.",
+      "reviewed": false
+    },
+    "k16": {
+      "tr": "Süper! Benim hafta sonum çabuk geçti.",
+      "uk": "Супер! А мої вихідні минули швидко.",
+      "reviewed": false
+    },
+    "q1": {
+      "tr": "Tatilin nasıldı?",
+      "uk": "Як минула відпустка?",
+      "reviewed": false
+    },
+    "q2": {
+      "tr": "Geçen hafta yoktun. Neredeydin?",
+      "uk": "Минулого тижня тебе не було. Де це ти пропадаєш?",
+      "reviewed": false
+    },
+    "q3": {
+      "tr": "Çok güzeldi, teşekkürler.",
+      "uk": "Чудово, дякую.",
+      "reviewed": false
+    },
+    "q5": {
+      "tr": "Tatildeydim, İzmir’de.",
+      "uk": "У мене була відпустка, в Ізмірі.",
+      "reviewed": false
+    },
+    "q6": {
+      "tr": "Hava nasıldı?",
+      "uk": "А яка була погода?",
+      "reviewed": false
+    },
+    "q7": {
+      "tr": "Otel iyi miydi?",
+      "uk": "А готель був добрий?",
+      "reviewed": false
+    },
+    "q8": {
+      "tr": "Hava sıcaktı, deniz de güzeldi.",
+      "uk": "Було тепло, і море було гарне.",
+      "reviewed": false
+    },
+    "q10": {
+      "tr": "Odamız küçüktü ama temizdi.",
+      "uk": "Номер у нас був маленький, але чистий.",
+      "reviewed": false
+    },
+    "q12": {
+      "tr": "Ne güzel! Burada hep yağmur vardı.",
+      "uk": "Як гарно! А тут весь час дощило.",
+      "reviewed": false
+    },
+    "q13": {
+      "tr": "Ne güzel! Ben hep evdeydim.",
+      "uk": "Як гарно! А я весь час була вдома.",
+      "reviewed": false
+    },
+    "d1": {
+      "tr": "Buyurun, ne oldu?",
+      "uk": "Прошу, що сталося?",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Buyurun, ne kaybettiniz?",
+      "uk": "Прошу, що ви загубили?",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Çantamı otobüste unuttum.",
+      "uk": "Моя сумка лишилася в автобусі.",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Telefonumu kaybettim.",
+      "uk": "У мене загубився телефон.",
+      "reviewed": false
+    },
+    "d5": {
+      "tr": "Ne zaman oldu?",
+      "uk": "Коли це сталося?",
+      "reviewed": false
+    },
+    "d6": {
+      "tr": "Neredeydiniz?",
+      "uk": "Де ви були?",
+      "reviewed": false
+    },
+    "d7": {
+      "tr": "Dün akşam, saat sekizde.",
+      "uk": "Учора ввечері, о восьмій.",
+      "reviewed": false
+    },
+    "d8": {
+      "tr": "3 Haziran’da, pazartesi günü.",
+      "uk": "3 червня, у понеділок.",
+      "reviewed": false
+    },
+    "d9": {
+      "tr": "Otobüsteydim, yedi numarada.",
+      "uk": "В автобусі, у сьомому.",
+      "reviewed": false
+    },
+    "d10": {
+      "tr": "Rengi neydi?",
+      "uk": "А якого кольору?",
+      "reviewed": false
+    },
+    "d11": {
+      "tr": "Büyük müydü?",
+      "uk": "Річ була велика?",
+      "reviewed": false
+    },
+    "d12": {
+      "tr": "Siyahtı.",
+      "uk": "Чорного.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Hayır, küçüktü.",
+      "uk": "Ні, маленька.",
+      "reviewed": false
+    },
+    "d14": {
+      "tr": "Buyurun, burada! Şoför bu sabah getirdi.",
+      "uk": "Прошу, ось! Водій приніс сьогодні вранці.",
+      "reviewed": false
+    },
+    "d15": {
+      "tr": "Maalesef yok. Sizi yarın arıyoruz.",
+      "uk": "На жаль, немає. Ми зателефонуємо вам завтра.",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "dün",
+      "uk": "учора",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "pasta",
+      "uk": "торт, тістечко",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "mutfak",
+      "uk": "кухня",
+      "phrase": "p3",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "girmek",
+      "uk": "заходити",
+      "phrase": "p3",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "sadece",
+      "uk": "тільки, лише",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "gece",
+      "uk": "ніч, уночі",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "ağlamak",
+      "uk": "плакати",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "krema",
+      "uk": "крем (до торта)",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "eskiden",
+      "uk": "колись, раніше",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "otopark",
+      "uk": "автостоянка",
+      "phrase": "s2",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "zayıf",
+      "uk": "худий",
+      "phrase": "s3",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "saç",
+      "uk": "волосся",
+      "phrase": "s3",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "uzun",
+      "uk": "довгий, високий",
+      "phrase": "s3",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "top",
+      "uk": "м’яч",
+      "phrase": "s5",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "karpuz",
+      "uk": "кавун",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "kısa",
+      "uk": "короткий",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "evlenmek",
+      "uk": "одружуватися",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "mayıs",
+      "uk": "травень",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "çarşamba",
+      "uk": "середа",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "düğün",
+      "uk": "весілля",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "kişi",
+      "uk": "людина, особа (коли рахуємо)",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "tarih",
+      "uk": "дата",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "hatırlamak",
+      "uk": "пам’ятати, згадувати",
+      "phrase": "t8",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "cumartesi",
+      "uk": "субота",
+      "phrase": "m2",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "haziran",
+      "uk": "червень",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "restoran",
+      "uk": "ресторан",
+      "phrase": "m4",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "dakika",
+      "uk": "хвилина",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "porsiyon",
+      "uk": "порція",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "yer",
+      "uk": "місце",
+      "phrase": "g4",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Хто з’їв торт?",
+      "level": "A1",
+      "scene": "Торт зник із кухні. Еліф проводить розслідування.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p2",
+        "p4",
+        "p8"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Еліф",
+          "phrase": "p1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "p2"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "p3"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p4"
+        },
+        {
+          "who": "Емре",
+          "phrase": "p5"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "p6"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "p7"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Кавуновий матч",
+      "level": "A1",
+      "scene": "Дідусь Юсуф розповідає онукам і Джанові, як тут жили колись.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "words": [
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+      ],
+      "lines": [
+        {
+          "who": "Джан",
+          "phrase": "s1"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "s2"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "s3"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "s4"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "s5"
+        },
+        {
+          "who": "Джан",
+          "phrase": "s6"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "s7"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Коли ви одружилися?",
+      "level": "A1",
+      "scene": "Еліф питає бабусю й дідуся про їхнє весілля. Пам’ять у кожного своя.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t2",
+        "t3",
+        "t5"
+      ],
+      "words": [
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23"
+      ],
+      "lines": [
+        {
+          "who": "Еліф",
+          "phrase": "t1"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "t2"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "t3"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "t4"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "t5"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t6"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "t7"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Чотири порції",
+      "level": "A1",
+      "scene": "Уся родина чекала на Джана в ресторані. Марно.",
+      "minutes": 3,
+      "notice": [
+        "m1",
+        "m2",
+        "m6"
+      ],
+      "words": [
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29"
+      ],
+      "lines": [
+        {
+          "who": "Еліф",
+          "phrase": "m1"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m2"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "m3"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m4"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "m5"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m6"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "m7"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Що сталося? Минулий -DI",
+      "suffixes": [
+        "-DI",
+        "-mAdI"
+      ],
+      "keywords": [
+        "минулий час",
+        "учора",
+        "dün",
+        "geçmiş",
+        "сталося"
+      ],
+      "short": "Завершену дію в минулому показує -DI: geldi — «прийшов, прийшла». Потім іде закінчення особи: geldim — «я прийшов, я прийшла».",
+      "gist": "Суфікс -DI додають до основи дієслова, коли ти знаєш, що дія відбулася. Після глухих приголосних він починається з t (yaptı), в інших випадках — із d (geldi).",
+      "formula": [
+        "gel{di:1}{m:3}",
+        "gel{me:2}{di:1}{m:3}",
+        "gel{di:1}{n:3} mi?"
+      ],
+      "formulaNote": "geldim — я прийшов, прийшла; gelmedim — я не прийшов, не прийшла; geldin mi? — ти прийшов, прийшла?",
+      "tables": [
+        {
+          "caption": "Усі особи",
+          "head": [
+            "Хто",
+            "gelmek",
+            "almak",
+            "görmek",
+            "okumak"
+          ],
+          "rows": [
+            [
+              "ben",
+              "gel{di:1}{m:3}",
+              "al{dı:1}{m:3}",
+              "gör{dü:1}{m:3}",
+              "oku{du:1}{m:3}"
+            ],
+            [
+              "sen",
+              "gel{di:1}{n:3}",
+              "al{dı:1}{n:3}",
+              "gör{dü:1}{n:3}",
+              "oku{du:1}{n:3}"
+            ],
+            [
+              "o",
+              "gel{di:1}",
+              "al{dı:1}",
+              "gör{dü:1}",
+              "oku{du:1}"
+            ],
+            [
+              "biz",
+              "gel{di:1}{k:3}",
+              "al{dı:1}{k:3}",
+              "gör{dü:1}{k:3}",
+              "oku{du:1}{k:3}"
+            ],
+            [
+              "siz",
+              "gel{di:1}{niz:3}",
+              "al{dı:1}{nız:3}",
+              "gör{dü:1}{nüz:3}",
+              "oku{du:1}{nuz:3}"
+            ],
+            [
+              "onlar",
+              "gel{di:1}{ler:3}",
+              "al{dı:1}{lar:3}",
+              "gör{dü:1}{ler:3}",
+              "oku{du:1}{lar:3}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після глухого приголосного: t",
+          "head": [
+            "Дієслово",
+            "я",
+            "він, вона"
+          ],
+          "rows": [
+            [
+              "gitmek",
+              "git{ti:1}{m:3}",
+              "git{ti:1}"
+            ],
+            [
+              "yapmak",
+              "yap{tı:1}{m:3}",
+              "yap{tı:1}"
+            ],
+            [
+              "unutmak",
+              "unut{tu:1}{m:3}",
+              "unut{tu:1}"
+            ],
+            [
+              "öpmek",
+              "öp{tü:1}{m:3}",
+              "öp{tü:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Заперечення й питання",
+          "head": [
+            "Форма",
+            "gelmek",
+            "almak"
+          ],
+          "rows": [
+            [
+              "я не…",
+              "gel{me:2}{di:1}{m:3}",
+              "al{ma:2}{dı:1}{m:3}"
+            ],
+            [
+              "ти…?",
+              "gel{di:1}{n:3} mi?",
+              "al{dı:1}{n:3} mı?"
+            ],
+            [
+              "ти не…?",
+              "gel{me:2}{di:1}{n:3} mi?",
+              "al{ma:2}{dı:1}{n:3} mı?"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "p2",
+        "p4",
+        "p8",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x6"
+      ],
+      "confused": [
+        {
+          "text": "-(I)yor говорить про те, що діється зараз: yapıyorum — «роблю», yaptım — «я це вже зробив, зробила».",
+          "rule": "a1-3/r1"
+        },
+        {
+          "text": "Після іменника чи прикметника минулий час теж має -DI, але після голосного з’являється y: hastaydım.",
+          "rule": "a1-6/r2"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Був, була, було: idi",
+      "suffixes": [
+        "idi",
+        "-(y)DI",
+        "vardı",
+        "yoktu"
+      ],
+      "keywords": [
+        "був",
+        "була",
+        "було",
+        "idi",
+        "не було"
+      ],
+      "short": "Щоб сказати «був, була, було», додай -(y)DI до самого слова: soğuktu — «було холодно», evdeydik — «ми були вдома».",
+      "gist": "Без дієслова «бути» минулий час утворюють від іменника, прикметника чи місця: суфікс -(y)DI приєднується прямо до них. «Було» й «не було» чогось — це vardı і yoktu.",
+      "formula": [
+        "güzel{di:1}",
+        "evde{ydi:1}{m:3}",
+        "var{dı:1}",
+        "yok{tu:1}"
+      ],
+      "formulaNote": "güzeldi — було гарно, evdeydim — я був, була вдома, vardı — було, yoktu — не було.",
+      "tables": [
+        {
+          "caption": "Після приголосного",
+          "head": [
+            "Слово",
+            "був, була, було"
+          ],
+          "rows": [
+            [
+              "güzel",
+              "güzel{di:1}"
+            ],
+            [
+              "var",
+              "var{dı:1}"
+            ],
+            [
+              "uzun",
+              "uzun{du:1}"
+            ],
+            [
+              "küçük",
+              "küçük{tü:1}"
+            ],
+            [
+              "genç",
+              "genç{ti:1}"
+            ],
+            [
+              "sıcak",
+              "sıcak{tı:1}"
+            ],
+            [
+              "yok",
+              "yok{tu:1}"
+            ],
+            [
+              "değil",
+              "değil{di:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після голосного: y",
+          "head": [
+            "Слово",
+            "був, була, було"
+          ],
+          "rows": [
+            [
+              "evde",
+              "evde{ydi:1}"
+            ],
+            [
+              "hasta",
+              "hasta{ydı:1}"
+            ],
+            [
+              "mutlu",
+              "mutlu{ydu:1}"
+            ],
+            [
+              "ütülü",
+              "ütülü{ydü:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Усі особи",
+          "head": [
+            "Хто",
+            "удома",
+            "не вдома",
+            "удома?"
+          ],
+          "rows": [
+            [
+              "ben",
+              "evde{ydi:1}{m:3}",
+              "evde değil{di:1}{m:3}",
+              "evde mi{ydi:1}{m:3}?"
+            ],
+            [
+              "sen",
+              "evde{ydi:1}{n:3}",
+              "evde değil{di:1}{n:3}",
+              "evde mi{ydi:1}{n:3}?"
+            ],
+            [
+              "o",
+              "evde{ydi:1}",
+              "evde değil{di:1}",
+              "evde mi{ydi:1}?"
+            ],
+            [
+              "biz",
+              "evde{ydi:1}{k:3}",
+              "evde değil{di:1}{k:3}",
+              "evde mi{ydi:1}{k:3}?"
+            ],
+            [
+              "siz",
+              "evde{ydi:1}{niz:3}",
+              "evde değil{di:1}{niz:3}",
+              "evde mi{ydi:1}{niz:3}?"
+            ],
+            [
+              "onlar",
+              "evde{ydi:1}{ler:3}",
+              "evde değil{di:1}{ler:3}",
+              "evdeler mi{ydi:1}?"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "s2",
+        "s3",
+        "s5",
+        "y1",
+        "y2",
+        "y3",
+        "y4",
+        "y7"
+      ],
+      "confused": [
+        {
+          "text": "Зараз — var і yok, у минулому — vardı і yoktu.",
+          "rule": "a1-2/r2"
+        },
+        {
+          "text": "У дієслова питальне mi стоїть після особи (geldin mi?), а тут — перед суфіксом (evde miydin?).",
+          "rule": "a1-6/r1"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Числа, дати, дні тижня",
+      "suffixes": [
+        "kaç",
+        "yüz",
+        "bin"
+      ],
+      "keywords": [
+        "числа",
+        "дата",
+        "рік",
+        "місяць",
+        "gün",
+        "tarih"
+      ],
+      "short": "Числа складають від більшого до меншого: iki yüz elli — 250. Дата відповідає на «коли?» із суфіксом -DA: 5 Mayıs’ta, 2023’te.",
+      "gist": "Число після сотень і десятків просто додається без сполучника, а річ після нього стоїть в однині: yüz kişi. У датах називають звичайне число й місяць, а суфікс -DA додають до останнього слова так, як воно вимовляється.",
+      "formula": [
+        "iki yüz elli",
+        "5 Mayıs’{ta:1}",
+        "2023’{te:1}",
+        "pazar günü"
+      ],
+      "formulaNote": "двісті п’ятдесят; 5 травня; 2023 року; у неділю.",
+      "tables": [
+        {
+          "caption": "Числа",
+          "head": [
+            "Одиниці",
+            "Десятки",
+            "Більші"
+          ],
+          "rows": [
+            [
+              "1 bir",
+              "10 on",
+              "100 yüz"
+            ],
+            [
+              "2 iki",
+              "20 yirmi",
+              "200 iki yüz"
+            ],
+            [
+              "3 üç",
+              "30 otuz",
+              "300 üç yüz"
+            ],
+            [
+              "4 dört",
+              "40 kırk",
+              "1000 bin"
+            ],
+            [
+              "5 beş",
+              "50 elli",
+              "1200 bin iki yüz"
+            ],
+            [
+              "6 altı",
+              "60 altmış",
+              "2000 iki bin"
+            ],
+            [
+              "7 yedi",
+              "70 yetmiş",
+              "2023 iki bin yirmi üç"
+            ],
+            [
+              "8 sekiz",
+              "80 seksen",
+              "10 000 on bin"
+            ],
+            [
+              "9 dokuz",
+              "90 doksan",
+              "1 000 000 bir milyon"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Коли? Місяці",
+          "head": [
+            "Місяць",
+            "5 числа",
+            "Місяць",
+            "5 числа"
+          ],
+          "rows": [
+            [
+              "ocak",
+              "5 Ocak’{ta:1}",
+              "temmuz",
+              "5 Temmuz’{da:1}"
+            ],
+            [
+              "şubat",
+              "5 Şubat’{ta:1}",
+              "ağustos",
+              "5 Ağustos’{ta:1}"
+            ],
+            [
+              "mart",
+              "5 Mart’{ta:1}",
+              "eylül",
+              "5 Eylül’{de:1}"
+            ],
+            [
+              "nisan",
+              "5 Nisan’{da:1}",
+              "ekim",
+              "5 Ekim’{de:1}"
+            ],
+            [
+              "mayıs",
+              "5 Mayıs’{ta:1}",
+              "kasım",
+              "5 Kasım’{da:1}"
+            ],
+            [
+              "haziran",
+              "5 Haziran’{da:1}",
+              "aralık",
+              "5 Aralık’{ta:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Дні тижня",
+          "head": [
+            "День",
+            "коли?"
+          ],
+          "rows": [
+            [
+              "понеділок — pazartesi",
+              "pazartesi günü"
+            ],
+            [
+              "вівторок — salı",
+              "salı günü"
+            ],
+            [
+              "середа — çarşamba",
+              "çarşamba günü"
+            ],
+            [
+              "четвер — perşembe",
+              "perşembe günü"
+            ],
+            [
+              "п’ятниця — cuma",
+              "cuma günü"
+            ],
+            [
+              "субота — cumartesi",
+              "cumartesi günü"
+            ],
+            [
+              "неділя — pazar",
+              "pazar günü"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "100 і 1000 — просто yüz і bin, без bir",
+        "Місяць у конкретній даті пишуть з великої літери й з апострофом: 12 Ekim’{de:1}. Сам по собі — з малої: eylül{de:1}"
+      ],
+      "examples": [
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "z1",
+        "z2",
+        "z4",
+        "z7"
+      ],
+      "confused": [
+        {
+          "text": "«О котрій?» теж має -DA: saat beşte — «о п’ятій».",
+          "rule": "a1-3/r3"
+        },
+        {
+          "text": "Суфікс -DA той самий, що й у відповіді на «де?»: evde, Ankara’da.",
+          "rule": "a1-2/r1"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p7",
+      "q": "Що видало злодія?",
+      "options": [
+        "Крем на вусах",
+        "Сліди на підлозі",
+        "Порожня склянка"
+      ],
+      "optionsLang": "uk",
+      "why": "Bıyıklarında krema var — «у нього крем на вусах».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "x1",
+      "options": [
+        "dik",
+        "tük",
+        "düm"
+      ],
+      "why": "Після голосного — d, після ü йде ü, а «ми» — це -k: yürü-dük.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "x3",
+      "options": [
+        "madı",
+        "midi",
+        "medin"
+      ],
+      "why": "Спершу заперечення -me, потім -di. Для «він, вона, воно» закінчення немає.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "phrase": "p8",
+      "accept": [
+        "Demek Paşa pastayı yedi"
+      ],
+      "why": "Дієслово стоїть наприкінці, а той, на кому наголос, — перед ним.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "phrase": "x4",
+      "q": "Ви з другом виходите з кінотеатру. Як запитати про його враження?",
+      "options": [
+        "Filmi beğendin mi?",
+        "Filmi beğendim mi?",
+        "Filmi beğeniyor mu?"
+      ],
+      "why": "-din — «ти», -dim — «я», а beğeniyor — «йому чи їй подобається».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "phrase": "x2",
+      "options": [
+        "dınız",
+        "tiniz",
+        "tık"
+      ],
+      "why": "Після глухого p стоїть t, після a йде ı, «ви» — -nız: yap-tınız.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "listen",
+      "phrase": "p4",
+      "options": [
+        "Не заходив, тільки води випив.",
+        "Заходив, але води не пив."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "listen",
+      "phrase": "p5",
+      "options": [
+        "Дідусь теж був уночі в саду.",
+        "Бабуся теж ходила вночі на кухню."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "type",
+      "phrase": "x7",
+      "accept": [
+        "Anladım, teşekkür ederim",
+        "Anladım, sağ olun",
+        "Anladım, sağ ol"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "gap",
+      "phrase": "x4",
+      "options": [
+        "dın",
+        "tin",
+        "dik"
+      ],
+      "why": "«Ти» — це -n, після n в основі стоїть d: beğen-din.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "order",
+      "phrase": "x6",
+      "accept": [
+        "Evde telefonumu unuttum"
+      ],
+      "extra": [
+        "unutuyorum"
+      ],
+      "why": "Це вже сталося, тому unuttum.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "x6",
+      "q": "Поясни колегам, чому не відповідаєш на дзвінки: телефон лишився вдома.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "say",
+      "phrase": "x2",
+      "q": "Запитай у сусідів, як минув їхній вечір, що вони робили.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "phrase": "s7",
+      "q": "Чому матч тривав недовго?",
+      "options": [
+        "Кавун довго не витримав",
+        "Почався дощ",
+        "Прийшов воротар іншої команди"
+      ],
+      "optionsLang": "uk",
+      "why": "М’яча не було, тож грали кавуном: karpuz vardı.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "y1",
+      "options": [
+        "dik",
+        "ydim",
+        "ydık"
+      ],
+      "why": "Після голосного стоїть y, після e йде i, а «ми» — -k: evde-ydik.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "gap",
+      "phrase": "y2",
+      "options": [
+        "du",
+        "tı",
+        "ydu"
+      ],
+      "why": "Після глухого k стоїть t, після u йде u: soğuk-tu.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "phrase": "s2",
+      "accept": [
+        "Burada bir bahçe vardı otopark yoktu",
+        "Burada otopark yoktu bir bahçe vardı"
+      ],
+      "why": "Vardı — «було», yoktu — «не було».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "phrase": "y7",
+      "q": "Як сказати, що туристів у музеї було багато?",
+      "options": [
+        "Müzede çok turist vardı.",
+        "Müzede çok turist var.",
+        "Müzede çok turist yoktu."
+      ],
+      "why": "Var — зараз, vardı — тоді.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "gap",
+      "phrase": "y3",
+      "options": [
+        "diniz",
+        "ydin",
+        "ydınız"
+      ],
+      "why": "Після голосного стоїть y, після e йде i, «ви» — -niz.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "gap",
+      "phrase": "y4",
+      "options": [
+        "dı",
+        "ydi",
+        "ti"
+      ],
+      "why": "Değil закінчується на l, остання голосна i: değil-di.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "listen",
+      "phrase": "s3",
+      "options": [
+        "Я був дуже високий, з коротким волоссям.",
+        "Я був дуже худий, з коротким волоссям."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "listen",
+      "phrase": "s5",
+      "options": [
+        "Так, воротарем. І м’яч у нас був.",
+        "Ні, тренером. М’яча в нас не було."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "type",
+      "phrase": "y2",
+      "accept": [
+        "Çok soğuktu"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "order",
+      "phrase": "y7",
+      "accept": [
+        "Çok turist vardı müzede"
+      ],
+      "extra": [
+        "var"
+      ],
+      "why": "Йдеться про минуле, тому vardı.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "say",
+      "phrase": "y4",
+      "q": "Тебе питають про вчорашній фільм, а він був так собі.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e26",
+      "type": "say",
+      "phrase": "y6",
+      "q": "Поясни, чому вечірка вчора минула без тебе: сил зовсім не лишилося.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e27",
+      "type": "choice",
+      "phrase": "t7",
+      "q": "Що, за словами бабусі, було 25 травня?",
+      "options": [
+        "Вони забрали фотографію",
+        "Вони одружилися",
+        "До них прийшли гості"
+      ],
+      "optionsLang": "uk",
+      "why": "O gün fotoğrafı aldık — «того дня ми забрали фотографію».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "gap",
+      "phrase": "z1",
+      "options": [
+        "da",
+        "te",
+        "ı"
+      ],
+      "why": "Ekim закінчується на m, остання голосна i: Ekim’de.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "gap",
+      "phrase": "z2",
+      "options": [
+        "de",
+        "ta",
+        "da"
+      ],
+      "why": "Рік читаємо вголос: …yirmi üç. Після глухого ç стоїть t, після ü йде e.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "choice",
+      "phrase": "t5",
+      "q": "Скільки гостей нарахувала бабуся?",
+      "options": [
+        "250",
+        "150",
+        "215"
+      ],
+      "why": "İki yüz — 200, elli — 50.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "t4",
+      "accept": [
+        "Tam yüz kişi vardı düğünde"
+      ],
+      "extra": [
+        "kişiler"
+      ],
+      "why": "Після числа — однина: yüz kişi.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "gap",
+      "phrase": "z7",
+      "options": [
+        "da",
+        "te",
+        "ü"
+      ],
+      "why": "Eylül закінчується на l, остання голосна ü: eylül-de.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "t3",
+      "options": [
+        "Ні, ми одружилися 5 травня. Була середа.",
+        "Ні, ми одружилися 15 травня. Був четвер."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "listen",
+      "phrase": "z4",
+      "options": [
+        "Квиток коштує сто п’ятнадцять лір.",
+        "Квиток коштує двісті п’ятдесят лір."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "type",
+      "phrase": "z4",
+      "accept": [
+        "Bilet 150 lira",
+        "Bir bilet yüz elli lira"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "order",
+      "phrase": "z6",
+      "accept": [
+        "Bin iki yüz öğrenci var bu okulda"
+      ],
+      "why": "1200: спершу тисяча, потім сотні. «Одна» перед bin не потрібна.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "say",
+      "phrase": "z5",
+      "q": "Заповнюєш бланк і не пам’ятаєш дати. Запитай, яке сьогодні число.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e38",
+      "type": "say",
+      "phrase": "t1",
+      "q": "Знайоме подружжя показує весільне фото. Запитай, коли це було.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e39",
+      "type": "choice",
+      "phrase": "m4",
+      "q": "Що сплутав Джан?",
+      "options": [
+        "День",
+        "Ресторан",
+        "Годину"
+      ],
+      "optionsLang": "uk",
+      "why": "Він прийшов у суботу, а вечеря була в неділю.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "g1",
+      "options": [
+        "da",
+        "te",
+        "ye"
+      ],
+      "why": "Рік закінчується словом yirmi, тому -de.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e41",
+      "type": "gap",
+      "phrase": "g2",
+      "options": [
+        "di",
+        "ydı",
+        "ydu"
+      ],
+      "why": "Після голосного стоїть y, після i йде i: pazartesi-ydi.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e42",
+      "type": "gap",
+      "phrase": "g3",
+      "options": [
+        "dik",
+        "dım",
+        "tık"
+      ],
+      "why": "«Ми» — -k, «я» — -m. Після a йде ı: ara-dık.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e43",
+      "type": "order",
+      "phrase": "g4",
+      "accept": [
+        "Eve döndük kafede yer yoktu"
+      ],
+      "why": "Yoktu — «не було», döndük — «ми повернулися».",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e44",
+      "type": "choice",
+      "phrase": "m1",
+      "q": "Друзі прочекали на Джана весь вечір. Що вони йому скажуть?",
+      "options": [
+        "Can, dün akşam neredeydin? Seni bekledik.",
+        "Can, dün akşam neredesin? Seni bekliyoruz.",
+        "Can, dün akşam neredeydik? Bizi bekledin."
+      ],
+      "why": "Dün — минуле, тому neredeydin, bekledik.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e45",
+      "type": "gap",
+      "phrase": "g6",
+      "options": [
+        "madın",
+        "medim",
+        "mediniz"
+      ],
+      "why": "«Ти не…»: -me, потім -di й -n. Після e йде e: gel-medin.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e46",
+      "type": "listen",
+      "phrase": "m6",
+      "options": [
+        "Чекав дев’ятнадцять хвилин, а потім з’їв чотири порції.",
+        "Чекав дев’яносто хвилин, а потім з’їв три порції."
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e47",
+      "type": "listen",
+      "phrase": "m2",
+      "options": [
+        "Удома. Вечеря ж була в неділю.",
+        "У ресторані. Вечеря ж була в суботу."
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e48",
+      "type": "type",
+      "phrase": "g2",
+      "accept": [
+        "Dün günlerden pazartesiydi"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e49",
+      "type": "order",
+      "phrase": "g5",
+      "accept": [
+        "Saat kaçta başladı konser",
+        "Saat kaçta konser başladı"
+      ],
+      "why": "Запитання «о котрій» — saat kaçta.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e50",
+      "type": "say",
+      "phrase": "g6",
+      "q": "Подруга пропустила заняття. Скажи їй, що це помітно: учора її не було.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e51",
+      "type": "say",
+      "phrase": "g4",
+      "q": "Розкажи, чому ви з друзями так рано вдома: у кафе бракувало місць.",
+      "unit": "u4",
+      "rule": "r2"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "Як минули вихідні?",
+      "scene": "Понеділок. Колега Мерт наливає собі каву й починає розмову.",
+      "partner": "Мерт",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k1",
+              "next": "n2"
+            },
+            {
+              "phrase": "k2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Що робиш на наступних вихідних?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k3",
+              "next": "n4"
+            },
+            {
+              "phrase": "k4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k6",
+              "next": "n6"
+            },
+            {
+              "phrase": "k7",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Чудово! А вода була холодна?"
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k11",
+              "next": "n8"
+            },
+            {
+              "phrase": "k12",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "А гості приходили?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k8",
+              "next": "n9"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k10",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k13",
+              "next": "n9"
+            },
+            {
+              "phrase": "k14",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k15",
+              "next": null
+            },
+            {
+              "phrase": "k16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Чудово! А мені довелося працювати."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "Після відпустки",
+      "scene": "Дорогою до крамниці трапляється сусідка Невін.",
+      "partner": "Невін",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q1",
+              "next": "n2"
+            },
+            {
+              "phrase": "q2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Коли в тебе відпустка?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q5",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q6",
+              "next": "n5"
+            },
+            {
+              "phrase": "q7",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "А квитки були дорогі?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q8",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q12",
+              "next": null
+            },
+            {
+              "phrase": "q13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Як гарно! А в мене відпустка завтра."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A1",
+      "title": "Бюро знахідок",
+      "scene": "Щось лишилося в автобусі. Ти приходиш до бюро знахідок.",
+      "partner": "Працівниця бюро",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            },
+            {
+              "phrase": "d2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Прошу, що ви знайшли?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d3",
+              "next": "n3"
+            },
+            {
+              "phrase": "d4",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d5",
+              "next": "n4"
+            },
+            {
+              "phrase": "d6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Як вас звати?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d7",
+              "next": "n6"
+            },
+            {
+              "phrase": "d8",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d9",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d10",
+              "next": "n7"
+            },
+            {
+              "phrase": "d11",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Річ була дорога?"
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d12",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d13",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d14",
+              "next": null
+            },
+            {
+              "phrase": "d15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "На жаль, сьогодні ми вже зачинені."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -538,6 +538,982 @@
       "reviewed": false,
       "level": "A2",
       "note": "-ar mısınız? — ввічливе прохання."
+    },
+    "l1": {
+      "tr": "Kedim ishal oldu.",
+      "uk": "У мого кота пронос.",
+      "reviewed": false,
+      "gap": "Kedim ishal ol{du}."
+    },
+    "l3": {
+      "tr": "İki gün önce, akşam başladı.",
+      "uk": "Почався два дні тому, увечері.",
+      "reviewed": false,
+      "gap": "İki gün {önce}, akşam başladı."
+    },
+    "l4": {
+      "tr": "Günde kaç kez tuvalete gidiyor?",
+      "uk": "Скільки разів на день ходить у туалет?",
+      "reviewed": false
+    },
+    "l5": {
+      "tr": "Beş altı kez. Dışkısı sulu.",
+      "uk": "П’ять-шість разів. Кал рідкий.",
+      "reviewed": false
+    },
+    "l6": {
+      "tr": "Dışkıda kan var mı?",
+      "uk": "У калі є кров?",
+      "reviewed": false,
+      "gap": "Dışkı{da} kan var mı?"
+    },
+    "l7": {
+      "tr": "Kan yok ama çok halsiz.",
+      "uk": "Крові немає, але кіт дуже млявий.",
+      "reviewed": false
+    },
+    "l8": {
+      "tr": "Yeni bir mama yedi mi?",
+      "uk": "Чи їв кіт якийсь новий корм?",
+      "reviewed": false
+    },
+    "l9": {
+      "tr": "Evet, mamayı geçen hafta değiştirdik.",
+      "uk": "Так, ми змінили корм минулого тижня.",
+      "reviewed": false,
+      "gap": "Evet, mama{yı} geçen hafta değiştirdik."
+    },
+    "l10": {
+      "tr": "Dün gece üç kez kustu.",
+      "uk": "Учора вночі кіт блював тричі.",
+      "reviewed": false
+    },
+    "l11": {
+      "tr": "Sabahtan beri hiçbir şey yemedi.",
+      "uk": "Від самого ранку нічого не їв.",
+      "reviewed": false
+    },
+    "l12": {
+      "tr": "Çok su içiyor.",
+      "uk": "П’є дуже багато води.",
+      "reviewed": false
+    },
+    "l13": {
+      "tr": "Kilo verdi.",
+      "uk": "Кіт схуд.",
+      "reviewed": false
+    },
+    "l14": {
+      "tr": "Öksürüyor ve hapşırıyor.",
+      "uk": "Кашляє і чхає.",
+      "reviewed": false
+    },
+    "l15": {
+      "tr": "Kulağını sürekli kaşıyor.",
+      "uk": "Постійно чухає вухо.",
+      "reviewed": false
+    },
+    "l16": {
+      "tr": "Gözü akıyor.",
+      "uk": "Око сльозиться.",
+      "reviewed": false
+    },
+    "l17": {
+      "tr": "Dünden beri topallıyor.",
+      "uk": "Від учора кульгає.",
+      "reviewed": false,
+      "gap": "Dün{den} beri topallıyor."
+    },
+    "t1": {
+      "tr": "Hoş geldiniz. Nesi var?",
+      "uk": "Вітаю. Що з ним?",
+      "reviewed": false
+    },
+    "t2": {
+      "tr": "Kedim iki gündür kusuyor.",
+      "uk": "Мій кіт уже два дні блює.",
+      "reviewed": false
+    },
+    "t3": {
+      "tr": "Bugün yemek yedi mi?",
+      "uk": "Сьогодні він їв?",
+      "reviewed": false
+    },
+    "t4": {
+      "tr": "Dün gece başladı.",
+      "uk": "Почалося вчора вночі.",
+      "reviewed": false
+    },
+    "t5": {
+      "tr": "Hayır, hep aynı mama.",
+      "uk": "Ні, корм завжди той самий.",
+      "reviewed": false
+    },
+    "t6": {
+      "tr": "Evet, ama çok az.",
+      "uk": "Так, але дуже мало.",
+      "reviewed": false
+    },
+    "t7": {
+      "tr": "Hayır, kan yok.",
+      "uk": "Ні, крові немає.",
+      "reviewed": false
+    },
+    "t8": {
+      "tr": "Evet, biraz var.",
+      "uk": "Так, трохи є.",
+      "reviewed": false
+    },
+    "t9": {
+      "tr": "Beş altı kez.",
+      "uk": "П’ять-шість разів.",
+      "reviewed": false
+    },
+    "t10": {
+      "tr": "Tam bilmiyorum.",
+      "uk": "Точно не знаю.",
+      "reviewed": false
+    },
+    "t11": {
+      "tr": "Anladım. Şimdi muayene edelim.",
+      "uk": "Зрозуміло. Зараз проведімо огляд.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "muayene edelim — «огляньмо»: -elim пропонує зробити щось разом."
+    },
+    "t12": {
+      "tr": "Tamam. Önce ateşine bakalım.",
+      "uk": "Добре. Спершу поміряймо температуру.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ateşine bakmak — дослівно «подивитися на його температуру». -alım — «зробімо»."
+    },
+    "m1": {
+      "tr": "Tahlil gerekiyor mu?",
+      "uk": "Чи потрібні якісь аналізи?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gerekiyor — «потрібно, треба», mu робить запитання. tahlil — аналіз."
+    },
+    "m2": {
+      "tr": "Evet, kan ve dışkı tahlili yapacağız.",
+      "uk": "Так, зробимо аналіз крові й калу.",
+      "reviewed": false,
+      "gap": "Evet, kan ve dışkı tahlili yap{acağız}.",
+      "level": "A2",
+      "note": "yapacağız — «ми зробимо»: майбутній час -acak."
+    },
+    "m3": {
+      "tr": "Dışkı örneğini ne zaman getireyim?",
+      "uk": "Коли принести зразок калу?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getireyim — «мені принести?». örnek — зразок, у формі «його зразок» k стає ğ."
+    },
+    "m4": {
+      "tr": "Yarın sabah taze örnek getirin.",
+      "uk": "Принесіть завтра вранці свіжий зразок.",
+      "reviewed": false,
+      "gap": "Yarın sabah taze örnek getir{in}.",
+      "level": "A2",
+      "note": "getirin — прохання на «ви» від getirmek, «приносити»."
+    },
+    "m5": {
+      "tr": "Ultrason da lazım mı?",
+      "uk": "УЗД теж потрібне?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "lazım — «потрібно», da — «теж»."
+    },
+    "m6": {
+      "tr": "Önce kan sonucuna bakalım.",
+      "uk": "Спершу подивімося на результат аналізу крові.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bakalım — «подивімося». kan sonucu — «результат крові»."
+    },
+    "m7": {
+      "tr": "Sonuçlar ne zaman çıkacak?",
+      "uk": "Коли будуть результати?",
+      "reviewed": false,
+      "gap": "Sonuçlar ne zaman çık{acak}?",
+      "level": "A2",
+      "note": "çıkacak — «вийде, з’явиться»: майбутній час."
+    },
+    "m8": {
+      "tr": "Yarın öğleden sonra. Sizi ararız.",
+      "uk": "Завтра після обіду. Ми вам зателефонуємо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ararız — «зателефонуємо»: аорист як обіцянка. öğleden sonra — після обіду."
+    },
+    "m9": {
+      "tr": "Tahlil ne kadar tutar?",
+      "uk": "Скільки коштуватиме аналіз?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tutar — тут «обійдеться», аорист від tutmak."
+    },
+    "m10": {
+      "tr": "Aç mı getireyim?",
+      "uk": "Привезти натще?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "aç — голодний. getireyim mi? — «мені привезти?», mı стоїть біля того, про що питають."
+    },
+    "m11": {
+      "tr": "Sonuçları mesajla gönderir misiniz?",
+      "uk": "Надішлете результати повідомленням?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gönderir misiniz? — ввічливе прохання «чи не надішлете?». mesajla — «повідомленням»."
+    },
+    "m12": {
+      "tr": "Sonuçlar temiz çıktı.",
+      "uk": "Результати добрі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "temiz çıkmak — дослівно «вийти чистим»: нічого поганого не знайшли."
+    },
+    "m13": {
+      "tr": "Dışkıda parazit bulduk.",
+      "uk": "У калі знайшли паразитів.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bulduk — «ми знайшли» від bulmak."
+    },
+    "m14": {
+      "tr": "Röntgen çekelim.",
+      "uk": "Зробімо рентген.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "röntgen çekmek — робити рентген, -elim — «зробімо»."
+    },
+    "m15": {
+      "tr": "Akşam sekizden sonra mama vermeyin.",
+      "uk": "Після восьмої вечора не давайте корму.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "vermeyin — «не давайте»: -me заперечує, -yin звертається на «ви»."
+    },
+    "t13": {
+      "tr": "Hayır, şimdilik gerek yok.",
+      "uk": "Ні, поки що не треба.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gerek yok — «немає потреби», şimdilik — «поки що»."
+    },
+    "t14": {
+      "tr": "Peki, ne yapıyoruz?",
+      "uk": "Добре, а що робимо?",
+      "reviewed": false
+    },
+    "t15": {
+      "tr": "Yarım saat sonra. Burada bekleyin.",
+      "uk": "За пів години. Зачекайте тут.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bekleyin — «зачекайте»: прохання на «ви»."
+    },
+    "t16": {
+      "tr": "Bin iki yüz lira.",
+      "uk": "Тисяча двісті лір.",
+      "reviewed": false
+    },
+    "t17": {
+      "tr": "Fiyatı kasada öğrenebilirsiniz.",
+      "uk": "Ціну можна дізнатися на касі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "öğrenebilirsiniz — «можете дізнатися»: -ebil означає можливість."
+    },
+    "t18": {
+      "tr": "Birkaç gün yeter.",
+      "uk": "Вистачить кількох днів.",
+      "reviewed": false
+    },
+    "t19": {
+      "tr": "Birkaç gün bekleyelim.",
+      "uk": "Зачекаймо кілька днів.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bekleyelim — «зачекаймо»: -elim пропонує зробити разом."
+    },
+    "t20": {
+      "tr": "Tamam, bekliyorum.",
+      "uk": "Добре, чекаю.",
+      "reviewed": false
+    },
+    "t21": {
+      "tr": "Tabii, numaranızı yazın.",
+      "uk": "Звісно, напишіть свій номер.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazın — «напишіть»: прохання на «ви»."
+    },
+    "t22": {
+      "tr": "Maalesef, sadece telefonla arıyoruz.",
+      "uk": "На жаль, ми лише телефонуємо.",
+      "reviewed": false
+    },
+    "n1": {
+      "tr": "Tedavi uzun sürecek mi?",
+      "uk": "Чи довго триватиме лікування?",
+      "reviewed": false,
+      "gap": "Tedavi uzun sür{ecek} mi?",
+      "level": "A2",
+      "note": "sürecek — «триватиме»: майбутній час від sürmek."
+    },
+    "n2": {
+      "tr": "Hayır, yaklaşık bir hafta sürecek.",
+      "uk": "Ні, триватиме приблизно тиждень.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yaklaşık — «приблизно», sürecek — «триватиме»."
+    },
+    "n3": {
+      "tr": "Şimdi iğne yapacağım, sonra hap vereceğim.",
+      "uk": "Зараз зроблю укол, а потім дам таблетки.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapacağım, vereceğim — «зроблю, дам»: майбутній час для «я»."
+    },
+    "n4": {
+      "tr": "Hapı nasıl vereyim?",
+      "uk": "Як мені давати таблетку?",
+      "reviewed": false,
+      "gap": "Hapı nasıl ver{eyim}?",
+      "level": "A2",
+      "note": "vereyim — «мені дати?»."
+    },
+    "n5": {
+      "tr": "Ezin ve yaş mamaya karıştırın.",
+      "uk": "Розітріть і змішайте з вологим кормом.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ezin, karıştırın — прохання на «ви». yaş mama — вологий корм."
+    },
+    "n6": {
+      "tr": "Ne zaman iyileşecek?",
+      "uk": "Коли він одужає?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "iyileşecek — «одужає»: майбутній час від iyileşmek."
+    },
+    "n7": {
+      "tr": "İki üç gün içinde kendine gelecek.",
+      "uk": "За два-три дні він оклигає.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kendine gelmek — дослівно «прийти до себе», тобто оклигати. içinde — «протягом»."
+    },
+    "n8": {
+      "tr": "Kötüleşirse hemen getirin.",
+      "uk": "Якщо стане гірше, одразу привозьте.",
+      "reviewed": false,
+      "level": "B1",
+      "note": "kötüleşirse — «якщо погіршає»: -se означає умову, це рівень В1."
+    },
+    "n9": {
+      "tr": "Tedavi ne kadar sürer?",
+      "uk": "Скільки триває лікування?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sürer — «триває» взагалі: аорист від sürmek."
+    },
+    "n10": {
+      "tr": "Yan etkisi var mı?",
+      "uk": "Чи є побічна дія?",
+      "reviewed": false
+    },
+    "n11": {
+      "tr": "Bu gece klinikte kalacak mı?",
+      "uk": "Він залишиться на ніч у клініці?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kalacak mı? — «чи залишиться?»: майбутній час."
+    },
+    "n12": {
+      "tr": "Hayır, eve götürebilirsiniz.",
+      "uk": "Ні, можете забрати додому.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "götürebilirsiniz — «можете забрати»: -ebil означає можливість."
+    },
+    "n13": {
+      "tr": "Özel mama gerekiyor mu?",
+      "uk": "Чи потрібен спеціальний корм?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gerekiyor mu? — «чи потрібно?»."
+    },
+    "n14": {
+      "tr": "Bir hafta diyet maması verin.",
+      "uk": "Тиждень давайте дієтичний корм.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "verin — «давайте»: прохання на «ви»."
+    },
+    "n16": {
+      "tr": "Bugün daha iyi.",
+      "uk": "Сьогодні йому краще.",
+      "reviewed": false
+    },
+    "t23": {
+      "tr": "On gün kadar.",
+      "uk": "Днів десять.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kadar після числа — «приблизно, близько»."
+    },
+    "t24": {
+      "tr": "Evet, bir ay sürecek.",
+      "uk": "Так, триватиме місяць.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sürecek — «триватиме»: майбутній час."
+    },
+    "t25": {
+      "tr": "Evet, yarın sabah alabilirsiniz.",
+      "uk": "Так, зможете забрати завтра вранці.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alabilirsiniz — «можете забрати»: -abil означає можливість."
+    },
+    "t26": {
+      "tr": "Bazen uyku yapar, bu normal.",
+      "uk": "Іноді від цих ліків хочеться спати, це нормально.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "uyku yapar — дослівно «робить сон»: аорист про те, що буває зазвичай."
+    },
+    "t27": {
+      "tr": "Hayır, çok hafif bir ilaç.",
+      "uk": "Ні, це дуже легкі ліки.",
+      "reviewed": false
+    },
+    "t28": {
+      "tr": "Saat kaçta geleyim?",
+      "uk": "О котрій мені прийти?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "geleyim — «мені прийти?»."
+    },
+    "t29": {
+      "tr": "Hayır, aynı mama olur.",
+      "uk": "Ні, можна той самий корм.",
+      "reviewed": false
+    },
+    "t30": {
+      "tr": "Dokuzdan sonra gelin.",
+      "uk": "Приходьте після дев’ятої.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelin — «приходьте». -dan sonra — «після»."
+    },
+    "t31": {
+      "tr": "Önce sizi arayacağız.",
+      "uk": "Спершу ми вам зателефонуємо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "arayacağız — «зателефонуємо»: майбутній час для «ми»."
+    },
+    "o1": {
+      "tr": "Yavru bir kedi sahiplendik.",
+      "uk": "Ми взяли кошеня.",
+      "reviewed": false
+    },
+    "o2": {
+      "tr": "Ne zaman aşı yaptırabiliriz?",
+      "uk": "Коли можна буде зробити щеплення?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yaptırabiliriz — «ми можемо зробити» (роботу виконає хтось інший, тому -tır-)."
+    },
+    "o3": {
+      "tr": "Kaç aylık?",
+      "uk": "Скільки йому місяців?",
+      "reviewed": false
+    },
+    "o4": {
+      "tr": "İki aylık.",
+      "uk": "Два місяці.",
+      "reviewed": false,
+      "gap": "İki ay{lık}."
+    },
+    "o5": {
+      "tr": "Önce iç ve dış parazit ilacı vereceğiz.",
+      "uk": "Спершу дамо ліки від внутрішніх і зовнішніх паразитів.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "vereceğiz — «дамо»: майбутній час для «ми». iç — внутрішній, dış — зовнішній."
+    },
+    "o6": {
+      "tr": "Aşıyı ne zaman yapacaksınız?",
+      "uk": "Коли ви робитимете щеплення?",
+      "reviewed": false,
+      "gap": "Aşıyı ne zaman yap{acaksınız}?",
+      "level": "A2",
+      "note": "yapacaksınız — «ви зробите»: майбутній час."
+    },
+    "o7": {
+      "tr": "Bir hafta sonra. Karnesini de hazırlarız.",
+      "uk": "Через тиждень. Паспорт теж підготуємо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hazırlarız — «підготуємо»: аорист як обіцянка. de — «теж»."
+    },
+    "o8": {
+      "tr": "İkinci doz gerekiyor mu?",
+      "uk": "Чи потрібна друга доза?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gerekiyor mu? — «чи потрібно?». ikinci — другий."
+    },
+    "o9": {
+      "tr": "Evet, üç dört hafta sonra.",
+      "uk": "Так, через три-чотири тижні.",
+      "reviewed": false
+    },
+    "o10": {
+      "tr": "Çip de taktırmak istiyorum.",
+      "uk": "Хочу ще поставити чип.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "taktırmak istiyorum — «хочу, щоб поставили»: -tır- показує, що роботу зробить хтось інший."
+    },
+    "o11": {
+      "tr": "Şu an hasta, aşı yapamayız.",
+      "uk": "Зараз він хворий, щеплення робити не можна.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapamayız — «не можемо зробити»: -ama означає неможливість."
+    },
+    "o12": {
+      "tr": "İyileştikten sonra aşı yaparız.",
+      "uk": "Зробимо щеплення після одужання.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "iyileştikten sonra — «після того як одужає»: -dikten sonra."
+    },
+    "o13": {
+      "tr": "Aşıdan sonra nelere dikkat edeyim?",
+      "uk": "На що мені зважати після щеплення?",
+      "reviewed": false,
+      "gap": "Aşı{dan} sonra nelere dikkat edeyim?",
+      "level": "A2",
+      "note": "aşıdan sonra — «після щеплення», dikkat edeyim — «мені зважати»."
+    },
+    "o14": {
+      "tr": "Biraz fazla uyuyabilir, bu normal.",
+      "uk": "Може спати трохи більше, це нормально.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "uyuyabilir — «може спати»: -abil означає можливість."
+    },
+    "o15": {
+      "tr": "Pire ilacı var mı?",
+      "uk": "Чи є засіб від бліх?",
+      "reviewed": false
+    },
+    "t32": {
+      "tr": "Yavru kedime ne zaman aşı yaptırabilirim?",
+      "uk": "Коли можна зробити щеплення моєму кошеняті?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yaptırabilirim — «я можу зробити» (роботу виконає лікар, тому -tır-)."
+    },
+    "t33": {
+      "tr": "Şimdi sağlıklı mı?",
+      "uk": "Зараз воно здорове?",
+      "reviewed": false
+    },
+    "t34": {
+      "tr": "Üç aylık.",
+      "uk": "Три місяці.",
+      "reviewed": false
+    },
+    "t35": {
+      "tr": "Evet, çok iyi.",
+      "uk": "Так, усе дуже добре.",
+      "reviewed": false
+    },
+    "t36": {
+      "tr": "Hayır, dünden beri ishal.",
+      "uk": "Ні, від учора пронос.",
+      "reviewed": false
+    },
+    "t37": {
+      "tr": "Yarın yapabiliriz.",
+      "uk": "Можемо зробити завтра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapabiliriz — «можемо зробити»: -abil означає можливість."
+    },
+    "t38": {
+      "tr": "O zaman önce muayene edelim.",
+      "uk": "Тоді спершу проведімо огляд.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "muayene edelim — «огляньмо»: -elim пропонує зробити разом."
+    },
+    "t39": {
+      "tr": "Bir hafta sonra.",
+      "uk": "Через тиждень.",
+      "reviewed": false
+    },
+    "t40": {
+      "tr": "İlaçtan on gün sonra.",
+      "uk": "Через десять днів після ліків.",
+      "reviewed": false
+    },
+    "t41": {
+      "tr": "Bugün gelebilir miyiz?",
+      "uk": "Можна прийти сьогодні?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelebilir miyiz? — «чи можемо прийти?»: -ebil означає можливість."
+    },
+    "t42": {
+      "tr": "Evet, hemen gelin.",
+      "uk": "Так, приходьте одразу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelin — «приходьте»: прохання на «ви»."
+    },
+    "t43": {
+      "tr": "Bugün doluyuz, yarın gelin.",
+      "uk": "Сьогодні все зайнято, приходьте завтра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "doluyuz — «ми заповнені», тобто вільного часу немає."
+    },
+    "t44": {
+      "tr": "Evet, gelecek ay.",
+      "uk": "Так, наступного місяця.",
+      "reviewed": false
+    },
+    "t45": {
+      "tr": "Öğleden sonra yer var.",
+      "uk": "Є місце після обіду.",
+      "reviewed": false
+    },
+    "r1": {
+      "tr": "Kısırlaştırma için randevu almak istiyorum.",
+      "uk": "Хочу записатися на стерилізацію.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "randevu almak istiyorum — «хочу взяти запис»: -mak istemek. için — «для»."
+    },
+    "r2": {
+      "tr": "Ameliyat riskli mi?",
+      "uk": "Операція ризикована?",
+      "reviewed": false
+    },
+    "r3": {
+      "tr": "Genel anestezi var ama ameliyat kısa.",
+      "uk": "Наркоз загальний, але операція коротка.",
+      "reviewed": false
+    },
+    "r4": {
+      "tr": "Ameliyattan önce mama vereyim mi?",
+      "uk": "Давати корм перед операцією?",
+      "reviewed": false,
+      "gap": "Ameliyat{tan} önce mama vereyim mi?",
+      "level": "A2",
+      "note": "ameliyattan önce — «перед операцією», vereyim mi? — «мені давати?»."
+    },
+    "r5": {
+      "tr": "Hayır, gece on ikiden sonra vermeyin.",
+      "uk": "Ні, після опівночі не давайте.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "vermeyin — «не давайте». gece on iki — дванадцята ночі."
+    },
+    "r6": {
+      "tr": "Ne zaman eve götürebilirim?",
+      "uk": "Коли можна буде забрати додому?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "götürebilirim — «я можу забрати»: -ebil означає можливість."
+    },
+    "r7": {
+      "tr": "Akşam alabilirsiniz. Yakalık takacağız.",
+      "uk": "Можете забрати ввечері. Ми одягнемо захисний комір.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alabilirsiniz — «можете забрати», takacağız — «одягнемо»: майбутній час."
+    },
+    "r8": {
+      "tr": "Dikişleri ne zaman alacaksınız?",
+      "uk": "Коли зніматимете шви?",
+      "reviewed": false,
+      "gap": "Dikişleri ne zaman al{acaksınız}?",
+      "level": "A2",
+      "note": "alacaksınız — «ви знімете»: dikiş almak — знімати шви."
+    },
+    "r9": {
+      "tr": "On gün sonra.",
+      "uk": "Через десять днів.",
+      "reviewed": false
+    },
+    "r10": {
+      "tr": "Yarası kızardı.",
+      "uk": "Рана почервоніла.",
+      "reviewed": false
+    },
+    "r11": {
+      "tr": "Yakalığı çıkarmayın.",
+      "uk": "Не знімайте комір.",
+      "reviewed": false,
+      "gap": "Yakalığı çıkar{mayın}.",
+      "level": "A2",
+      "note": "çıkarmayın — «не знімайте»: -ma заперечує, -yın звертається на «ви»."
+    },
+    "r12": {
+      "tr": "Ağrı kesici verecek misiniz?",
+      "uk": "Ви дасте знеболювальне?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "verecek misiniz? — «чи дасте?»: майбутній час."
+    },
+    "r13": {
+      "tr": "Dikişini sürekli yalıyor.",
+      "uk": "Постійно вилизує шов.",
+      "reviewed": false
+    },
+    "r14": {
+      "tr": "Ameliyat iyi geçti.",
+      "uk": "Операція минула добре.",
+      "reviewed": false
+    },
+    "t46": {
+      "tr": "Ameliyat nasıl geçti?",
+      "uk": "Як минула операція?",
+      "reviewed": false
+    },
+    "t47": {
+      "tr": "Her şey yolunda, şimdi uyuyor.",
+      "uk": "Усе гаразд, зараз спить.",
+      "reviewed": false
+    },
+    "t48": {
+      "tr": "Yarın sabah. Bu gece burada kalacak.",
+      "uk": "Завтра вранці. Цю ніч побуде тут.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kalacak — «залишиться»: майбутній час."
+    },
+    "t49": {
+      "tr": "Evet, üç gün vereceksiniz.",
+      "uk": "Так, даватимете три дні.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "vereceksiniz — «ви даватимете»: майбутній час."
+    },
+    "t50": {
+      "tr": "Gerek yok, iğne yaptık.",
+      "uk": "Не треба, ми зробили укол.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gerek yok — «немає потреби»."
+    },
+    "t51": {
+      "tr": "Gerek yok, dikişler kendi kendine eriyecek.",
+      "uk": "Не треба, шви розсмокчуться самі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "eriyecek — «розтануть»: майбутній час від erimek. kendi kendine — «самі собою»."
+    },
+    "st1p1": {
+      "tr": "Darina’nın bir kedisi var. Adı Limon.",
+      "uk": "У Дарини є кіт. Його звати Лимон.",
+      "reviewed": false
+    },
+    "st1p2": {
+      "tr": "Limon dört yaşında ve çok tembel.",
+      "uk": "Лимонові чотири роки, і він дуже лінивий.",
+      "reviewed": false
+    },
+    "st1p3": {
+      "tr": "İki gün önce Darina yeni bir mama aldı.",
+      "uk": "Два дні тому Дарина купила новий корм.",
+      "reviewed": false
+    },
+    "st1p4": {
+      "tr": "Limon mamayı çok sevdi, iki tabak yedi.",
+      "uk": "Лимонові корм дуже сподобався, він з’їв дві тарілки.",
+      "reviewed": false
+    },
+    "st1p5": {
+      "tr": "Ama akşam ishal başladı.",
+      "uk": "Але ввечері почався пронос.",
+      "reviewed": false
+    },
+    "st1p6": {
+      "tr": "Gece Limon üç kez kustu.",
+      "uk": "Уночі Лимон тричі блював.",
+      "reviewed": false
+    },
+    "st1p7": {
+      "tr": "Sabah Darina kliniğe telefon etti.",
+      "uk": "Уранці Дарина зателефонувала в клініку.",
+      "reviewed": false
+    },
+    "st1p8": {
+      "tr": "Veteriner Limon’un karnına baktı.",
+      "uk": "Ветеринар оглянув Лимонові живіт.",
+      "reviewed": false
+    },
+    "st1p9": {
+      "tr": "“Ateşi yok, ama bu mama çok yağlı” dedi.",
+      "uk": "«Температури немає, але цей корм дуже жирний», — сказав він.",
+      "reviewed": false
+    },
+    "st1p10": {
+      "tr": "Şimdi Limon iyi. Eski mamasını yiyor ve hiç mutlu değil!",
+      "uk": "Тепер Лимон здоровий. Він їсть свій старий корм і зовсім не щасливий!",
+      "reviewed": false
+    },
+    "st2p1": {
+      "tr": "Veteriner Limon için bir haftalık hap yazdı.",
+      "uk": "Ветеринар виписав Лимонові таблетки на тиждень.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bir haftalık — «на тиждень»: -lık додає «розраховане на»."
+    },
+    "st2p2": {
+      "tr": "İlk gün Darina hapı yaş mamaya karıştırdı.",
+      "uk": "Першого дня Дарина підмішала таблетку у вологий корм.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "karıştırmak — змішувати, куди — з -(y)A: mamaya."
+    },
+    "st2p3": {
+      "tr": "Limon bütün mamayı yedi, ama hapı tabakta bıraktı.",
+      "uk": "Лимон з’їв увесь корм, а таблетку лишив у тарілці.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bırakmak — лишати."
+    },
+    "st2p4": {
+      "tr": "İkinci gün Darina hapı peynirin içine koydu.",
+      "uk": "Другого дня Дарина сховала таблетку в сир.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "peynirin içine — «всередину сиру»."
+    },
+    "st2p5": {
+      "tr": "Limon peyniri yedi, hap yine yerde kaldı.",
+      "uk": "Сир Лимон з’їв, а таблетка знову опинилася на підлозі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yine — знову, yerde — на підлозі."
+    },
+    "st2p6": {
+      "tr": "Darina kliniği aradı: “Limon hapı yemiyor, ne yapayım?”",
+      "uk": "Дарина зателефонувала в клініку: «Лимон не їсть таблетки, що мені робити?»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ne yapayım? — «що мені робити?»."
+    },
+    "st2p7": {
+      "tr": "Veteriner güldü: “Hapı ezip suyla karıştırın, sonra şırıngayla verin.”",
+      "uk": "Ветеринар засміявся: «Розітріть таблетку, змішайте з водою і дайте шприцом».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ezip — «розітріть і…»: -ip з’єднує дві дії. şırıngayla — «шприцом»."
+    },
+    "st2p8": {
+      "tr": "Üçüncü gün Limon ilacı içti ve Darina’ya çok kötü baktı.",
+      "uk": "Третього дня Лимон випив ліки й дуже сердито подивився на Дарину.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kötü bakmak — дивитися сердито."
+    },
+    "st2p9": {
+      "tr": "Bir hafta sonra tahlil sonuçları temiz çıktı.",
+      "uk": "Через тиждень аналізи були добрі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "temiz çıkmak — «вийти чистим»: нічого поганого не знайшли."
+    },
+    "st2p10": {
+      "tr": "Darina çok sevindi. Limon da sevindi, çünkü artık hap yoktu!",
+      "uk": "Дарина дуже зраділа. Лимон теж зрадів, бо таблеток більше не було!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çünkü — «бо», artık + заперечення — «більше не»."
+    },
+    "st3p1": {
+      "tr": "Marko sokakta küçük bir kedi buldu ve adını Fıstık koydu.",
+      "uk": "Марко знайшов на вулиці маленьке кошеня й назвав його Фистик.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "adını … koymak — назвати, дати ім’я. fıstık — фісташка, горішок."
+    },
+    "st3p2": {
+      "tr": "Veteriner önce parazit ilacı verdi, bir hafta sonra aşı yaptı.",
+      "uk": "Ветеринар спершу дав ліки від паразитів, а через тиждень зробив щеплення.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "önce… sonra — «спершу… потім», bir hafta sonra — «через тиждень»."
+    },
+    "st3p3": {
+      "tr": "Altı ay sonra Fıstık büyüdü ve Marko kısırlaştırma için randevu aldı.",
+      "uk": "Через пів року Фистик підріс, і Марко записав його на стерилізацію.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "için — «для», randevu almak — записатися."
+    },
+    "st3p4": {
+      "tr": "Ameliyattan önceki gece Fıstık’a mama yoktu.",
+      "uk": "У ніч перед операцією Фистикові корму не давали.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ameliyattan önceki gece — «ніч, що перед операцією»: -ki робить означення."
+    },
+    "st3p5": {
+      "tr": "Kedi bütün gece miyavladı, Marko da uyuyamadı.",
+      "uk": "Кіт усю ніч нявчав, і Марко теж не міг заснути.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "uyuyamadı — «не зміг заснути»: -ama означає неможливість."
+    },
+    "st3p6": {
+      "tr": "Ameliyat çok iyi geçti ve akşam eve döndüler.",
+      "uk": "Операція минула дуже добре, і ввечері вони повернулися додому.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "iyi geçmek — минути добре, -ler — «вони»."
+    },
+    "st3p7": {
+      "tr": "Ama Fıstık yakalığı hiç sevmedi.",
+      "uk": "Але комір Фистикові зовсім не сподобався.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yakalık — захисний комір, hiç — «зовсім» у запереченні."
+    },
+    "st3p8": {
+      "tr": "Her kapıya çarptı, sonra kızıp koltuğun altına girdi.",
+      "uk": "Він врізався в кожні двері, а потім образився й заліз під диван.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kızıp — «розсердився і…»: -ıp з’єднує дві дії."
+    },
+    "st3p9": {
+      "tr": "On gün sonra veteriner dikişleri aldı ve yakalığı çıkardı.",
+      "uk": "Через десять днів ветеринар зняв шви й комір.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "dikiş almak — знімати шви, çıkarmak — знімати."
+    },
+    "st3p10": {
+      "tr": "O gece ikisi de çok güzel uyudu.",
+      "uk": "Тієї ночі обоє спали дуже солодко.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ikisi de — «обоє»."
     }
   },
   "words": {
@@ -671,6 +1647,246 @@
       "tr": "borç",
       "uk": "борг; сума до сплати",
       "phrase": "d8",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "ishal",
+      "uk": "пронос",
+      "phrase": "l1",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "dışkı",
+      "uk": "кал",
+      "phrase": "l6",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "tuvalet",
+      "uk": "туалет",
+      "phrase": "l4",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "kan",
+      "uk": "кров",
+      "phrase": "l7",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "halsiz",
+      "uk": "млявий, кволий",
+      "phrase": "l7",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "değiştirmek",
+      "uk": "змінювати",
+      "phrase": "l9",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "kilo vermek",
+      "uk": "худнути",
+      "phrase": "l13",
+      "reviewed": false
+    },
+    "w30": {
+      "tr": "topallamak",
+      "uk": "кульгати",
+      "phrase": "l17",
+      "reviewed": false
+    },
+    "w31": {
+      "tr": "tahlil",
+      "uk": "аналіз",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w32": {
+      "tr": "gerekmek",
+      "uk": "бути потрібним",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w33": {
+      "tr": "örnek",
+      "uk": "зразок",
+      "phrase": "m4",
+      "reviewed": false
+    },
+    "w34": {
+      "tr": "taze",
+      "uk": "свіжий",
+      "phrase": "m4",
+      "reviewed": false
+    },
+    "w35": {
+      "tr": "ultrason",
+      "uk": "УЗД",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w36": {
+      "tr": "sonuç",
+      "uk": "результат",
+      "phrase": "m7",
+      "reviewed": false
+    },
+    "w37": {
+      "tr": "röntgen",
+      "uk": "рентген",
+      "phrase": "m14",
+      "reviewed": false
+    },
+    "w38": {
+      "tr": "parazit",
+      "uk": "паразит",
+      "phrase": "m13",
+      "reviewed": false
+    },
+    "w39": {
+      "tr": "tedavi",
+      "uk": "лікування",
+      "phrase": "n1",
+      "reviewed": false
+    },
+    "w40": {
+      "tr": "sürmek",
+      "uk": "тривати",
+      "phrase": "n9",
+      "reviewed": false
+    },
+    "w41": {
+      "tr": "iğne",
+      "uk": "укол, голка",
+      "phrase": "n3",
+      "reviewed": false
+    },
+    "w42": {
+      "tr": "hap",
+      "uk": "таблетка",
+      "phrase": "n4",
+      "reviewed": false
+    },
+    "w43": {
+      "tr": "ezmek",
+      "uk": "розтирати, розчавлювати",
+      "phrase": "n5",
+      "reviewed": false
+    },
+    "w44": {
+      "tr": "iyileşmek",
+      "uk": "одужувати",
+      "phrase": "n6",
+      "reviewed": false
+    },
+    "w45": {
+      "tr": "yan etki",
+      "uk": "побічна дія",
+      "phrase": "n10",
+      "reviewed": false
+    },
+    "w46": {
+      "tr": "yaş mama",
+      "uk": "вологий корм",
+      "phrase": "n5",
+      "reviewed": false
+    },
+    "w47": {
+      "tr": "yavru",
+      "uk": "маля, дитинча",
+      "phrase": "o1",
+      "reviewed": false
+    },
+    "w48": {
+      "tr": "sahiplenmek",
+      "uk": "брати (тварину) собі",
+      "phrase": "o1",
+      "reviewed": false
+    },
+    "w49": {
+      "tr": "doz",
+      "uk": "доза",
+      "phrase": "o8",
+      "reviewed": false
+    },
+    "w50": {
+      "tr": "çip",
+      "uk": "чип",
+      "phrase": "o10",
+      "reviewed": false
+    },
+    "w51": {
+      "tr": "pire",
+      "uk": "блоха",
+      "phrase": "o15",
+      "reviewed": false
+    },
+    "w52": {
+      "tr": "uyumak",
+      "uk": "спати",
+      "phrase": "o14",
+      "reviewed": false
+    },
+    "w53": {
+      "tr": "iç",
+      "uk": "внутрішній",
+      "phrase": "o5",
+      "reviewed": false
+    },
+    "w54": {
+      "tr": "dış",
+      "uk": "зовнішній",
+      "phrase": "o5",
+      "reviewed": false
+    },
+    "w55": {
+      "tr": "ameliyat",
+      "uk": "операція",
+      "phrase": "r14",
+      "reviewed": false
+    },
+    "w56": {
+      "tr": "kısırlaştırma",
+      "uk": "стерилізація",
+      "phrase": "r1",
+      "reviewed": false
+    },
+    "w57": {
+      "tr": "anestezi",
+      "uk": "наркоз, анестезія",
+      "phrase": "r3",
+      "reviewed": false
+    },
+    "w58": {
+      "tr": "yakalık",
+      "uk": "захисний комір",
+      "phrase": "r11",
+      "reviewed": false
+    },
+    "w59": {
+      "tr": "dikiş",
+      "uk": "шов",
+      "phrase": "r8",
+      "reviewed": false
+    },
+    "w60": {
+      "tr": "yara",
+      "uk": "рана",
+      "phrase": "r10",
+      "reviewed": false
+    },
+    "w61": {
+      "tr": "ağrı kesici",
+      "uk": "знеболювальне",
+      "phrase": "r12",
+      "reviewed": false
+    },
+    "w62": {
+      "tr": "yalamak",
+      "uk": "лизати",
+      "phrase": "r13",
       "reviewed": false
     }
   },
@@ -870,6 +2086,273 @@
         {
           "who": "Ірина",
           "phrase": "d8"
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "title": "Пронос: коли почалося",
+      "level": "A1",
+      "scene": "Дарина принесла кота Лимона, і лікар розпитує про все докладно.",
+      "minutes": 4,
+      "words": [
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29",
+        "w30"
+      ],
+      "lines": [
+        {
+          "who": "Дарина",
+          "phrase": "l1"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "i5"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "l3"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "l4"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "l5"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "l6"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "l7"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "l8"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "l9"
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "title": "Чи потрібні аналізи",
+      "level": "A2",
+      "scene": "Лікар оглянув Лимона. Дарина питає про аналізи.",
+      "minutes": 3,
+      "words": [
+        "w31",
+        "w32",
+        "w33",
+        "w34",
+        "w35",
+        "w36",
+        "w37",
+        "w38"
+      ],
+      "lines": [
+        {
+          "who": "Дарина",
+          "phrase": "m1"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "m2"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "m3"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "m4"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "m5"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "m6"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "m7"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "m8"
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "title": "Чи довго триватиме лікування",
+      "level": "A2",
+      "scene": "Лікар пояснює, як лікувати Лимона, а той уже хоче додому.",
+      "minutes": 3,
+      "words": [
+        "w39",
+        "w40",
+        "w41",
+        "w42",
+        "w43",
+        "w44",
+        "w45",
+        "w46"
+      ],
+      "lines": [
+        {
+          "who": "Дарина",
+          "phrase": "n1"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "n2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "n3"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "n4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "n5"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "n6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "n7"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "n8"
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "title": "Коли можна зробити щеплення",
+      "level": "A2",
+      "scene": "Марко взяв кошеня й прийшов дізнатися про щеплення.",
+      "minutes": 3,
+      "words": [
+        "w47",
+        "w48",
+        "w49",
+        "w50",
+        "w51",
+        "w52",
+        "w53",
+        "w54"
+      ],
+      "lines": [
+        {
+          "who": "Марко",
+          "phrase": "o1"
+        },
+        {
+          "who": "Марко",
+          "phrase": "o2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "o3"
+        },
+        {
+          "who": "Марко",
+          "phrase": "o4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "o5"
+        },
+        {
+          "who": "Марко",
+          "phrase": "o6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "o7"
+        },
+        {
+          "who": "Марко",
+          "phrase": "o8"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "o9"
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "title": "Операція і догляд",
+      "level": "A2",
+      "scene": "Марко записує кошеня, яке вже підросло, на стерилізацію.",
+      "minutes": 3,
+      "words": [
+        "w55",
+        "w56",
+        "w57",
+        "w58",
+        "w59",
+        "w60",
+        "w61",
+        "w62"
+      ],
+      "lines": [
+        {
+          "who": "Марко",
+          "phrase": "r1"
+        },
+        {
+          "who": "Марко",
+          "phrase": "r2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "r3"
+        },
+        {
+          "who": "Марко",
+          "phrase": "r4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "r5"
+        },
+        {
+          "who": "Марко",
+          "phrase": "r6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "r7"
+        },
+        {
+          "who": "Марко",
+          "phrase": "r8"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "r9"
         }
       ]
     }
@@ -1209,6 +2692,631 @@
       ],
       "optionsLang": "uk",
       "unit": "v4"
+    },
+    {
+      "id": "e101",
+      "type": "choice",
+      "phrase": "l11",
+      "q": "Кіт не їсть від ранку. Що скажеш лікарю?",
+      "options": [
+        "Sabahtan beri hiçbir şey yemedi.",
+        "Sabah çok yemek yedi.",
+        "Dün gece üç kez kustu."
+      ],
+      "why": "sabahtan beri — від ранку, hiçbir şey — нічого.",
+      "unit": "v5"
+    },
+    {
+      "id": "e102",
+      "type": "choice",
+      "phrase": "l6",
+      "q": "Лікар питає: «Dışkıda kan var mı?» Про що він дізнається?",
+      "options": [
+        "Чи є в калі кров",
+        "Чи є в кота температура",
+        "Чи робили аналіз крові"
+      ],
+      "optionsLang": "uk",
+      "unit": "v5"
+    },
+    {
+      "id": "e103",
+      "type": "choice",
+      "phrase": "l15",
+      "q": "У якій фразі йдеться про вухо?",
+      "options": [
+        "Kulağını sürekli kaşıyor.",
+        "Gözü akıyor.",
+        "Ayağı ağrıyor."
+      ],
+      "why": "kulak — вухо, göz — око, ayak — лапа, нога.",
+      "unit": "v5"
+    },
+    {
+      "id": "e104",
+      "type": "gap",
+      "phrase": "l3",
+      "options": [
+        "sonra",
+        "beri",
+        "kadar"
+      ],
+      "why": "iki gün önce — два дні тому. sonra означало б «через два дні».",
+      "unit": "v5"
+    },
+    {
+      "id": "e105",
+      "type": "gap",
+      "phrase": "l1",
+      "options": [
+        "dı",
+        "dü",
+        "tu"
+      ],
+      "why": "Після o в основі йде u, після l — дзвінке d: ol-du.",
+      "unit": "v5"
+    },
+    {
+      "id": "e106",
+      "type": "gap",
+      "phrase": "l17",
+      "options": [
+        "de",
+        "e",
+        "i"
+      ],
+      "why": "«Від учора» — dünden beri: перед beri стоїть -DAn.",
+      "unit": "v5"
+    },
+    {
+      "id": "e107",
+      "type": "order",
+      "phrase": "l9",
+      "accept": [
+        "Evet geçen hafta mamayı değiştirdik"
+      ],
+      "unit": "v5"
+    },
+    {
+      "id": "e108",
+      "type": "type",
+      "phrase": "l13",
+      "accept": [
+        "Kedi kilo verdi",
+        "Kedim kilo verdi"
+      ],
+      "unit": "v5"
+    },
+    {
+      "id": "e109",
+      "type": "listen",
+      "phrase": "l10",
+      "options": [
+        "Учора вночі кіт тричі кашляв.",
+        "Сьогодні вранці кіт блював двічі."
+      ],
+      "unit": "v5"
+    },
+    {
+      "id": "e110",
+      "type": "listen",
+      "phrase": "l12",
+      "options": [
+        "П’є дуже мало води.",
+        "Їсть дуже багато корму."
+      ],
+      "unit": "v5"
+    },
+    {
+      "id": "e111",
+      "type": "listen",
+      "phrase": "l14",
+      "options": [
+        "Блює і чухається.",
+        "Кашляє і кульгає."
+      ],
+      "unit": "v5"
+    },
+    {
+      "id": "e112",
+      "type": "listen",
+      "phrase": "l16",
+      "options": [
+        "Вухо болить.",
+        "Лапа болить."
+      ],
+      "unit": "v5"
+    },
+    {
+      "id": "e113",
+      "type": "say",
+      "phrase": "l1",
+      "q": "Лікар питає, що сталося. Скажи, що в кота пронос.",
+      "unit": "v5"
+    },
+    {
+      "id": "e114",
+      "type": "say",
+      "phrase": "l3",
+      "q": "Лікар питає, коли це почалося. Скажи: два дні тому, увечері.",
+      "unit": "v5"
+    },
+    {
+      "id": "e115",
+      "type": "choice",
+      "phrase": "m10",
+      "q": "Хочеш знати, чи везти кота голодним. Що спитаєш?",
+      "options": [
+        "Aç mı getireyim?",
+        "Ne zaman getireyim?",
+        "Mama mı getireyim?"
+      ],
+      "unit": "v6"
+    },
+    {
+      "id": "e116",
+      "type": "choice",
+      "phrase": "m12",
+      "q": "Лікар каже: «Sonuçlar temiz çıktı». Що це означає?",
+      "options": [
+        "Аналізи добрі",
+        "Аналізи загубилися",
+        "Аналізи треба повторити"
+      ],
+      "optionsLang": "uk",
+      "unit": "v6"
+    },
+    {
+      "id": "e117",
+      "type": "choice",
+      "phrase": "m15",
+      "q": "Лікар просить: «Akşam sekizden sonra mama vermeyin». Що робити?",
+      "options": [
+        "Не годувати після восьмої вечора",
+        "Нагодувати о восьмій вечора",
+        "Дати ліки після восьмої вечора"
+      ],
+      "optionsLang": "uk",
+      "unit": "v6"
+    },
+    {
+      "id": "e118",
+      "type": "gap",
+      "phrase": "m2",
+      "options": [
+        "ecek",
+        "ıyoruz",
+        "tık"
+      ],
+      "why": "«Зробимо» — майбутній час, «ми»: yap-acağız.",
+      "unit": "v6"
+    },
+    {
+      "id": "e119",
+      "type": "gap",
+      "phrase": "m7",
+      "options": [
+        "ecek",
+        "ıyor",
+        "tı"
+      ],
+      "why": "Питаємо про майбутнє, після ı йде a: çık-acak.",
+      "unit": "v6"
+    },
+    {
+      "id": "e120",
+      "type": "order",
+      "phrase": "m5",
+      "unit": "v6"
+    },
+    {
+      "id": "e121",
+      "type": "order",
+      "phrase": "m11",
+      "accept": [
+        "Mesajla sonuçları gönderir misiniz"
+      ],
+      "unit": "v6"
+    },
+    {
+      "id": "e122",
+      "type": "type",
+      "phrase": "m1",
+      "accept": [
+        "Tahlil lazım mı",
+        "Tahlil gerekli mi"
+      ],
+      "unit": "v6"
+    },
+    {
+      "id": "e123",
+      "type": "listen",
+      "phrase": "m13",
+      "options": [
+        "У калі знайшли кров.",
+        "Паразитів немає."
+      ],
+      "unit": "v6"
+    },
+    {
+      "id": "e124",
+      "type": "listen",
+      "phrase": "m14",
+      "options": [
+        "Зробімо УЗД.",
+        "Зробімо аналіз крові."
+      ],
+      "unit": "v6"
+    },
+    {
+      "id": "e125",
+      "type": "listen",
+      "phrase": "m8",
+      "options": [
+        "Сьогодні після обіду. Зателефонуйте нам.",
+        "Завтра вранці. Ми вам напишемо."
+      ],
+      "unit": "v6"
+    },
+    {
+      "id": "e126",
+      "type": "say",
+      "phrase": "m1",
+      "q": "Дізнайся, чи потрібні якісь аналізи.",
+      "unit": "v6"
+    },
+    {
+      "id": "e127",
+      "type": "say",
+      "phrase": "m9",
+      "q": "Дізнайся, скільки коштуватиме аналіз.",
+      "unit": "v6"
+    },
+    {
+      "id": "e128",
+      "type": "choice",
+      "phrase": "n10",
+      "q": "Хочеш дізнатися про побічну дію ліків. Що спитаєш?",
+      "options": [
+        "Yan etkisi var mı?",
+        "Kan testi var mı?",
+        "Başka ilaç var mı?"
+      ],
+      "unit": "v7"
+    },
+    {
+      "id": "e129",
+      "type": "choice",
+      "phrase": "n8",
+      "q": "Лікар каже: «Kötüleşirse hemen getirin». Коли везти кота?",
+      "options": [
+        "Якщо стане гірше",
+        "Коли одужає",
+        "За тиждень на контроль"
+      ],
+      "optionsLang": "uk",
+      "unit": "v7"
+    },
+    {
+      "id": "e130",
+      "type": "gap",
+      "phrase": "n1",
+      "options": [
+        "acak",
+        "üyor",
+        "dü"
+      ],
+      "why": "Питаємо про майбутнє, після ü йде e: sür-ecek.",
+      "unit": "v7"
+    },
+    {
+      "id": "e131",
+      "type": "gap",
+      "phrase": "n4",
+      "options": [
+        "elim",
+        "in",
+        "iyor"
+      ],
+      "why": "«Як МЕНІ давати?» — для «я» беремо -eyim.",
+      "unit": "v7"
+    },
+    {
+      "id": "e132",
+      "type": "order",
+      "phrase": "n11",
+      "accept": [
+        "Klinikte bu gece kalacak mı"
+      ],
+      "unit": "v7"
+    },
+    {
+      "id": "e133",
+      "type": "order",
+      "phrase": "n14",
+      "unit": "v7"
+    },
+    {
+      "id": "e134",
+      "type": "type",
+      "phrase": "n6",
+      "unit": "v7"
+    },
+    {
+      "id": "e135",
+      "type": "listen",
+      "phrase": "n7",
+      "options": [
+        "За два-три дні приходьте на контроль.",
+        "За тиждень він оклигає."
+      ],
+      "unit": "v7"
+    },
+    {
+      "id": "e136",
+      "type": "listen",
+      "phrase": "n16",
+      "options": [
+        "Сьогодні йому гірше.",
+        "Сьогодні він удома."
+      ],
+      "unit": "v7"
+    },
+    {
+      "id": "e137",
+      "type": "listen",
+      "phrase": "n3",
+      "options": [
+        "Зараз дам таблетки, а потім зроблю укол.",
+        "Зараз зроблю аналіз, а потім дам краплі."
+      ],
+      "unit": "v7"
+    },
+    {
+      "id": "e138",
+      "type": "say",
+      "phrase": "n1",
+      "q": "Дізнайся, чи довго триватиме лікування.",
+      "unit": "v7"
+    },
+    {
+      "id": "e139",
+      "type": "say",
+      "phrase": "n13",
+      "q": "Спитай, чи потрібен коту спеціальний корм.",
+      "unit": "v7"
+    },
+    {
+      "id": "e140",
+      "type": "choice",
+      "phrase": "o11",
+      "q": "Лікар каже: «Şu an hasta, aşı yapamayız». Що це означає?",
+      "options": [
+        "Щеплення зараз не зроблять",
+        "Щеплення зроблять одразу",
+        "Щеплення вже зробили"
+      ],
+      "optionsLang": "uk",
+      "unit": "v8"
+    },
+    {
+      "id": "e141",
+      "type": "choice",
+      "phrase": "o15",
+      "q": "У кошеняти блохи. Що спитаєш у клініці?",
+      "options": [
+        "Pire ilacı var mı?",
+        "Kuduz aşısı var mı?",
+        "Yaş mama var mı?"
+      ],
+      "unit": "v8"
+    },
+    {
+      "id": "e142",
+      "type": "gap",
+      "phrase": "o4",
+      "options": [
+        "lik",
+        "luk",
+        "lı"
+      ],
+      "why": "Після a йде ı: ay-lık. iki aylık — двомісячний.",
+      "unit": "v8"
+    },
+    {
+      "id": "e143",
+      "type": "gap",
+      "phrase": "o6",
+      "options": [
+        "acağız",
+        "acak",
+        "ıyorlar"
+      ],
+      "why": "Звертаємося на «ви»: yap-acak-sınız.",
+      "unit": "v8"
+    },
+    {
+      "id": "e144",
+      "type": "gap",
+      "phrase": "o13",
+      "options": [
+        "ya",
+        "da",
+        "dır"
+      ],
+      "why": "«Після» — -DAn sonra: aşı-dan sonra.",
+      "unit": "v8"
+    },
+    {
+      "id": "e145",
+      "type": "order",
+      "phrase": "o10",
+      "unit": "v8"
+    },
+    {
+      "id": "e146",
+      "type": "type",
+      "phrase": "o3",
+      "accept": [
+        "O kaç aylık",
+        "Kedi kaç aylık"
+      ],
+      "unit": "v8"
+    },
+    {
+      "id": "e147",
+      "type": "listen",
+      "phrase": "o14",
+      "options": [
+        "Може трохи менше їсти, це нормально.",
+        "Може трохи чхати, це нормально."
+      ],
+      "unit": "v8"
+    },
+    {
+      "id": "e148",
+      "type": "listen",
+      "phrase": "o12",
+      "options": [
+        "Зробимо щеплення перед операцією.",
+        "Зробимо щеплення сьогодні ввечері."
+      ],
+      "unit": "v8"
+    },
+    {
+      "id": "e149",
+      "type": "listen",
+      "phrase": "o5",
+      "options": [
+        "Спершу зробимо аналіз на паразитів.",
+        "Спершу дамо ліки від температури й болю."
+      ],
+      "unit": "v8"
+    },
+    {
+      "id": "e150",
+      "type": "say",
+      "phrase": "o2",
+      "q": "Дізнайся, коли вам можна буде зробити щеплення.",
+      "unit": "v8"
+    },
+    {
+      "id": "e151",
+      "type": "say",
+      "phrase": "o10",
+      "q": "Скажи, що тобі потрібно ще поставити тварині чип.",
+      "unit": "v8"
+    },
+    {
+      "id": "e152",
+      "type": "choice",
+      "phrase": "r10",
+      "q": "Після операції рана стала червоною. Що скажеш?",
+      "options": [
+        "Yarası kızardı.",
+        "Gözü akıyor.",
+        "Yakalığı kırıldı."
+      ],
+      "unit": "v9"
+    },
+    {
+      "id": "e153",
+      "type": "choice",
+      "phrase": "r11",
+      "q": "Лікар просить: «Yakalığı çıkarmayın». Що робити?",
+      "options": [
+        "Залишити комір на тварині",
+        "Зняти комір увечері",
+        "Купити новий комір"
+      ],
+      "optionsLang": "uk",
+      "unit": "v9"
+    },
+    {
+      "id": "e154",
+      "type": "gap",
+      "phrase": "r4",
+      "options": [
+        "ta",
+        "a",
+        "ten"
+      ],
+      "why": "«Перед» — -DAn önce. Після глухого t і голосної a: ameliyat-tan.",
+      "unit": "v9"
+    },
+    {
+      "id": "e155",
+      "type": "gap",
+      "phrase": "r8",
+      "options": [
+        "acağım",
+        "acak",
+        "ıyorsun"
+      ],
+      "why": "Звертаємося на «ви»: al-acak-sınız.",
+      "unit": "v9"
+    },
+    {
+      "id": "e156",
+      "type": "order",
+      "phrase": "r1",
+      "accept": [
+        "Randevu almak istiyorum kısırlaştırma için"
+      ],
+      "unit": "v9"
+    },
+    {
+      "id": "e157",
+      "type": "type",
+      "phrase": "r2",
+      "accept": [
+        "Bu ameliyat riskli mi"
+      ],
+      "unit": "v9"
+    },
+    {
+      "id": "e158",
+      "type": "listen",
+      "phrase": "r13",
+      "options": [
+        "Постійно чухає вухо.",
+        "Постійно знімає комір."
+      ],
+      "unit": "v9"
+    },
+    {
+      "id": "e159",
+      "type": "listen",
+      "phrase": "r14",
+      "options": [
+        "Операція буде завтра.",
+        "Операція була довга."
+      ],
+      "unit": "v9"
+    },
+    {
+      "id": "e160",
+      "type": "listen",
+      "phrase": "r7",
+      "options": [
+        "Можете забрати завтра. Ми знімемо комір.",
+        "Можете забрати ввечері. Ми знімемо шви."
+      ],
+      "unit": "v9"
+    },
+    {
+      "id": "e161",
+      "type": "say",
+      "phrase": "r6",
+      "q": "Дізнайся, коли можна буде забрати тварину додому.",
+      "unit": "v9"
+    },
+    {
+      "id": "e162",
+      "type": "say",
+      "phrase": "r12",
+      "q": "Спитай, чи дадуть знеболювальне.",
+      "unit": "v9"
     }
   ],
   "dialogues": [
@@ -1781,6 +3889,868 @@
           ]
         }
       }
+    },
+    {
+      "id": "dv5",
+      "unit": "v5",
+      "level": "A1",
+      "title": "Кіт захворів",
+      "scene": "Ти в кабінеті з котом. Розкажи лікарю, що сталося.",
+      "partner": "Лікар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "i1",
+              "next": "n2"
+            },
+            {
+              "phrase": "t1",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Добрий день. У вас є запис?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l1",
+              "next": "n3"
+            },
+            {
+              "phrase": "t2",
+              "next": "n3b"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "i5",
+              "next": "n4"
+            },
+            {
+              "phrase": "l8",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Скільки йому років?"
+          ]
+        },
+        "n3b": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l8",
+              "next": "n5"
+            },
+            {
+              "phrase": "t3",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Де він спить?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l3",
+              "next": "n7"
+            },
+            {
+              "phrase": "t4",
+              "next": "n7"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l9",
+              "next": "n7"
+            },
+            {
+              "phrase": "t5",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l11",
+              "next": "n7"
+            },
+            {
+              "phrase": "t6",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l6",
+              "next": "n8"
+            },
+            {
+              "phrase": "l4",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Чи п’є він воду?"
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t7",
+              "next": "n10"
+            },
+            {
+              "phrase": "t8",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t9",
+              "next": "n10"
+            },
+            {
+              "phrase": "t10",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t11",
+              "next": "n11"
+            },
+            {
+              "phrase": "t12",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Приходьте завтра вранці."
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i13",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dv6",
+      "unit": "v6",
+      "level": "A2",
+      "title": "Чи потрібні аналізи?",
+      "scene": "Лікар оглянув кота. Дізнайся, що далі.",
+      "partner": "Лікар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "m1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "m2",
+              "next": "n3"
+            },
+            {
+              "phrase": "t13",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Так, зробимо рентген."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "m7",
+              "next": "n5"
+            },
+            {
+              "phrase": "m9",
+              "next": "n6"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "n1",
+              "next": "n7"
+            },
+            {
+              "phrase": "t14",
+              "next": "n7b"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "m8",
+              "next": "n8"
+            },
+            {
+              "phrase": "t15",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Через тиждень. Приходьте вранці."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t16",
+              "next": "n9b"
+            },
+            {
+              "phrase": "t17",
+              "next": "n9b"
+            }
+          ],
+          "distractors": [
+            "Сьогодні безкоштовно."
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "n2",
+              "next": "n9b"
+            },
+            {
+              "phrase": "t24",
+              "next": "n9b"
+            }
+          ],
+          "distractors": [
+            "Ні, сьогодні закінчимо."
+          ]
+        },
+        "n7b": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "n14",
+              "next": "n9b"
+            },
+            {
+              "phrase": "t19",
+              "next": "n9b"
+            }
+          ],
+          "distractors": [
+            "Зробімо операцію."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "m11",
+              "next": "n10"
+            },
+            {
+              "phrase": "j9",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t20",
+              "next": null
+            }
+          ]
+        },
+        "n9b": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j9",
+              "next": null
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t21",
+              "next": "n11"
+            },
+            {
+              "phrase": "t22",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Так, приходьте завтра."
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g16",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dv7",
+      "unit": "v7",
+      "level": "A2",
+      "title": "Скільки триватиме лікування",
+      "scene": "Лікар призначив лікування. Розпитай про нього.",
+      "partner": "Лікар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "n1",
+              "next": "n2"
+            },
+            {
+              "phrase": "n9",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "n2",
+              "next": "n3"
+            },
+            {
+              "phrase": "t24",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Ні, вистачить одного уколу."
+          ]
+        },
+        "n2b": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t18",
+              "next": "n3"
+            },
+            {
+              "phrase": "t23",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Пів року."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "n11",
+              "next": "n4"
+            },
+            {
+              "phrase": "n10",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "n12",
+              "next": "n6"
+            },
+            {
+              "phrase": "t25",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Ні, у клініці немає місця."
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t26",
+              "next": "n6"
+            },
+            {
+              "phrase": "t27",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Так, буде пронос."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "n13",
+              "next": "n8"
+            },
+            {
+              "phrase": "n4",
+              "next": "n9"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t28",
+              "next": "n10"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "n14",
+              "next": "n11"
+            },
+            {
+              "phrase": "t29",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Сьогодні зовсім не годуйте."
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "n5",
+              "next": "n11"
+            },
+            {
+              "phrase": "j7",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Розчиніть у молоці."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t30",
+              "next": "n11"
+            },
+            {
+              "phrase": "t31",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Приходьте до сьомої."
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i13",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dv8",
+      "unit": "v8",
+      "level": "A2",
+      "title": "Щеплення для кошеняти",
+      "scene": "Ти телефонуєш у клініку, щоб спитати про щеплення.",
+      "partner": "Клініка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t32",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o3",
+              "next": "n3"
+            },
+            {
+              "phrase": "t33",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Як його звати?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o4",
+              "next": "n5"
+            },
+            {
+              "phrase": "t34",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t35",
+              "next": "n5"
+            },
+            {
+              "phrase": "t36",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t37",
+              "next": "n7"
+            },
+            {
+              "phrase": "o5",
+              "next": "n7b"
+            }
+          ],
+          "distractors": [
+            "Ще зарано, зателефонуйте за рік."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o12",
+              "next": "n7c"
+            },
+            {
+              "phrase": "t38",
+              "next": "n7d"
+            }
+          ],
+          "distractors": [
+            "Це не страшно, зробимо щеплення сьогодні."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o8",
+              "next": "n8"
+            },
+            {
+              "phrase": "t28",
+              "next": "n9"
+            }
+          ]
+        },
+        "n7b": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o6",
+              "next": "n10"
+            }
+          ]
+        },
+        "n7c": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j9",
+              "next": null
+            }
+          ]
+        },
+        "n7d": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t41",
+              "next": "n12"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o9",
+              "next": "n11"
+            },
+            {
+              "phrase": "t44",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Ні, однієї досить."
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t30",
+              "next": "n11"
+            },
+            {
+              "phrase": "t45",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Є місце о восьмій ранку."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t39",
+              "next": "n11"
+            },
+            {
+              "phrase": "t40",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Через пів року."
+          ]
+        },
+        "n12": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t42",
+              "next": "n11"
+            },
+            {
+              "phrase": "t43",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "Так, увечері після шостої."
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g16",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dv9",
+      "unit": "v9",
+      "level": "A2",
+      "title": "Після операції",
+      "scene": "Ти телефонуєш у клініку після операції.",
+      "partner": "Клініка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t46",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r14",
+              "next": "n3"
+            },
+            {
+              "phrase": "t47",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Операція почнеться ввечері."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r6",
+              "next": "n4"
+            },
+            {
+              "phrase": "r12",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r7",
+              "next": "n6"
+            },
+            {
+              "phrase": "t48",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Через тиждень, після контролю."
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t49",
+              "next": "n6"
+            },
+            {
+              "phrase": "t50",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Ні, купіть в аптеці."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r8",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r9",
+              "next": "n8"
+            },
+            {
+              "phrase": "t51",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Завтра вранці."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i13",
+              "next": null
+            }
+          ]
+        }
+      }
     }
   ],
   "phrasebook": [
@@ -1791,6 +4761,186 @@
     "h5",
     "h6",
     "h7",
-    "h8"
+    "h8",
+    "l1",
+    "l3",
+    "m1",
+    "n1",
+    "o2",
+    "n9",
+    "n8"
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "title": "Лимон і новий корм",
+      "scene": "Дарина купила коту дещо смачненьке.",
+      "level": "A1",
+      "after": [
+        "v1",
+        "v2",
+        "v5"
+      ],
+      "text": [
+        [
+          "st1p1",
+          "st1p2"
+        ],
+        [
+          "st1p3",
+          "st1p4",
+          "st1p5",
+          "st1p6"
+        ],
+        [
+          "st1p7",
+          "st1p8",
+          "st1p9"
+        ],
+        [
+          "st1p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Чому Лимон захворів?",
+          "options": [
+            "З’їв забагато жирного корму",
+            "Випив холодної води",
+            "Нічого не їв два дні"
+          ]
+        },
+        {
+          "q": "Що було вночі?",
+          "options": [
+            "Кіт тричі блював",
+            "Кіт утік надвір",
+            "Дарина поїхала в клініку"
+          ]
+        },
+        {
+          "q": "Чому кіт нещасливий наприкінці?",
+          "options": [
+            "Знову їсть старий корм",
+            "У нього болить живіт",
+            "Його залишили в клініці"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "title": "Хитрий Лимон",
+      "scene": "Кіт має пити таблетки, але в нього інші плани.",
+      "level": "A2",
+      "after": [
+        "v3",
+        "v6",
+        "v7"
+      ],
+      "text": [
+        [
+          "st2p1",
+          "st2p2",
+          "st2p3"
+        ],
+        [
+          "st2p4",
+          "st2p5"
+        ],
+        [
+          "st2p6",
+          "st2p7"
+        ],
+        [
+          "st2p8",
+          "st2p9",
+          "st2p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Куди Дарина поклала таблетку другого дня?",
+          "options": [
+            "У сир",
+            "У вологий корм",
+            "У воду"
+          ]
+        },
+        {
+          "q": "Що порадив ветеринар?",
+          "options": [
+            "Розтерти таблетку й дати шприцом",
+            "Купити інші ліки",
+            "Привезти кота на укол"
+          ]
+        },
+        {
+          "q": "Чому зрадів Лимон?",
+          "options": [
+            "Таблетки закінчилися",
+            "Йому дали сиру",
+            "Він поїхав додому"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st3",
+      "title": "Фистик і комір",
+      "scene": "Марко знайшов кошеня на вулиці.",
+      "level": "A2",
+      "after": [
+        "v4",
+        "v8",
+        "v9"
+      ],
+      "text": [
+        [
+          "st3p1",
+          "st3p2"
+        ],
+        [
+          "st3p3",
+          "st3p4",
+          "st3p5"
+        ],
+        [
+          "st3p6",
+          "st3p7",
+          "st3p8"
+        ],
+        [
+          "st3p9",
+          "st3p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Чому Марко не спав перед операцією?",
+          "options": [
+            "Кіт нявчав усю ніч",
+            "Він хвилювався й читав",
+            "Кіт утік надвір"
+          ]
+        },
+        {
+          "q": "Що не сподобалося Фистикові?",
+          "options": [
+            "Комір",
+            "Щеплення",
+            "Новий корм"
+          ]
+        },
+        {
+          "q": "Що сталося через десять днів?",
+          "options": [
+            "Зняли шви й комір",
+            "Зробили операцію",
+            "Зробили щеплення"
+          ]
+        }
+      ]
+    }
   ]
 }

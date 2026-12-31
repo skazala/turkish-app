@@ -8,6 +8,8 @@ import { applyRating, resolve } from '../cards.js';
 import { Rating, intervals, formatInterval, State } from '../srs.js';
 import { renderExercise, gapLine, listenButtons } from '../exercises.js';
 import { renderDialogue } from '../dialogue.js';
+import { renderStory } from '../story.js';
+import { goals } from '../mastery.js';
 import { phraseRow, wordRow, colored, autoplay, playButtons, unreviewed } from '../parts.js';
 import { progressRow, loadProgress } from '../profiles.js';
 import { state } from '../state.js';
@@ -91,6 +93,7 @@ export default async function lesson() {
     if (!x) return next(null); // пакет недоступний без мережі
     if (item.type === 'new') return showUnit(x);
     if (x.nodes) return showDialogue(x);
+    if (x.text) return showStory(x);
     replace(body, renderExercise(x, (ok) => {
       const row = S.exResult(pid, x.ref, ok, progress.ex[x.ref]);
       progress.ex[x.ref] = row;
@@ -188,9 +191,31 @@ export default async function lesson() {
     }));
   }
 
+  function showStory(x) {
+    replace(body, renderStory(x, {
+      saved: s.sub,
+      onSave: (sub) => { s.sub = sub; S.save(s); },
+      done: () => { const row = progressRow(pid, 'story', x.ref, { at: Date.now() }); progress.story[x.ref] = row; next(true, { progress: [row] }); },
+    }));
+  }
+
+  // Розділи цього уроку, які щойно опановано на рівні профілю.
+  async function newlyMastered() {
+    const { level } = state.profile;
+    const out = [];
+    for (const id of new Set(refs.map((r) => r.split('/')[0]))) {
+      const p = packOf(id);
+      if (!p?.units?.length || progress.mastered[id]?.level === level || !goals(p, progress, level).mastered) continue;
+      await db.put('progress', progressRow(pid, 'mastered', id, { level, at: Date.now() }));
+      out.push(p.title);
+    }
+    return out;
+  }
+
   async function finish() {
     root.querySelector('.lesson-top').hidden = true;
     await S.drop(pid);
+    const mastered = await newlyMastered();
     const { right, wrong, cards } = s.stats;
     let title = t('Урок завершено'), text = null;
     if (s.kind === 'cards') title = cards ? t('Картки повторено') : t('Карток на сьогодні немає');
@@ -202,7 +227,7 @@ export default async function lesson() {
       if (pass) await db.put('progress', progressRow(pid, 'block', s.pack, { grammar: 'known', words: 'known', listening: 'known', source: 'check', at: Date.now() }));
     }
     if (!s.sections.some((x) => x.items.length) && s.kind === 'lesson') text = t('Для цього уроку ще немає матеріалу. Почни з уроку на 15 хвилин.');
-    replace(body, h('section.finish', badge(), h('h1', title), text && h('p', text),
+    replace(body, h('section.finish', badge(), h('h1', title), text && h('p', text), mastered.map((x) => h('p.verdict.ok', t('Опановано: {title}', { title: x }))),
       h('dl.stats', cards > 0 && [h('dt', t('Карток')), h('dd', cards)], right + wrong > 0 && [h('dt', t('Правильних відповідей')), h('dd', t('{a} з {b}', { a: right, b: right + wrong }))], s.elapsed > 30000 && [h('dt', t('Часу')), h('dd', t('{n} хв', { n: Math.max(1, Math.round(s.elapsed / 60000)) }))]),
       btn('primary', t('На головну'), () => go('home'))));
   }

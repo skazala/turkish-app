@@ -1,0 +1,2290 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Üç tabağı birden taşıyabilir misin?",
+      "uk": "Зможеш нести три тарілки одразу?",
+      "reviewed": false,
+      "mark": "Üç tabağı birden taşı{yabil:1}{ir:4} misin?"
+    },
+    "p2": {
+      "tr": "Taşıyabilirim. Dört tabak bile taşıyabilirim!",
+      "uk": "Зможу. Навіть чотири зможу!",
+      "reviewed": false,
+      "mark": "Taşı{yabil:1}{ir:4}{im:3}. Dört tabak bile taşı{yabil:1}{ir:4}{im:3}!"
+    },
+    "p3": {
+      "tr": "Güzel. Türk kahvesi yapabilir misin?",
+      "uk": "Чудово. А каву по-турецьки звариш?",
+      "reviewed": false,
+      "mark": "Güzel. Türk kahvesi yap{abil:1}{ir:4} misin?"
+    },
+    "p4": {
+      "tr": "Yapabilirim, ama fal bakamam.",
+      "uk": "Зварю, але ворожити не вмію.",
+      "reviewed": false,
+      "mark": "Yap{abil:1}{ir:4}{im:3}, ama fal bak{ama:2}{m:3}."
+    },
+    "p5": {
+      "tr": "İngilizce konuşabiliyor musun?",
+      "uk": "Англійською говорити вмієш?",
+      "reviewed": false,
+      "mark": "İngilizce konuş{abil:1}{iyor:4} musun?"
+    },
+    "p6": {
+      "tr": "Biraz. Menüyü okuyabiliyorum.",
+      "uk": "Трохи. Меню прочитати можу.",
+      "reviewed": false,
+      "mark": "Biraz. Menüyü oku{yabil:1}{iyor:4}{um:3}."
+    },
+    "p7": {
+      "tr": "Peki, erken kalkabilir misin? Yedide açıyoruz.",
+      "uk": "А рано вставати зможеш? Ми відчиняємося о сьомій.",
+      "reviewed": false,
+      "mark": "Peki, erken kalk{abil:1}{ir:4} misin? Yedide açıyoruz."
+    },
+    "p8": {
+      "tr": "Yedide mi? Hayır, o kadarını yapamam!",
+      "uk": "О сьомій? Ні, стільки я не подужаю!",
+      "reviewed": false,
+      "mark": "Yedide mi? Hayır, o kadarını yap{ama:2}{m:3}!"
+    },
+    "x1": {
+      "tr": "Araba kullanabiliyor musun?",
+      "uk": "Ти вмієш водити машину?",
+      "reviewed": false,
+      "mark": "Araba kullan{abil:1}{iyor:4} musun?"
+    },
+    "x2": {
+      "tr": "Seni duyamıyorum, yüksek sesle konuş.",
+      "uk": "Я тебе не чую, говори голосніше.",
+      "reviewed": false,
+      "mark": "Seni duy{amı:2}{yor:4}{um:3}, yüksek sesle konuş."
+    },
+    "x3": {
+      "tr": "Yarın gelemem, işim var.",
+      "uk": "Завтра я не зможу прийти, у мене справи.",
+      "reviewed": false,
+      "mark": "Yarın gel{eme:2}{m:3}, işim var.",
+      "gap": "Yarın gel{emem}, işim var."
+    },
+    "x4": {
+      "tr": "Bu kutuyu kaldıramıyorum.",
+      "uk": "Я не можу підняти цю коробку.",
+      "reviewed": false,
+      "mark": "Bu kutuyu kaldır{amı:2}{yor:4}{um:3}."
+    },
+    "x5": {
+      "tr": "Anahtarımı bulamıyorum.",
+      "uk": "Не можу знайти свій ключ.",
+      "reviewed": false,
+      "mark": "Anahtarımı bul{amı:2}{yor:4}{um:3}.",
+      "gap": "Anahtarımı bul{amıyorum}."
+    },
+    "x6": {
+      "tr": "Otobüsle gidebiliriz.",
+      "uk": "Ми можемо поїхати автобусом.",
+      "reviewed": false,
+      "mark": "Otobüsle gid{ebil:1}{ir:4}{iz:3}.",
+      "gap": "Otobüsle gid{ebil}iriz."
+    },
+    "s1": {
+      "tr": "Babaanne, menemen yapıp Selin’e götüreceğim.",
+      "uk": "Бабусю, я приготую менемен і віднесу Селін.",
+      "reviewed": false,
+      "mark": "Babaanne, menemen yap{ıp:1} Selin’e götüreceğim."
+    },
+    "s2": {
+      "tr": "Aferin! Önce biberleri yıkayıp doğra.",
+      "uk": "Молодець! Спершу помий і наріж перець.",
+      "reviewed": false,
+      "mark": "Aferin! Önce biberleri yıka{yıp:1} doğra."
+    },
+    "s3": {
+      "tr": "Doğradım. Şimdi ne yapayım?",
+      "uk": "Нарізав. Що робити тепер?",
+      "reviewed": false
+    },
+    "s4": {
+      "tr": "Domatesleri ekleyip on dakika pişir.",
+      "uk": "Додай помідори й туши десять хвилин.",
+      "reviewed": false,
+      "mark": "Domatesleri ekle{yip:1} on dakika pişir."
+    },
+    "s5": {
+      "tr": "Telefonu kapatıp bekleyeyim mi?",
+      "uk": "Мені покласти слухавку й чекати?",
+      "reviewed": false,
+      "mark": "Telefonu kapat{ıp:1} bekleyeyim mi?"
+    },
+    "s6": {
+      "tr": "Hayır, kapatma! Yumurtaları kırıp karıştır.",
+      "uk": "Ні, не клади! Розбий яйця й перемішай.",
+      "reviewed": false,
+      "mark": "Hayır, kapatma! Yumurtaları kır{ıp:1} karıştır."
+    },
+    "s7": {
+      "tr": "Babaanne, tadına bakıp hepsini yedim!",
+      "uk": "Бабусю, я скуштував — і все з’їв!",
+      "reviewed": false,
+      "mark": "Babaanne, tadına bak{ıp:1} hepsini yedim!"
+    },
+    "s8": {
+      "tr": "O zaman kalkıp baştan başla!",
+      "uk": "Тоді вставай і починай спочатку!",
+      "reviewed": false,
+      "mark": "O zaman kalk{ıp:1} baştan başla!"
+    },
+    "y1": {
+      "tr": "Kapıyı kapatıp çık.",
+      "uk": "Зачини двері й виходь.",
+      "reviewed": false,
+      "mark": "Kapıyı kapat{ıp:1} çık.",
+      "gap": "Kapıyı kapat{ıp} çık."
+    },
+    "y2": {
+      "tr": "Eve gidip uyuyacağım.",
+      "uk": "Поїду додому й ляжу спати.",
+      "reviewed": false,
+      "mark": "Eve gid{ip:1} uyuyacağım.",
+      "gap": "Eve gid{ip} uyuyacağım."
+    },
+    "y3": {
+      "tr": "Oturup konuşalım.",
+      "uk": "Сядьмо й поговорімо.",
+      "reviewed": false,
+      "mark": "Otur{up:1} konuşalım.",
+      "gap": "Otur{up} konuşalım."
+    },
+    "y4": {
+      "tr": "Duş alıp geleceğim.",
+      "uk": "Прийму душ і прийду.",
+      "reviewed": false,
+      "mark": "Duş al{ıp:1} geleceğim."
+    },
+    "y5": {
+      "tr": "Kitabı okuyup bana geri ver.",
+      "uk": "Прочитай книжку й поверни мені.",
+      "reviewed": false,
+      "mark": "Kitabı oku{yup:1} bana geri ver.",
+      "gap": "Kitabı oku{yup} bana geri ver."
+    },
+    "y6": {
+      "tr": "Markete gidip süt aldık.",
+      "uk": "Ми сходили в магазин і купили молока.",
+      "reviewed": false,
+      "mark": "Markete gid{ip:1} süt aldık."
+    },
+    "t1": {
+      "tr": "Can, ya havuza gidelim ya da parkta koşalım.",
+      "uk": "Джане, або ходімо в басейн, або побігаймо в парку.",
+      "reviewed": false,
+      "mark": "Can, {ya:1} havuza gidelim {ya da:1} parkta koşalım."
+    },
+    "t2": {
+      "tr": "Bugün koşamam, çünkü hava çok soğuk.",
+      "uk": "Сьогодні я не можу бігати, бо дуже холодно.",
+      "reviewed": false,
+      "mark": "Bugün koşamam, {çünkü:1} hava çok soğuk."
+    },
+    "t3": {
+      "tr": "Soğuk ama güneşli. Şapkanı al, yoksa üşürsün.",
+      "uk": "Холодно, але сонячно. Візьми шапку, інакше змерзнеш.",
+      "reviewed": false,
+      "mark": "Soğuk {ama:1} güneşli. Şapkanı al, {yoksa:1} üşürsün."
+    },
+    "t4": {
+      "tr": "Spor ayakkabım yırtık, bu yüzden koşamam.",
+      "uk": "Кросівки в мене порвані, тому бігати не вийде.",
+      "reviewed": false,
+      "mark": "Spor ayakkabım yırtık, {bu yüzden:1} koşamam."
+    },
+    "t5": {
+      "tr": "O zaman havuza! Orası hem sıcak hem de yakın.",
+      "uk": "Тоді в басейн! Там і тепло, і близько.",
+      "reviewed": false,
+      "mark": "O zaman havuza! Orası {hem:1} sıcak {hem de:1} yakın."
+    },
+    "t6": {
+      "tr": "Çok isterim, ama mayomu bulamıyorum.",
+      "uk": "Я б із радістю, але не можу знайти плавки.",
+      "reviewed": false,
+      "mark": "Çok isterim, {ama:1} mayomu bulamıyorum."
+    },
+    "t7": {
+      "tr": "Yazık. Havuzun yanında güzel bir pastane var.",
+      "uk": "Шкода. А біля басейну є гарна кондитерська.",
+      "reviewed": false
+    },
+    "t8": {
+      "tr": "Pastane mi? Hemen çıkalım, yoksa geç kalacağız!",
+      "uk": "Кондитерська? Виходьмо швидше, інакше запізнимося!",
+      "reviewed": false,
+      "mark": "Pastane mi? Hemen çıkalım, {yoksa:1} geç kalacağız!"
+    },
+    "z1": {
+      "tr": "Geç kaldık, çünkü otobüs gelmedi.",
+      "uk": "Ми запізнилися, бо автобус не приїхав.",
+      "reviewed": false,
+      "mark": "Geç kaldık, {çünkü:1} otobüs gelmedi.",
+      "gap": "Geç kaldık, {çünkü} otobüs gelmedi."
+    },
+    "z2": {
+      "tr": "Başım ağrıyor, bu yüzden evde kalacağım.",
+      "uk": "У мене болить голова, тому лишуся вдома.",
+      "reviewed": false,
+      "mark": "Başım ağrıyor, {bu yüzden:1} evde kalacağım.",
+      "gap": "Başım ağrıyor, {bu yüzden} evde kalacağım."
+    },
+    "z3": {
+      "tr": "Acele et, yoksa otobüsü kaçıracağız.",
+      "uk": "Поквапся, інакше пропустимо автобус.",
+      "reviewed": false,
+      "mark": "Acele et, {yoksa:1} otobüsü kaçıracağız.",
+      "gap": "Acele et, {yoksa} otobüsü kaçıracağız."
+    },
+    "z4": {
+      "tr": "Hem ucuz hem de güzel.",
+      "uk": "І дешево, і гарно.",
+      "reviewed": false,
+      "mark": "{Hem:1} ucuz {hem de:1} güzel."
+    },
+    "z5": {
+      "tr": "Ya çay ya da kahve içeceğim.",
+      "uk": "Я вип’ю або чаю, або кави.",
+      "reviewed": false,
+      "mark": "{Ya:1} çay {ya da:1} kahve içeceğim."
+    },
+    "z6": {
+      "tr": "Evimiz küçük ama rahat.",
+      "uk": "Наш дім маленький, але зручний.",
+      "reviewed": false,
+      "mark": "Evimiz küçük {ama:1} rahat."
+    },
+    "m1": {
+      "tr": "Emre, bu kanepeyi yukarı taşıyabilir miyiz?",
+      "uk": "Емре, зможемо занести цей диван нагору?",
+      "reviewed": false,
+      "mark": "Emre, bu kanepeyi yukarı taşı{yabil:1}{ir:4} miyiz?"
+    },
+    "m2": {
+      "tr": "Taşıyabiliriz, çünkü ben çok güçlüyüm.",
+      "uk": "Зможемо, бо я дуже сильний.",
+      "reviewed": false,
+      "mark": "Taşı{yabil:1}{ir:4}{iz:3}, {çünkü:1} ben çok güçlüyüm."
+    },
+    "m3": {
+      "tr": "Kapıdan geçemiyor, çok geniş.",
+      "uk": "У двері не проходить, він надто широкий.",
+      "reviewed": false,
+      "mark": "Kapıdan geç{emi:2}{yor:4}, çok geniş."
+    },
+    "m4": {
+      "tr": "O zaman ayaklarını söküp tekrar deneyelim.",
+      "uk": "Тоді знімімо ніжки й спробуймо ще раз.",
+      "reviewed": false,
+      "mark": "O zaman ayaklarını sök{üp:1} tekrar deneyelim."
+    },
+    "m5": {
+      "tr": "Dikkat et, yoksa duvarı çizeceksin!",
+      "uk": "Обережно, інакше подряпаєш стіну!",
+      "reviewed": false,
+      "mark": "Dikkat et, {yoksa:1} duvarı çizeceksin!"
+    },
+    "m6": {
+      "tr": "Of, hem ağır hem de büyük! Oturup dinlenelim.",
+      "uk": "Ох, і важкий, і великий! Сядьмо й перепочиньмо.",
+      "reviewed": false,
+      "mark": "Of, {hem:1} ağır {hem de:1} büyük! Otur{up:1} dinlenelim."
+    },
+    "m7": {
+      "tr": "Rahat mı bari?",
+      "uk": "Хоч зручно?",
+      "reviewed": false
+    },
+    "m8": {
+      "tr": "Çok rahat! Bence kanepe burada kalabilir.",
+      "uk": "Дуже! Як на мене, диван може лишитися тут.",
+      "reviewed": false,
+      "mark": "Çok rahat! Bence kanepe burada kal{abil:1}{ir:4}."
+    },
+    "q1": {
+      "tr": "Uyuyamıyorum, çünkü komşular gürültü yapıyor.",
+      "uk": "Не можу заснути, бо сусіди шумлять.",
+      "reviewed": false,
+      "mark": "Uyu{yamı:2}{yor:4}{um:3}, {çünkü:1} komşular gürültü yapıyor.",
+      "gap": "Uyuyamıyorum, {çünkü} komşular gürültü yapıyor."
+    },
+    "q2": {
+      "tr": "Ya şimdi yap ya da yarına bırak.",
+      "uk": "Або зроби зараз, або лиши на завтра.",
+      "reviewed": false,
+      "mark": "{Ya:1} şimdi yap {ya da:1} yarına bırak."
+    },
+    "q3": {
+      "tr": "Beni beş dakika bekleyebilir misin?",
+      "uk": "Зможеш зачекати на мене п’ять хвилин?",
+      "reviewed": false,
+      "mark": "Beni beş dakika bekle{yebil:1}{ir:4} misin?",
+      "gap": "Beni beş dakika bekle{yebil}ir misin?"
+    },
+    "d1": {
+      "tr": "Merhaba, girebilir miyim?",
+      "uk": "Добрий день, можна увійти?",
+      "reviewed": false,
+      "mark": "Merhaba, gir{ebil:1}{ir:4} miyim?"
+    },
+    "d2": {
+      "tr": "Tabii, girin. Çantanızı dolaba koyun.",
+      "uk": "Звісно, заходьте. Покладіть сумку в шафку.",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Henüz açmadık. On dakika bekleyebilir misiniz?",
+      "uk": "Ми ще не відчинилися. Зможете зачекати десять хвилин?",
+      "reviewed": false,
+      "mark": "Henüz açmadık. On dakika bekle{yebil:1}{ir:4} misiniz?"
+    },
+    "d4": {
+      "tr": "Tamam. Buraya oturabilir miyim?",
+      "uk": "Добре. А тут можна сісти?",
+      "reviewed": false,
+      "mark": "Tamam. Buraya otur{abil:1}{ir:4} miyim?"
+    },
+    "d5": {
+      "tr": "Bekleyebilirim, sorun değil.",
+      "uk": "Можу, нічого страшного.",
+      "reviewed": false,
+      "mark": "Bekle{yebil:1}{ir:4}{im:3}, sorun değil."
+    },
+    "d6": {
+      "tr": "Maalesef bekleyemem, acelem var.",
+      "uk": "На жаль, не можу, я поспішаю.",
+      "reviewed": false,
+      "mark": "Maalesef bekle{yeme:2}{m:3}, acelem var."
+    },
+    "d7": {
+      "tr": "Oturabilirsiniz, orası boş.",
+      "uk": "Можна, там вільно.",
+      "reviewed": false,
+      "mark": "Otur{abil:1}{ir:4}{siniz:3}, orası boş."
+    },
+    "d8": {
+      "tr": "Orası dolu. Pencerenin yanına oturabilirsiniz.",
+      "uk": "Там зайнято. Можете сісти біля вікна.",
+      "reviewed": false,
+      "mark": "Orası dolu. Pencerenin yanına otur{abil:1}{ir:4}{siniz:3}."
+    },
+    "d9": {
+      "tr": "Teşekkürler. Şimdi girebilirsiniz.",
+      "uk": "Дякую. Тепер можете заходити.",
+      "reviewed": false,
+      "mark": "Teşekkürler. Şimdi gir{ebil:1}{ir:4}{siniz:3}."
+    },
+    "d10": {
+      "tr": "Açtık, buyurun.",
+      "uk": "Ми відчинилися, прошу.",
+      "reviewed": false
+    },
+    "d11": {
+      "tr": "O zaman akşam gelebilirsiniz.",
+      "uk": "Тоді можете прийти ввечері.",
+      "reviewed": false,
+      "mark": "O zaman akşam gel{ebil:1}{ir:4}{siniz:3}."
+    },
+    "d12": {
+      "tr": "Kitabın adını söyleyin, ben getireyim.",
+      "uk": "Скажіть назву книжки, я винесу.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Harika, çok teşekkür ederim.",
+      "uk": "Чудово, дуже дякую.",
+      "reviewed": false
+    },
+    "d14": {
+      "tr": "Sağ olun. Fotoğraf çekebilir miyim?",
+      "uk": "Дякую. А фотографувати можна?",
+      "reviewed": false,
+      "mark": "Sağ olun. Fotoğraf çek{ebil:1}{ir:4} miyim?"
+    },
+    "d15": {
+      "tr": "Çekebilirsiniz, ama sessiz olun.",
+      "uk": "Можна, але тихенько.",
+      "reviewed": false,
+      "mark": "Çek{ebil:1}{ir:4}{siniz:3}, ama sessiz olun."
+    },
+    "d16": {
+      "tr": "Maalesef burada çekemezsiniz.",
+      "uk": "На жаль, тут не можна.",
+      "reviewed": false,
+      "mark": "Maalesef burada çek{eme:2}{z:4}{siniz:3}."
+    },
+    "g1": {
+      "tr": "Affedersiniz, müzeye nasıl gidebilirim?",
+      "uk": "Перепрошую, як мені дістатися до музею?",
+      "reviewed": false,
+      "mark": "Affedersiniz, müzeye nasıl gid{ebil:1}{ir:4}{im:3}?"
+    },
+    "g2": {
+      "tr": "Düz gidip sola dönün.",
+      "uk": "Ідіть прямо й поверніть ліворуч.",
+      "reviewed": false,
+      "mark": "Düz gid{ip:1} sola dönün."
+    },
+    "g3": {
+      "tr": "Oraya yürüyemezsiniz, çok uzak.",
+      "uk": "Пішки не дійдете, це дуже далеко.",
+      "reviewed": false,
+      "mark": "Oraya yürü{yeme:2}{z:4}{siniz:3}, çok uzak."
+    },
+    "g4": {
+      "tr": "Uzak mı? Kaç dakika sürer?",
+      "uk": "Це далеко? Скільки хвилин іти?",
+      "reviewed": false
+    },
+    "g5": {
+      "tr": "O zaman neyle gideyim?",
+      "uk": "Тоді чим мені їхати?",
+      "reviewed": false
+    },
+    "g6": {
+      "tr": "Yakın, beş dakika sürer.",
+      "uk": "Близько, хвилин п’ять.",
+      "reviewed": false
+    },
+    "g7": {
+      "tr": "Yarım saat, ama yol çok güzel.",
+      "uk": "Пів години, зате дорога дуже гарна.",
+      "reviewed": false
+    },
+    "g8": {
+      "tr": "Tramvaya binip üçüncü durakta inin.",
+      "uk": "Сядьте на трамвай і вийдіть на третій зупинці.",
+      "reviewed": false,
+      "mark": "Tramvaya bin{ip:1} üçüncü durakta inin."
+    },
+    "g9": {
+      "tr": "Köşeden taksiye binebilirsiniz.",
+      "uk": "Можете взяти таксі на розі.",
+      "reviewed": false,
+      "mark": "Köşeden taksiye bin{ebil:1}{ir:4}{siniz:3}."
+    },
+    "g10": {
+      "tr": "Çok teşekkürler! Müze şimdi açık mı?",
+      "uk": "Дуже дякую! А музей зараз відчинений?",
+      "reviewed": false
+    },
+    "g11": {
+      "tr": "Evet, beşe kadar gezebilirsiniz.",
+      "uk": "Так, до п’ятої можете все оглянути.",
+      "reviewed": false,
+      "mark": "Evet, beşe kadar gez{ebil:1}{ir:4}{siniz:3}."
+    },
+    "g12": {
+      "tr": "Bilmiyorum. Arayıp sorun.",
+      "uk": "Не знаю. Зателефонуйте й запитайте.",
+      "reviewed": false,
+      "mark": "Bilmiyorum. Ara{yıp:1} sorun."
+    },
+    "h1": {
+      "tr": "Bu akşam bizimle sinemaya gelebilir misin?",
+      "uk": "Зможеш сьогодні ввечері піти з нами в кіно?",
+      "reviewed": false,
+      "mark": "Bu akşam bizimle sinemaya gel{ebil:1}{ir:4} misin?"
+    },
+    "h2": {
+      "tr": "Bu akşam bize gelebilir misin?",
+      "uk": "Зможеш сьогодні ввечері прийти до нас?",
+      "reviewed": false,
+      "mark": "Bu akşam bize gel{ebil:1}{ir:4} misin?"
+    },
+    "h3": {
+      "tr": "Gelebilirim, ama biraz geç kalırım.",
+      "uk": "Зможу, але трохи запізнюся.",
+      "reviewed": false,
+      "mark": "Gel{ebil:1}{ir:4}{im:3}, {ama:1} biraz geç kalırım."
+    },
+    "h4": {
+      "tr": "Gelemem, çünkü çok işim var.",
+      "uk": "Не зможу, бо в мене багато роботи.",
+      "reviewed": false,
+      "mark": "Gel{eme:2}{m:3}, {çünkü:1} çok işim var."
+    },
+    "h5": {
+      "tr": "Sorun değil, seni bekleriz.",
+      "uk": "Нічого, ми тебе зачекаємо.",
+      "reviewed": false
+    },
+    "h6": {
+      "tr": "Sekizden önce gel, yoksa sensiz başlarız.",
+      "uk": "Приходь до восьмої, інакше почнемо без тебе.",
+      "reviewed": false,
+      "mark": "Sekizden önce gel, {yoksa:1} sensiz başlarız."
+    },
+    "h7": {
+      "tr": "O zaman ya yarın ya da cuma günü buluşalım.",
+      "uk": "Тоді зустріньмося або завтра, або в п’ятницю.",
+      "reviewed": false,
+      "mark": "O zaman {ya:1} yarın {ya da:1} cuma günü buluşalım."
+    },
+    "h8": {
+      "tr": "İşini bitirip gel, daha erken.",
+      "uk": "Закінчуй роботу й приходь, ще не пізно.",
+      "reviewed": false,
+      "mark": "İşini bitir{ip:1} gel, daha erken."
+    },
+    "h9": {
+      "tr": "Tamam, işimi bitirip hemen gelirim.",
+      "uk": "Добре, закінчу справи й одразу прийду.",
+      "reviewed": false,
+      "mark": "Tamam, işimi bitir{ip:1} hemen gelirim."
+    },
+    "h10": {
+      "tr": "Yarın gelemem, cuma günü buluşalım.",
+      "uk": "Завтра не можу, зустріньмося в п’ятницю.",
+      "reviewed": false,
+      "mark": "Yarın gel{eme:2}{m:3}, cuma günü buluşalım."
+    },
+    "h11": {
+      "tr": "Yarın olur, akşam boşum.",
+      "uk": "Можна завтра, увечері в мене вільно.",
+      "reviewed": false
+    },
+    "h12": {
+      "tr": "Harika! Hem konuşuruz hem de güleriz.",
+      "uk": "Чудово! І поговоримо, і посміємося.",
+      "reviewed": false,
+      "mark": "Harika! {Hem:1} konuşuruz {hem de:1} güleriz."
+    },
+    "h13": {
+      "tr": "Süper! Çıkmadan önce beni ara.",
+      "uk": "Супер! Зателефонуй мені перед виходом.",
+      "reviewed": false
+    },
+    "h14": {
+      "tr": "Acele et, yoksa filmin başını kaçırırız.",
+      "uk": "Поквапся, інакше пропустимо початок фільму.",
+      "reviewed": false,
+      "mark": "Acele et, {yoksa:1} filmin başını kaçırırız."
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "tabak",
+      "uk": "тарілка",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "taşımak",
+      "uk": "нести, переносити",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "birden",
+      "uk": "одразу, водночас",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "fal bakmak",
+      "uk": "ворожити",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "menü",
+      "uk": "меню",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "erken",
+      "uk": "рано",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "kalkmak",
+      "uk": "вставати",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "yıkamak",
+      "uk": "мити",
+      "phrase": "s2",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "biber",
+      "uk": "перець",
+      "phrase": "s2",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "doğramak",
+      "uk": "нарізати",
+      "phrase": "s2",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "eklemek",
+      "uk": "додавати",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "pişirmek",
+      "uk": "готувати, варити",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "karıştırmak",
+      "uk": "мішати, змішувати",
+      "phrase": "s6",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "tadına bakmak",
+      "uk": "куштувати",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "havuz",
+      "uk": "басейн",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "koşmak",
+      "uk": "бігати",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "güneşli",
+      "uk": "сонячний",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "üşümek",
+      "uk": "мерзнути",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "yırtık",
+      "uk": "порваний",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "mayo",
+      "uk": "купальник, плавки",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "pastane",
+      "uk": "кондитерська",
+      "phrase": "t7",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "kanepe",
+      "uk": "диван",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "güçlü",
+      "uk": "сильний",
+      "phrase": "m2",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "geniş",
+      "uk": "широкий",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "sökmek",
+      "uk": "знімати, відкручувати",
+      "phrase": "m4",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "duvar",
+      "uk": "стіна",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "çizmek",
+      "uk": "дряпати, малювати",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "dinlenmek",
+      "uk": "відпочивати",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "rahat",
+      "uk": "зручний",
+      "phrase": "m8",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Робота в кав’ярні",
+      "level": "A2",
+      "scene": "Нермін шукає офіціанта. Толга впевнений, що вміє майже все.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7"
+      ],
+      "lines": [
+        {
+          "who": "Нермін",
+          "phrase": "p1"
+        },
+        {
+          "who": "Толга",
+          "phrase": "p2"
+        },
+        {
+          "who": "Нермін",
+          "phrase": "p3"
+        },
+        {
+          "who": "Толга",
+          "phrase": "p4"
+        },
+        {
+          "who": "Нермін",
+          "phrase": "p5"
+        },
+        {
+          "who": "Толга",
+          "phrase": "p6"
+        },
+        {
+          "who": "Нермін",
+          "phrase": "p7"
+        },
+        {
+          "who": "Толга",
+          "phrase": "p8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Менемен по телефону",
+      "level": "A2",
+      "scene": "Арда хоче здивувати Селін сніданком і телефонує бабусі Фатмі.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s2",
+        "s4",
+        "s7"
+      ],
+      "words": [
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14"
+      ],
+      "lines": [
+        {
+          "who": "Арда",
+          "phrase": "s1"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "s2"
+        },
+        {
+          "who": "Арда",
+          "phrase": "s3"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "s4"
+        },
+        {
+          "who": "Арда",
+          "phrase": "s5"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "s6"
+        },
+        {
+          "who": "Арда",
+          "phrase": "s7"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "s8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Сто причин не бігати",
+      "level": "A2",
+      "scene": "Лале кличе Джана на тренування. Джан має відповідь на все.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t1",
+        "t2",
+        "t5"
+      ],
+      "words": [
+        "w15",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21"
+      ],
+      "lines": [
+        {
+          "who": "Лале",
+          "phrase": "t1"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t2"
+        },
+        {
+          "who": "Лале",
+          "phrase": "t3"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t4"
+        },
+        {
+          "who": "Лале",
+          "phrase": "t5"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t6"
+        },
+        {
+          "who": "Лале",
+          "phrase": "t7"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Диван на сходах",
+      "level": "A2",
+      "scene": "Гізем та Емре заносять диван на третій поверх. Тут усе разом: «можу», -(y)Ip і сполучники.",
+      "minutes": 3,
+      "notice": [
+        "m1",
+        "m4",
+        "m5"
+      ],
+      "words": [
+        "w22",
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29"
+      ],
+      "lines": [
+        {
+          "who": "Гізем",
+          "phrase": "m1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "m2"
+        },
+        {
+          "who": "Гізем",
+          "phrase": "m3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "m4"
+        },
+        {
+          "who": "Гізем",
+          "phrase": "m5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "m6"
+        },
+        {
+          "who": "Гізем",
+          "phrase": "m7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Можу, вмію. Суфікс -(y)Abil",
+      "suffixes": [
+        "-(y)Abil",
+        "-(y)AmA",
+        "-ebil",
+        "-abil"
+      ],
+      "keywords": [
+        "могти",
+        "вміти",
+        "можливість",
+        "не можу",
+        "bilmek",
+        "yeterlilik"
+      ],
+      "short": "Можу або вмію — -(y)Abil і закінчення часу: yapabilirim. Не можу — -(y)AmA: yapamam.",
+      "gist": "Суфікс -(y)Abil додає до дії значення «можу» або «вмію». У запереченні bil зникає, і лишається -(y)AmA: yapamam — «не можу зробити».",
+      "formula": [
+        "yap{abil:1}{ir:4}{im:3}",
+        "oku{yabil:1}{ir:4}{im:3}",
+        "yap{ama:2}{m:3}",
+        "bul{amı:2}{yor:4}{um:3}"
+      ],
+      "formulaNote": "yapabilirim — можу зробити; okuyabilirim — можу прочитати; yapamam — не можу зробити; bulamıyorum — зараз не можу знайти.",
+      "tables": [
+        {
+          "caption": "Після приголосних і голосних",
+          "head": [
+            "Дієслово",
+            "може",
+            "не може"
+          ],
+          "rows": [
+            [
+              "gelmek",
+              "gel{ebil:1}{ir:4}",
+              "gel{eme:2}{z:4}"
+            ],
+            [
+              "almak",
+              "al{abil:1}{ir:4}",
+              "al{ama:2}{z:4}"
+            ],
+            [
+              "görmek",
+              "gör{ebil:1}{ir:4}",
+              "gör{eme:2}{z:4}"
+            ],
+            [
+              "beklemek",
+              "bekle{yebil:1}{ir:4}",
+              "bekle{yeme:2}{z:4}"
+            ],
+            [
+              "okumak",
+              "oku{yabil:1}{ir:4}",
+              "oku{yama:2}{z:4}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Особи: yapmak",
+          "head": [
+            "Хто",
+            "можу",
+            "не можу"
+          ],
+          "rows": [
+            [
+              "ben",
+              "yap{abil:1}{ir:4}{im:3}",
+              "yap{ama:2}{m:3}"
+            ],
+            [
+              "sen",
+              "yap{abil:1}{ir:4}{sin:3}",
+              "yap{ama:2}{z:4}{sın:3}"
+            ],
+            [
+              "o",
+              "yap{abil:1}{ir:4}",
+              "yap{ama:2}{z:4}"
+            ],
+            [
+              "biz",
+              "yap{abil:1}{ir:4}{iz:3}",
+              "yap{ama:2}{yız:3}"
+            ],
+            [
+              "siz",
+              "yap{abil:1}{ir:4}{siniz:3}",
+              "yap{ama:2}{z:4}{sınız:3}"
+            ],
+            [
+              "onlar",
+              "yap{abil:1}{ir:4}{ler:3}",
+              "yap{ama:2}{z:4}{lar:3}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Інші часи: я",
+          "head": [
+            "Час",
+            "можу",
+            "не можу"
+          ],
+          "rows": [
+            [
+              "зараз",
+              "yap{abil:1}{iyor:4}{um:3}",
+              "yap{amı:2}{yor:4}{um:3}"
+            ],
+            [
+              "минулий",
+              "yap{abil:1}{di:4}{m:3}",
+              "yap{ama:2}{dı:4}{m:3}"
+            ],
+            [
+              "майбутній",
+              "yap{abil:1}{eceğ:4}{im:3}",
+              "yap{ama:2}{yacağ:4}{ım:3}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "gitmek: gid{ebil:1}{ir:4}",
+        "etmek: ed{ebil:1}{ir:4}",
+        "yemek: yi{yebil:1}{ir:4}",
+        "demek: di{yebil:1}{ir:4}"
+      ],
+      "examples": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "p4",
+        "p6"
+      ],
+      "confused": [
+        {
+          "text": "Окреме значення тієї самої форми — дозвіл. Girebilir miyim? — «Можна увійти?», oturabilirsiniz — «можете сідати». Приклади є в розмові «У бібліотеці», а в таблицях вище лише вміння й можливість."
+        },
+        {
+          "text": "yapmam — «не роблю» або «не робитиму», бо не хочу чи не маю такої звички. yapamam — «не можу зробити».",
+          "rule": "a2-4/r2"
+        },
+        {
+          "text": "Прохання yapar mısın? питає, чи людина це зробить. yapabilir misin? питає, чи вона зможе.",
+          "rule": "a2-4/r3"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Одна дія за одною: -(y)Ip",
+      "suffixes": [
+        "-(y)Ip",
+        "-ip",
+        "-ıp",
+        "-up",
+        "-üp"
+      ],
+      "keywords": [
+        "послідовність",
+        "дві дії",
+        "і потім",
+        "ve",
+        "bağlama"
+      ],
+      "short": "Є дві дії поспіль? Перша йде з -(y)Ip, а час і особу має лише друга: gidip uyuyacağım — «піду й ляжу спати».",
+      "gist": "Суфікс -(y)Ip з’єднує дії, які робить та сама людина одну за одною. Час, особа й прохання видно тільки на останньому дієслові.",
+      "formula": [
+        "al{ıp:1} geleceğim",
+        "otur{up:1} konuşalım",
+        "oku{yup:1} ver"
+      ],
+      "formulaNote": "alıp geleceğim — візьму й прийду; oturup konuşalım — сядьмо й поговорімо; okuyup ver — прочитай і віддай.",
+      "tables": [
+        {
+          "caption": "Після приголосних",
+          "head": [
+            "Дієслово",
+            "і…"
+          ],
+          "rows": [
+            [
+              "gelmek",
+              "gel{ip:1}"
+            ],
+            [
+              "almak",
+              "al{ıp:1}"
+            ],
+            [
+              "oturmak",
+              "otur{up:1}"
+            ],
+            [
+              "görmek",
+              "gör{üp:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після голосних",
+          "head": [
+            "Дієслово",
+            "і…"
+          ],
+          "rows": [
+            [
+              "beklemek",
+              "bekle{yip:1}"
+            ],
+            [
+              "yıkamak",
+              "yıka{yıp:1}"
+            ],
+            [
+              "okumak",
+              "oku{yup:1}"
+            ],
+            [
+              "yürümek",
+              "yürü{yüp:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "gitmek: gid{ip:1}",
+        "etmek: ed{ip:1}",
+        "yemek: yi{yip:1}"
+      ],
+      "examples": [
+        "y1",
+        "y2",
+        "y3",
+        "y4",
+        "y5",
+        "y6",
+        "s2",
+        "s4"
+      ],
+      "confused": [
+        {
+          "text": "ve з’єднує будь-які слова: çay ve kahve. -(y)Ip чіпляється лише до дієслова, і ve після нього не ставлять.",
+          "rule": "a2-6/r3"
+        },
+        {
+          "text": "Якщо важливо, що одна дія йде після іншої, кажуть -DIktAn sonra або простіше sonra: önce… sonra….",
+          "rule": "a2-2/r3"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Бо, тому, інакше: сполучники",
+      "suffixes": [
+        "ama",
+        "çünkü",
+        "bu yüzden",
+        "hem … hem de",
+        "ya … ya da",
+        "yoksa"
+      ],
+      "keywords": [
+        "сполучники",
+        "бо",
+        "тому",
+        "але",
+        "інакше",
+        "або",
+        "bağlaç"
+      ],
+      "short": "Причина йде після çünkü («бо»), наслідок — після bu yüzden («тому»). Yoksa попереджає: «інакше…».",
+      "gist": "Сполучники показують, як дві думки пов’язані: протиставлення, причина, наслідок, вибір чи попередження. Форма дієслова через них не змінюється, треба лише поставити слово на своє місце.",
+      "formula": [
+        "Gelmedim, {çünkü:1} işim vardı.",
+        "İşim vardı, {bu yüzden:1} gelmedim.",
+        "{hem:1} ucuz {hem de:1} güzel",
+        "{ya:1} çay {ya da:1} kahve"
+      ],
+      "formulaNote": "Мене не було, бо були справи. Були справи, тому мене не було. І дешево, і гарно. Або чай, або кава.",
+      "tables": [
+        {
+          "caption": "Що обрати",
+          "head": [
+            "Сполучник",
+            "Значення",
+            "Що йде далі"
+          ],
+          "rows": [
+            [
+              "{ama:1}",
+              "але",
+              "протилежна думка"
+            ],
+            [
+              "{çünkü:1}",
+              "бо, тому що",
+              "причина"
+            ],
+            [
+              "{bu yüzden:1}",
+              "тому",
+              "наслідок"
+            ],
+            [
+              "{yoksa:1}",
+              "інакше, а то",
+              "що станеться, якщо не послухати"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Парні сполучники",
+          "head": [
+            "Сполучник",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "{hem:1} … {hem de:1}",
+              "і …, і …",
+              "{hem:1} sıcak {hem de:1} yakın"
+            ],
+            [
+              "{ya:1} … {ya da:1}",
+              "або …, або …",
+              "{ya:1} bugün {ya da:1} yarın"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "z1",
+        "z2",
+        "z3",
+        "z4",
+        "z5",
+        "z6",
+        "t2",
+        "t5"
+      ],
+      "confused": [
+        {
+          "text": "Çünkü і bu yüzden дивляться в різні боки: після çünkü стоїть причина, після bu yüzden — наслідок."
+        },
+        {
+          "text": "Дві дії однієї людини поспіль коротше з’єднати через -(y)Ip.",
+          "rule": "a2-6/r2"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p8",
+      "q": "Чого Толга не може?",
+      "options": [
+        "Рано вставати",
+        "Носити тарілки",
+        "Прочитати меню"
+      ],
+      "optionsLang": "uk",
+      "why": "Yapamam — «не можу». Так він відповідає на запитання про ранній підйом.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "p4",
+      "q": "Толга зварить каву. А чого він не вміє?",
+      "options": [
+        "Ворожити",
+        "Мити посуд",
+        "Говорити англійською"
+      ],
+      "optionsLang": "uk",
+      "why": "Fal bakamam — «ворожити не вмію». У Туреччині ворожать на кавовій гущі.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "phrase": "x2",
+      "q": "Зв’язок поганий, голос друга зникає. Що скажеш?",
+      "options": [
+        "Seni duyamıyorum.",
+        "Seni duyabiliyorum.",
+        "Seni duymak istemiyorum."
+      ],
+      "why": "«Не можу почути»: duy-amı-yorum.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "x6",
+      "options": [
+        "abil",
+        "yebil",
+        "eme"
+      ],
+      "why": "Gitmek перед голосним має d: gid-. Після i йде e: gid-ebil-iriz. Форма з eme заперечує, і закінчення в неї інше.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "phrase": "x5",
+      "options": [
+        "emiyorum",
+        "abiliyorum",
+        "mıyorum"
+      ],
+      "why": "Не можу — -ama, а перед -yor виходить -amı: bul-amı-yorum. Форми bulmıyorum у турецькій немає.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "phrase": "x3",
+      "options": [
+        "amam",
+        "ebilirim",
+        "eceğim"
+      ],
+      "why": "Завадять справи, отже, «не зможу»: gel-emem. Після e йде e.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "phrase": "x4",
+      "accept": [
+        "Kaldıramıyorum bu kutuyu"
+      ],
+      "extra": [
+        "değil"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "phrase": "p1",
+      "accept": [
+        "Birden üç tabağı taşıyabilir misin"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "listen",
+      "phrase": "x1",
+      "options": [
+        "Ти можеш купити машину?",
+        "Ти не вмієш водити машину?"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "listen",
+      "phrase": "p6",
+      "options": [
+        "Трохи. Меню прочитати не можу.",
+        "Добре. Меню перекласти можу."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "type",
+      "phrase": "x5",
+      "accept": [
+        "Anahtarı bulamıyorum",
+        "Ben anahtarımı bulamıyorum"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "p2",
+      "q": "Тебе питають, чи зможеш нести три тарілки. Похвалися, що зможеш навіть чотири.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "s7",
+      "q": "Чому Селін лишилася без сніданку?",
+      "options": [
+        "Арда все з’їв",
+        "Менемен пригорів",
+        "Арда розбив яйця на підлогу"
+      ],
+      "optionsLang": "uk",
+      "why": "Hepsini yedim — «я все з’їв».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "phrase": "s4",
+      "q": "Що робити з помідорами?",
+      "options": [
+        "Додати й тушити",
+        "Помити й почистити",
+        "Нарізати й охолодити"
+      ],
+      "optionsLang": "uk",
+      "why": "Ekleyip pişir — «додай і туши».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "y1",
+      "options": [
+        "ip",
+        "up",
+        "yıp"
+      ],
+      "why": "Остання голосна a, тому ı: kapat-ıp. Після приголосного y не потрібен.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "gap",
+      "phrase": "y3",
+      "options": [
+        "ıp",
+        "üp",
+        "yup"
+      ],
+      "why": "Остання голосна u, тому otur-up.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "gap",
+      "phrase": "y5",
+      "options": [
+        "up",
+        "yıp",
+        "yip"
+      ],
+      "why": "Oku закінчується на голосний, тож потрібен y, а після u йде u: oku-yup.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "phrase": "s2",
+      "accept": [
+        "Aferin Biberleri önce yıkayıp doğra"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "phrase": "y6",
+      "extra": [
+        "gitti"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "listen",
+      "phrase": "y4",
+      "options": [
+        "Прийду й прийму душ.",
+        "Поїм і прийду."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "listen",
+      "phrase": "s6",
+      "options": [
+        "Так, клади! Розбий яйця й посоли.",
+        "Ні, не клади! Помий яйця й почекай."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "type",
+      "phrase": "y3",
+      "accept": [
+        "Hadi oturup konuşalım",
+        "Oturalım ve konuşalım"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "y2",
+      "q": "Довгий день позаду. Скажи, що поїдеш додому й ляжеш спати.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "y1",
+      "q": "Попроси друга зачинити двері й вийти.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "t8",
+      "q": "Що переконало Джана вийти з дому?",
+      "options": [
+        "Кондитерська",
+        "Сонячна погода",
+        "Нові кросівки"
+      ],
+      "optionsLang": "uk",
+      "why": "Щойно він чує про pastane, то вже боїться запізнитися: yoksa geç kalacağız.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "choice",
+      "phrase": "t5",
+      "q": "Чим Лале хвалить басейн?",
+      "options": [
+        "Там тепло й близько",
+        "Там дешево й тихо",
+        "Там тепло й мало людей"
+      ],
+      "optionsLang": "uk",
+      "why": "Hem sıcak hem de yakın — «і тепло, і близько».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "z1",
+      "options": [
+        "bu yüzden",
+        "yoksa",
+        "ya da"
+      ],
+      "why": "Далі стоїть причина: автобус не приїхав. Причину вводить çünkü.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "gap",
+      "phrase": "z2",
+      "options": [
+        "çünkü",
+        "yoksa",
+        "ama"
+      ],
+      "why": "Лишитися вдома — це наслідок головного болю, тому bu yüzden.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "gap",
+      "phrase": "z3",
+      "options": [
+        "çünkü",
+        "bu yüzden",
+        "hem de"
+      ],
+      "why": "Це попередження: «інакше пропустимо». Потрібне yoksa.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "order",
+      "phrase": "z4",
+      "accept": [
+        "Hem güzel hem de ucuz"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "z6",
+      "extra": [
+        "çünkü"
+      ],
+      "accept": [
+        "Küçük ama rahat evimiz"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "t3",
+      "options": [
+        "Тепло, але вітряно. Візьми шапку, інакше змерзнеш.",
+        "Холодно, але сонячно. Зніми шапку, інакше спітнієш."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "z5",
+      "options": [
+        "Я вип’ю і чаю, і кави.",
+        "Я не п’ю ні чаю, ні кави."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "type",
+      "phrase": "z4",
+      "accept": [
+        "Hem ucuz hem güzel"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "z5",
+      "q": "Офіціант питає, що ти питимеш. Скажи, що або чай, або каву.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "z3",
+      "q": "Автобус ось-ось поїде. Поквап друга, інакше ви його пропустите.",
+      "hint": "kaçırmak — пропустити",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "m8",
+      "q": "Що врешті пропонує Емре?",
+      "options": [
+        "Лишити диван на сходах",
+        "Продати диван",
+        "Покликати друзів"
+      ],
+      "optionsLang": "uk",
+      "why": "Burada kalabilir — «може лишитися тут», а сидять вони на сходах.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "m3",
+      "q": "Чому диван не проходить у двері?",
+      "options": [
+        "Він надто широкий",
+        "Він надто важкий",
+        "Двері зачинені"
+      ],
+      "optionsLang": "uk",
+      "why": "Çok geniş — «надто широкий».",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "q1",
+      "options": [
+        "yoksa",
+        "bu yüzden",
+        "ya da"
+      ],
+      "why": "Шумні сусіди — причина, тому çünkü.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "q3",
+      "options": [
+        "ebil",
+        "yabil",
+        "abil"
+      ],
+      "why": "Bekle закінчується на голосний, тож потрібен y, а після e йде e: bekle-yebil-ir.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e41",
+      "type": "order",
+      "phrase": "m4",
+      "accept": [
+        "O zaman ayaklarını söküp deneyelim tekrar"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e42",
+      "type": "order",
+      "phrase": "m2",
+      "accept": [
+        "Taşıyabiliriz çünkü çok güçlüyüm ben"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e43",
+      "type": "listen",
+      "phrase": "m5",
+      "options": [
+        "Обережно, інакше впадеш зі сходів!",
+        "Не бійся, стіну вже пофарбували!"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e44",
+      "type": "listen",
+      "phrase": "m6",
+      "options": [
+        "Ох, важкий, але маленький! Сядьмо й перепочиньмо.",
+        "Ох, і важкий, і великий! Гукнімо когось і підіймаймо."
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e45",
+      "type": "type",
+      "phrase": "m7",
+      "accept": [
+        "Bari rahat mı",
+        "Rahat mı"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e46",
+      "type": "say",
+      "phrase": "q2",
+      "q": "Друг ніяк не наважиться. Скажи: або зараз, або нехай лишає на завтра.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "q3",
+      "q": "Ти ще збираєшся. Запитай друга, чи зможе він зачекати на тебе п’ять хвилин.",
+      "unit": "u4",
+      "rule": "r1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A2",
+      "title": "У бібліотеці",
+      "scene": "Ти вперше в міській бібліотеці. Тут -(y)Abil просить дозволу: «можна?».",
+      "partner": "Бібліотекарка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d2",
+              "next": "n3"
+            },
+            {
+              "phrase": "d3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Вибачте, сьогодні ми зачинені."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d5",
+              "next": "n6"
+            },
+            {
+              "phrase": "d6",
+              "next": "n7"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d7",
+              "next": "n8"
+            },
+            {
+              "phrase": "d8",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Ні, цей стіл для працівників."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d9",
+              "next": "n3"
+            },
+            {
+              "phrase": "d10",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Дякую. Ще п’ять хвилин, будь ласка."
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d11",
+              "next": "n9"
+            },
+            {
+              "phrase": "d12",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Тоді зателефонуйте завтра."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d14",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d13",
+              "next": null
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d15",
+              "next": null
+            },
+            {
+              "phrase": "d16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Можна, але тільки надворі."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A2",
+      "title": "Дорога до музею",
+      "scene": "Ти в незнайомому місті. Запитай дорогу в перехожого.",
+      "partner": "Перехожий",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g2",
+              "next": "n3"
+            },
+            {
+              "phrase": "g3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Ідіть прямо й поверніть праворуч."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g6",
+              "next": "n7"
+            },
+            {
+              "phrase": "g7",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Година, краще візьміть таксі."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g8",
+              "next": "n7"
+            },
+            {
+              "phrase": "g9",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Сядьте на автобус і вийдіть на кінцевій."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g10",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g11",
+              "next": null
+            },
+            {
+              "phrase": "g12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ні, сьогодні він зачинений."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A2",
+      "title": "Плани на вечір",
+      "scene": "Дефне кличе тебе провести вечір разом.",
+      "partner": "Дефне",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h1",
+              "next": "n2"
+            },
+            {
+              "phrase": "h2",
+              "next": "n2b"
+            }
+          ],
+          "distractors": [
+            "Зможеш сьогодні ввечері мені зателефонувати?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h3",
+              "next": "n3b"
+            },
+            {
+              "phrase": "h4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n2b": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h3",
+              "next": "n3"
+            },
+            {
+              "phrase": "h4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h5",
+              "next": "n5"
+            },
+            {
+              "phrase": "h6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Тоді краще зустріньмося завтра."
+          ]
+        },
+        "n3b": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h5",
+              "next": "n5"
+            },
+            {
+              "phrase": "h14",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Тоді краще зустріньмося завтра."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h7",
+              "next": "n6"
+            },
+            {
+              "phrase": "h8",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Шкода. Тоді підемо без тебе."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h10",
+              "next": "n7"
+            },
+            {
+              "phrase": "h11",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h12",
+              "next": null
+            },
+            {
+              "phrase": "h13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Шкода! Тоді іншим разом."
+          ]
+        }
+      }
+    }
+  ]
+}

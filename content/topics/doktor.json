@@ -1,0 +1,2351 @@
+{
+  "format": 1,
+  "phrases": {
+    "a1": {
+      "tr": "Poliklinik, buyurun.",
+      "uk": "Поліклініка, слухаю вас.",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Merhaba, randevu için arıyorum.",
+      "uk": "Добрий день, телефоную, щоб записатися.",
+      "reviewed": false
+    },
+    "a3": {
+      "tr": "Hangi doktor için?",
+      "uk": "До якого лікаря?",
+      "reviewed": false
+    },
+    "a4": {
+      "tr": "Dahiliye için. Üç gündür öksürüyorum.",
+      "uk": "До терапевта. Кашляю вже три дні.",
+      "reviewed": false
+    },
+    "a5": {
+      "tr": "Geçmiş olsun. Perşembe saat ikide yer var.",
+      "uk": "Одужуйте. Є місце в четвер о другій.",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Perşembe çalışıyorum. Cuma günü var mı?",
+      "uk": "У четвер я працюю. А в п’ятницю є?",
+      "reviewed": false
+    },
+    "a7": {
+      "tr": "Cuma sabah dokuz buçukta yer var.",
+      "uk": "У п’ятницю є місце о пів на десяту ранку.",
+      "reviewed": false,
+      "gap": "Cuma sabah dokuz buçuk{ta} yer var."
+    },
+    "a8": {
+      "tr": "Tamam, öksürüğüm ve ben geliyoruz!",
+      "uk": "Добре, ми з кашлем прийдемо!",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "Daha önce geldiniz mi?",
+      "uk": "Ви вже були в нас?",
+      "reviewed": false
+    },
+    "b2": {
+      "tr": "Göz doktoru için.",
+      "uk": "До окуліста.",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Dahiliye için, lütfen.",
+      "uk": "До терапевта, будь ласка.",
+      "reviewed": false
+    },
+    "b4": {
+      "tr": "Evet, geçen yıl geldim.",
+      "uk": "Так, торік.",
+      "reviewed": false
+    },
+    "b5": {
+      "tr": "Hayır, ilk kez geliyorum.",
+      "uk": "Ні, це вперше.",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Yarın saat üçte yer var.",
+      "uk": "Є місце завтра о третій.",
+      "reviewed": false
+    },
+    "b7": {
+      "tr": "Bu hafta yer yok. Pazartesi var.",
+      "uk": "На цей тиждень місць немає. Є в понеділок.",
+      "reviewed": false
+    },
+    "b8": {
+      "tr": "Olur, yarın üçte geliyorum.",
+      "uk": "Гаразд, прийду завтра о третій.",
+      "reviewed": false
+    },
+    "b10": {
+      "tr": "Olur, pazartesi geliyorum.",
+      "uk": "Гаразд, прийду в понеділок.",
+      "reviewed": false
+    },
+    "b11": {
+      "tr": "Tamam, randevunuz hazır. Geçmiş olsun.",
+      "uk": "Добре, вас записано. Одужуйте.",
+      "reviewed": false
+    },
+    "b12": {
+      "tr": "Tamam. Kimliğinizi unutmayın.",
+      "uk": "Добре. Не забудьте посвідчення.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "unutmayın — «не забудьте»: -ma заперечує, -yın звертається на «ви»."
+    },
+    "c1": {
+      "tr": "Buyurun, şikâyetiniz ne?",
+      "uk": "Слухаю, на що скаржитеся?",
+      "reviewed": false
+    },
+    "c2": {
+      "tr": "Boğazım ağrıyor ve öksürüyorum.",
+      "uk": "У мене болить горло, і я кашляю.",
+      "reviewed": false,
+      "gap": "Boğaz{ım} ağrıyor ve öksürüyorum."
+    },
+    "c3": {
+      "tr": "Ateşiniz var mı?",
+      "uk": "Температура є?",
+      "reviewed": false
+    },
+    "c4": {
+      "tr": "Dün akşam vardı, bugün yok.",
+      "uk": "Учора ввечері була, сьогодні немає.",
+      "reviewed": false
+    },
+    "c5": {
+      "tr": "Boğazınıza bakıyorum. Aaa!",
+      "uk": "Подивлюся ваше горло. А-а-а!",
+      "reviewed": false
+    },
+    "c6": {
+      "tr": "Aaa! Çok kötü mü?",
+      "uk": "А-а-а! Дуже погано?",
+      "reviewed": false
+    },
+    "c7": {
+      "tr": "Hayır, boğazınız biraz kırmızı.",
+      "uk": "Ні, горло трохи червоне.",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Oh, çok korktum!",
+      "uk": "Ху, ну й страшно було!",
+      "reviewed": false
+    },
+    "d1": {
+      "tr": "Merhaba, bugün iyi değilim.",
+      "uk": "Добрий день, мені сьогодні недобре.",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Geçmiş olsun. Nereniz ağrıyor?",
+      "uk": "Одужуйте. Що у вас болить?",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Başım ağrıyor.",
+      "uk": "У мене болить голова.",
+      "reviewed": false
+    },
+    "d5": {
+      "tr": "Karnım ağrıyor.",
+      "uk": "У мене болить живіт.",
+      "reviewed": false
+    },
+    "d6": {
+      "tr": "Ne zaman başladı?",
+      "uk": "Коли це почалося?",
+      "reviewed": false
+    },
+    "d8": {
+      "tr": "Evet, otuz sekiz.",
+      "uk": "Так, тридцять вісім.",
+      "reviewed": false
+    },
+    "d9": {
+      "tr": "Hayır, ateşim yok.",
+      "uk": "Ні, температури немає.",
+      "reviewed": false
+    },
+    "d10": {
+      "tr": "Dün akşam başladı.",
+      "uk": "Учора ввечері.",
+      "reviewed": false
+    },
+    "d12": {
+      "tr": "Anladım. Şimdi sizi muayene ediyorum.",
+      "uk": "Зрозуміло. Зараз я вас огляну.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Tamam, bir kan testi yapıyoruz.",
+      "uk": "Добре, зробимо аналіз крові.",
+      "reviewed": false
+    },
+    "m1": {
+      "tr": "Merhaba, reçetem telefonda. Kodu söyleyeyim mi?",
+      "uk": "Добрий день, рецепт у мене в телефоні. Сказати код?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "söyleyeyim mi? — «мені сказати?», пропозиція своєї дії."
+    },
+    "m2": {
+      "tr": "Evet, lütfen. Kimliğinizi de alayım.",
+      "uk": "Так, будь ласка. І посвідчення дайте, будь ласка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alayım — дослівно «візьму-но». Так у крамницях і установах ввічливо просять щось дати."
+    },
+    "m3": {
+      "tr": "Bu şurubu günde üç kez için.",
+      "uk": "Пийте цей сироп тричі на день.",
+      "reviewed": false,
+      "gap": "Bu şurubu günde üç kez iç{in}.",
+      "level": "A2",
+      "note": "günde üç kez — «тричі на день». için тут — «пийте», прохання на «ви» від içmek."
+    },
+    "m4": {
+      "tr": "Yemekten önce mi içeceğim, sonra mı?",
+      "uk": "Пити до їжі чи після?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-ten önce — «до», sonra — «після». içeceğim — «питиму», майбутній час."
+    },
+    "m5": {
+      "tr": "Sonra. Kullanmadan önce şişeyi çalkalayın.",
+      "uk": "Після. Перед уживанням збовтайте пляшечку.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-madan önce — «перш ніж»: kullanmadan önce, «перед уживанням». çalkalayın — «збовтайте»."
+    },
+    "m6": {
+      "tr": "Tadı acı mı? Acı ilaç içemem.",
+      "uk": "Він гіркий на смак? Гірких ліків я не вип’ю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "içemem — «не можу пити»: -emem заперечує можливість."
+    },
+    "m7": {
+      "tr": "Hayır, çilekli. Çocuklar çok sever.",
+      "uk": "Ні, полуничний. Діти його дуже люблять.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çilekli — «з полуницею»: -li означає «з чимось». sever — «люблять», узагалі, завжди."
+    },
+    "m8": {
+      "tr": "O zaman ben de çocuk gibi içerim!",
+      "uk": "Тоді і я питиму, як дитина!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çocuk gibi — «як дитина». içerim — «вип’ю», обіцянка."
+    },
+    "f1": {
+      "tr": "Merhaba, öksürük için bir şey istiyorum.",
+      "uk": "Добрий день, мені щось від кашлю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "öksürük için — «від кашлю», дослівно «для кашлю». istiyorum — «хочу»."
+    },
+    "f2": {
+      "tr": "Merhaba, bu ilacı almak istiyorum.",
+      "uk": "Добрий день, хочу купити ці ліки.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "almak istiyorum — «хочу взяти, купити». ilaç → ilacı: ç переходить у c."
+    },
+    "f4": {
+      "tr": "Şurup mu istersiniz, pastil mi?",
+      "uk": "Вам сироп чи пастилки?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "istersiniz — «бажаєте»: з -er питання звучить ввічливіше."
+    },
+    "f5": {
+      "tr": "Reçeteniz var mı? Kodu alayım.",
+      "uk": "Рецепт є? Скажіть, будь ласка, код.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alayım — дослівно «візьму-но». Так ввічливо просять щось дати або назвати."
+    },
+    "f6": {
+      "tr": "Maalesef kalmadı. Akşam gelecek.",
+      "uk": "На жаль, закінчилися. Привезуть увечері.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kalmadı — «не лишилося». gelecek — «прийде», тут «привезуть»."
+    },
+    "f9": {
+      "tr": "Şurup alayım.",
+      "uk": "Візьму сироп.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alayım — «візьму», так зазвичай роблять вибір у крамниці."
+    },
+    "f10": {
+      "tr": "Evet, kod burada, buyurun.",
+      "uk": "Так, ось код, прошу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kod — код електронного рецепта. buyurun — «прошу», коли щось подають."
+    },
+    "f11": {
+      "tr": "Hayır, reçetem yok.",
+      "uk": "Ні, рецепта в мене немає.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "reçetem yok — «у мене немає рецепта»: -m означає «мій»."
+    },
+    "f13": {
+      "tr": "Buyurun. Kullanmadan önce prospektüsü okuyun.",
+      "uk": "Прошу. Перед уживанням прочитайте інструкцію.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "prospektüs — інструкція, що лежить у коробці з ліками. -madan önce — «перш ніж»."
+    },
+    "f14": {
+      "tr": "Buyurun. Kutunun üstüne yazdım: günde iki kez.",
+      "uk": "Прошу. На коробці все написано: двічі на день.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazdım — «я написав, написала»: в аптеці часто пишуть від руки, скільки разів приймати."
+    },
+    "f17": {
+      "tr": "Bu ilacı reçetesiz veremem.",
+      "uk": "Без рецепта я цих ліків не дам.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "reçetesiz — «без рецепта»: -siz. veremem — «не можу дати»."
+    },
+    "f18": {
+      "tr": "O zaman önce doktora gidin.",
+      "uk": "Тоді спершу йдіть до лікаря.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gidin — «ідіть» від gitmek: t переходить у d."
+    },
+    "g1": {
+      "tr": "Gözlük kullanıyor musunuz?",
+      "uk": "Ви носите окуляри?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gözlük kullanmak — «носити окуляри», дослівно «користуватися»."
+    },
+    "g2": {
+      "tr": "Hayır, ama uzağı iyi göremiyorum.",
+      "uk": "Ні, але вдалину бачу погано.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "göremiyorum — «не можу бачити». uzağı — «далеке», від uzak: k переходить у ğ."
+    },
+    "g3": {
+      "tr": "Sağ gözünüzü kapatın. Bu harfi okuyabiliyor musunuz?",
+      "uk": "Закрийте праве око. Можете прочитати цю літеру?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kapatın — «закрийте». okuyabiliyor musunuz? — «чи можете прочитати»."
+    },
+    "g4": {
+      "tr": "Galiba B. Belki de sekiz.",
+      "uk": "Здається, B. А може, вісім.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "galiba — «здається», belki de — «а може». Обидва слова додають сумніву."
+    },
+    "g5": {
+      "tr": "Orada sayı yok, sadece harf var.",
+      "uk": "Цифр там немає, лише літери.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sadece — «лише». sayı — «число, цифра»."
+    },
+    "g6": {
+      "tr": "O zaman galiba gözlük alacağım.",
+      "uk": "Тоді, мабуть, доведеться купити окуляри.",
+      "reviewed": false,
+      "gap": "O zaman galiba gözlük al{acağ}ım.",
+      "level": "A2",
+      "note": "alacağım — «куплю», майбутній час. o zaman — «тоді»."
+    },
+    "g7": {
+      "tr": "Önce damla damlatalım, sonra tekrar bakarız.",
+      "uk": "Спершу закрапаймо краплі, а потім глянемо ще раз.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "damlatalım — «закрапаймо», пропозиція на «ми». bakarız — «глянемо»."
+    },
+    "g8": {
+      "tr": "Damladan sonra araba kullanabilir miyim?",
+      "uk": "Після крапель можна за кермо?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "damladan sonra — «після крапель». kullanabilir miyim? — «чи можна мені». araba kullanmak — «кермувати»."
+    },
+    "g9": {
+      "tr": "Hayır, birkaç saat bulanık göreceksiniz.",
+      "uk": "Ні, кілька годин ви бачитимете нечітко.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "göreceksiniz — «ви бачитимете», майбутній час. bulanık — «нечіткий, мутний»."
+    },
+    "h1": {
+      "tr": "Merhaba, gözlerim kızardı.",
+      "uk": "Добрий день, у мене почервоніли очі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kızarmak — «червоніти»: gözlerim kızardı, «мої очі почервоніли»."
+    },
+    "h2": {
+      "tr": "Merhaba, yakını iyi göremiyorum.",
+      "uk": "Добрий день, я погано бачу зблизька.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "göremiyorum — «не можу бачити». yakını — «близьке»."
+    },
+    "h3": {
+      "tr": "Kaşınıyor mu, yanıyor mu?",
+      "uk": "Сверблять чи печуть?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kaşınmak — «свербіти», yanmak — «пекти, горіти»."
+    },
+    "h4": {
+      "tr": "Lens takıyor musunuz?",
+      "uk": "Ви носите лінзи?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "takmak — «надягати, носити» про лінзи, окуляри, прикраси."
+    },
+    "h5": {
+      "tr": "Hem kaşınıyor hem yanıyor.",
+      "uk": "І сверблять, і печуть.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hem… hem… — «і… і…»."
+    },
+    "h7": {
+      "tr": "Hayır, lens takmıyorum.",
+      "uk": "Ні, лінз не ношу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "takmıyorum — «не ношу»: заперечення -mı перед -yor."
+    },
+    "h8": {
+      "tr": "Size bir damla yazacağım.",
+      "uk": "Я випишу вам краплі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazmak — «писати», у лікаря «виписати». -acağım — майбутній час."
+    },
+    "h10": {
+      "tr": "Küçük yazıları okuyabiliyor musunuz?",
+      "uk": "Дрібний текст можете прочитати?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "okuyabiliyor musunuz? — «чи можете читати». küçük yazı — «дрібний шрифт»."
+    },
+    "h11": {
+      "tr": "Hayır, harfler çok bulanık.",
+      "uk": "Ні, літери дуже нечіткі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bulanık — «нечіткий, мутний». harfler — множина від harf."
+    },
+    "h12": {
+      "tr": "Evet, ama gözlüğüm çok eski.",
+      "uk": "Так, але мої окуляри дуже старі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gözlük → gözlüğüm, «мої окуляри»: k переходить у ğ. Турецькою це однина."
+    },
+    "h13": {
+      "tr": "Şimdi ekrana bakın ve harfleri okuyun.",
+      "uk": "Тепер дивіться на екран і читайте літери.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bakın, okuyun — прохання на «ви». bakmak вимагає -a: ekrana."
+    },
+    "h14": {
+      "tr": "Gözlerinizi ölçelim.",
+      "uk": "Перевірмо ваш зір.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ölçmek — «міряти». Про перевірку зору кажуть «поміряти очі»."
+    },
+    "i1": {
+      "tr": "Baş ağrınız ne kadar sürüyor?",
+      "uk": "Скільки триває ваш головний біль?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sürmek — «тривати». baş ağrınız — «ваш головний біль»: baş ağrısı + «ваш»."
+    },
+    "i2": {
+      "tr": "Bazen bir saat, bazen bütün gün.",
+      "uk": "Іноді годину, іноді весь день.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bazen… bazen… — «іноді… іноді…». bütün gün — «весь день»."
+    },
+    "i3": {
+      "tr": "Zonkluyor mu, yoksa baskı gibi mi?",
+      "uk": "Пульсує чи радше тисне?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yoksa — «чи» між двома варіантами. baskı gibi — «як тиск»."
+    },
+    "i4": {
+      "tr": "Zonkluyor. Işık da beni rahatsız ediyor.",
+      "uk": "Пульсує. І світло мені заважає.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "rahatsız etmek — «турбувати, заважати». beni — «мене»."
+    },
+    "i5": {
+      "tr": "Geceleri kaç saat uyuyorsunuz?",
+      "uk": "Скільки годин ви спите вночі?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "geceleri — «ночами, щоночі»."
+    },
+    "i6": {
+      "tr": "Beş saat. Üst komşum davul almış.",
+      "uk": "П’ять годин. Сусід згори, виявляється, купив барабан.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "almış — «виявляється, купив»: -mış каже, що про барабан стало зрозуміло зі звуку."
+    },
+    "i7": {
+      "tr": "Ağrı saatlerini bir deftere yazın, sonra birlikte bakalım.",
+      "uk": "Записуйте години болю в зошит, а потім разом подивимося.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazın — «записуйте». birlikte bakalım — «погляньмо разом»."
+    },
+    "i8": {
+      "tr": "Davul saatlerini de yazayım mı?",
+      "uk": "А години барабана теж записувати?",
+      "reviewed": false,
+      "gap": "Davul saatlerini de yaz{ayım} mı?",
+      "level": "A2",
+      "note": "yazayım mı? — «мені записувати?» de — «теж»."
+    },
+    "j1": {
+      "tr": "Merhaba, sık sık başım ağrıyor.",
+      "uk": "Добрий день, у мене часто болить голова.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sık sık — «часто»: слово повторюють, щоб підсилити."
+    },
+    "j2": {
+      "tr": "Merhaba, bazen başım dönüyor.",
+      "uk": "Добрий день, у мене іноді паморочиться в голові.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "başım dönüyor — дослівно «моя голова крутиться»."
+    },
+    "j3": {
+      "tr": "Ağrı tam nerede?",
+      "uk": "Де саме болить?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tam nerede? — «де саме?»"
+    },
+    "j4": {
+      "tr": "Genelde ne zaman oluyor?",
+      "uk": "Коли це зазвичай буває?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "genelde — «зазвичай». olmak тут — «траплятися»."
+    },
+    "j6": {
+      "tr": "Başımın sağ tarafında.",
+      "uk": "З правого боку голови.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "başımın sağ tarafı — «правий бік моєї голови», -nda показує місце."
+    },
+    "j8": {
+      "tr": "Ayağa kalktıktan sonra oluyor.",
+      "uk": "Після того, як встаю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kalktıktan sonra — «після того як встану». ayağa kalkmak — «встати на ноги»."
+    },
+    "j10": {
+      "tr": "Ellerinizde uyuşma oluyor mu?",
+      "uk": "Руки у вас німіють?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "uyuşma — «оніміння». ellerinizde — «у ваших руках»."
+    },
+    "j11": {
+      "tr": "Altı saat kadar, ama kötü uyuyorum.",
+      "uk": "Годин шість, але сплю погано.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "altı saat kadar — «близько шести годин»: kadar після числа означає «приблизно»."
+    },
+    "j12": {
+      "tr": "Evet, bazen parmaklarım uyuşuyor.",
+      "uk": "Так, іноді німіють пальці.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "uyuşmak — «німіти, терпнути». parmaklarım — «мої пальці»."
+    },
+    "j13": {
+      "tr": "Hayır, öyle bir şey yok.",
+      "uk": "Ні, такого немає.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "öyle bir şey — «щось таке»."
+    },
+    "j15": {
+      "tr": "Bir MR isteyeceğim, sonra tekrar konuşuruz.",
+      "uk": "Я призначу МРТ, а потім ще раз поговоримо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "MR — МРТ, читається «ем-ар». isteyeceğim — дослівно «попрошу»."
+    },
+    "k1": {
+      "tr": "İlaca alerjim var.",
+      "uk": "У мене алергія на ліки.",
+      "reviewed": false
+    },
+    "k2": {
+      "tr": "Acil servis nerede?",
+      "uk": "Де відділення невідкладної допомоги?",
+      "reviewed": false
+    },
+    "k3": {
+      "tr": "Ambulans çağırın, lütfen!",
+      "uk": "Викличте швидку, будь ласка!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çağırın — «викличте», прохання на «ви» від çağırmak."
+    },
+    "st1p1": {
+      "tr": "Marta üç gündür öksürüyor.",
+      "uk": "Марта кашляє вже три дні.",
+      "reviewed": false
+    },
+    "st1p2": {
+      "tr": "Bugün işe gitmedi, doktora gitti.",
+      "uk": "Сьогодні вона пішла не на роботу, а до лікаря.",
+      "reviewed": false
+    },
+    "st1p3": {
+      "tr": "Randevusu saat ondaydı.",
+      "uk": "Запис у неї був на десяту.",
+      "reviewed": false
+    },
+    "st1p4": {
+      "tr": "Doktor sordu: “Ateşiniz var mı?”",
+      "uk": "Лікар запитав: «Температура є?»",
+      "reviewed": false
+    },
+    "st1p5": {
+      "tr": "Marta’nın ateşi yoktu, ama boğazı kırmızıydı.",
+      "uk": "Температури в Марти не було, але горло було червоне.",
+      "reviewed": false
+    },
+    "st1p6": {
+      "tr": "Doktor bir şurup yazdı.",
+      "uk": "Лікар виписав сироп.",
+      "reviewed": false
+    },
+    "st1p7": {
+      "tr": "“Çok su için ve evde dinlenin” dedi.",
+      "uk": "«Пийте багато води й відпочивайте вдома», — сказав він.",
+      "reviewed": false
+    },
+    "st1p8": {
+      "tr": "Marta eve geldi ve çay yaptı.",
+      "uk": "Марта прийшла додому й заварила чаю.",
+      "reviewed": false
+    },
+    "st1p9": {
+      "tr": "Akşam annesi telefon etti: “Kızım, çorba iç!”",
+      "uk": "Увечері зателефонувала мама: «Доню, їж суп!»",
+      "reviewed": false
+    },
+    "st1p10": {
+      "tr": "Annesi doktor değil, ama her şeyi biliyor!",
+      "uk": "Мама не лікарка, але все знає!",
+      "reviewed": false
+    },
+    "st2p1": {
+      "tr": "Sofiya’nın başı bir haftadır ağrıyor.",
+      "uk": "У Софії вже тиждень болить голова.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bir haftadır — «уже тиждень»: -dır показує тривалість."
+    },
+    "st2p2": {
+      "tr": "Önce eczaneye gidip ağrı kesici istedi.",
+      "uk": "Спершу вона пішла в аптеку й попросила знеболювальне.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gidip — «пішла і…», ağrı kesici — знеболювальне."
+    },
+    "st2p3": {
+      "tr": "Eczacı, “Bir hafta uzun, doktora gidin” dedi.",
+      "uk": "Аптекар сказав: «Тиждень — це довго, йдіть до лікаря».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gidin — прохання на «ви»."
+    },
+    "st2p4": {
+      "tr": "Nörolog sordu: “Günde kaç saat bilgisayara bakıyorsunuz?”",
+      "uk": "Невролог запитав: «Скільки годин на день ви дивитеся в комп’ютер?»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "günde — «на день»."
+    },
+    "st2p5": {
+      "tr": "Sofiya biraz düşündü: “On saat, bazen on iki.”",
+      "uk": "Софія трохи подумала: «Десять годин, іноді дванадцять».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "düşünmek — думати, bazen — іноді."
+    },
+    "st2p6": {
+      "tr": "Nörolog onu göz doktoruna gönderdi.",
+      "uk": "Невролог відправив її до окуліста.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "göndermek — відправляти, куди — з -(y)A."
+    },
+    "st2p7": {
+      "tr": "Göz doktoru harfleri gösterdi, ama Sofiya son satırı okuyamadı.",
+      "uk": "Окуліст показав літери, але останнього рядка Софія прочитати не змогла.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "okuyamadı — «не змогла прочитати»: -ama означає неможливість."
+    },
+    "st2p8": {
+      "tr": "Birkaç gün sonra yeni gözlüğünü taktı ve baş ağrısı geçti.",
+      "uk": "За кілька днів вона одягла нові окуляри, і голова перестала боліти.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gözlük takmak — одягати окуляри, geçmek — минати."
+    },
+    "st2p9": {
+      "tr": "Şimdi her şeyi çok iyi görüyor.",
+      "uk": "Тепер вона все дуже добре бачить.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "her şey — «усе»."
+    },
+    "st2p10": {
+      "tr": "Eve gelip mutfağa baktı: “Eyvah, burası ne kadar tozluymuş!”",
+      "uk": "Вона прийшла додому, глянула на кухню: «Ой, скільки ж тут пилюки!»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tozluymuş — «виявляється, запилене»: -(y)mış передає несподіванку."
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "randevu",
+      "uk": "запис на прийом",
+      "phrase": "a2",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "aramak",
+      "uk": "телефонувати; шукати",
+      "phrase": "a2",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "dahiliye",
+      "uk": "терапія (відділення)",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "öksürmek",
+      "uk": "кашляти",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "yer",
+      "uk": "місце",
+      "phrase": "a5",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "şikâyet",
+      "uk": "скарга",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "boğaz",
+      "uk": "горло",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "ağrımak",
+      "uk": "боліти",
+      "phrase": "d4",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "ateş",
+      "uk": "температура; вогонь",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "kırmızı",
+      "uk": "червоний",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "reçete",
+      "uk": "рецепт на ліки",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "şurup",
+      "uk": "сироп",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "şişe",
+      "uk": "пляшка",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "kullanmak",
+      "uk": "користуватися, приймати (ліки)",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "çalkalamak",
+      "uk": "збовтувати",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "acı",
+      "uk": "гіркий; гострий",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "gözlük",
+      "uk": "окуляри",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "uzak",
+      "uk": "далекий",
+      "phrase": "g2",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "harf",
+      "uk": "літера",
+      "phrase": "g3",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "sayı",
+      "uk": "число, цифра",
+      "phrase": "g5",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "damla",
+      "uk": "крапля; краплі",
+      "phrase": "g7",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "bulanık",
+      "uk": "нечіткий, мутний",
+      "phrase": "g9",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "baş ağrısı",
+      "uk": "головний біль",
+      "phrase": "i1",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "sürmek",
+      "uk": "тривати",
+      "phrase": "i1",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "zonklamak",
+      "uk": "пульсувати (про біль)",
+      "phrase": "i3",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "rahatsız etmek",
+      "uk": "заважати, турбувати",
+      "phrase": "i4",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "uyumak",
+      "uk": "спати",
+      "phrase": "i5",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "defter",
+      "uk": "зошит",
+      "phrase": "i7",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Запис до лікаря",
+      "level": "A1",
+      "scene": "Софія кашляє вже три дні й нарешті телефонує в поліклініку.",
+      "minutes": 3,
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "lines": [
+        {
+          "who": "Реєстратура",
+          "phrase": "a1"
+        },
+        {
+          "who": "Софія",
+          "phrase": "a2"
+        },
+        {
+          "who": "Реєстратура",
+          "phrase": "a3"
+        },
+        {
+          "who": "Софія",
+          "phrase": "a4"
+        },
+        {
+          "who": "Реєстратура",
+          "phrase": "a5"
+        },
+        {
+          "who": "Софія",
+          "phrase": "a6"
+        },
+        {
+          "who": "Реєстратура",
+          "phrase": "a7"
+        },
+        {
+          "who": "Софія",
+          "phrase": "a8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "У терапевта",
+      "level": "A1",
+      "scene": "Софія прийшла на прийом. Кашель, як і обіцяно, теж тут.",
+      "minutes": 3,
+      "words": [
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10"
+      ],
+      "lines": [
+        {
+          "who": "Лікар",
+          "phrase": "c1"
+        },
+        {
+          "who": "Софія",
+          "phrase": "c2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "c3"
+        },
+        {
+          "who": "Софія",
+          "phrase": "c4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "c5"
+        },
+        {
+          "who": "Софія",
+          "phrase": "c6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "c7"
+        },
+        {
+          "who": "Софія",
+          "phrase": "c8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "В аптеці",
+      "level": "A2",
+      "scene": "Софія прийшла по сироп і дуже сподівається, що він не гіркий.",
+      "minutes": 3,
+      "words": [
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+      ],
+      "lines": [
+        {
+          "who": "Софія",
+          "phrase": "m1"
+        },
+        {
+          "who": "Аптекар",
+          "phrase": "m2"
+        },
+        {
+          "who": "Аптекар",
+          "phrase": "m3"
+        },
+        {
+          "who": "Софія",
+          "phrase": "m4"
+        },
+        {
+          "who": "Аптекар",
+          "phrase": "m5"
+        },
+        {
+          "who": "Софія",
+          "phrase": "m6"
+        },
+        {
+          "who": "Аптекар",
+          "phrase": "m7"
+        },
+        {
+          "who": "Софія",
+          "phrase": "m8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "В окуліста",
+      "level": "A2",
+      "scene": "Назар певен, що окуляри йому не потрібні. Таблиця з літерами має іншу думку.",
+      "minutes": 3,
+      "words": [
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22"
+      ],
+      "lines": [
+        {
+          "who": "Лікар",
+          "phrase": "g1"
+        },
+        {
+          "who": "Назар",
+          "phrase": "g2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "g3"
+        },
+        {
+          "who": "Назар",
+          "phrase": "g4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "g5"
+        },
+        {
+          "who": "Назар",
+          "phrase": "g6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "g7"
+        },
+        {
+          "who": "Назар",
+          "phrase": "g8"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "g9"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "У невролога",
+      "level": "A2",
+      "scene": "У Марти болить голова. Лікар шукає причину, а причина, можливо, живе поверхом вище.",
+      "minutes": 3,
+      "words": [
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28"
+      ],
+      "lines": [
+        {
+          "who": "Лікар",
+          "phrase": "i1"
+        },
+        {
+          "who": "Марта",
+          "phrase": "i2"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "i3"
+        },
+        {
+          "who": "Марта",
+          "phrase": "i4"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "i5"
+        },
+        {
+          "who": "Марта",
+          "phrase": "i6"
+        },
+        {
+          "who": "Лікар",
+          "phrase": "i7"
+        },
+        {
+          "who": "Марта",
+          "phrase": "i8"
+        }
+      ]
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "a6",
+      "q": "Чому Софія не може прийти в четвер?",
+      "options": [
+        "Вона працює",
+        "Вона їде з міста",
+        "Лікаря не буде"
+      ],
+      "optionsLang": "uk",
+      "why": "çalışıyorum — «я працюю».",
+      "unit": "u1"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "a5",
+      "q": "Що бажають людині, яка захворіла?",
+      "options": [
+        "Geçmiş olsun.",
+        "Hayırlı olsun.",
+        "Afiyet olsun."
+      ],
+      "why": "Geçmiş olsun — «одужуйте». Hayırlı olsun кажуть про нову річ чи справу, Afiyet olsun — про їжу.",
+      "unit": "u1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "a7",
+      "options": [
+        "da",
+        "te",
+        "tan"
+      ],
+      "why": "Після глухого k стоїть t, після u йде a: buçuk-ta.",
+      "unit": "u1"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "phrase": "a2",
+      "accept": [
+        "Merhaba arıyorum randevu için"
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e5",
+      "type": "listen",
+      "phrase": "b6",
+      "options": [
+        "Є місце сьогодні о третій.",
+        "Є місце завтра о четвертій."
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e6",
+      "type": "listen",
+      "phrase": "b7",
+      "options": [
+        "На цей тиждень місць немає. Є в п’ятницю.",
+        "У понеділок місць немає. Є цього тижня."
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e7",
+      "type": "type",
+      "phrase": "b2",
+      "unit": "u1"
+    },
+    {
+      "id": "e8",
+      "type": "say",
+      "phrase": "a4",
+      "q": "Тебе питають, до якого лікаря. Тобі до терапевта: кашель уже три дні.",
+      "unit": "u1"
+    },
+    {
+      "id": "e9",
+      "type": "say",
+      "phrase": "b5",
+      "q": "Питають, чи звертаєшся сюди не вперше. Скажи, що вперше.",
+      "unit": "u1"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "phrase": "c1",
+      "q": "Лікар питає: «Şikâyetiniz ne?» Що треба розповісти?",
+      "options": [
+        "Що тебе турбує",
+        "Скільки тобі років",
+        "До кого в тебе запис"
+      ],
+      "optionsLang": "uk",
+      "why": "şikâyet — «скарга»: лікар питає, на що ти скаржишся.",
+      "unit": "u2"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "phrase": "c4",
+      "q": "Коли в Софії була температура?",
+      "options": [
+        "Учора ввечері",
+        "Сьогодні вранці",
+        "Три дні тому"
+      ],
+      "optionsLang": "uk",
+      "why": "dün akşam — «учора ввечері», vardı — «була».",
+      "unit": "u2"
+    },
+    {
+      "id": "e12",
+      "type": "gap",
+      "phrase": "c2",
+      "options": [
+        "im",
+        "um",
+        "ın"
+      ],
+      "why": "«Моє горло»: після a йде ı, тому boğaz-ım. З -ın було б «твоє».",
+      "unit": "u2"
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "phrase": "c7",
+      "unit": "u2"
+    },
+    {
+      "id": "e14",
+      "type": "listen",
+      "phrase": "d2",
+      "options": [
+        "Одужуйте. Відколи у вас болить?",
+        "Одужуйте. У вас нічого не болить?"
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e15",
+      "type": "listen",
+      "phrase": "d13",
+      "options": [
+        "Добре, зробимо щеплення.",
+        "Добре, аналіз крові не потрібен."
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e16",
+      "type": "type",
+      "phrase": "d4",
+      "accept": [
+        "Benim başım ağrıyor"
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e17",
+      "type": "say",
+      "phrase": "d9",
+      "q": "Лікар питає про температуру. Її немає — так і скажи.",
+      "unit": "u2"
+    },
+    {
+      "id": "e18",
+      "type": "say",
+      "phrase": "d5",
+      "q": "Поклади руку на живіт і скажи, що саме болить.",
+      "unit": "u2"
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "phrase": "m5",
+      "q": "Що аптекар просить зробити з пляшечкою?",
+      "options": [
+        "Збовтати",
+        "Поставити в холодильник",
+        "Відкрити завтра"
+      ],
+      "optionsLang": "uk",
+      "why": "çalkalamak — «збовтувати».",
+      "unit": "u3"
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "phrase": "f17",
+      "q": "«Bu ilacı reçetesiz veremem.» Чого бракує?",
+      "options": [
+        "Рецепта",
+        "Грошей",
+        "Посвідчення"
+      ],
+      "optionsLang": "uk",
+      "why": "reçete-siz — «без рецепта».",
+      "unit": "u3"
+    },
+    {
+      "id": "e21",
+      "type": "gap",
+      "phrase": "m3",
+      "options": [
+        "ın",
+        "elim",
+        "iyor"
+      ],
+      "why": "Прохання на «ви» після i: iç-in. Тут için — дієслово, а не «для».",
+      "unit": "u3"
+    },
+    {
+      "id": "e22",
+      "type": "order",
+      "phrase": "f2",
+      "accept": [
+        "Merhaba almak istiyorum bu ilacı"
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e23",
+      "type": "listen",
+      "phrase": "m3",
+      "options": [
+        "Пийте цей сироп двічі на день.",
+        "Пийте цей сироп раз на три дні."
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e24",
+      "type": "listen",
+      "phrase": "f6",
+      "options": [
+        "На жаль, закінчилися. Привезуть завтра.",
+        "Ще лишилися. Ми працюємо до вечора."
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e25",
+      "type": "type",
+      "phrase": "f9",
+      "unit": "u3"
+    },
+    {
+      "id": "e26",
+      "type": "say",
+      "phrase": "m4",
+      "q": "Запитай аптекаря, коли пити ліки: до їжі чи після.",
+      "unit": "u3"
+    },
+    {
+      "id": "e27",
+      "type": "say",
+      "phrase": "f1",
+      "q": "Ти кашляєш. Попроси в аптеці щось від цього.",
+      "unit": "u3"
+    },
+    {
+      "id": "e28",
+      "type": "choice",
+      "phrase": "g5",
+      "q": "Чому відповідь Назара «вісім» хибна?",
+      "options": [
+        "У таблиці лише літери",
+        "Там була дев’ятка",
+        "Він закрив не те око"
+      ],
+      "optionsLang": "uk",
+      "why": "sadece harf var — «є лише літери».",
+      "unit": "u4"
+    },
+    {
+      "id": "e29",
+      "type": "choice",
+      "phrase": "g9",
+      "q": "Чому Назарові після крапель не можна за кермо?",
+      "options": [
+        "Він бачитиме нечітко",
+        "Він хотітиме спати",
+        "У нього болітиме голова"
+      ],
+      "optionsLang": "uk",
+      "why": "bulanık görmek — «бачити нечітко».",
+      "unit": "u4"
+    },
+    {
+      "id": "e30",
+      "type": "gap",
+      "phrase": "g6",
+      "options": [
+        "ıyor",
+        "dı",
+        "eceğ"
+      ],
+      "why": "Майбутній час після a: al-acağ-ım.",
+      "unit": "u4"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "h13",
+      "accept": [
+        "Şimdi harfleri okuyun ve ekrana bakın"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "h4",
+      "options": [
+        "Ви носите окуляри?",
+        "У вас є лінзи з собою?"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "h8",
+      "options": [
+        "Я випишу вам окуляри.",
+        "Я випишу вам таблетки."
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e34",
+      "type": "type",
+      "phrase": "h7",
+      "accept": [
+        "Hayır takmıyorum",
+        "Hayır lens kullanmıyorum"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "h2",
+      "q": "Книжку доводиться тримати на витягнутій руці. Скажи окулістові, у чому річ.",
+      "unit": "u4"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "g8",
+      "q": "Тобі закрапали очі, а машина під клінікою. Запитай, чи можна кермувати.",
+      "unit": "u4"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "i6",
+      "q": "Чому Марта спить лише п’ять годин?",
+      "options": [
+        "У сусіда згори барабан",
+        "Вона працює вночі",
+        "Їй заважає світло"
+      ],
+      "optionsLang": "uk",
+      "why": "üst komşu — «сусід згори», davul — «барабан».",
+      "unit": "u5"
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "i7",
+      "q": "Що лікар просить Марту записувати?",
+      "options": [
+        "Коли болить голова",
+        "Що вона їсть",
+        "Скільки вона спить"
+      ],
+      "optionsLang": "uk",
+      "why": "ağrı saatleri — «години болю».",
+      "unit": "u5"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "i8",
+      "options": [
+        "eyim",
+        "ın",
+        "ıyor"
+      ],
+      "why": "«Мені записувати?» — після a йде a: yaz-ayım mı?",
+      "unit": "u5"
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "j2",
+      "accept": [
+        "Merhaba başım bazen dönüyor"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e41",
+      "type": "listen",
+      "phrase": "i5",
+      "options": [
+        "О котрій годині ви лягаєте спати?",
+        "Скільки разів ви прокидаєтеся вночі?"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e42",
+      "type": "listen",
+      "phrase": "j10",
+      "options": [
+        "Руки у вас болять?",
+        "Ноги у вас німіють?"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e43",
+      "type": "type",
+      "phrase": "j3",
+      "accept": [
+        "Tam nerede ağrıyor",
+        "Tam olarak nerede ağrıyor",
+        "Tam nereniz ağrıyor"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e44",
+      "type": "say",
+      "phrase": "j1",
+      "q": "Ти в кабінеті невролога. Привітайся й скажи, що тебе часто турбує.",
+      "unit": "u5"
+    },
+    {
+      "id": "e45",
+      "type": "say",
+      "phrase": "i4",
+      "q": "Біль пульсує, від лампи стає гірше. Опиши це лікареві.",
+      "unit": "u5"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "Дзвінок у реєстратуру",
+      "scene": "Тобі потрібен лікар. Домовся про день і годину.",
+      "partner": "Реєстратура",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a2",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a3",
+              "next": "n3"
+            },
+            {
+              "phrase": "b1",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Яка у вас температура?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b2",
+              "next": "n5"
+            },
+            {
+              "phrase": "b3",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b4",
+              "next": "n5"
+            },
+            {
+              "phrase": "b5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b6",
+              "next": "n6"
+            },
+            {
+              "phrase": "b7",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Лікар сьогодні вже пішов."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b8",
+              "next": "n8"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b10",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b11",
+              "next": null
+            },
+            {
+              "phrase": "b12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. Передзвоніть, будь ласка, завтра."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "На прийомі",
+      "scene": "Тобі недобре. Розкажи лікареві, що сталося.",
+      "partner": "Лікар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c1",
+              "next": "n3"
+            },
+            {
+              "phrase": "d2",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Ви приймаєте якісь ліки?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c2",
+              "next": "n5"
+            },
+            {
+              "phrase": "d5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d4",
+              "next": "n5"
+            },
+            {
+              "phrase": "d5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c3",
+              "next": "n6"
+            },
+            {
+              "phrase": "d6",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Ви добре спите?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d8",
+              "next": "n8"
+            },
+            {
+              "phrase": "d9",
+              "next": "n8"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d10",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d12",
+              "next": null
+            },
+            {
+              "phrase": "d13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Зрозуміло. Приходьте за тиждень."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u3",
+      "level": "A2",
+      "title": "Щось від кашлю",
+      "scene": "Ти в аптеці. Можна запитати поради або показати коробку від своїх ліків.",
+      "partner": "Аптекар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f1",
+              "next": "n2"
+            },
+            {
+              "phrase": "f2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f4",
+              "next": "n5"
+            },
+            {
+              "phrase": "f5",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Кашель сухий чи вологий?"
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f5",
+              "next": "n6"
+            },
+            {
+              "phrase": "f6",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ці ліки дуже дорогі. Візьмете?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f9",
+              "next": "n8"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f10",
+              "next": "n8"
+            },
+            {
+              "phrase": "f11",
+              "next": "n10"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f13",
+              "next": null
+            },
+            {
+              "phrase": "f14",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Прошу. Приймайте лише на ніч."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f17",
+              "next": null
+            },
+            {
+              "phrase": "f18",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Нічого, рецепт тут не потрібен."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl4",
+      "unit": "u4",
+      "level": "A2",
+      "title": "Що з очима?",
+      "scene": "Ти на прийомі в окуліста. Вибери, що тебе турбує.",
+      "partner": "Окуліст",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h1",
+              "next": "n2"
+            },
+            {
+              "phrase": "h2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h3",
+              "next": "n4"
+            },
+            {
+              "phrase": "h4",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Ви багато плачете?"
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h10",
+              "next": "n7"
+            },
+            {
+              "phrase": "g1",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Які літери ви бачите на екрані?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h7",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h8",
+              "next": null
+            },
+            {
+              "phrase": "g7",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Вам потрібні нові окуляри."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h11",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h12",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h13",
+              "next": null
+            },
+            {
+              "phrase": "h14",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Краплі закрапуйте двічі на день."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl5",
+      "unit": "u5",
+      "level": "A2",
+      "title": "Прийом у невролога",
+      "scene": "Розкажи неврологові, що відбувається з твоєю головою.",
+      "partner": "Невролог",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j1",
+              "next": "n2"
+            },
+            {
+              "phrase": "j2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "i1",
+              "next": "n4"
+            },
+            {
+              "phrase": "j3",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Ви п’єте багато кави?"
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j4",
+              "next": "n6"
+            },
+            {
+              "phrase": "j10",
+              "next": "n10"
+            }
+          ],
+          "distractors": [
+            "Ви боїтеся висоти?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i2",
+              "next": "n8"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j6",
+              "next": "n8"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j8",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "i5",
+              "next": "n9"
+            },
+            {
+              "phrase": "j10",
+              "next": "n10"
+            }
+          ],
+          "distractors": [
+            "Чи болить у вас спина?"
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j11",
+              "next": "n11"
+            }
+          ]
+        },
+        "n10": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j12",
+              "next": "n11"
+            },
+            {
+              "phrase": "j13",
+              "next": "n11"
+            }
+          ]
+        },
+        "n11": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "i7",
+              "next": null
+            },
+            {
+              "phrase": "j15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Аналізи добрі, більше не приходьте."
+          ]
+        }
+      }
+    }
+  ],
+  "phrasebook": [
+    "k3",
+    "k2",
+    "k1",
+    "a2",
+    "d4",
+    "c2",
+    "m4",
+    "f1"
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "title": "Марта кашляє",
+      "scene": "Марта лишається вдома, але поради знаходять її й там.",
+      "level": "A1",
+      "after": [
+        "u1",
+        "u2"
+      ],
+      "text": [
+        [
+          "st1p1",
+          "st1p2",
+          "st1p3"
+        ],
+        [
+          "st1p4",
+          "st1p5",
+          "st1p6",
+          "st1p7"
+        ],
+        [
+          "st1p8",
+          "st1p9",
+          "st1p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Скільки днів Марта кашляє?",
+          "options": [
+            "Три",
+            "Два",
+            "Десять"
+          ]
+        },
+        {
+          "q": "Що побачив лікар?",
+          "options": [
+            "Червоне горло",
+            "Високу температуру",
+            "Червоні очі"
+          ]
+        },
+        {
+          "q": "Що порадила мама?",
+          "options": [
+            "Їсти суп",
+            "Пити сироп",
+            "Піти на роботу"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "title": "Нові окуляри",
+      "scene": "У Софії болить голова, і вона шукає причину.",
+      "level": "A2",
+      "after": [
+        "u3",
+        "u4",
+        "u5"
+      ],
+      "text": [
+        [
+          "st2p1",
+          "st2p2",
+          "st2p3"
+        ],
+        [
+          "st2p4",
+          "st2p5",
+          "st2p6",
+          "st2p7"
+        ],
+        [
+          "st2p8",
+          "st2p9",
+          "st2p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Що порадив аптекар?",
+          "options": [
+            "Піти до лікаря",
+            "Купити окуляри",
+            "Більше спати"
+          ]
+        },
+        {
+          "q": "Чому боліла голова?",
+          "options": [
+            "Софія погано бачила й довго сиділа за комп’ютером",
+            "Вона мало пила води",
+            "Сусіди галасували"
+          ]
+        },
+        {
+          "q": "Що вона помітила в нових окулярах?",
+          "options": [
+            "Пил на кухні",
+            "Нового сусіда",
+            "Старий рахунок"
+          ]
+        }
+      ]
+    }
+  ]
+}

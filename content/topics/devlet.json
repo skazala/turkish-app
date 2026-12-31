@@ -1,0 +1,2386 @@
+{
+  "format": 1,
+  "phrases": {
+    "a1": {
+      "tr": "Merhaba, sıra nerede?",
+      "uk": "Добрий день, де тут черга?",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Burada sıra yok, numara var.",
+      "uk": "Тут не черга, тут номерки.",
+      "reviewed": false
+    },
+    "a3": {
+      "tr": "Numarayı nereden alıyorum?",
+      "uk": "Де мені взяти номерок?",
+      "reviewed": false,
+      "gap": "Numarayı nere{den} alıyorum?"
+    },
+    "a4": {
+      "tr": "Makineden. Makine kapının yanında.",
+      "uk": "В автоматі. Він біля дверей.",
+      "reviewed": false
+    },
+    "a5": {
+      "tr": "Numaram yüz kırk iki. Sıra kimde?",
+      "uk": "Мій номер — сто сорок два. Чия зараз черга?",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Sıra doksan sekizde.",
+      "uk": "Зараз дев’яносто восьмий.",
+      "reviewed": false
+    },
+    "a7": {
+      "tr": "Çok kişi var!",
+      "uk": "Як багато людей!",
+      "reviewed": false
+    },
+    "a8": {
+      "tr": "Evet. Çayım bitti, sıram gelmedi.",
+      "uk": "Так. Чай у мене скінчився, а черга не дійшла.",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "Merhaba, randevum var.",
+      "uk": "Добрий день, у мене є запис.",
+      "reviewed": false
+    },
+    "b2": {
+      "tr": "Merhaba, randevum yok.",
+      "uk": "Добрий день, у мене немає запису.",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Saat kaçta?",
+      "uk": "О котрій?",
+      "reviewed": false
+    },
+    "b4": {
+      "tr": "Randevunuz bugün mü?",
+      "uk": "Ваш запис на сьогодні?",
+      "reviewed": false
+    },
+    "b5": {
+      "tr": "Saat on buçukta.",
+      "uk": "О пів на одинадцяту.",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Evet, bugün, on buçukta.",
+      "uk": "Так, на сьогодні, на пів на одинадцяту.",
+      "reviewed": false
+    },
+    "b7": {
+      "tr": "Sorun değil. Önce numara alın.",
+      "uk": "Не біда. Спершу візьміть номерок.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alın — «візьміть», прохання на «ви» від almak."
+    },
+    "b8": {
+      "tr": "Bugün numara bitti. Yarın gelin.",
+      "uk": "На сьогодні номерки скінчилися. Приходьте завтра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelin — «приходьте», прохання на «ви» від gelmek."
+    },
+    "b9": {
+      "tr": "Tamam, yarın geliyorum.",
+      "uk": "Добре, прийду завтра.",
+      "reviewed": false
+    },
+    "b10": {
+      "tr": "Benden. Buyurun, numaranız elli üç.",
+      "uk": "У мене. Прошу, ваш номер п’ятдесят три.",
+      "reviewed": false
+    },
+    "b11": {
+      "tr": "Tamam. Yeriniz ikinci katta.",
+      "uk": "Добре. Вам на другий поверх.",
+      "reviewed": false
+    },
+    "b12": {
+      "tr": "Memur henüz gelmedi. Biraz bekliyoruz.",
+      "uk": "Службовець ще не прийшов. Трохи чекаємо.",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Buyurun, hangi işlem için geldiniz?",
+      "uk": "Слухаю, з якого ви питання?",
+      "reviewed": false
+    },
+    "c2": {
+      "tr": "İkamet izni için geldim.",
+      "uk": "Я щодо дозволу на проживання.",
+      "reviewed": false
+    },
+    "c3": {
+      "tr": "İlk başvuru mu, uzatma mı?",
+      "uk": "Подаєтеся вперше чи продовжуєте?",
+      "reviewed": false
+    },
+    "c4": {
+      "tr": "İlk başvuru. Randevum bugün, saat onda.",
+      "uk": "Уперше. Мій запис на сьогодні, на десяту.",
+      "reviewed": false
+    },
+    "c5": {
+      "tr": "Pasaportunuz ve fotoğraflarınız yanınızda mı?",
+      "uk": "Паспорт і фотографії у вас із собою?",
+      "reviewed": false
+    },
+    "c6": {
+      "tr": "Evet, pasaportum çantamda.",
+      "uk": "Так, паспорт у мене в сумці.",
+      "reviewed": false,
+      "gap": "Evet, pasaport{um} çantamda."
+    },
+    "c7": {
+      "tr": "Bu fotoğraf sizin mi?",
+      "uk": "Це ваша фотографія?",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Hayır, o kedimin fotoğrafı! Benim fotoğrafım burada.",
+      "uk": "Ні, це фото мого кота! Моє ось тут.",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Uzatma için geldim.",
+      "uk": "Я щодо продовження.",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Başvuru formu yanınızda mı?",
+      "uk": "Бланк заяви у вас із собою?",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Eski kartınız yanınızda mı?",
+      "uk": "Стара картка у вас із собою?",
+      "reviewed": false
+    },
+    "d5": {
+      "tr": "Adresiniz değişti mi?",
+      "uk": "Ваша адреса змінилася?",
+      "reviewed": false
+    },
+    "d6": {
+      "tr": "Evet, hepsi burada.",
+      "uk": "Так, усе тут.",
+      "reviewed": false
+    },
+    "d8": {
+      "tr": "Hayır, form evde kaldı.",
+      "uk": "Ні, бланк лишився вдома.",
+      "reviewed": false
+    },
+    "d9": {
+      "tr": "Hayır, aynı adres.",
+      "uk": "Ні, адреса та сама.",
+      "reviewed": false
+    },
+    "d11": {
+      "tr": "Çok güzel. İmza buraya, lütfen.",
+      "uk": "Чудово. Підпис ось сюди, будь ласка.",
+      "reviewed": false
+    },
+    "d12": {
+      "tr": "Tamam, belgeleriniz tam.",
+      "uk": "Добре, усі документи є.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Sorun değil, burada boş form var.",
+      "uk": "Не біда, тут є чисті бланки.",
+      "reviewed": false
+    },
+    "d14": {
+      "tr": "O zaman yarın bekliyorum.",
+      "uk": "Тоді чекаю завтра.",
+      "reviewed": false
+    },
+    "m1": {
+      "tr": "Bir belgeniz eksik.",
+      "uk": "У вас бракує одного документа.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "eksik — «бракує, неповний». Дослівно: «один ваш документ відсутній»."
+    },
+    "m2": {
+      "tr": "Hangisi eksik? Söyler misiniz?",
+      "uk": "Якого саме? Скажете, будь ласка?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-r misiniz? — ввічливе прохання: söyler misiniz, «чи не скажете». hangisi — «котрий із них»."
+    },
+    "m3": {
+      "tr": "Adres belgeniz yok. Nüfus müdürlüğünden alabilirsiniz.",
+      "uk": "Немає довідки про адресу. Її можна взяти у відділі реєстрації населення.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-abilirsiniz — «ви можете»: alabilirsiniz, «можете взяти». Nüfus müdürlüğü — відділ реєстрації населення."
+    },
+    "m4": {
+      "tr": "Yarın getirebilir miyim?",
+      "uk": "Можна принести завтра?",
+      "reviewed": false,
+      "gap": "Yarın getir{ebilir} miyim?",
+      "level": "A2",
+      "note": "-ebilir miyim? — «чи можна мені»: getirebilir miyim, «можна принести»."
+    },
+    "m5": {
+      "tr": "Olur, ama öğleden önce gelin.",
+      "uk": "Можна, але приходьте до обіду.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-den önce — «до, перед»: öğleden önce, «до обіду». gelin — «приходьте»."
+    },
+    "m6": {
+      "tr": "Yine sıra bekleyecek miyim?",
+      "uk": "Мені знову чекати в черзі?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-ecek — майбутній час: bekleyecek miyim, «чи чекатиму я»."
+    },
+    "m7": {
+      "tr": "Hayır, numara almayın, doğrudan bana gelin.",
+      "uk": "Ні, номерка не беріть, ідіть одразу до мене.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "almayın — «не беріть»: -ma заперечує, -yın звертається на «ви»."
+    },
+    "m8": {
+      "tr": "Tamam. Kedimin fotoğrafını evde bırakacağım.",
+      "uk": "Добре. А фото кота залишу вдома.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-acağım — «я зроблю»: bırakacağım, «залишу» від bırakmak."
+    },
+    "f1": {
+      "tr": "Merhaba, dosyama bakar mısınız?",
+      "uk": "Добрий день, чи не глянете мої документи?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-ar mısınız? — ввічливе прохання: bakar mısınız, «чи не глянете». dosya — папка з документами."
+    },
+    "f3": {
+      "tr": "Fotoğrafınız çok eski. Yeni bir fotoğraf getirin.",
+      "uk": "Ваше фото надто старе. Принесіть нове.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getirin — «принесіть», прохання на «ви» від getirmek."
+    },
+    "f5": {
+      "tr": "Başvuru formu yok. Boş form şu masada, alabilirsiniz.",
+      "uk": "Немає бланка заяви. Чисті на тому столі, можете взяти.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alabilirsiniz — «можете взяти»: -abilir означає можливість."
+    },
+    "f6": {
+      "tr": "Hemen doldurayım.",
+      "uk": "Зараз заповню.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-ayım — «давайте я»: doldurayım, «заповню-но» від doldurmak."
+    },
+    "f7": {
+      "tr": "Doldurduktan sonra bana getirin.",
+      "uk": "Коли заповните, принесіть мені.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-duktan sonra — «після того як»: doldurduktan sonra, «після заповнення»."
+    },
+    "f8": {
+      "tr": "Acele etmeyin, ben buradayım.",
+      "uk": "Не поспішайте, я тут.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "acele etmek — «поспішати». etmeyin — «не робіть», прохання на «ви»."
+    },
+    "f9": {
+      "tr": "Fotokopi getirebilir miyim?",
+      "uk": "Можна принести копію?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getirebilir miyim? — «чи можна мені принести». fotokopi — «ксерокопія»."
+    },
+    "f10": {
+      "tr": "Tabii, yarın da burada olacağım.",
+      "uk": "Звісно, завтра я теж тут буду.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-acağım — майбутній час: olacağım, «я буду»."
+    },
+    "f11": {
+      "tr": "Hayır, belgenin aslını getirin.",
+      "uk": "Ні, принесіть оригінал.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "belgenin aslı — «оригінал документа». getirin — «принесіть»."
+    },
+    "f12": {
+      "tr": "Olur, telefondan da gösterebilirsiniz.",
+      "uk": "Можна, навіть із телефона показати можете.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gösterebilirsiniz — «можете показати» від göstermek."
+    },
+    "g1": {
+      "tr": "Yeni taşındım. Doğal gaz aboneliği açtırmak istiyorum.",
+      "uk": "У мене нова квартира. Хочу оформити договір на газ.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "açtırmak — «відкрити» чужими руками, тут через компанію. -mak istiyorum — «хочу»."
+    },
+    "g2": {
+      "tr": "Kira sözleşmeniz yanınızda mı?",
+      "uk": "Договір оренди у вас із собою?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kira sözleşmesi — «договір оренди». yanınızda — «при вас, із собою»."
+    },
+    "g3": {
+      "tr": "Evet, kimliğimle birlikte getirdim.",
+      "uk": "Так, приніс разом із посвідченням.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-le birlikte — «разом із»: kimliğimle birlikte, «разом із моїм посвідченням»."
+    },
+    "g4": {
+      "tr": "Tesisat numarasını biliyor musunuz?",
+      "uk": "Ви знаєте номер підключення?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tesisat numarası — номер, за яким компанія знаходить квартиру. -nı позначає, що саме знають."
+    },
+    "g5": {
+      "tr": "Bilmiyorum. Nereden öğrenebilirim?",
+      "uk": "Не знаю. Де можна дізнатися?",
+      "reviewed": false,
+      "gap": "Bilmiyorum. Nereden öğren{ebilir}im?",
+      "level": "A2",
+      "note": "-ebilirim — «я можу»: öğrenebilirim, «можу дізнатися»."
+    },
+    "g6": {
+      "tr": "Sayacın üstünde yazar. Eski faturada da var.",
+      "uk": "Він написаний на лічильнику. І в старому рахунку є.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazar — «зазвичай написано»: -ar говорить про те, як буває завжди."
+    },
+    "g7": {
+      "tr": "Gaz ne zaman açılacak? Evde battaniyeyle oturuyorum.",
+      "uk": "Коли підключать газ? Я вдома сиджу під ковдрою.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "açılacak — «буде відкрито», майбутній час. battaniyeyle — «з ковдрою»."
+    },
+    "g8": {
+      "tr": "Ekibimiz yarın gelecek. Evde biri olsun.",
+      "uk": "Наша бригада приїде завтра. Хай хтось буде вдома.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelecek — «прийде». olsun — «хай буде»: -sun означає «нехай»."
+    },
+    "h1": {
+      "tr": "Merhaba, abonelik açtırmak istiyorum.",
+      "uk": "Добрий день, хочу оформити договір.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "abonelik — договір із компанією на газ, воду чи світло. -mak istiyorum — «хочу»."
+    },
+    "h6": {
+      "tr": "Evet, sözleşmem burada, buyurun.",
+      "uk": "Так, ось мій договір, прошу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sözleşmem — «мій договір». buyurun — «прошу», коли щось подають."
+    },
+    "h7": {
+      "tr": "Hayır, ama fotoğrafını gösterebilirim.",
+      "uk": "Ні, але можу показати фото.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gösterebilirim — «можу показати». fotoğrafını — «його фото», тобто фото договору."
+    },
+    "h8": {
+      "tr": "Olur, fotoğraf da yeter. Hemen başlayalım.",
+      "uk": "Гаразд, фото теж вистачить. Одразу й почнімо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yeter — «вистачить». başlayalım — «почнімо», -alım пропонує діяти разом."
+    },
+    "h9": {
+      "tr": "Maalesef olmaz. Sözleşmeyi yarın getirin.",
+      "uk": "На жаль, так не можна. Принесіть договір завтра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olmaz — «не можна, не годиться». getirin — «принесіть»."
+    },
+    "h14": {
+      "tr": "Yarın evde olacak mısınız?",
+      "uk": "Ви будете завтра вдома?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olacak mısınız? — «чи будете ви»: -acak означає майбутнє."
+    },
+    "h15": {
+      "tr": "Evet, eski faturada yazıyor. Buyurun.",
+      "uk": "Так, він є в старому рахунку. Прошу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazıyor — «написано»: турецькою напис ніби сам «пише». eski faturada — «у старому рахунку»."
+    },
+    "h16": {
+      "tr": "Merak etmeyin, adresten bulurum.",
+      "uk": "Не хвилюйтеся, я знайду за адресою.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "merak etmeyin — «не хвилюйтеся». bulurum — «знайду», обіцянка одразу на місці."
+    },
+    "h21": {
+      "tr": "Evet, bütün gün evde olacağım.",
+      "uk": "Так, буду вдома весь день.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olacağım — «я буду». bütün gün — «весь день»."
+    },
+    "h26": {
+      "tr": "Başvurunuz tamam. Size mesaj atacağız.",
+      "uk": "Заявку оформлено. Ми надішлемо вам повідомлення.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "mesaj atmak — розмовне «надіслати повідомлення». atacağız — «ми надішлемо»."
+    },
+    "h27": {
+      "tr": "Harika, ekip yarın öğleden önce gelecek.",
+      "uk": "Чудово, бригада приїде завтра до обіду.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "öğleden önce — «до обіду». gelecek — «прийде, приїде»."
+    },
+    "i1": {
+      "tr": "Doğal gaz acil hattı, buyurun.",
+      "uk": "Аварійна газова служба, слухаю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "acil hat — «гаряча, аварійна лінія». -ı показує, що це лінія саме газової служби."
+    },
+    "i2": {
+      "tr": "Evde gaz kokusu var! Dışarı çıktım.",
+      "uk": "У квартирі пахне газом! Я вийшов надвір.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gaz kokusu — «запах газу». dışarı çıkmak — «вийти надвір»."
+    },
+    "i3": {
+      "tr": "Çok iyi. Pencereleri açtınız mı?",
+      "uk": "Дуже добре. Вікна відчинили?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "açtınız mı? — «чи ви відчинили», минулий час на «ви»."
+    },
+    "i4": {
+      "tr": "Evet, vanayı da kapattım.",
+      "uk": "Так, і кран перекрив.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "vana — газовий кран, вентиль. kapatmak — «закривати, перекривати»."
+    },
+    "i5": {
+      "tr": "Eve girmeyin, ışığı açmayın.",
+      "uk": "Не заходьте в дім і не вмикайте світла.",
+      "reviewed": false,
+      "gap": "Eve girmeyin, ışığı açma{yın}.",
+      "level": "A2",
+      "note": "-meyin / -mayın — «не робіть»: girmeyin, «не заходьте»; açmayın, «не вмикайте»."
+    },
+    "i6": {
+      "tr": "Komşulara haber vereyim mi?",
+      "uk": "Попередити сусідів?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "haber vermek — «повідомити». vereyim mi? — «мені зробити це?»"
+    },
+    "i7": {
+      "tr": "Evet, dışarıdan telefonla arayın. Zile basmayın.",
+      "uk": "Так, зателефонуйте їм знадвору. У дзвінок не дзвоніть.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "telefonla — «телефоном». basmayın — «не натискайте»: електричний дзвінок може дати іскру."
+    },
+    "i8": {
+      "tr": "Ekibimiz yola çıktı. Dışarıda bekleyin.",
+      "uk": "Бригада вже виїхала. Чекайте надворі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yola çıkmak — «вирушити». bekleyin — «чекайте»."
+    },
+    "i9": {
+      "tr": "Kedimle birlikte bekliyoruz.",
+      "uk": "Ми з котом чекаємо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-le birlikte — «разом із»: kedimle birlikte, «разом із моїм котом»."
+    },
+    "j1": {
+      "tr": "Merhaba, kombi çalışmıyor. Usta gönderir misiniz?",
+      "uk": "Добрий день, котел не працює. Надішлете майстра?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kombi — газовий котел у квартирі. gönderir misiniz? — ввічливе «чи не надішлете»."
+    },
+    "j2": {
+      "tr": "Alo, evde gaz kokusu var!",
+      "uk": "Алло, у квартирі пахне газом!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gaz kokusu — «запах газу»: koku з -su, бо це пара «чого + запах»."
+    },
+    "j4": {
+      "tr": "Ekranda hata kodu var mı?",
+      "uk": "На екрані є код помилки?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hata kodu — «код помилки»: пара слів, де друге має -u."
+    },
+    "j5": {
+      "tr": "Ne zamandır çalışmıyor?",
+      "uk": "Як довго він не працює?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ne zamandır? — «як довго вже?» На це відповідають часом із -dır / -dir: iki gündür."
+    },
+    "j6": {
+      "tr": "Var, ama anlamıyorum. Okuyayım mı?",
+      "uk": "Є, але я його не розумію. Прочитати вам?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "okuyayım mı? — «мені прочитати?», пропозиція своєї дії."
+    },
+    "j7": {
+      "tr": "İki gündür. Ev buz gibi.",
+      "uk": "Уже два дні. Удома як у холодильнику.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "buz gibi — «як лід»: gibi порівнює. iki gündür — «уже два дні»."
+    },
+    "j8": {
+      "tr": "Yarın sabah bir usta göndereceğiz.",
+      "uk": "Завтра вранці надішлемо майстра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-eceğiz — «ми зробимо»: göndereceğiz, «надішлемо»."
+    },
+    "j9": {
+      "tr": "Usta bugün beşte gelebilir.",
+      "uk": "Майстер може прийти сьогодні о п’ятій.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelebilir — «може прийти»: -ebilir означає можливість."
+    },
+    "j10": {
+      "tr": "Hemen dışarı çıkın, ışığa dokunmayın.",
+      "uk": "Негайно вийдіть надвір, не чіпайте світла.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çıkın — «вийдіть». dokunmayın — «не торкайтеся», перед ним стоїть -a: ışığa."
+    },
+    "j12": {
+      "tr": "Tamam, çıkıyorum. Sizi dışarıdan arayacağım.",
+      "uk": "Добре, виходжу. Подзвоню вам знадвору.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "arayacağım — «я зателефоную». dışarıdan — «знадвору»."
+    },
+    "j14": {
+      "tr": "Doğru. Eve geri dönmeyin.",
+      "uk": "Правильно. Не повертайтеся в дім.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "geri dönmek — «повертатися». dönmeyin — «не повертайтеся»."
+    },
+    "j15": {
+      "tr": "Pencereleri açıp hemen çıkın, sonra tekrar arayın.",
+      "uk": "Відчиніть вікна й одразу виходьте, а тоді передзвоніть.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-ıp поєднує дві дії: açıp çıkın, «відчиніть і вийдіть»."
+    },
+    "k1": {
+      "tr": "Hangi belgeler gerekiyor?",
+      "uk": "Які документи потрібні?",
+      "reviewed": false
+    },
+    "k3": {
+      "tr": "Türkçem az. Yavaş konuşur musunuz?",
+      "uk": "Я погано знаю турецьку. Чи можете говорити повільно?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "konuşur musunuz? — ввічливе «чи не говоритимете». Türkçem az — «моєї турецької мало»."
+    },
+    "k4": {
+      "tr": "Gaz acil hattı yüz seksen yedi.",
+      "uk": "Аварійна газова служба — 187.",
+      "reviewed": false
+    },
+    "st1p1": {
+      "tr": "Bugün Ostap’ın randevusu var.",
+      "uk": "Сьогодні в Остапа запис.",
+      "reviewed": false
+    },
+    "st1p2": {
+      "tr": "Saat dokuzda evden çıktı.",
+      "uk": "О дев’ятій він вийшов з дому.",
+      "reviewed": false
+    },
+    "st1p3": {
+      "tr": "Binada çok kişi vardı.",
+      "uk": "У будівлі було багато людей.",
+      "reviewed": false
+    },
+    "st1p4": {
+      "tr": "Ostap makineden bir numara aldı: yüz on iki.",
+      "uk": "Остап узяв в автоматі номерок: сто дванадцять.",
+      "reviewed": false
+    },
+    "st1p5": {
+      "tr": "Sıra doksandaydı.",
+      "uk": "Черга була на дев’яностому.",
+      "reviewed": false
+    },
+    "st1p6": {
+      "tr": "Ostap bir çay içti, sonra bir çay daha içti.",
+      "uk": "Остап випив чаю, а потім іще чаю.",
+      "reviewed": false
+    },
+    "st1p7": {
+      "tr": "Saat on birde sıra Ostap’a geldi.",
+      "uk": "Об одинадцятій черга дійшла до Остапа.",
+      "reviewed": false
+    },
+    "st1p8": {
+      "tr": "Memur sordu: “Pasaportunuz nerede?”",
+      "uk": "Службовець запитав: «Де ваш паспорт?»",
+      "reviewed": false
+    },
+    "st1p9": {
+      "tr": "Ostap çantasına baktı. Pasaport evdeydi!",
+      "uk": "Остап зазирнув у сумку. Паспорт був удома!",
+      "reviewed": false
+    },
+    "st1p10": {
+      "tr": "Yarın yine geliyor. Bu kez pasaportu da getiriyor!",
+      "uk": "Завтра він прийде знову. Цього разу й паспорт принесе!",
+      "reviewed": false
+    },
+    "st2p1": {
+      "tr": "Darina yeni bir eve taşındı, ama evde gaz yoktu.",
+      "uk": "Дарина переїхала в нову квартиру, але газу там не було.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "taşınmak — переїжджати, куди — з -(y)A."
+    },
+    "st2p2": {
+      "tr": "Gaz şirketine gidip abonelik açtırdı.",
+      "uk": "Вона пішла в газову компанію й оформила договір.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gidip — «пішла і…»: -ip з’єднує дві дії."
+    },
+    "st2p3": {
+      "tr": "Tesisat numarası yanında değildi, bu yüzden komşusunu aradı.",
+      "uk": "Номера підключення вона не мала, тому зателефонувала сусідові.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bu yüzden — «тому», yanında — «при собі»."
+    },
+    "st2p4": {
+      "tr": "Komşusu sayacın fotoğrafını çekip gönderdi.",
+      "uk": "Сусід сфотографував лічильник і надіслав.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çekip gönderdi — «сфотографував і надіслав»."
+    },
+    "st2p5": {
+      "tr": "Ertesi gün ekip gelip gazı açtı.",
+      "uk": "Наступного дня приїхала бригада й підключила газ.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ertesi gün — «наступного дня»."
+    },
+    "st2p6": {
+      "tr": "Akşam Darina mutfakta kötü bir koku aldı.",
+      "uk": "Увечері Дарина відчула на кухні неприємний запах.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "koku almak — відчути запах."
+    },
+    "st2p7": {
+      "tr": "Hemen dışarı çıktı ve acil hattı aradı.",
+      "uk": "Вона одразу вийшла надвір і зателефонувала в аварійну службу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hemen — «одразу», acil hat — аварійна лінія."
+    },
+    "st2p8": {
+      "tr": "Ekip her yere baktı, ama gaz kaçağı yoktu.",
+      "uk": "Бригада все перевірила, але витоку газу не було.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gaz kaçağı — витік газу."
+    },
+    "st2p9": {
+      "tr": "Meğer koku buzdolabından gelmiş: eski bir peynir!",
+      "uk": "Виявилося, пахло з холодильника: старий сир!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "meğer … -miş — «виявилося, що…»."
+    },
+    "st2p10": {
+      "tr": "Usta güldü: “Olsun, doğru yaptınız. Her zaman bizi arayın.”",
+      "uk": "Майстер засміявся: «Нічого, ви все зробили правильно. Завжди телефонуйте нам».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olsun — «нічого, нехай», arayın — прохання на «ви»."
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "sıra",
+      "uk": "черга",
+      "phrase": "a1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "numara",
+      "uk": "номер, номерок",
+      "phrase": "a2",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "makine",
+      "uk": "автомат, машина",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "kapı",
+      "uk": "двері",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "kişi",
+      "uk": "особа, людина",
+      "phrase": "a7",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "ikamet izni",
+      "uk": "дозвіл на проживання",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "işlem",
+      "uk": "справа, оформлення",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "başvuru",
+      "uk": "подання, заява",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "uzatma",
+      "uk": "продовження",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "fotoğraf",
+      "uk": "фотографія",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "çanta",
+      "uk": "сумка",
+      "phrase": "c6",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "belge",
+      "uk": "документ, довідка",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "eksik",
+      "uk": "бракує, неповний",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "getirmek",
+      "uk": "приносити",
+      "phrase": "m4",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "doğrudan",
+      "uk": "прямо, одразу",
+      "phrase": "m7",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "bırakmak",
+      "uk": "залишати",
+      "phrase": "m8",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "doğal gaz",
+      "uk": "природний газ",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "abonelik",
+      "uk": "договір на послуги, підписка",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "taşınmak",
+      "uk": "переїжджати",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "kira sözleşmesi",
+      "uk": "договір оренди",
+      "phrase": "g2",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "sayaç",
+      "uk": "лічильник",
+      "phrase": "g6",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "fatura",
+      "uk": "рахунок",
+      "phrase": "g6",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "gaz kokusu",
+      "uk": "запах газу",
+      "phrase": "i2",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "pencere",
+      "uk": "вікно",
+      "phrase": "i3",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "ışık",
+      "uk": "світло",
+      "phrase": "i5",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "haber vermek",
+      "uk": "повідомляти, попереджати",
+      "phrase": "i6",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "zil",
+      "uk": "дзвінок",
+      "phrase": "i7",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "usta",
+      "uk": "майстер",
+      "phrase": "j1",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Номерок і черга",
+      "level": "A1",
+      "scene": "Дарина вперше в установі. Людей багато, а де черга — незрозуміло.",
+      "minutes": 3,
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "lines": [
+        {
+          "who": "Дарина",
+          "phrase": "a1"
+        },
+        {
+          "who": "Охоронець",
+          "phrase": "a2"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "a3"
+        },
+        {
+          "who": "Охоронець",
+          "phrase": "a4"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "a5"
+        },
+        {
+          "who": "Чоловік у черзі",
+          "phrase": "a6"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "a7"
+        },
+        {
+          "who": "Чоловік у черзі",
+          "phrase": "a8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Документи на стіл",
+      "level": "A1",
+      "scene": "Дарина прийшла по дозвіл на проживання. У сумці є все, навіть зайве.",
+      "minutes": 3,
+      "words": [
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11"
+      ],
+      "lines": [
+        {
+          "who": "Службовець",
+          "phrase": "c1"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "c2"
+        },
+        {
+          "who": "Службовець",
+          "phrase": "c3"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "c4"
+        },
+        {
+          "who": "Службовець",
+          "phrase": "c5"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "c6"
+        },
+        {
+          "who": "Службовець",
+          "phrase": "c7"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "c8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Бракує документа",
+      "level": "A2",
+      "scene": "Усе майже готово. Службовець гортає папку Дарини й раптом зупиняється.",
+      "minutes": 3,
+      "words": [
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+      ],
+      "lines": [
+        {
+          "who": "Службовець",
+          "phrase": "m1"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "m2"
+        },
+        {
+          "who": "Службовець",
+          "phrase": "m3"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "m4"
+        },
+        {
+          "who": "Службовець",
+          "phrase": "m5"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "m6"
+        },
+        {
+          "who": "Службовець",
+          "phrase": "m7"
+        },
+        {
+          "who": "Дарина",
+          "phrase": "m8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Газ у новій квартирі",
+      "level": "A2",
+      "scene": "Остап переїхав узимку. У квартирі гарно, але дуже холодно.",
+      "minutes": 3,
+      "words": [
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22"
+      ],
+      "lines": [
+        {
+          "who": "Остап",
+          "phrase": "g1"
+        },
+        {
+          "who": "Працівниця",
+          "phrase": "g2"
+        },
+        {
+          "who": "Остап",
+          "phrase": "g3"
+        },
+        {
+          "who": "Працівниця",
+          "phrase": "g4"
+        },
+        {
+          "who": "Остап",
+          "phrase": "g5"
+        },
+        {
+          "who": "Працівниця",
+          "phrase": "g6"
+        },
+        {
+          "who": "Остап",
+          "phrase": "g7"
+        },
+        {
+          "who": "Працівниця",
+          "phrase": "g8"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Запах газу",
+      "level": "A2",
+      "scene": "Остап відчув запах газу, відчинив вікна, вийшов надвір і телефонує на 187.",
+      "minutes": 3,
+      "words": [
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28"
+      ],
+      "lines": [
+        {
+          "who": "Оператор",
+          "phrase": "i1"
+        },
+        {
+          "who": "Остап",
+          "phrase": "i2"
+        },
+        {
+          "who": "Оператор",
+          "phrase": "i3"
+        },
+        {
+          "who": "Остап",
+          "phrase": "i4"
+        },
+        {
+          "who": "Оператор",
+          "phrase": "i5"
+        },
+        {
+          "who": "Остап",
+          "phrase": "i6"
+        },
+        {
+          "who": "Оператор",
+          "phrase": "i7"
+        },
+        {
+          "who": "Оператор",
+          "phrase": "i8"
+        },
+        {
+          "who": "Остап",
+          "phrase": "i9"
+        }
+      ]
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "a4",
+      "q": "Де стоїть автомат із номерками?",
+      "options": [
+        "Біля дверей",
+        "На другому поверсі",
+        "Біля каси"
+      ],
+      "optionsLang": "uk",
+      "why": "kapının yanında — «біля дверей».",
+      "unit": "u1"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "a5",
+      "q": "Номерок у тебе в руці. Як дізнатися, чия зараз черга?",
+      "options": [
+        "Sıra kimde?",
+        "Saat kaç?",
+        "Kapı nerede?"
+      ],
+      "why": "kimde? — «у кого?». Sıra kimde? — «чия черга?»",
+      "unit": "u1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "a3",
+      "options": [
+        "de",
+        "ye",
+        "yi"
+      ],
+      "why": "Номерок беруть «звідки»: nere-den.",
+      "unit": "u1"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "phrase": "a2",
+      "accept": [
+        "Numara var burada sıra yok"
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e5",
+      "type": "listen",
+      "phrase": "a6",
+      "options": [
+        "Зараз вісімдесят дев’ятий.",
+        "Зараз дев’яносто сьомий."
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e6",
+      "type": "listen",
+      "phrase": "b11",
+      "options": [
+        "Добре. Вам на третій поверх.",
+        "Добре. Вам у другий кабінет."
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e7",
+      "type": "type",
+      "phrase": "b2",
+      "accept": [
+        "Randevum yok",
+        "Merhaba benim randevum yok"
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e8",
+      "type": "say",
+      "phrase": "a1",
+      "q": "Ти заходиш у велику залу. Привітайся й запитай, де черга.",
+      "unit": "u1"
+    },
+    {
+      "id": "e9",
+      "type": "say",
+      "phrase": "b1",
+      "q": "На вході стоїть охоронець. Скажи, що в тебе є запис.",
+      "unit": "u1"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "phrase": "c3",
+      "q": "Що хоче з’ясувати службовець: «İlk başvuru mu, uzatma mı?»",
+      "options": [
+        "Подаєшся вперше чи продовжуєш",
+        "Прийдеш сьогодні чи завтра",
+        "Паспорт у тебе старий чи новий"
+      ],
+      "optionsLang": "uk",
+      "why": "ilk — «перший», uzatma — «продовження».",
+      "unit": "u2"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "phrase": "c2",
+      "q": "Тебе питають: «Hangi işlem için geldiniz?» Що відповісти?",
+      "options": [
+        "İkamet izni için geldim.",
+        "Otobüsle geldim.",
+        "Saat onda geldim."
+      ],
+      "why": "Питають не як і не коли, а в якій справі: için — «щодо, для».",
+      "unit": "u2"
+    },
+    {
+      "id": "e12",
+      "type": "gap",
+      "phrase": "c6",
+      "options": [
+        "un",
+        "u",
+        "lar"
+      ],
+      "why": "«Мій паспорт»: pasaport-um. Після o йде u.",
+      "unit": "u2"
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "phrase": "c7",
+      "accept": [
+        "Sizin mi bu fotoğraf"
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e14",
+      "type": "listen",
+      "phrase": "c5",
+      "options": [
+        "Паспорт і бланк у вас із собою?",
+        "Паспорт і фотографії у вас удома?"
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e15",
+      "type": "listen",
+      "phrase": "d5",
+      "options": [
+        "Ваше прізвище змінилося?",
+        "Ви знаєте свою адресу?"
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e16",
+      "type": "type",
+      "phrase": "d6",
+      "unit": "u2"
+    },
+    {
+      "id": "e17",
+      "type": "say",
+      "phrase": "c4",
+      "q": "Скажи, що подаєшся вперше, а запис маєш на сьогодні, на десяту.",
+      "unit": "u2"
+    },
+    {
+      "id": "e18",
+      "type": "say",
+      "phrase": "d8",
+      "q": "Питають про бланк, а його немає. Поясни, де він.",
+      "unit": "u2"
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "phrase": "m5",
+      "q": "Коли Дарині прийти з довідкою?",
+      "options": [
+        "До обіду",
+        "Після обіду",
+        "Увечері"
+      ],
+      "optionsLang": "uk",
+      "why": "öğle — «полудень», öğleden önce — «до обіду».",
+      "unit": "u3"
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "phrase": "m7",
+      "q": "«Numara almayın, doğrudan bana gelin.» Що робити завтра?",
+      "options": [
+        "Іти просто до цього службовця",
+        "Узяти новий номерок",
+        "Зателефонувати перед візитом"
+      ],
+      "optionsLang": "uk",
+      "why": "almayın — «не беріть», doğrudan — «одразу, без черги».",
+      "unit": "u3"
+    },
+    {
+      "id": "e21",
+      "type": "gap",
+      "phrase": "m4",
+      "options": [
+        "iyor",
+        "di",
+        "elim"
+      ],
+      "why": "«Чи можна мені»: getir-ebilir miyim?",
+      "unit": "u3"
+    },
+    {
+      "id": "e22",
+      "type": "order",
+      "phrase": "m6",
+      "accept": [
+        "Sıra bekleyecek miyim yine"
+      ],
+      "extra": [
+        "numara"
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e23",
+      "type": "listen",
+      "phrase": "m1",
+      "options": [
+        "Ваш документ готовий.",
+        "У вас один зайвий документ."
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e24",
+      "type": "listen",
+      "phrase": "f3",
+      "options": [
+        "Ваш паспорт надто старий. Принесіть новий.",
+        "Ваше фото дуже гарне. Принесіть ще одне."
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e25",
+      "type": "type",
+      "phrase": "f9",
+      "unit": "u3"
+    },
+    {
+      "id": "e26",
+      "type": "say",
+      "phrase": "m2",
+      "q": "Кажуть, що чогось бракує. Ввічливо запитай, чого саме.",
+      "unit": "u3"
+    },
+    {
+      "id": "e27",
+      "type": "say",
+      "phrase": "f1",
+      "q": "Привітайся й попроси глянути твої документи.",
+      "unit": "u3"
+    },
+    {
+      "id": "e28",
+      "type": "choice",
+      "phrase": "g6",
+      "q": "Де Остапові шукати номер підключення?",
+      "options": [
+        "На лічильнику або в старому рахунку",
+        "У договорі оренди",
+        "У посвідченні"
+      ],
+      "optionsLang": "uk",
+      "why": "sayaç — «лічильник», fatura — «рахунок».",
+      "unit": "u4"
+    },
+    {
+      "id": "e29",
+      "type": "choice",
+      "phrase": "g8",
+      "q": "«Evde biri olsun.» Про що просить працівниця?",
+      "options": [
+        "Щоб хтось був удома",
+        "Щоб удома нікого не було",
+        "Щоб Остап знову прийшов"
+      ],
+      "optionsLang": "uk",
+      "why": "biri — «хтось», olsun — «хай буде».",
+      "unit": "u4"
+    },
+    {
+      "id": "e30",
+      "type": "gap",
+      "phrase": "g5",
+      "options": [
+        "iyor",
+        "di",
+        "elim"
+      ],
+      "why": "«Де я можу дізнатися?» — можливість дає -ebilir: öğren-ebilir-im.",
+      "unit": "u4"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "h14",
+      "accept": [
+        "Evde olacak mısınız yarın",
+        "Evde yarın olacak mısınız"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "g2",
+      "options": [
+        "Договір оренди у вас удома?",
+        "Рахунок за газ у вас із собою?"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "h27",
+      "options": [
+        "Чудово, бригада приїде сьогодні до обіду.",
+        "Чудово, бригада приїде завтра після обіду."
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e34",
+      "type": "type",
+      "phrase": "h1",
+      "accept": [
+        "Abonelik açtırmak istiyorum"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "g1",
+      "q": "Ти в офісі газової компанії. Скажи про нову квартиру й поясни, що тобі треба.",
+      "unit": "u4"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "g7",
+      "q": "Удома холодно. Запитай, коли буде газ, і поскаржся на життя під ковдрою.",
+      "unit": "u4"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "i7",
+      "q": "Як попередити сусідів, коли пахне газом?",
+      "options": [
+        "Зателефонувати їм знадвору",
+        "Подзвонити у двері",
+        "Чекати, доки вони вийдуть самі"
+      ],
+      "optionsLang": "uk",
+      "why": "dışarıdan — «знадвору». Zile basmayın — «у дзвінок не дзвоніть».",
+      "unit": "u5"
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "j10",
+      "q": "У квартирі пахне газом. Що тобі скаже оператор?",
+      "options": [
+        "Hemen dışarı çıkın.",
+        "Hemen ışığı açın.",
+        "Pencereleri kapatın."
+      ],
+      "why": "Треба вийти надвір. Світла не вмикають, вікон не зачиняють.",
+      "unit": "u5"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "i5",
+      "options": [
+        "yin",
+        "k",
+        "m"
+      ],
+      "why": "Наказ на «ви» після a: açma-yın.",
+      "unit": "u5"
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "i6",
+      "accept": [
+        "Haber vereyim mi komşulara"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e41",
+      "type": "listen",
+      "phrase": "i8",
+      "options": [
+        "Бригада вже виїхала. Чекайте вдома.",
+        "Бригада ще не виїхала. Чекайте надворі."
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e42",
+      "type": "listen",
+      "phrase": "j9",
+      "options": [
+        "Майстер може прийти завтра о п’ятій.",
+        "Майстер прийшов сьогодні о п’ятій."
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e43",
+      "type": "type",
+      "phrase": "j2",
+      "accept": [
+        "Evde gaz kokusu var"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e44",
+      "type": "say",
+      "phrase": "j2",
+      "q": "Ти вже надворі й телефонуєш на 187. Скажи, що сталося.",
+      "unit": "u5"
+    },
+    {
+      "id": "e45",
+      "type": "say",
+      "phrase": "j1",
+      "q": "Котел не гріє, але газом не пахне. Поясни проблему й попроси майстра.",
+      "unit": "u5"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "На вході",
+      "scene": "Тобі треба потрапити до службовця. На вході стоїть охоронець.",
+      "partner": "Охоронець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b1",
+              "next": "n2"
+            },
+            {
+              "phrase": "b2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b3",
+              "next": "n4"
+            },
+            {
+              "phrase": "b4",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Де ваш паспорт?"
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b7",
+              "next": "n7"
+            },
+            {
+              "phrase": "b8",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Ви вже спізнилися. Зачекайте тут."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b6",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b11",
+              "next": null
+            },
+            {
+              "phrase": "b12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. Візьміть номерок біля дверей."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a3",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b9",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a4",
+              "next": null
+            },
+            {
+              "phrase": "b10",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "На касі. Каса на другому поверсі."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "Біля віконця",
+      "scene": "Твоя черга підійшла. Поясни, у якій ти справі.",
+      "partner": "Службовець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c2",
+              "next": "n2"
+            },
+            {
+              "phrase": "d2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c5",
+              "next": "n4"
+            },
+            {
+              "phrase": "d3",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Скільки вам років?"
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d4",
+              "next": "n4"
+            },
+            {
+              "phrase": "d5",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Ви приїхали сьогодні?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d6",
+              "next": "n7"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d6",
+              "next": "n7"
+            },
+            {
+              "phrase": "d8",
+              "next": "n8"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d11",
+              "next": null
+            },
+            {
+              "phrase": "d12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Чудово. Оплата на касі, будь ласка."
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d13",
+              "next": null
+            },
+            {
+              "phrase": "d14",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Не біда, бланк уже не потрібен."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u3",
+      "level": "A2",
+      "title": "Чого бракує?",
+      "scene": "Ти приносиш папку з документами на перевірку.",
+      "partner": "Службовець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "m1",
+              "next": "n3"
+            },
+            {
+              "phrase": "f3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Ваші документи вже готові. Забирайте."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "m2",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "m4",
+              "next": "n8"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "m3",
+              "next": "n6"
+            },
+            {
+              "phrase": "f5",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Немає підпису. Підпишіть, будь ласка, тут."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "m4",
+              "next": "n8"
+            },
+            {
+              "phrase": "f9",
+              "next": "n9"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f6",
+              "next": "n10"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "m5",
+              "next": null
+            },
+            {
+              "phrase": "f10",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ні, завтра ми не працюємо."
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f11",
+              "next": null
+            },
+            {
+              "phrase": "f12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Так, але принесіть дві копії."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f7",
+              "next": null
+            },
+            {
+              "phrase": "f8",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Заповніть удома, приходьте завтра."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl4",
+      "unit": "u4",
+      "level": "A2",
+      "title": "Договір на газ",
+      "scene": "У твоїй новій квартирі ще немає газу. Ти в офісі газової компанії.",
+      "partner": "Працівниця",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g2",
+              "next": "n3"
+            },
+            {
+              "phrase": "g4",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Ви хочете закрити договір?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h6",
+              "next": "n5"
+            },
+            {
+              "phrase": "h7",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h14",
+              "next": "n8"
+            },
+            {
+              "phrase": "h27",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ви живете там самі?"
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h8",
+              "next": null
+            },
+            {
+              "phrase": "h9",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Надішліть фото на нашу пошту."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g5",
+              "next": "n9"
+            },
+            {
+              "phrase": "h15",
+              "next": "n5"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h21",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g6",
+              "next": null
+            },
+            {
+              "phrase": "h16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Запитайте, будь ласка, у сусідів."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h26",
+              "next": null
+            },
+            {
+              "phrase": "h27",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Бригада вже була у вас сьогодні."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl5",
+      "unit": "u5",
+      "level": "A2",
+      "title": "Дзвінок у газову службу",
+      "scene": "Щось негаразд: або зламався котел, або пахне газом. Вибери й телефонуй.",
+      "partner": "Газова служба",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j1",
+              "next": "n2"
+            },
+            {
+              "phrase": "j2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j4",
+              "next": "n4"
+            },
+            {
+              "phrase": "j5",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Коли ви купили котел?"
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j10",
+              "next": "n6"
+            },
+            {
+              "phrase": "j15",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Перевірте плиту й увімкніть світло."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j6",
+              "next": "n7"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j7",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j12",
+              "next": "n8"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j8",
+              "next": null
+            },
+            {
+              "phrase": "j9",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Майстер прийде наступного тижня."
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j14",
+              "next": null
+            },
+            {
+              "phrase": "i5",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. Повертайтеся в дім і чекайте."
+          ]
+        }
+      }
+    }
+  ],
+  "phrasebook": [
+    "a1",
+    "c2",
+    "k1",
+    "k3",
+    "a3",
+    "m2",
+    "j2",
+    "k4"
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "title": "Сто дванадцятий",
+      "scene": "Остап іде в установу й нічого не забув. Майже.",
+      "level": "A1",
+      "after": [
+        "u1",
+        "u2"
+      ],
+      "text": [
+        [
+          "st1p1",
+          "st1p2",
+          "st1p3"
+        ],
+        [
+          "st1p4",
+          "st1p5",
+          "st1p6"
+        ],
+        [
+          "st1p7",
+          "st1p8",
+          "st1p9",
+          "st1p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Який номер був в Остапа?",
+          "options": [
+            "112",
+            "90",
+            "120"
+          ]
+        },
+        {
+          "q": "Що він робив, поки чекав?",
+          "options": [
+            "Пив чай",
+            "Читав газету",
+            "Говорив телефоном"
+          ]
+        },
+        {
+          "q": "Чого йому бракувало?",
+          "options": [
+            "Паспорта",
+            "Фотографії",
+            "Номерка"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "title": "Дивний запах",
+      "scene": "У новій квартирі Дарини нарешті ввімкнули газ.",
+      "level": "A2",
+      "after": [
+        "u3",
+        "u4",
+        "u5"
+      ],
+      "text": [
+        [
+          "st2p1",
+          "st2p2",
+          "st2p3",
+          "st2p4"
+        ],
+        [
+          "st2p5",
+          "st2p6",
+          "st2p7"
+        ],
+        [
+          "st2p8",
+          "st2p9",
+          "st2p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Хто допоміг з номером підключення?",
+          "options": [
+            "Сусід",
+            "Майстер",
+            "Власник квартири"
+          ]
+        },
+        {
+          "q": "Що Дарина зробила, коли відчула запах?",
+          "options": [
+            "Вийшла й зателефонувала",
+            "Перекрила воду",
+            "Пішла до сусіда спати"
+          ]
+        },
+        {
+          "q": "Звідки був запах?",
+          "options": [
+            "Від старого сиру",
+            "Від газової плити",
+            "З вулиці"
+          ]
+        }
+      ]
+    }
+  ]
+}

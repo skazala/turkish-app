@@ -17,7 +17,8 @@
       "title_en": "Getting acquainted",
       "about": "Гармонія голосних і множина -lAr, «я є…», питання mI",
       "about_en": "Vowel harmony and the plural -lAr, “I am…”, the question particle mI",
-      "file": null
+      "file": "blocks/a1-1.json",
+      "rev": "3b546c08ec"
     },
     {
       "id": "a1-2",
@@ -27,7 +28,8 @@
       "title_en": "Home and city",
       "about": "Місцевий -DA, var / yok, порядок слів",
       "about_en": "Locative -DA, var / yok, word order",
-      "file": null
+      "file": "blocks/a1-2.json",
+      "rev": "ad69d38aaa"
     },
     {
       "id": "a1-3",
@@ -37,7 +39,8 @@
       "title_en": "My day",
       "about": "Теперішній -(I)yor, заперечення, час на годиннику",
       "about_en": "Present -(I)yor, negation, telling the time",
-      "file": null
+      "file": "blocks/a1-3.json",
+      "rev": "77b61d76dc"
     },
     {
       "id": "a1-4",
@@ -47,7 +50,8 @@
       "title_en": "Family",
       "about": "Присвійні суфікси, родовий -(n)In, пари «чийсь + щось»",
       "about_en": "Possessive suffixes, genitive -(n)In, “someone’s something” pairs",
-      "file": null
+      "file": "blocks/a1-4.json",
+      "rev": "186b2dabee"
     },
     {
       "id": "a1-5",
@@ -57,7 +61,8 @@
       "title_en": "Getting around and shopping",
       "about": "Напрямний -(y)A, вихідний -DAn, знахідний -(y)I",
       "about_en": "Dative -(y)A, ablative -DAn, accusative -(y)I",
-      "file": null
+      "file": "blocks/a1-5.json",
+      "rev": "99bd12b63a"
     },
     {
       "id": "a1-6",
@@ -67,7 +72,8 @@
       "title_en": "Yesterday",
       "about": "Минулий -DI, idi, дати й числа",
       "about_en": "Past -DI, idi, dates and numbers",
-      "file": null
+      "file": "blocks/a1-6.json",
+      "rev": "9662f17d6e"
     },
     {
       "id": "a2-1",
@@ -88,7 +94,8 @@
       "title_en": "Plans",
       "about": "Майбутній -(y)AcAk, -mAk istemek, -DAn önce / sonra",
       "about_en": "Future -(y)AcAk, -mAk istemek, -DAn önce / sonra",
-      "file": null
+      "file": "blocks/a2-2.json",
+      "rev": "b55e256697"
     },
     {
       "id": "a2-3",
@@ -98,7 +105,8 @@
       "title_en": "Comparing and choosing",
       "about": "daha / en, gibi / kadar, -lI, -sIz, -lIk",
       "about_en": "daha / en, gibi / kadar, -lI, -sIz, -lIk",
-      "file": null
+      "file": "blocks/a2-3.json",
+      "rev": "3b1beee64c"
     },
     {
       "id": "a2-4",
@@ -108,7 +116,8 @@
       "title_en": "Habits and service",
       "about": "Аорист -(A/I)r, його заперечення, ввічливе прохання",
       "about_en": "Aorist -(A/I)r, its negation, polite requests",
-      "file": null
+      "file": "blocks/a2-4.json",
+      "rev": "cccc83c068"
     },
     {
       "id": "a2-5",
@@ -118,7 +127,8 @@
       "title_en": "News from others",
       "about": "Минулий -mIş, відмінність від -DI, ile",
       "about_en": "Past -mIş and how it differs from -DI, ile",
-      "file": null
+      "file": "blocks/a2-5.json",
+      "rev": "3a6937b9b5"
     },
     {
       "id": "a2-6",
@@ -128,7 +138,8 @@
       "title_en": "What I can do",
       "about": "Можливість -(y)Abil, -(y)Ip, сполучники",
       "about_en": "Ability -(y)Abil, -(y)Ip, conjunctions",
-      "file": null
+      "file": "blocks/a2-6.json",
+      "rev": "89ad386f1f"
     },
     {
       "id": "b1-1",
@@ -196,10 +207,10 @@
       "id": "veteriner",
       "title": "У ветеринара",
       "title_en": "At the vet",
-      "about": "Запис, огляд, ліки, щеплення",
-      "about_en": "Booking, check-up, medicine, vaccination",
+      "about": "Симптоми, аналізи, лікування, щеплення, операція",
+      "about_en": "Symptoms, tests, treatment, vaccines, surgery",
       "file": "topics/veteriner.json",
-      "rev": "a970ac0d3e"
+      "rev": "d33d6c1492"
     },
     {
       "id": "devlet",
@@ -207,7 +218,8 @@
       "title_en": "Government offices",
       "about": "Дозвіл на проживання, газова компанія",
       "about_en": "Residence permit, gas company",
-      "file": null
+      "file": "topics/devlet.json",
+      "rev": "fa2014652f"
     },
     {
       "id": "doktor",
@@ -215,7 +227,8 @@
       "title_en": "At the doctor’s",
       "about": "Терапевт, окуліст, невролог",
       "about_en": "GP, eye doctor, neurologist",
-      "file": null
+      "file": "topics/doktor.json",
+      "rev": "b988cf0746"
     },
     {
       "id": "seramik",
@@ -223,7 +236,8 @@
       "title_en": "Pottery class",
       "about": "Матеріали, техніки, розмови в майстерні",
       "about_en": "Materials, techniques, talk in the studio",
-      "file": null
+      "file": "topics/seramik.json",
+      "rev": "1f99fa610e"
     },
     {
       "id": "okul",
@@ -231,7 +245,8 @@
       "title_en": "School and friends",
       "about": "Уроки, перерва, запрошення",
       "about_en": "Lessons, break time, invitations",
-      "file": null
+      "file": "topics/okul.json",
+      "rev": "77868e2198"
     }
   ]
 }

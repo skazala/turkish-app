@@ -1,0 +1,2316 @@
+{
+  "format": 1,
+  "phrases": {
+    "a1": {
+      "tr": "Pazartesi yeni bir hayata başlayacağım!",
+      "uk": "У понеділок я почну нове життя!",
+      "reviewed": false,
+      "mark": "Pazartesi yeni bir hayata başla{yacağ:1}{ım:3}!",
+      "gap": "Pazartesi yeni bir hayata başla{yacağım}!"
+    },
+    "a2": {
+      "tr": "Yine mi? Ne yapacaksın?",
+      "uk": "Знову? І що робитимеш?",
+      "reviewed": false,
+      "mark": "Yine mi? Ne yap{acak:1}{sın:3}?"
+    },
+    "a3": {
+      "tr": "Her sabah koşacağım.",
+      "uk": "Щоранку бігатиму.",
+      "reviewed": false,
+      "mark": "Her sabah koş{acağ:1}{ım:3}."
+    },
+    "a4": {
+      "tr": "Artık tatlı yemeyeceğim.",
+      "uk": "Більше не їстиму солодкого.",
+      "reviewed": false,
+      "mark": "Artık tatlı ye{me:2}{yeceğ:1}{im:3}."
+    },
+    "a5": {
+      "tr": "Peki, saat kaçta kalkacaksın?",
+      "uk": "Гаразд, а о котрій вставатимеш?",
+      "reviewed": false,
+      "mark": "Peki, saat kaçta kalk{acak:1}{sın:3}?"
+    },
+    "a6": {
+      "tr": "Altıda kalkacağım. Sen de koşacak mısın?",
+      "uk": "Вставатиму о шостій. Ти теж бігатимеш?",
+      "reviewed": false,
+      "mark": "Altıda kalk{acağ:1}{ım:3}. Sen de koş{acak:1} {mı:4}{sın:3}?"
+    },
+    "a7": {
+      "tr": "Hayır, ben uyuyacağım. Ama seni pencereden alkışlayacağım!",
+      "uk": "Ні, я спатиму. Але поаплодую тобі з вікна!",
+      "reviewed": false,
+      "mark": "Hayır, ben uyu{yacağ:1}{ım:3}. Ama seni pencereden alkışla{yacağ:1}{ım:3}!"
+    },
+    "a8": {
+      "tr": "Tamam. O zaman salı günü başlayacağım!",
+      "uk": "Гаразд. Тоді почну у вівторок!",
+      "reviewed": false,
+      "mark": "Tamam. O zaman salı günü başla{yacağ:1}{ım:3}!"
+    },
+    "b1": {
+      "tr": "Yarın hava güzel olacak.",
+      "uk": "Завтра буде гарна погода.",
+      "reviewed": false,
+      "mark": "Yarın hava güzel ol{acak:1}.",
+      "gap": "Yarın hava güzel ol{acak}."
+    },
+    "b2": {
+      "tr": "Akşam seni arayacağım.",
+      "uk": "Увечері я тобі зателефоную.",
+      "reviewed": false,
+      "mark": "Akşam seni ara{yacağ:1}{ım:3}."
+    },
+    "b3": {
+      "tr": "Yazın nereye gideceksiniz?",
+      "uk": "Куди ви поїдете влітку?",
+      "reviewed": false,
+      "mark": "Yazın nereye gid{ecek:1}{siniz:3}?",
+      "gap": "Yazın nereye gid{eceksiniz}?"
+    },
+    "b4": {
+      "tr": "Bugün dışarı çıkmayacağız.",
+      "uk": "Сьогодні ми нікуди не виходитимемо.",
+      "reviewed": false,
+      "mark": "Bugün dışarı çık{ma:2}{yacağ:1}{ız:3}.",
+      "gap": "Bugün dışarı çık{mayacağız}."
+    },
+    "b5": {
+      "tr": "Misafirler saat yedide gelecek.",
+      "uk": "Гості прийдуть о сьомій.",
+      "reviewed": false,
+      "mark": "Misafirler saat yedide gel{ecek:1}."
+    },
+    "b6": {
+      "tr": "Toplantı uzun sürecek mi?",
+      "uk": "Зустріч триватиме довго?",
+      "reviewed": false,
+      "mark": "Toplantı uzun sür{ecek:1} {mi:4}?"
+    },
+    "c1": {
+      "tr": "Tatilde ne yapmak istiyorsunuz?",
+      "uk": "Що ви хочете робити у відпустці?",
+      "reviewed": false,
+      "mark": "Tatilde ne yap{mak:1} ist{iyor:4}{sunuz:3}?"
+    },
+    "c2": {
+      "tr": "Ben sadece dinlenmek istiyorum.",
+      "uk": "Я хочу тільки відпочивати.",
+      "reviewed": false,
+      "mark": "Ben sadece dinlen{mek:1} ist{iyor:4}{um:3}.",
+      "gap": "Ben sadece dinlen{mek} istiyorum."
+    },
+    "c3": {
+      "tr": "Ben de denize girmek istiyorum.",
+      "uk": "А я хочу купатися в морі.",
+      "reviewed": false,
+      "mark": "Ben de denize gir{mek:1} ist{iyor:4}{um:3}."
+    },
+    "c4": {
+      "tr": "Babaanne, sen ne yapmak istiyorsun?",
+      "uk": "Бабусю, а що хочеш робити ти?",
+      "reviewed": false,
+      "mark": "Babaanne, sen ne yap{mak:1} ist{iyor:4}{sun:3}?"
+    },
+    "c5": {
+      "tr": "Ben uçmak istiyorum!",
+      "uk": "Я хочу літати!",
+      "reviewed": false,
+      "mark": "Ben uç{mak:1} ist{iyor:4}{um:3}!"
+    },
+    "c6": {
+      "tr": "Uçağa mı binmek istiyorsun?",
+      "uk": "Хочеш сісти на літак?",
+      "reviewed": false,
+      "mark": "Uçağa mı bin{mek:1} ist{iyor:4}{sun:3}?"
+    },
+    "c7": {
+      "tr": "Hayır oğlum. Yamaç paraşütü yapmak istiyorum!",
+      "uk": "Ні, синку. Я хочу політати на параплані!",
+      "reviewed": false,
+      "mark": "Hayır oğlum. Yamaç paraşütü yap{mak:1} ist{iyor:4}{um:3}!"
+    },
+    "c8": {
+      "tr": "Baba, ben artık yüzmek istemiyorum!",
+      "uk": "Тату, я вже не хочу плавати!",
+      "reviewed": false,
+      "mark": "Baba, ben artık yüz{mek:1} iste{mi:2}{yor:4}{um:3}!",
+      "gap": "Baba, ben artık yüzmek {istemiyorum}!"
+    },
+    "f1": {
+      "tr": "Türkçe öğrenmek istiyorum.",
+      "uk": "Я хочу вивчити турецьку.",
+      "reviewed": false,
+      "mark": "Türkçe öğren{mek:1} ist{iyor:4}{um:3}."
+    },
+    "f2": {
+      "tr": "Ne içmek istiyorsun?",
+      "uk": "Що хочеш випити?",
+      "reviewed": false,
+      "mark": "Ne iç{mek:1} ist{iyor:4}{sun:3}?"
+    },
+    "f3": {
+      "tr": "Bugün yemek yapmak istemiyorum.",
+      "uk": "Сьогодні я не хочу готувати їсти.",
+      "reviewed": false,
+      "mark": "Bugün yemek yap{mak:1} iste{mi:2}{yor:4}{um:3}.",
+      "gap": "Bugün yemek yap{mak} istemiyorum."
+    },
+    "f4": {
+      "tr": "Randevu almak istiyoruz.",
+      "uk": "Ми хочемо записатися на прийом.",
+      "reviewed": false,
+      "mark": "Randevu al{mak:1} ist{iyor:4}{uz:3}.",
+      "gap": "Randevu al{mak} istiyoruz."
+    },
+    "f5": {
+      "tr": "Kızım doktor olmak istiyor.",
+      "uk": "Моя донька хоче стати лікаркою.",
+      "reviewed": false,
+      "mark": "Kızım doktor ol{mak:1} ist{iyor:4}."
+    },
+    "f6": {
+      "tr": "Çocuklar eve gitmek istemiyor.",
+      "uk": "Діти не хочуть іти додому.",
+      "reviewed": false,
+      "mark": "Çocuklar eve git{mek:1} iste{mi:2}{yor:4}."
+    },
+    "g1": {
+      "tr": "Dersten sonra kahve içelim mi?",
+      "uk": "Вип’ємо кави після занять?",
+      "reviewed": false,
+      "mark": "Ders{ten:1} {sonra:1} kahve içelim mi?"
+    },
+    "g2": {
+      "tr": "Dersten sonra dişçiye gideceğim.",
+      "uk": "Після занять я піду до стоматолога.",
+      "reviewed": false,
+      "mark": "Ders{ten:1} {sonra:1} dişçiye gideceğim."
+    },
+    "g3": {
+      "tr": "O zaman dersten önce buluşalım.",
+      "uk": "Тоді зустріньмося перед заняттями.",
+      "reviewed": false,
+      "mark": "O zaman ders{ten:1} {önce:1} buluşalım.",
+      "gap": "O zaman ders{ten} önce buluşalım."
+    },
+    "g4": {
+      "tr": "Dersten önce uyuyacağım!",
+      "uk": "Перед заняттями я спатиму!",
+      "reviewed": false,
+      "mark": "Ders{ten:1} {önce:1} uyuyacağım!"
+    },
+    "g5": {
+      "tr": "Peki, öğle yemeğinden sonra?",
+      "uk": "Гаразд, а після обіду?",
+      "reviewed": false,
+      "mark": "Peki, öğle yemeğin{den:1} {sonra:1}?"
+    },
+    "g6": {
+      "tr": "Kursum var. Ama altıdan sonra boşum.",
+      "uk": "У мене курси. Але після шостої я вільна.",
+      "reviewed": false,
+      "mark": "Kursum var. Ama altı{dan:1} {sonra:1} boşum.",
+      "gap": "Kursum var. Ama altı{dan} sonra boşum."
+    },
+    "g7": {
+      "tr": "Benim de altıdan sonra maçım var!",
+      "uk": "А в мене після шостої матч!",
+      "reviewed": false,
+      "mark": "Benim de altı{dan:1} {sonra:1} maçım var!"
+    },
+    "g8": {
+      "tr": "Tamam, iki yıl sonra görüşürüz!",
+      "uk": "Гаразд, тоді побачимося за два роки!",
+      "reviewed": false,
+      "mark": "Tamam, iki yıl {sonra:1} görüşürüz!"
+    },
+    "h1": {
+      "tr": "İşten sonra alışveriş yapacağım.",
+      "uk": "Після роботи я піду по покупки.",
+      "reviewed": false,
+      "mark": "İş{ten:1} {sonra:1} alışveriş yapacağım.",
+      "gap": "İş{ten} sonra alışveriş yapacağım."
+    },
+    "h2": {
+      "tr": "İki gün sonra İzmir’e gideceğiz.",
+      "uk": "Через два дні ми поїдемо до Ізміра.",
+      "reviewed": false,
+      "mark": "İki gün {sonra:1} İzmir’e gideceğiz.",
+      "gap": "İki gün {sonra} İzmir’e gideceğiz."
+    },
+    "h3": {
+      "tr": "Bir hafta önce taşındık.",
+      "uk": "Ми переїхали тиждень тому.",
+      "reviewed": false,
+      "mark": "Bir hafta {önce:1} taşındık."
+    },
+    "h4": {
+      "tr": "Yemekten önce ellerini yıka.",
+      "uk": "Помий руки перед їжею.",
+      "reviewed": false,
+      "mark": "Yemek{ten:1} {önce:1} ellerini yıka."
+    },
+    "h6": {
+      "tr": "Bu ilacı yemekten sonra alın.",
+      "uk": "Приймайте ці ліки після їжі.",
+      "reviewed": false,
+      "mark": "Bu ilacı yemek{ten:1} {sonra:1} alın."
+    },
+    "h8": {
+      "tr": "Saat dokuzdan önce gelmeyin.",
+      "uk": "Не приходьте раніше дев’ятої.",
+      "reviewed": false,
+      "mark": "Saat dokuz{dan:1} {önce:1} gelmeyin.",
+      "gap": "Saat dokuz{dan} önce gelmeyin."
+    },
+    "i1": {
+      "tr": "Cumartesi babama sürpriz yapacağız.",
+      "uk": "У суботу ми влаштуємо татові сюрприз.",
+      "reviewed": false,
+      "mark": "Cumartesi babama sürpriz yap{acağ:1}{ız:3}.",
+      "gap": "Cumartesi babama sürpriz yap{acağız}."
+    },
+    "i2": {
+      "tr": "Peki, ne zaman gelecek?",
+      "uk": "А коли він прийде?",
+      "reviewed": false,
+      "mark": "Peki, ne zaman gel{ecek:1}?"
+    },
+    "i3": {
+      "tr": "İşten sonra, saat yedide.",
+      "uk": "Після роботи, о сьомій.",
+      "reviewed": false,
+      "mark": "İş{ten:1} {sonra:1}, saat yedide."
+    },
+    "i4": {
+      "tr": "Ben pasta yapmak istiyorum!",
+      "uk": "Я хочу спекти торт!",
+      "reviewed": false,
+      "mark": "Ben pasta yap{mak:1} ist{iyor:4}{um:3}!"
+    },
+    "i5": {
+      "tr": "Sen mutfağa girmeyeceksin. Pastayı ben yapacağım.",
+      "uk": "Ти на кухню не зайдеш. Торт спечу я.",
+      "reviewed": false,
+      "mark": "Sen mutfağa gir{me:2}{yecek:1}{sin:3}. Pastayı ben yap{acağ:1}{ım:3}.",
+      "gap": "Sen mutfağa gir{meyeceksin}. Pastayı ben yapacağım."
+    },
+    "i6": {
+      "tr": "Misafirler babamdan önce mi gelecek?",
+      "uk": "А гості прийдуть раніше за тата?",
+      "reviewed": false,
+      "mark": "Misafirler babam{dan:1} {önce:1} mi gel{ecek:1}?",
+      "gap": "Misafirler babam{dan} önce mi gelecek?"
+    },
+    "i7": {
+      "tr": "Evet, yarım saat önce. Babam hiçbir şey bilmeyecek.",
+      "uk": "Так, на пів години раніше. Тато нічого не знатиме.",
+      "reviewed": false,
+      "mark": "Evet, yarım saat {önce:1}. Babam hiçbir şey bil{me:2}{yecek:1}."
+    },
+    "i8": {
+      "tr": "Kızım, ben pastayı işten önce yemek istiyorum!",
+      "uk": "Доню, я хочу з’їсти торт перед роботою!",
+      "reviewed": false,
+      "mark": "Kızım, ben pastayı iş{ten:1} {önce:1} ye{mek:1} ist{iyor:4}{um:3}!"
+    },
+    "j1": {
+      "tr": "Hafta sonu ne yapacaksın?",
+      "uk": "Що робитимеш на вихідних?",
+      "reviewed": false
+    },
+    "j2": {
+      "tr": "Cumartesi evde olacak mısın?",
+      "uk": "Ти будеш удома в суботу?",
+      "reviewed": false
+    },
+    "j3": {
+      "tr": "Denize gideceğim.",
+      "uk": "Поїду на море.",
+      "reviewed": false
+    },
+    "j4": {
+      "tr": "Evde dinleneceğim.",
+      "uk": "Відпочиватиму вдома.",
+      "reviewed": false
+    },
+    "j5": {
+      "tr": "Evet, evde olacağım.",
+      "uk": "Так, буду вдома.",
+      "reviewed": false
+    },
+    "j6": {
+      "tr": "Hayır, denize gideceğim.",
+      "uk": "Ні, поїду на море.",
+      "reviewed": false
+    },
+    "j7": {
+      "tr": "Ne güzel! Hava nasıl olacak?",
+      "uk": "Як гарно! А яка буде погода?",
+      "reviewed": false
+    },
+    "j8": {
+      "tr": "Harika! Başka kim gelecek?",
+      "uk": "Чудово! А хто ще поїде?",
+      "reviewed": false
+    },
+    "j9": {
+      "tr": "Çok sıcak olacak. Sen de gel!",
+      "uk": "Буде дуже тепло. Їдь і ти!",
+      "reviewed": false
+    },
+    "j10": {
+      "tr": "Bütün aile gelecek. Sen de gel!",
+      "uk": "Поїде вся родина. Їдь і ти!",
+      "reviewed": false
+    },
+    "j11": {
+      "tr": "Akşam bize gel, film izleyeceğiz.",
+      "uk": "Приходь увечері до нас, дивитимемося фільм.",
+      "reviewed": false
+    },
+    "j12": {
+      "tr": "Ben de boşum. Sana geleyim mi?",
+      "uk": "Я теж нічим не зайнята. Прийти до тебе?",
+      "reviewed": false
+    },
+    "j13": {
+      "tr": "Tamam, yedide geleceğim.",
+      "uk": "Добре, прийду о сьомій.",
+      "reviewed": false
+    },
+    "j14": {
+      "tr": "Gel, birlikte yemek yapalım.",
+      "uk": "Приходь, приготуймо щось разом.",
+      "reviewed": false
+    },
+    "j15": {
+      "tr": "Olur! Saat kaçta çıkacağız?",
+      "uk": "Гаразд! О котрій виїжджаємо?",
+      "reviewed": false
+    },
+    "j16": {
+      "tr": "Maalesef hafta sonu çalışacağım.",
+      "uk": "На жаль, на вихідних я працюватиму.",
+      "reviewed": false
+    },
+    "j17": {
+      "tr": "Sekizde çıkacağız. Geç kalma!",
+      "uk": "Виїдемо о восьмій. Не запізнюйся!",
+      "reviewed": false
+    },
+    "j18": {
+      "tr": "O zaman pazartesi görüşürüz.",
+      "uk": "Тоді побачимося в понеділок.",
+      "reviewed": false
+    },
+    "l1": {
+      "tr": "Hoş geldiniz! Nereye gitmek istiyorsunuz?",
+      "uk": "Вітаємо! Куди хочете поїхати?",
+      "reviewed": false
+    },
+    "l2": {
+      "tr": "Hoş geldiniz! Kapadokya’ya mı gitmek istiyorsunuz?",
+      "uk": "Вітаємо! Хочете поїхати до Каппадокії?",
+      "reviewed": false
+    },
+    "l3": {
+      "tr": "Kapadokya’ya gitmek istiyorum.",
+      "uk": "Я хочу поїхати до Каппадокії.",
+      "reviewed": false
+    },
+    "l5": {
+      "tr": "Evet, cuma günü gitmek istiyorum.",
+      "uk": "Так, хочу поїхати в п’ятницю.",
+      "reviewed": false
+    },
+    "l6": {
+      "tr": "Çok güzel! Kaç gün kalmak istiyorsunuz?",
+      "uk": "Чудово! На скільки днів хочете лишитися?",
+      "reviewed": false
+    },
+    "l7": {
+      "tr": "Uçakla mı gitmek istiyorsunuz, otobüsle mi?",
+      "uk": "Хочете летіти літаком чи їхати автобусом?",
+      "reviewed": false
+    },
+    "l8": {
+      "tr": "Cuma günü yer yok. Cumartesi olur mu?",
+      "uk": "На п’ятницю місць немає. Субота підійде?",
+      "reviewed": false
+    },
+    "l9": {
+      "tr": "Cuma günü yer var. Kaç kişisiniz?",
+      "uk": "На п’ятницю місця є. Скільки вас?",
+      "reviewed": false
+    },
+    "l10": {
+      "tr": "Olur, cumartesi de güzel.",
+      "uk": "Підійде, субота теж добре.",
+      "reviewed": false
+    },
+    "l12": {
+      "tr": "Üç gün kalmak istiyorum.",
+      "uk": "Хочу лишитися на три дні.",
+      "reviewed": false
+    },
+    "l13": {
+      "tr": "Tamam, hemen bakayım.",
+      "uk": "Добре, зараз подивлюся.",
+      "reviewed": false
+    },
+    "l14": {
+      "tr": "Harika! Adınızı buraya yazın, lütfen.",
+      "uk": "Чудово! Напишіть, будь ласка, тут своє ім’я.",
+      "reviewed": false
+    },
+    "l15": {
+      "tr": "Uçağa binmek istemiyorum. Otobüs olsun.",
+      "uk": "Не хочу летіти літаком. Хай буде автобус.",
+      "reviewed": false
+    },
+    "l16": {
+      "tr": "İki kişiyiz.",
+      "uk": "Нас двоє.",
+      "reviewed": false
+    },
+    "o1": {
+      "tr": "Cumartesi doğum günüm. Seni davet etmek istiyorum!",
+      "uk": "У суботу мій день народження. Хочу тебе запросити!",
+      "reviewed": false
+    },
+    "o2": {
+      "tr": "Cumartesi evde parti yapacağım. Gelecek misin?",
+      "uk": "У суботу я влаштовую вдома вечірку. Прийдеш?",
+      "reviewed": false
+    },
+    "o3": {
+      "tr": "Tabii, geleceğim! Saat kaçta?",
+      "uk": "Звісно, прийду! О котрій?",
+      "reviewed": false
+    },
+    "o4": {
+      "tr": "İşten sonra geleceğim, olur mu?",
+      "uk": "Я прийду після роботи, гаразд?",
+      "reviewed": false
+    },
+    "o5": {
+      "tr": "Yediden sonra gel.",
+      "uk": "Приходь після сьомої.",
+      "reviewed": false
+    },
+    "o6": {
+      "tr": "Altıda başlayacağız.",
+      "uk": "Почнемо о шостій.",
+      "reviewed": false
+    },
+    "o7": {
+      "tr": "Olur, pastayı sekizden sonra keseceğiz.",
+      "uk": "Гаразд, торт розріжемо після восьмої.",
+      "reviewed": false
+    },
+    "o8": {
+      "tr": "Tabii! İşten kaçta çıkacaksın?",
+      "uk": "Звісно! О котрій вийдеш з роботи?",
+      "reviewed": false
+    },
+    "o9": {
+      "tr": "Altıda çıkacağım. Ne getireyim?",
+      "uk": "Вийду о шостій. Що принести?",
+      "reviewed": false
+    },
+    "o10": {
+      "tr": "Tamam. Sana ne getireyim?",
+      "uk": "Добре. Що тобі принести?",
+      "reviewed": false
+    },
+    "o11": {
+      "tr": "Hediye istemiyorum. Sen gel, yeter!",
+      "uk": "Подарунка не хочу. Приходь, і цього досить!",
+      "reviewed": false
+    },
+    "o12": {
+      "tr": "Çok içecek var. Sadece meyve getir.",
+      "uk": "Напоїв багато. Принеси тільки фруктів.",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "hayat",
+      "uk": "життя",
+      "phrase": "a1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "başlamak",
+      "uk": "починати",
+      "phrase": "a8",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "koşmak",
+      "uk": "бігати",
+      "phrase": "a3",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "tatlı",
+      "uk": "солодке, десерт",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "artık",
+      "uk": "більше не, відтепер",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "kalkmak",
+      "uk": "вставати",
+      "phrase": "a5",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "uyumak",
+      "uk": "спати",
+      "phrase": "a7",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "alkışlamak",
+      "uk": "аплодувати",
+      "phrase": "a7",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "tatil",
+      "uk": "відпустка, канікули",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "sadece",
+      "uk": "тільки, лише",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "dinlenmek",
+      "uk": "відпочивати",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "denize girmek",
+      "uk": "купатися в морі",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "babaanne",
+      "uk": "бабуся (татова мама)",
+      "phrase": "c4",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "uçmak",
+      "uk": "літати",
+      "phrase": "c5",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "yüzmek",
+      "uk": "плавати",
+      "phrase": "c8",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "randevu",
+      "uk": "запис на прийом, зустріч",
+      "phrase": "f4",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "ders",
+      "uk": "урок, заняття",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "dişçi",
+      "uk": "стоматолог",
+      "phrase": "g2",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "önce",
+      "uk": "до, перед; тому",
+      "phrase": "g3",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "sonra",
+      "uk": "після; через",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "boş",
+      "uk": "вільний, порожній",
+      "phrase": "g6",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "maç",
+      "uk": "матч",
+      "phrase": "g7",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "taşınmak",
+      "uk": "переїжджати",
+      "phrase": "h3",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "ilaç",
+      "uk": "ліки",
+      "phrase": "h6",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "sürpriz",
+      "uk": "сюрприз",
+      "phrase": "i1",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "pasta",
+      "uk": "торт",
+      "phrase": "i4",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "yarım",
+      "uk": "половина, пів",
+      "phrase": "i7",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "hiçbir şey",
+      "uk": "нічого",
+      "phrase": "i7",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "davet etmek",
+      "uk": "запрошувати",
+      "phrase": "o1",
+      "reviewed": false
+    },
+    "w30": {
+      "tr": "hediye",
+      "uk": "подарунок",
+      "phrase": "o11",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Нове життя з понеділка",
+      "level": "A2",
+      "scene": "Керем знову має великий план. Дефне це вже чула.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "a1",
+        "a2",
+        "a4"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Керем",
+          "phrase": "a1"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "a2"
+        },
+        {
+          "who": "Керем",
+          "phrase": "a3"
+        },
+        {
+          "who": "Керем",
+          "phrase": "a4"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "a5"
+        },
+        {
+          "who": "Керем",
+          "phrase": "a6"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "a7"
+        },
+        {
+          "who": "Керем",
+          "phrase": "a8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Бабуся хоче літати",
+      "level": "A2",
+      "scene": "Айлін питає рідних, яка відпустка їм до душі.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "c2",
+        "c5",
+        "c8"
+      ],
+      "words": [
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+      ],
+      "lines": [
+        {
+          "who": "Айлін",
+          "phrase": "c1"
+        },
+        {
+          "who": "Тато",
+          "phrase": "c2"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c3"
+        },
+        {
+          "who": "Айлін",
+          "phrase": "c4"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "c5"
+        },
+        {
+          "who": "Тато",
+          "phrase": "c6"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "c7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Кава через два роки",
+      "level": "A2",
+      "scene": "Озан кличе Меліс на каву, але її розклад сильніший.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "g1",
+        "g3",
+        "g8"
+      ],
+      "words": [
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23",
+        "w24"
+      ],
+      "lines": [
+        {
+          "who": "Озан",
+          "phrase": "g1"
+        },
+        {
+          "who": "Меліс",
+          "phrase": "g2"
+        },
+        {
+          "who": "Озан",
+          "phrase": "g3"
+        },
+        {
+          "who": "Меліс",
+          "phrase": "g4"
+        },
+        {
+          "who": "Озан",
+          "phrase": "g5"
+        },
+        {
+          "who": "Меліс",
+          "phrase": "g6"
+        },
+        {
+          "who": "Озан",
+          "phrase": "g7"
+        },
+        {
+          "who": "Меліс",
+          "phrase": "g8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Дуже таємний сюрприз",
+      "level": "A2",
+      "scene": "Айлін і Емре готують татові свято. Тато, здається, у сусідній кімнаті. Тут усі три форми разом.",
+      "minutes": 3,
+      "words": [
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29",
+        "w30"
+      ],
+      "lines": [
+        {
+          "who": "Айлін",
+          "phrase": "i1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "i2"
+        },
+        {
+          "who": "Айлін",
+          "phrase": "i3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "i4"
+        },
+        {
+          "who": "Айлін",
+          "phrase": "i5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "i6"
+        },
+        {
+          "who": "Айлін",
+          "phrase": "i7"
+        },
+        {
+          "who": "Тато",
+          "phrase": "i8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Що буде? Майбутній час",
+      "suffixes": [
+        "-(y)AcAk",
+        "-(y)AcAğIm",
+        "-mAyAcAk"
+      ],
+      "keywords": [
+        "майбутнє",
+        "план",
+        "завтра",
+        "gelecek zaman",
+        "yarın",
+        "буду"
+      ],
+      "short": "Додай до основи -(y)AcAk і особове закінчення: yapacaksın — «ти зробиш». Перед голосною k стає ğ: yapacağım.",
+      "gist": "Суфікс -(y)AcAk говорить про те, що буде: плани, обіцянки, прогнози. Одна форма відповідає і «зроблю», і «робитиму».",
+      "formula": [
+        "yap{acağ:1}{ım:3}",
+        "gel{ecek:1}{sin:3}",
+        "başla{yacak:1}",
+        "yap{ma:2}{yacağ:1}{ız:3}",
+        "gel{ecek:1} {mi:4}{sin:3}?"
+      ],
+      "formulaNote": "yapacağım — зроблю, geleceksin — прийдеш, başlayacak — почне, yapmayacağız — не робитимемо, gelecek misin? — прийдеш?",
+      "tables": [
+        {
+          "caption": "Стверджувальна форма",
+          "head": [
+            "Хто",
+            "yapmak",
+            "gelmek",
+            "başlamak"
+          ],
+          "rows": [
+            [
+              "ben",
+              "yap{acağ:1}{ım:3}",
+              "gel{eceğ:1}{im:3}",
+              "başla{yacağ:1}{ım:3}"
+            ],
+            [
+              "sen",
+              "yap{acak:1}{sın:3}",
+              "gel{ecek:1}{sin:3}",
+              "başla{yacak:1}{sın:3}"
+            ],
+            [
+              "o",
+              "yap{acak:1}",
+              "gel{ecek:1}",
+              "başla{yacak:1}"
+            ],
+            [
+              "biz",
+              "yap{acağ:1}{ız:3}",
+              "gel{eceğ:1}{iz:3}",
+              "başla{yacağ:1}{ız:3}"
+            ],
+            [
+              "siz",
+              "yap{acak:1}{sınız:3}",
+              "gel{ecek:1}{siniz:3}",
+              "başla{yacak:1}{sınız:3}"
+            ],
+            [
+              "onlar",
+              "yap{acak:1}{lar:3}",
+              "gel{ecek:1}{ler:3}",
+              "başla{yacak:1}{lar:3}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Заперечення",
+          "head": [
+            "Хто",
+            "yapmak",
+            "gelmek"
+          ],
+          "rows": [
+            [
+              "ben",
+              "yap{ma:2}{yacağ:1}{ım:3}",
+              "gel{me:2}{yeceğ:1}{im:3}"
+            ],
+            [
+              "sen",
+              "yap{ma:2}{yacak:1}{sın:3}",
+              "gel{me:2}{yecek:1}{sin:3}"
+            ],
+            [
+              "o",
+              "yap{ma:2}{yacak:1}",
+              "gel{me:2}{yecek:1}"
+            ],
+            [
+              "biz",
+              "yap{ma:2}{yacağ:1}{ız:3}",
+              "gel{me:2}{yeceğ:1}{iz:3}"
+            ],
+            [
+              "siz",
+              "yap{ma:2}{yacak:1}{sınız:3}",
+              "gel{me:2}{yecek:1}{siniz:3}"
+            ],
+            [
+              "onlar",
+              "yap{ma:2}{yacak:1}{lar:3}",
+              "gel{me:2}{yecek:1}{ler:3}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Запитання",
+          "head": [
+            "Хто",
+            "yapmak",
+            "gelmek"
+          ],
+          "rows": [
+            [
+              "ben",
+              "yap{acak:1} {mı:4}{yım:3}?",
+              "gel{ecek:1} {mi:4}{yim:3}?"
+            ],
+            [
+              "sen",
+              "yap{acak:1} {mı:4}{sın:3}?",
+              "gel{ecek:1} {mi:4}{sin:3}?"
+            ],
+            [
+              "o",
+              "yap{acak:1} {mı:4}?",
+              "gel{ecek:1} {mi:4}?"
+            ],
+            [
+              "biz",
+              "yap{acak:1} {mı:4}{yız:3}?",
+              "gel{ecek:1} {mi:4}{yiz:3}?"
+            ],
+            [
+              "siz",
+              "yap{acak:1} {mı:4}{sınız:3}?",
+              "gel{ecek:1} {mi:4}{siniz:3}?"
+            ],
+            [
+              "onlar",
+              "yap{acak:1}{lar:3} {mı:4}?",
+              "gel{ecek:1}{ler:3} {mi:4}?"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "gitmek: gid{ecek:1}",
+        "etmek: ed{ecek:1}",
+        "yemek: yi{yecek:1}",
+        "demek: di{yecek:1}"
+      ],
+      "examples": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "a4"
+      ],
+      "confused": [
+        {
+          "text": "gidiyorum теж може означати найближчий план, як українське «завтра їду». gideceğim просто переносить дію в майбутнє.",
+          "rule": "a1-3/r1"
+        },
+        {
+          "text": "gideyim пропонує або питає дозволу, gideceğim повідомляє про рішення.",
+          "rule": "a2-1/r2"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Хочу зробити: -mAk istemek",
+      "suffixes": [
+        "-mAk istemek",
+        "-mAk"
+      ],
+      "keywords": [
+        "хотіти",
+        "бажання",
+        "хочу",
+        "istemek",
+        "istiyorum"
+      ],
+      "short": "Постав дію у словникову форму, а змінюй лише istemek: gitmek istiyorum — «хочу піти».",
+      "gist": "Дія лишається у словниковій формі на -mek / -mak, а особу, час і заперечення показує istemek. Порядок завжди такий: спершу дія, потім «хочу».",
+      "formula": [
+        "git{mek:1} ist{iyor:4}{um:3}",
+        "al{mak:1} ist{iyor:4}{uz:3}",
+        "git{mek:1} iste{mi:2}{yor:4}{um:3}",
+        "git{mek:1} ist{iyor:4} {mu:4}{sun:3}?"
+      ],
+      "formulaNote": "gitmek istiyorum — хочу піти, almak istiyoruz — хочемо взяти, gitmek istemiyorum — не хочу йти, gitmek istiyor musun? — хочеш піти?",
+      "tables": [
+        {
+          "caption": "Хто хоче",
+          "head": [
+            "Хто",
+            "хоче",
+            "не хоче"
+          ],
+          "rows": [
+            [
+              "ben",
+              "git{mek:1} ist{iyor:4}{um:3}",
+              "git{mek:1} iste{mi:2}{yor:4}{um:3}"
+            ],
+            [
+              "sen",
+              "git{mek:1} ist{iyor:4}{sun:3}",
+              "git{mek:1} iste{mi:2}{yor:4}{sun:3}"
+            ],
+            [
+              "o",
+              "git{mek:1} ist{iyor:4}",
+              "git{mek:1} iste{mi:2}{yor:4}"
+            ],
+            [
+              "biz",
+              "git{mek:1} ist{iyor:4}{uz:3}",
+              "git{mek:1} iste{mi:2}{yor:4}{uz:3}"
+            ],
+            [
+              "siz",
+              "git{mek:1} ist{iyor:4}{sunuz:3}",
+              "git{mek:1} iste{mi:2}{yor:4}{sunuz:3}"
+            ],
+            [
+              "onlar",
+              "git{mek:1} ist{iyor:4}{lar:3}",
+              "git{mek:1} iste{mi:2}{yor:4}{lar:3}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "-mek чи -mak",
+          "head": [
+            "Остання голосна",
+            "Закінчення",
+            "Приклади"
+          ],
+          "rows": [
+            [
+              "e, i, ö, ü",
+              "-{mek:1}",
+              "gel{mek:1}, iç{mek:1}, gör{mek:1}, yüz{mek:1}"
+            ],
+            [
+              "a, ı, o, u",
+              "-{mak:1}",
+              "al{mak:1}, çık{mak:1}, ol{mak:1}, uç{mak:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "c6"
+      ],
+      "confused": [
+        {
+          "text": "Коли хочеш річ, а не дію, -mAk не потрібен: çay istiyorum — «хочу чаю», çay içmek istiyorum — «хочу випити чаю»."
+        },
+        {
+          "text": "gitmek — «іти», gitme — «не йди». Одна літера k змінює все.",
+          "rule": "a2-1/r1"
+        },
+        {
+          "text": "gitmek istiyorum говорить про бажання, gideceğim про рішення.",
+          "rule": "a2-2/r1"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "До й після: -DAn önce, -DAn sonra",
+      "suffixes": [
+        "-DAn önce",
+        "-DAn sonra",
+        "önce",
+        "sonra"
+      ],
+      "keywords": [
+        "перед",
+        "після",
+        "тому",
+        "через",
+        "раніше",
+        "пізніше"
+      ],
+      "short": "Подія бере -DAn, а далі йде önce або sonra: dersten önce — «перед уроком». Проміжок часу суфікса не має: iki gün sonra — «через два дні».",
+      "gist": "Щоб сказати «до» або «після» події, додай до неї -DAn і постав önce чи sonra. Якщо називаєш проміжок (два дні, година), суфікс не потрібен: önce означає «тому», sonra — «через».",
+      "formula": [
+        "ders{ten:1} {önce:1}",
+        "iş{ten:1} {sonra:1}",
+        "altı{dan:1} {sonra:1}",
+        "iki gün {sonra:1}",
+        "bir hafta {önce:1}"
+      ],
+      "formulaNote": "dersten önce — перед уроком, işten sonra — після роботи, altıdan sonra — після шостої, iki gün sonra — через два дні, bir hafta önce — тиждень тому.",
+      "tables": [
+        {
+          "caption": "Подія або година: з -DAn",
+          "head": [
+            "Слово",
+            "до",
+            "після"
+          ],
+          "rows": [
+            [
+              "ders",
+              "ders{ten:1} {önce:1}",
+              "ders{ten:1} {sonra:1}"
+            ],
+            [
+              "film",
+              "film{den:1} {önce:1}",
+              "film{den:1} {sonra:1}"
+            ],
+            [
+              "maç",
+              "maç{tan:1} {önce:1}",
+              "maç{tan:1} {sonra:1}"
+            ],
+            [
+              "toplantı",
+              "toplantı{dan:1} {önce:1}",
+              "toplantı{dan:1} {sonra:1}"
+            ],
+            [
+              "saat beş",
+              "saat beş{ten:1} {önce:1}",
+              "saat beş{ten:1} {sonra:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Проміжок часу: без суфікса",
+          "head": [
+            "Проміжок",
+            "тому",
+            "через"
+          ],
+          "rows": [
+            [
+              "iki gün",
+              "iki gün {önce:1}",
+              "iki gün {sonra:1}"
+            ],
+            [
+              "yarım saat",
+              "yarım saat {önce:1}",
+              "yarım saat {sonra:1}"
+            ],
+            [
+              "bir hafta",
+              "bir hafta {önce:1}",
+              "bir hafta {sonra:1}"
+            ],
+            [
+              "üç ay",
+              "üç ay {önce:1}",
+              "üç ay {sonra:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "bu: bu{n:4}{dan:1} {sonra:1} — після цього",
+        "o: o{n:4}{dan:1} {önce:1} — до того"
+      ],
+      "examples": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h6",
+        "h8",
+        "g3",
+        "g6"
+      ],
+      "confused": [
+        {
+          "text": "Саме -DAn показує, звідки рух: işten geliyorum — «іду з роботи».",
+          "rule": "a1-5/r2"
+        },
+        {
+          "text": "На початку речення önce означає «спершу», а sonra «потім»: Önce çay, sonra iş."
+        },
+        {
+          "text": "Дієслова перед цими словами мають інші форми, -mAdAn önce та -DIktAn sonra: їх побачиш далі."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "a4",
+      "q": "Від чого Керем вирішив відмовитися?",
+      "options": [
+        "Від солодкого",
+        "Від кави",
+        "Від ранкового сну"
+      ],
+      "optionsLang": "uk",
+      "why": "tatlı yemeyeceğim: суфікс -me заперечує дію.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "a1",
+      "options": [
+        "yeceğim",
+        "acağım",
+        "yacakım"
+      ],
+      "why": "Після голосної стоїть y, після a йде -acak, а k перед ım стає ğ.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "phrase": "a5",
+      "why": "Дієслово стоїть наприкінці.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "listen",
+      "phrase": "a3",
+      "options": [
+        "Щоранку плаватиму.",
+        "Щовечора бігатиму."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "type",
+      "phrase": "a3",
+      "accept": [
+        "Ben her sabah koşacağım"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "phrase": "b3",
+      "options": [
+        "acaksınız",
+        "eceğiniz",
+        "yeceksiniz"
+      ],
+      "why": "Після i йде -ecek, а перед -siniz літера k не змінюється.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "phrase": "b4",
+      "q": "Як правильно сказати «ми не вийдемо»?",
+      "options": [
+        "çıkmayacağız",
+        "çıkmayacakız",
+        "çıkacak değil"
+      ],
+      "why": "Спершу заперечення -ma, потім -yacak, а k між голосними стає ğ.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "phrase": "b1",
+      "options": [
+        "ecek",
+        "acağ",
+        "yacak"
+      ],
+      "why": "Після o йде a. Далі немає голосної, тому k лишається.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "phrase": "b5",
+      "accept": [
+        "Saat yedide misafirler gelecek",
+        "Misafirler gelecek saat yedide"
+      ],
+      "extra": [
+        "geleceğim"
+      ],
+      "why": "Дія гостей, тому особового закінчення -im немає.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "listen",
+      "phrase": "a6",
+      "options": [
+        "Вставатиму о сьомій. Ти теж спатимеш?",
+        "Повернуся о шостій. Ти теж плаватимеш?"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "b2",
+      "q": "Прощаєшся з подругою. Пообіцяй зателефонувати їй увечері.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "b6",
+      "q": "Колега кличе на зустріч. Дізнайся, чи вона надовго.",
+      "hint": "sürmek — тривати",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "c7",
+      "q": "Що надумала бабуся?",
+      "options": [
+        "Політати на параплані",
+        "Купити квиток на літак",
+        "Навчитися плавати"
+      ],
+      "optionsLang": "uk",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e14",
+      "type": "gap",
+      "phrase": "c2",
+      "options": [
+        "mak",
+        "me",
+        "iyor"
+      ],
+      "why": "Остання голосна e, тому -mek. Перед istemek дія стоїть у словниковій формі.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "order",
+      "phrase": "c1",
+      "accept": [
+        "Ne yapmak istiyorsunuz tatilde"
+      ],
+      "why": "Спершу дія на -mak, потім istiyorsunuz.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "listen",
+      "phrase": "c3",
+      "options": [
+        "А я хочу поїхати в гори.",
+        "А я не хочу купатися в морі."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "type",
+      "phrase": "f2",
+      "accept": [
+        "Sen ne içmek istiyorsun",
+        "Ne içmek istiyorsunuz"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "phrase": "f5",
+      "q": "Як сказати, що донька хоче стати лікаркою?",
+      "options": [
+        "Kızım doktor olmak istiyor.",
+        "Kızım doktor oluyor istemek.",
+        "Kızım doktor olmak istiyorum."
+      ],
+      "why": "Дія на -mak стоїть перед istemek. Донька — це «вона», тому без -um.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "gap",
+      "phrase": "f4",
+      "options": [
+        "mek",
+        "ma",
+        "acak"
+      ],
+      "why": "Після a йде -mak. Форма alma означає «не бери».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "gap",
+      "phrase": "c8",
+      "options": [
+        "istemek",
+        "istemiyor",
+        "istemedin"
+      ],
+      "why": "Говорить ben, тому потрібне закінчення -um.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "order",
+      "phrase": "f6",
+      "accept": [
+        "Eve gitmek istemiyor çocuklar"
+      ],
+      "why": "Заперечуємо istemek, а не gitmek.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "listen",
+      "phrase": "f3",
+      "options": [
+        "Сьогодні я не хочу їсти.",
+        "Завтра я хочу готувати їсти."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "f1",
+      "q": "Тебе питають, навіщо тобі курси. Відповідай, що хочеш вивчити турецьку.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "f4",
+      "q": "Ви з подругою телефонуєте до клініки. Скажи, що хочете записатися.",
+      "hint": "randevu almak",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "g2",
+      "q": "Чому Меліс не може випити кави після занять?",
+      "options": [
+        "Іде до стоматолога",
+        "Хоче спати",
+        "Має матч"
+      ],
+      "optionsLang": "uk",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "gap",
+      "phrase": "g3",
+      "options": [
+        "den",
+        "te",
+        "i"
+      ],
+      "why": "Перед önce потрібен -DAn. Після глухого s стоїть t: ders-ten.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "order",
+      "phrase": "g1",
+      "accept": [
+        "Kahve içelim mi dersten sonra"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "listen",
+      "phrase": "g4",
+      "options": [
+        "Після занять я спатиму!",
+        "Перед заняттями я бігатиму!"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "type",
+      "phrase": "h3",
+      "accept": [
+        "Biz bir hafta önce taşındık"
+      ],
+      "why": "Проміжок часу стоїть без суфікса: bir hafta önce.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "gap",
+      "phrase": "h1",
+      "options": [
+        "den",
+        "e",
+        "te"
+      ],
+      "why": "ş глухий, тому t, а голосна i вимагає e: iş-ten.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "choice",
+      "phrase": "h2",
+      "q": "Сьогодні понеділок. Коли поїздка: «İki gün sonra»?",
+      "options": [
+        "У середу",
+        "У суботу",
+        "У вівторок"
+      ],
+      "optionsLang": "uk",
+      "why": "iki gün sonra — «через два дні».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "gap",
+      "phrase": "h2",
+      "options": [
+        "önce",
+        "günden",
+        "kadar"
+      ],
+      "why": "gideceğiz говорить про майбутнє, тому sonra, а не önce.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "order",
+      "phrase": "h4",
+      "accept": [
+        "Ellerini yemekten önce yıka",
+        "Ellerini yıka yemekten önce"
+      ],
+      "extra": [
+        "sonra"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "listen",
+      "phrase": "h6",
+      "options": [
+        "Приймайте ці ліки перед їжею.",
+        "Не приймайте цих ліків після їжі."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "h8",
+      "q": "Завтра зранку майстер. Попроси його не приходити раніше дев’ятої.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "g6",
+      "q": "Ти Меліс. Поясни, що маєш курси, але після шостої вільна.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "i8",
+      "q": "З чого видно, що сюрприз не вдався?",
+      "options": [
+        "Тато вже знає про торт",
+        "Тато прийде пізно",
+        "Гості не прийдуть"
+      ],
+      "optionsLang": "uk",
+      "unit": "u4"
+    },
+    {
+      "id": "e38",
+      "type": "gap",
+      "phrase": "i1",
+      "options": [
+        "acakız",
+        "eceğiz",
+        "acaksın"
+      ],
+      "why": "biz: -acak + -ız, а k між голосними стає ğ.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "i5",
+      "options": [
+        "mayacaksın",
+        "meyeceğin",
+        "meksin"
+      ],
+      "why": "Після i йде -me, потім -yecek і -sin.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "i4",
+      "accept": [
+        "Pasta yapmak istiyorum ben"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e41",
+      "type": "type",
+      "phrase": "i4",
+      "accept": [
+        "Pasta yapmak istiyorum"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e42",
+      "type": "listen",
+      "phrase": "i7",
+      "options": [
+        "Так, на пів години пізніше. Тато все знатиме.",
+        "Ні, на годину раніше. Мама нічого не знатиме."
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e43",
+      "type": "gap",
+      "phrase": "i6",
+      "options": [
+        "a",
+        "da",
+        "ın"
+      ],
+      "why": "Перед önce стоїть -DAn: babam-dan önce.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e44",
+      "type": "listen",
+      "phrase": "i3",
+      "options": [
+        "Перед роботою, о сьомій.",
+        "Після роботи, о восьмій."
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e45",
+      "type": "choice",
+      "phrase": "i2",
+      "q": "Як запитати, коли прийде тато?",
+      "options": [
+        "Ne zaman gelecek?",
+        "Ne zaman geldi?",
+        "Ne zaman geleceğim?"
+      ],
+      "why": "geldi — уже прийшов, geleceğim — прийду я.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e46",
+      "type": "say",
+      "phrase": "i1",
+      "q": "Розкажи тітці, що ви готуєте татові в суботу.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "o3",
+      "q": "Подруга кличе тебе на вечірку. Погодься й спитай про час.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e48",
+      "type": "order",
+      "phrase": "o4",
+      "accept": [
+        "İşten sonra geleceğim olur mu"
+      ],
+      "extra": [
+        "iş"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A2",
+      "title": "Вихідні на горизонті",
+      "scene": "Подруга Дефне питає про твої плани.",
+      "partner": "Дефне",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j1",
+              "next": "n2"
+            },
+            {
+              "phrase": "j2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Де були твої друзі на вихідних?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j3",
+              "next": "n4"
+            },
+            {
+              "phrase": "j4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j5",
+              "next": "n5"
+            },
+            {
+              "phrase": "j6",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j7",
+              "next": "n6"
+            },
+            {
+              "phrase": "j8",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Чудово! А коли повернешся?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j9",
+              "next": "n8"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j10",
+              "next": "n8"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j11",
+              "next": "n9"
+            },
+            {
+              "phrase": "j12",
+              "next": "n10"
+            }
+          ],
+          "distractors": [
+            "Я теж удома. Зателефонувати тобі?"
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j13",
+              "next": null
+            }
+          ]
+        },
+        "n10": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j14",
+              "next": null
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j15",
+              "next": "n11"
+            },
+            {
+              "phrase": "j16",
+              "next": "n12"
+            }
+          ],
+          "distractors": [
+            "На жаль, я не люблю моря."
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j17",
+              "next": null
+            }
+          ]
+        },
+        "n12": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j18",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A2",
+      "title": "У туристичній агенції",
+      "scene": "На дверях реклама турів до Каппадокії. Заходь і скажи, чого хочеш.",
+      "partner": "Працівниця агенції",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l1",
+              "next": "n2"
+            },
+            {
+              "phrase": "l2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Вітаємо! Звідки ви приїхали?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l6",
+              "next": "n6"
+            },
+            {
+              "phrase": "l7",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Чудово! Коли хочете поїхати?"
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l8",
+              "next": "n8"
+            },
+            {
+              "phrase": "l9",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "На п’ятницю є лише одне місце. Берете?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l15",
+              "next": "n10"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l10",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l16",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l13",
+              "next": null
+            },
+            {
+              "phrase": "l14",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре, зателефонуйте завтра."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A2",
+      "title": "Запрошення",
+      "scene": "Меліс телефонує: у суботу свято.",
+      "partner": "Меліс",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o1",
+              "next": "n2"
+            },
+            {
+              "phrase": "o2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "У неділю я йду на вечірку. Підеш зі мною?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o3",
+              "next": "n3"
+            },
+            {
+              "phrase": "o4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o5",
+              "next": "n5"
+            },
+            {
+              "phrase": "o6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Приходь до сьомої."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o7",
+              "next": "n5"
+            },
+            {
+              "phrase": "o8",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Ні, після роботи вже пізно."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o11",
+              "next": null
+            },
+            {
+              "phrase": "o12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Напоїв немає. Принеси соку."
+          ]
+        }
+      }
+    }
+  ]
+}

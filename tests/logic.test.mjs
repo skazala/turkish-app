@@ -221,3 +221,45 @@ test('кожен напис інтерфейсу має англійський �
   const vars = (x) => [...x.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
   for (const [k, v] of Object.entries(en)) { assert.deepEqual(vars(v), vars(k), k); assert.ok(!/[а-яіїєґ]/i.test(v), v); }
 });
+
+test('історія відкривається після своїх частин і стоїть першою, доки не прочитана', async () => {
+  const { pickStory } = await import('../js/session.js');
+  const story = (pack, id, after) => ({ ref: `${pack}/${id}`, pack, after });
+  const packs = [{ stories: [story('a', 's1', ['u1']), story('a', 's2', ['u1', 'u2'])] }, { stories: [story('b', 's1', ['u1'])] }];
+  const unit = { 'a/u1': 1, 'b/u1': 1 };
+  assert.equal(pickStory(packs, { unit: {}, story: {} }), null);
+  assert.equal(pickStory(packs, { unit, story: {} }, 'b').ref, 'b/s1');
+  assert.equal(pickStory(packs, { unit, story: { 'b/s1': { at: 5 } } }, 'b').ref, 'a/s1');
+  const old = pickStory(packs, { unit, story: { 'b/s1': { at: 5 }, 'a/s1': { at: 9 } } });
+  assert.deepEqual([old.ref, old.first], ['b/s1', false]);
+  const talks = [...ex(20, 't', true), { ...pickStory(packs, { unit, story: {} }) }];
+  assert.equal(planLesson({ minutes: 15, queue: [], talks, rng: seeded(3) }).at(-1).items[0], 'a/s1');
+});
+
+test('опановано: частини, розмови, історії й 80% вправ свого рівня', async () => {
+  const { goals } = await import('../js/mastery.js');
+  const pack = { id: 'p', units: [{ id: 'u1', ref: 'p/u1', level: 'A1' }, { id: 'u2', ref: 'p/u2', level: 'A2' }],
+    exercises: Array.from({ length: 10 }, (_, i) => ({ ref: `p/e${i}`, unit: i < 5 ? 'u1' : 'u2', type: 'choice' })),
+    dialogues: [{ ref: 'p/d1', unit: 'u1' }], stories: [{ ref: 'p/s1', after: ['u1'] }, { ref: 'p/s2', after: ['u1', 'u2'] }] };
+  const progress = { unit: {}, ex: {}, dlg: {}, story: {} };
+  const start = goals(pack, progress, 'A1', 'A1');
+  assert.deepEqual([start.units.need, start.exercises.need, start.stories.need, start.mastered], [1, 4, 1, false]);
+  assert.ok(start.lessons >= 1);
+  progress.unit['p/u1'] = {}; progress.dlg['p/d1'] = { at: 1 }; progress.story['p/s1'] = {};
+  for (let i = 0; i < 3; i++) progress.ex[`p/e${i}`] = { ok: true };
+  progress.ex['p/e3'] = { ok: false };
+  assert.equal(goals(pack, progress, 'A1', 'A1').mastered, false);
+  progress.ex['p/e3'].ok = true;
+  assert.deepEqual([goals(pack, progress, 'A1', 'A1').mastered, goals(pack, progress, 'A1', 'A1').lessons], [true, 0]);
+  assert.equal(goals(pack, progress, 'A2', 'A1').mastered, false);
+});
+
+test('нове береться за рівнем профілю, легші блоки лише за прогалинами', async () => {
+  const { sourceOrder } = await import('../js/session.js');
+  const blocks = [['a1-1', 'A1'], ['a1-2', 'A1'], ['a2-1', 'A2'], ['a2-2', 'A2'], ['b1-1', 'B1']].map(([id, level]) => ({ id, level }));
+  const order = (p, block = {}) => sourceOrder({ level: 'A2', topics: [], focus: null, ...p }, { block }, { blocks }, () => true);
+  const known = { grammar: 'known', words: 'known', listening: 'known' };
+  assert.deepEqual(order({}), ['a2-1', 'a2-2', 'b1-1', 'a1-1', 'a1-2']);
+  assert.deepEqual(order({}, { 'a1-1': known, 'a1-2': { ...known, words: 'partial' }, 'a2-1': known }), ['a1-2', 'a2-2', 'b1-1']);
+  assert.deepEqual(order({ level: 'A1', topics: ['okul'], focus: 'a2-2' }), ['a2-2', 'okul', 'a1-1', 'a1-2', 'a2-1', 'b1-1']);
+});

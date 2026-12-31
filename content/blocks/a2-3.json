@@ -1,0 +1,2510 @@
+{
+  "format": 1,
+  "phrases": {
+    "a1": {
+      "tr": "Bu koltuk çok güzel, ama pahalı.",
+      "uk": "Це крісло дуже гарне, але дороге.",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Şu koltuk daha ucuz.",
+      "uk": "Оте крісло дешевше.",
+      "reviewed": false,
+      "mark": "Şu koltuk {daha:1} ucuz.",
+      "gap": "Şu koltuk {daha} ucuz."
+    },
+    "a3": {
+      "tr": "Ama bu daha rahat.",
+      "uk": "Зате це зручніше.",
+      "reviewed": false,
+      "mark": "Ama bu {daha:1} rahat."
+    },
+    "a4": {
+      "tr": "Bu da bizim en büyük koltuğumuz.",
+      "uk": "А це наше найбільше крісло.",
+      "reviewed": false,
+      "mark": "Bu da bizim {en:1} büyük koltuğumuz.",
+      "gap": "Bu da bizim {en} büyük koltuğumuz."
+    },
+    "a5": {
+      "tr": "Salonumuzdan daha büyük!",
+      "uk": "Воно більше за нашу вітальню!",
+      "reviewed": false,
+      "mark": "Salonumuz{dan:4} {daha:1} büyük!",
+      "gap": "Salonumuz{dan} daha büyük!"
+    },
+    "a6": {
+      "tr": "En küçük koltuk hangisi?",
+      "uk": "А яке крісло найменше?",
+      "reviewed": false,
+      "mark": "{En:1} küçük koltuk hangisi?"
+    },
+    "a7": {
+      "tr": "Bu. Kediler en çok bunu seviyor.",
+      "uk": "Ось це. Котам воно подобається найбільше.",
+      "reviewed": false,
+      "mark": "Bu. Kediler {en:1} çok bunu seviyor."
+    },
+    "a8": {
+      "tr": "O zaman bunu alalım. Evde kedi bizden daha önemli!",
+      "uk": "Тоді берімо його. Удома кіт важливіший за нас!",
+      "reviewed": false,
+      "mark": "O zaman bunu alalım. Evde kedi biz{den:4} {daha:1} önemli!"
+    },
+    "b1": {
+      "tr": "Bugün dünden daha sıcak.",
+      "uk": "Сьогодні тепліше, ніж учора.",
+      "reviewed": false,
+      "mark": "Bugün dün{den:4} {daha:1} sıcak.",
+      "gap": "Bugün dün{den} daha sıcak."
+    },
+    "b2": {
+      "tr": "Metro otobüsten daha hızlı.",
+      "uk": "Метро швидше за автобус.",
+      "reviewed": false,
+      "mark": "Metro otobüs{ten:4} {daha:1} hızlı."
+    },
+    "b3": {
+      "tr": "Daha küçük beden var mı?",
+      "uk": "Є менший розмір?",
+      "reviewed": false,
+      "mark": "{Daha:1} küçük beden var mı?"
+    },
+    "b4": {
+      "tr": "En yakın eczane nerede?",
+      "uk": "Де найближча аптека?",
+      "reviewed": false,
+      "mark": "{En:1} yakın eczane nerede?"
+    },
+    "b5": {
+      "tr": "Ablam benden daha kısa.",
+      "uk": "Моя старша сестра нижча за мене.",
+      "reviewed": false,
+      "mark": "Ablam ben{den:4} {daha:1} kısa."
+    },
+    "c1": {
+      "tr": "Ev lokanta gibi kokuyor!",
+      "uk": "Удома пахне, як у ресторані!",
+      "reviewed": false,
+      "mark": "Ev lokanta {gibi:1} kokuyor!"
+    },
+    "c2": {
+      "tr": "Bugün aşçı gibi yemek yaptım.",
+      "uk": "Сьогодні я готував, як справжній кухар.",
+      "reviewed": false,
+      "mark": "Bugün aşçı {gibi:1} yemek yaptım."
+    },
+    "c3": {
+      "tr": "Ama bu ekmek taş gibi!",
+      "uk": "Але цей хліб як камінь!",
+      "reviewed": false,
+      "mark": "Ama bu ekmek taş {gibi:1}!",
+      "gap": "Ama bu ekmek taş {gibi}!"
+    },
+    "c4": {
+      "tr": "O ekmek değil, kurabiye.",
+      "uk": "Це не хліб, а печиво.",
+      "reviewed": false
+    },
+    "c5": {
+      "tr": "Peki, çorba neden buz gibi?",
+      "uk": "А чому суп холодний, як лід?",
+      "reviewed": false,
+      "mark": "Peki, çorba neden buz {gibi:1}?"
+    },
+    "c6": {
+      "tr": "Bu yaz çorbası. Dondurma kadar soğuk!",
+      "uk": "Це літній суп. Холодний, як морозиво!",
+      "reviewed": false,
+      "mark": "Bu yaz çorbası. Dondurma {kadar:1} soğuk!"
+    },
+    "c7": {
+      "tr": "Sen annem kadar iyi bir aşçısın…",
+      "uk": "Ти такий самий добрий кухар, як моя мама…",
+      "reviewed": false,
+      "mark": "Sen annem {kadar:1} iyi bir aşçısın…",
+      "gap": "Sen annem {kadar} iyi bir aşçısın…"
+    },
+    "c8": {
+      "tr": "Annem de hiç yemek yapmıyor!",
+      "uk": "Моя мама теж зовсім не готує!",
+      "reviewed": false
+    },
+    "d1": {
+      "tr": "Oğlum babası gibi konuşuyor.",
+      "uk": "Мій син говорить, як його тато.",
+      "reviewed": false,
+      "mark": "Oğlum babası {gibi:1} konuşuyor."
+    },
+    "d2": {
+      "tr": "Bu çanta tüy gibi hafif.",
+      "uk": "Ця сумка легка, як пір’їнка.",
+      "reviewed": false,
+      "mark": "Bu çanta tüy {gibi:1} hafif."
+    },
+    "d3": {
+      "tr": "Senin gibi bir arkadaş istiyorum.",
+      "uk": "Я хочу такого друга, як ти.",
+      "reviewed": false,
+      "mark": "Sen{in:4} {gibi:1} bir arkadaş istiyorum.",
+      "gap": "Sen{in} gibi bir arkadaş istiyorum."
+    },
+    "d4": {
+      "tr": "Bu otel öteki kadar pahalı değil.",
+      "uk": "Цей готель не такий дорогий, як той.",
+      "reviewed": false,
+      "mark": "Bu otel öteki {kadar:1} pahalı değil."
+    },
+    "d5": {
+      "tr": "Kızım artık benim kadar uzun.",
+      "uk": "Моя донька вже така заввишки, як я.",
+      "reviewed": false,
+      "mark": "Kızım artık ben{im:4} {kadar:1} uzun.",
+      "gap": "Kızım artık ben{im} kadar uzun."
+    },
+    "f1": {
+      "tr": "Buyurun, kahveniz sütlü mü?",
+      "uk": "Прошу, вам каву з молоком?",
+      "reviewed": false,
+      "mark": "Buyurun, kahveniz süt{lü:1} mü?",
+      "gap": "Buyurun, kahveniz süt{lü} mü?"
+    },
+    "f2": {
+      "tr": "Hayır, sütsüz ve şekersiz, lütfen.",
+      "uk": "Ні, без молока й без цукру, будь ласка.",
+      "reviewed": false,
+      "mark": "Hayır, süt{süz:1} ve şeker{siz:1}, lütfen."
+    },
+    "f3": {
+      "tr": "Buzlu mu, sıcak mı?",
+      "uk": "З льодом чи гарячу?",
+      "reviewed": false,
+      "mark": "Buz{lu:1} mu, sıcak mı?"
+    },
+    "f4": {
+      "tr": "Sıcak, ama kafeinsiz.",
+      "uk": "Гарячу, але без кофеїну.",
+      "reviewed": false,
+      "mark": "Sıcak, ama kafein{siz:1}.",
+      "gap": "Sıcak, ama kafein{siz}."
+    },
+    "f5": {
+      "tr": "Anladım. Bir bardak sıcak su!",
+      "uk": "Зрозуміло. Склянка гарячої води!",
+      "reviewed": false
+    },
+    "f6": {
+      "tr": "Çok komiksiniz!",
+      "uk": "Ви дуже дотепні!",
+      "reviewed": false
+    },
+    "f7": {
+      "tr": "Bir de çikolatalı pasta getirin.",
+      "uk": "Принесіть іще шоколадний торт.",
+      "reviewed": false,
+      "mark": "Bir de çikolata{lı:1} pasta getirin.",
+      "gap": "Bir de çikolata{lı} pasta getirin."
+    },
+    "f8": {
+      "tr": "Pasta da şekersiz mi?",
+      "uk": "Торт теж без цукру?",
+      "reviewed": false,
+      "mark": "Pasta da şeker{siz:1} mi?"
+    },
+    "g1": {
+      "tr": "Yağmurlu havada evde oturuyorum.",
+      "uk": "У дощову погоду я сиджу вдома.",
+      "reviewed": false,
+      "mark": "Yağmur{lu:1} havada evde oturuyorum."
+    },
+    "g2": {
+      "tr": "Balkonlu bir ev arıyoruz.",
+      "uk": "Ми шукаємо житло з балконом.",
+      "reviewed": false,
+      "mark": "Balkon{lu:1} bir ev arıyoruz.",
+      "gap": "Balkon{lu} bir ev arıyoruz."
+    },
+    "g3": {
+      "tr": "Tuzsuz çorba sevmiyorum.",
+      "uk": "Я не люблю супу без солі.",
+      "reviewed": false,
+      "mark": "Tuz{suz:1} çorba sevmiyorum.",
+      "gap": "Tuz{suz} çorba sevmiyorum."
+    },
+    "g4": {
+      "tr": "Telefonsuz bir gün istiyorum.",
+      "uk": "Хочу один день без телефону.",
+      "reviewed": false,
+      "mark": "Telefon{suz:1} bir gün istiyorum."
+    },
+    "g5": {
+      "tr": "O gözlüklü adam kim?",
+      "uk": "Хто той чоловік в окулярах?",
+      "reviewed": false,
+      "mark": "O gözlük{lü:1} adam kim?"
+    },
+    "h1": {
+      "tr": "Nazan Hanım’a hediye arıyorum.",
+      "uk": "Шукаю подарунок для Назан-ханим.",
+      "reviewed": false
+    },
+    "h2": {
+      "tr": "Bu tuzluk çok güzel.",
+      "uk": "Ця сільничка дуже гарна.",
+      "reviewed": false,
+      "mark": "Bu tuz{luk:1} çok güzel.",
+      "gap": "Bu tuz{luk} çok güzel."
+    },
+    "h3": {
+      "tr": "Onun beş tuzluğu var.",
+      "uk": "У неї вже є п’ять сільничок.",
+      "reviewed": false,
+      "mark": "Onun beş tuz{luğ:1}{u:3} var."
+    },
+    "h4": {
+      "tr": "O zaman şu uzun vazoyu alalım.",
+      "uk": "Тоді візьмімо оту високу вазу.",
+      "reviewed": false
+    },
+    "h5": {
+      "tr": "O vazo değil, şemsiyelik.",
+      "uk": "Це не ваза, а підставка для парасольок.",
+      "reviewed": false,
+      "mark": "O vazo değil, şemsiye{lik:1}.",
+      "gap": "O vazo değil, şemsiye{lik}."
+    },
+    "h6": {
+      "tr": "Bizim evde de var! İçinde çiçekler duruyor.",
+      "uk": "У нас удома теж така є! У ній стоять квіти.",
+      "reviewed": false
+    },
+    "h7": {
+      "tr": "Onu bize Nazan Hanım verdi…",
+      "uk": "Її подарувала нам Назан-ханим…",
+      "reviewed": false
+    },
+    "h8": {
+      "tr": "Tamam, altı kişilik çay takımı alalım.",
+      "uk": "Гаразд, тоді купімо чайний сервіз на шість персон.",
+      "reviewed": false,
+      "mark": "Tamam, altı kişi{lik:1} çay takımı alalım."
+    },
+    "i1": {
+      "tr": "Kitaplık salonda, pencerenin yanında.",
+      "uk": "Книжкова шафа у вітальні, біля вікна.",
+      "reviewed": false,
+      "mark": "Kitap{lık:1} salonda, pencerenin yanında.",
+      "gap": "Kitap{lık} salonda, pencerenin yanında."
+    },
+    "i2": {
+      "tr": "Gözlüğüm nerede?",
+      "uk": "Де мої окуляри?",
+      "reviewed": false,
+      "mark": "Göz{lüğ:1}{üm:3} nerede?"
+    },
+    "i3": {
+      "tr": "İki kişilik bir masa istiyoruz.",
+      "uk": "Нам потрібен столик на двох.",
+      "reviewed": false,
+      "mark": "İki kişi{lik:1} bir masa istiyoruz."
+    },
+    "i4": {
+      "tr": "Bir haftalık bilet var mı?",
+      "uk": "Є квиток на тиждень?",
+      "reviewed": false,
+      "mark": "Bir hafta{lık:1} bilet var mı?",
+      "gap": "Bir hafta{lık} bilet var mı?"
+    },
+    "i5": {
+      "tr": "Şekerlik boş, şeker getir.",
+      "uk": "Цукорниця порожня, принеси цукру.",
+      "reviewed": false,
+      "mark": "Şeker{lik:1} boş, şeker getir."
+    },
+    "m1": {
+      "tr": "Oğlum, tuşlu bir telefon arıyorum.",
+      "uk": "Синку, я шукаю кнопковий телефон.",
+      "reviewed": false,
+      "mark": "Oğlum, tuş{lu:1} bir telefon arıyorum.",
+      "gap": "Oğlum, tuş{lu} bir telefon arıyorum."
+    },
+    "m2": {
+      "tr": "Bu akıllı telefon daha iyi, amca.",
+      "uk": "Цей смартфон кращий, дядечку.",
+      "reviewed": false,
+      "mark": "Bu akıl{lı:1} telefon {daha:1} iyi, amca."
+    },
+    "m3": {
+      "tr": "Çok büyük, tepsi gibi!",
+      "uk": "Завеликий, просто як таця!",
+      "reviewed": false,
+      "mark": "Çok büyük, tepsi {gibi:1}!"
+    },
+    "m4": {
+      "tr": "Dede, en hafif telefon bu.",
+      "uk": "Дідусю, найлегший телефон — оцей.",
+      "reviewed": false,
+      "mark": "Dede, {en:1} hafif telefon bu."
+    },
+    "m5": {
+      "tr": "Benim eski telefonum kadar sağlam mı?",
+      "uk": "А він такий міцний, як мій старий телефон?",
+      "reviewed": false,
+      "mark": "Benim eski telefonum {kadar:1} sağlam mı?",
+      "gap": "Benim eski telefonum {kadar} sağlam mı?"
+    },
+    "m6": {
+      "tr": "Onun kadar değil, ama sağlam bir kılıf var.",
+      "uk": "Не такий, але є міцний чохол.",
+      "reviewed": false,
+      "mark": "On{un:4} {kadar:1} değil, ama sağlam bir kılıf var."
+    },
+    "m7": {
+      "tr": "Dede, bunun bir günlük şarjı var.",
+      "uk": "Дідусю, а заряду тут на один день.",
+      "reviewed": false,
+      "mark": "Dede, bunun bir gün{lük:1} şarjı var.",
+      "gap": "Dede, bunun bir gün{lük} şarjı var."
+    },
+    "m8": {
+      "tr": "Sadece bir günlük mü? Benim telefonum daha akıllı!",
+      "uk": "Лише на день? Мій телефон розумніший!",
+      "reviewed": false,
+      "mark": "Sadece bir gün{lük:1} mü? Benim telefonum {daha:1} akıl{lı:1}!"
+    },
+    "o1": {
+      "tr": "Buyurun, nasıl bir ayakkabı arıyorsunuz?",
+      "uk": "Прошу, яке взуття шукаєте?",
+      "reviewed": false
+    },
+    "o2": {
+      "tr": "Hoş geldiniz! Bugün en ucuz model bu.",
+      "uk": "Вітаємо! Сьогодні найдешевша модель ось ця.",
+      "reviewed": false
+    },
+    "o3": {
+      "tr": "Rahat bir ayakkabı arıyorum.",
+      "uk": "Шукаю зручне взуття.",
+      "reviewed": false
+    },
+    "o4": {
+      "tr": "Daha rahat bir model var mı?",
+      "uk": "А є зручніша модель?",
+      "reviewed": false
+    },
+    "o5": {
+      "tr": "En rahat model bu. Kaç numara giyiyorsunuz?",
+      "uk": "Найзручніша модель ось ця. Який розмір носите?",
+      "reviewed": false
+    },
+    "o6": {
+      "tr": "Şu model daha rahat, ama daha pahalı.",
+      "uk": "Ота модель зручніша, але дорожча.",
+      "reviewed": false
+    },
+    "o7": {
+      "tr": "Otuz dokuz.",
+      "uk": "Тридцять дев’ятий.",
+      "reviewed": false
+    },
+    "o9": {
+      "tr": "Otuz dokuz kalmadı. Kırk numarayı deneyin.",
+      "uk": "Тридцять дев’ятого не лишилося. Приміряйте сороковий.",
+      "reviewed": false
+    },
+    "o10": {
+      "tr": "Buyurun, otuz dokuz. Şurada ayna var.",
+      "uk": "Прошу, тридцять дев’ятий. Он там дзеркало.",
+      "reviewed": false
+    },
+    "o13": {
+      "tr": "Tamam, deneyeyim.",
+      "uk": "Добре, приміряю.",
+      "reviewed": false
+    },
+    "o14": {
+      "tr": "Teşekkürler, biraz daha bakayım.",
+      "uk": "Дякую, я ще трохи подивлюся.",
+      "reviewed": false
+    },
+    "q1": {
+      "tr": "Buyurun, çorbanız acılı mı, acısız mı?",
+      "uk": "Прошу, вам суп гострий чи негострий?",
+      "reviewed": false
+    },
+    "q2": {
+      "tr": "Hoş geldiniz! Etli yemek mi istiyorsunuz, etsiz mi?",
+      "uk": "Вітаємо! Хочете страву з м’ясом чи без?",
+      "reviewed": false
+    },
+    "q3": {
+      "tr": "Acısız, lütfen.",
+      "uk": "Негострий, будь ласка.",
+      "reviewed": false
+    },
+    "q5": {
+      "tr": "Etsiz, lütfen.",
+      "uk": "Без м’яса, будь ласка.",
+      "reviewed": false
+    },
+    "q6": {
+      "tr": "Limonlu mu, limonsuz mu?",
+      "uk": "З лимоном чи без?",
+      "reviewed": false
+    },
+    "q7": {
+      "tr": "Tamam. Ne içmek istiyorsunuz?",
+      "uk": "Добре. Що хочете випити?",
+      "reviewed": false
+    },
+    "q8": {
+      "tr": "Sebzeli pilav var, çok güzel.",
+      "uk": "Є плов з овочами, дуже смачний.",
+      "reviewed": false
+    },
+    "q9": {
+      "tr": "Peynirli börek var, hâlâ sıcak.",
+      "uk": "Є бьорек із сиром, ще гарячий.",
+      "reviewed": false
+    },
+    "q10": {
+      "tr": "Güzel, onu alayım.",
+      "uk": "Чудово, візьму його.",
+      "reviewed": false
+    },
+    "q11": {
+      "tr": "Hemen getiriyorum. Afiyet olsun!",
+      "uk": "Зараз принесу. Смачного!",
+      "reviewed": false
+    },
+    "q12": {
+      "tr": "Limonlu, lütfen.",
+      "uk": "З лимоном, будь ласка.",
+      "reviewed": false
+    },
+    "q13": {
+      "tr": "Buzsuz su, lütfen.",
+      "uk": "Воду без льоду, будь ласка.",
+      "reviewed": false
+    },
+    "s1": {
+      "tr": "Hoş geldiniz! Kaç kişilik oda istiyorsunuz?",
+      "uk": "Вітаємо! На скількох вам потрібен номер?",
+      "reviewed": false
+    },
+    "s2": {
+      "tr": "İyi akşamlar! Tek kişilik oda mı istiyorsunuz?",
+      "uk": "Добрий вечір! Вам потрібен одномісний номер?",
+      "reviewed": false
+    },
+    "s3": {
+      "tr": "İki kişilik bir oda, lütfen.",
+      "uk": "Номер на двох, будь ласка.",
+      "reviewed": false
+    },
+    "s4": {
+      "tr": "Balkonlu oda var, balkonsuz oda daha ucuz.",
+      "uk": "Є номер з балконом, без балкона дешевше.",
+      "reviewed": false
+    },
+    "s5": {
+      "tr": "Deniz manzaralı bir oda var. En güzel oda bu.",
+      "uk": "Є номер з видом на море. Це найкращий номер.",
+      "reviewed": false
+    },
+    "s6": {
+      "tr": "Balkonlu odayı alayım.",
+      "uk": "Візьму номер з балконом.",
+      "reviewed": false
+    },
+    "s7": {
+      "tr": "Balkonsuz oda da büyük mü?",
+      "uk": "А номер без балкона теж великий?",
+      "reviewed": false
+    },
+    "s8": {
+      "tr": "Evet, öteki kadar büyük.",
+      "uk": "Так, такий самий великий, як той.",
+      "reviewed": false
+    },
+    "s9": {
+      "tr": "Hayır, daha küçük, ama daha sessiz.",
+      "uk": "Ні, він менший, зате тихіший.",
+      "reviewed": false
+    },
+    "s12": {
+      "tr": "Kahvaltılı mı, kahvaltısız mı?",
+      "uk": "Зі сніданком чи без?",
+      "reviewed": false
+    },
+    "s13": {
+      "tr": "Tamam, buyurun anahtarınız. İyi tatiller!",
+      "uk": "Добре, ось ваш ключ. Гарного відпочинку!",
+      "reviewed": false
+    },
+    "s14": {
+      "tr": "Kahvaltılı, lütfen.",
+      "uk": "Зі сніданком, будь ласка.",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "koltuk",
+      "uk": "крісло",
+      "phrase": "a1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "pahalı",
+      "uk": "дорогий",
+      "phrase": "a1",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "ucuz",
+      "uk": "дешевий",
+      "phrase": "a2",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "rahat",
+      "uk": "зручний",
+      "phrase": "a3",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "salon",
+      "uk": "вітальня",
+      "phrase": "a5",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "önemli",
+      "uk": "важливий",
+      "phrase": "a8",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "kokmak",
+      "uk": "пахнути",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "aşçı",
+      "uk": "кухар",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "taş",
+      "uk": "камінь",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "kurabiye",
+      "uk": "печиво",
+      "phrase": "c4",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "buz",
+      "uk": "лід",
+      "phrase": "c5",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "dondurma",
+      "uk": "морозиво",
+      "phrase": "c6",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "süt",
+      "uk": "молоко",
+      "phrase": "f1",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "şeker",
+      "uk": "цукор",
+      "phrase": "f2",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "komik",
+      "uk": "кумедний",
+      "phrase": "f6",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "çikolata",
+      "uk": "шоколад",
+      "phrase": "f7",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "tuz",
+      "uk": "сіль",
+      "phrase": "g3",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "balkon",
+      "uk": "балкон",
+      "phrase": "g2",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "tuzluk",
+      "uk": "сільничка",
+      "phrase": "h2",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "vazo",
+      "uk": "ваза",
+      "phrase": "h4",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "şemsiyelik",
+      "uk": "підставка для парасольок",
+      "phrase": "h5",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "çay takımı",
+      "uk": "чайний сервіз",
+      "phrase": "h8",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "kitaplık",
+      "uk": "книжкова шафа, полиця",
+      "phrase": "i1",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "gözlük",
+      "uk": "окуляри",
+      "phrase": "i2",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "akıllı",
+      "uk": "розумний",
+      "phrase": "m2",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "tepsi",
+      "uk": "таця",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "hafif",
+      "uk": "легкий",
+      "phrase": "m4",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "sağlam",
+      "uk": "міцний",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "kılıf",
+      "uk": "чохол",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w30": {
+      "tr": "şarj",
+      "uk": "заряд",
+      "phrase": "m7",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Крісло для кота",
+      "level": "A2",
+      "scene": "Дер’я й Онур прийшли до меблевої крамниці. Удома чекає кіт.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "a2",
+        "a5",
+        "a6"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6"
+      ],
+      "lines": [
+        {
+          "who": "Дер’я",
+          "phrase": "a1"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "a2"
+        },
+        {
+          "who": "Онур",
+          "phrase": "a3"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "a4"
+        },
+        {
+          "who": "Дер’я",
+          "phrase": "a5"
+        },
+        {
+          "who": "Онур",
+          "phrase": "a6"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "a7"
+        },
+        {
+          "who": "Дер’я",
+          "phrase": "a8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Суп із характером",
+      "level": "A2",
+      "scene": "Левент уперше готує вечерю. Сібель повертається додому.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "c1",
+        "c3",
+        "c7"
+      ],
+      "words": [
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12"
+      ],
+      "lines": [
+        {
+          "who": "Сібель",
+          "phrase": "c1"
+        },
+        {
+          "who": "Левент",
+          "phrase": "c2"
+        },
+        {
+          "who": "Сібель",
+          "phrase": "c3"
+        },
+        {
+          "who": "Левент",
+          "phrase": "c4"
+        },
+        {
+          "who": "Сібель",
+          "phrase": "c5"
+        },
+        {
+          "who": "Левент",
+          "phrase": "c6"
+        },
+        {
+          "who": "Сібель",
+          "phrase": "c7"
+        },
+        {
+          "who": "Сібель",
+          "phrase": "c8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Кава без усього",
+      "level": "A2",
+      "scene": "Пинар замовляє каву, а офіціант Толга намагається не сміятися.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "f1",
+        "f2",
+        "f7"
+      ],
+      "words": [
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "w17",
+        "w18"
+      ],
+      "lines": [
+        {
+          "who": "Толга",
+          "phrase": "f1"
+        },
+        {
+          "who": "Пинар",
+          "phrase": "f2"
+        },
+        {
+          "who": "Толга",
+          "phrase": "f3"
+        },
+        {
+          "who": "Пинар",
+          "phrase": "f4"
+        },
+        {
+          "who": "Толга",
+          "phrase": "f5"
+        },
+        {
+          "who": "Пинар",
+          "phrase": "f6"
+        },
+        {
+          "who": "Пинар",
+          "phrase": "f7"
+        },
+        {
+          "who": "Толга",
+          "phrase": "f8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Не ваза",
+      "level": "A2",
+      "scene": "Нілай і Джем шукають подарунок у крамниці посуду.",
+      "minutes": 3,
+      "rule": "r4",
+      "notice": [
+        "h2",
+        "h5",
+        "h8"
+      ],
+      "words": [
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23",
+        "w24"
+      ],
+      "lines": [
+        {
+          "who": "Нілай",
+          "phrase": "h1"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "h2"
+        },
+        {
+          "who": "Джем",
+          "phrase": "h3"
+        },
+        {
+          "who": "Нілай",
+          "phrase": "h4"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "h5"
+        },
+        {
+          "who": "Нілай",
+          "phrase": "h6"
+        },
+        {
+          "who": "Джем",
+          "phrase": "h7"
+        },
+        {
+          "who": "Нілай",
+          "phrase": "h8"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Дідусь і смартфон",
+      "level": "A2",
+      "scene": "Дідусь Расім з онуком Еге купує телефон. Тут усі чотири правила разом.",
+      "minutes": 3,
+      "words": [
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29",
+        "w30"
+      ],
+      "lines": [
+        {
+          "who": "Дідусь",
+          "phrase": "m1"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "m2"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "m3"
+        },
+        {
+          "who": "Еге",
+          "phrase": "m4"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "m5"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "m6"
+        },
+        {
+          "who": "Еге",
+          "phrase": "m7"
+        },
+        {
+          "who": "Дідусь",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Більше й найбільше: daha, en",
+      "suffixes": [
+        "daha",
+        "en",
+        "-DAn daha"
+      ],
+      "keywords": [
+        "порівняння",
+        "більший",
+        "найбільший",
+        "ніж",
+        "кращий",
+        "karşılaştırma"
+      ],
+      "short": "daha перед прикметником означає «більш»: daha ucuz — «дешевший». en означає «най-»: en ucuz — «найдешевший».",
+      "gist": "Прикметник не змінюється: став перед ним daha («більш») або en («най-»). Те, з чим порівнюєш, бере -DAn: metrodan daha hızlı — «швидше за метро».",
+      "formula": [
+        "{daha:1} ucuz",
+        "{en:1} ucuz",
+        "metro{dan:4} {daha:1} hızlı",
+        "ben{den:4} {daha:1} uzun"
+      ],
+      "formulaNote": "daha ucuz — дешевший, en ucuz — найдешевший, metrodan daha hızlı — швидший за метро, benden daha uzun — вищий за мене.",
+      "tables": [
+        {
+          "caption": "Три ступені",
+          "head": [
+            "Слово",
+            "більш",
+            "най-"
+          ],
+          "rows": [
+            [
+              "ucuz",
+              "{daha:1} ucuz",
+              "{en:1} ucuz"
+            ],
+            [
+              "pahalı",
+              "{daha:1} pahalı",
+              "{en:1} pahalı"
+            ],
+            [
+              "iyi",
+              "{daha:1} iyi",
+              "{en:1} iyi"
+            ],
+            [
+              "kötü",
+              "{daha:1} kötü",
+              "{en:1} kötü"
+            ],
+            [
+              "çok",
+              "{daha:1} çok",
+              "{en:1} çok"
+            ],
+            [
+              "az",
+              "{daha:1} az",
+              "{en:1} az"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Порівняно з чим?",
+          "head": [
+            "Слово",
+            "«за нього, ніж він»"
+          ],
+          "rows": [
+            [
+              "metro",
+              "metro{dan:4} {daha:1} hızlı"
+            ],
+            [
+              "otobüs",
+              "otobüs{ten:4} {daha:1} hızlı"
+            ],
+            [
+              "ev",
+              "ev{den:4} {daha:1} büyük"
+            ],
+            [
+              "uçak",
+              "uçak{tan:4} {daha:1} ucuz"
+            ],
+            [
+              "ben",
+              "ben{den:4} {daha:1} uzun"
+            ],
+            [
+              "o",
+              "on{dan:4} {daha:1} uzun"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "a2",
+        "a5"
+      ],
+      "confused": [
+        {
+          "text": "Той самий суфікс -DAn відповідає на «звідки?»: metrodan çıkıyorum — «виходжу з метро».",
+          "rule": "a1-5/r2"
+        },
+        {
+          "text": "daha буває і «ще»: bir çay daha — «ще один чай». Тоді воно стоїть після слова, а не перед прикметником."
+        },
+        {
+          "text": "çok ucuz — «дуже дешевий», без порівняння. en ucuz — «найдешевший» з усіх."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Як і такий самий, як: gibi, kadar",
+      "suffixes": [
+        "gibi",
+        "kadar"
+      ],
+      "keywords": [
+        "як",
+        "наче",
+        "такий самий",
+        "однаковий",
+        "порівняння",
+        "схожий"
+      ],
+      "short": "gibi означає «як, наче»: buz gibi — «як лід». kadar порівнює міру: buz kadar soğuk — «такий холодний, як лід».",
+      "gist": "gibi каже, на що щось схоже, а kadar каже, що міра однакова. Обидва слова стоять після того, з чим порівнюєш.",
+      "formula": [
+        "buz {gibi:1}",
+        "annem {gibi:1}",
+        "annem {kadar:1} iyi",
+        "sen{in:4} {gibi:1}",
+        "ben{im:4} {kadar:1} uzun"
+      ],
+      "formulaNote": "buz gibi — як лід, annem gibi — як моя мама, annem kadar iyi — такий добрий, як мама, senin gibi — як ти, benim kadar uzun — такий заввишки, як я.",
+      "tables": [
+        {
+          "caption": "Іменник не змінюється",
+          "head": [
+            "Слово",
+            "схожий",
+            "однакова міра"
+          ],
+          "rows": [
+            [
+              "taş",
+              "taş {gibi:1}",
+              "taş {kadar:1} ağır"
+            ],
+            [
+              "çocuk",
+              "çocuk {gibi:1}",
+              "çocuk {kadar:1} küçük"
+            ],
+            [
+              "Ayşe",
+              "Ayşe {gibi:1}",
+              "Ayşe {kadar:1} güzel"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Займенник бере родовий відмінок",
+          "head": [
+            "Хто",
+            "як…",
+            "такий, як…"
+          ],
+          "rows": [
+            [
+              "ben",
+              "ben{im:4} {gibi:1}",
+              "ben{im:4} {kadar:1}"
+            ],
+            [
+              "sen",
+              "sen{in:4} {gibi:1}",
+              "sen{in:4} {kadar:1}"
+            ],
+            [
+              "o",
+              "on{un:4} {gibi:1}",
+              "on{un:4} {kadar:1}"
+            ],
+            [
+              "biz",
+              "biz{im:4} {gibi:1}",
+              "biz{im:4} {kadar:1}"
+            ],
+            [
+              "siz",
+              "siz{in:4} {gibi:1}",
+              "siz{in:4} {kadar:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "onlar: onlar {gibi:1}, onlar {kadar:1} — без родового відмінка",
+        "bu: bu{nun:4} {gibi:1} — як цей"
+      ],
+      "examples": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "c3",
+        "c7"
+      ],
+      "confused": [
+        {
+          "text": "annem kadar uzun — однакова міра, annemden daha uzun — різна.",
+          "rule": "a2-3/r1"
+        },
+        {
+          "text": "kadar після -(y)A означає «до»: saat beşe kadar — «до п’ятої».",
+          "rule": "a1-5/r1"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "З чимось і без чогось: -lI, -sIz",
+      "suffixes": [
+        "-lI",
+        "-sIz"
+      ],
+      "keywords": [
+        "з",
+        "без",
+        "начинка",
+        "sütlü",
+        "şekersiz",
+        "прикметник"
+      ],
+      "short": "-lI означає «з чимось»: sütlü — «з молоком». -sIz означає «без чогось»: sütsüz — «без молока».",
+      "gist": "Суфікс -lI показує, що щось є, а -sIz — що його немає. Виходить прикметник, тому він стоїть перед іменником: balkonlu ev — «дім з балконом».",
+      "formula": [
+        "süt{lü:1} kahve",
+        "süt{süz:1} kahve",
+        "balkon{lu:1} ev",
+        "balkon{suz:1} ev"
+      ],
+      "formulaNote": "sütlü kahve — кава з молоком, sütsüz kahve — кава без молока, balkonlu ev — дім з балконом, balkonsuz ev — дім без балкона.",
+      "tables": [
+        {
+          "caption": "Чотири варіанти голосної",
+          "head": [
+            "Остання голосна",
+            "Слово",
+            "з",
+            "без"
+          ],
+          "rows": [
+            [
+              "e, i",
+              "şeker",
+              "şeker{li:1}",
+              "şeker{siz:1}"
+            ],
+            [
+              "e, i",
+              "et",
+              "et{li:1}",
+              "et{siz:1}"
+            ],
+            [
+              "a, ı",
+              "çikolata",
+              "çikolata{lı:1}",
+              "çikolata{sız:1}"
+            ],
+            [
+              "a, ı",
+              "acı",
+              "acı{lı:1}",
+              "acı{sız:1}"
+            ],
+            [
+              "o, u",
+              "tuz",
+              "tuz{lu:1}",
+              "tuz{suz:1}"
+            ],
+            [
+              "o, u",
+              "balkon",
+              "balkon{lu:1}",
+              "balkon{suz:1}"
+            ],
+            [
+              "ö, ü",
+              "süt",
+              "süt{lü:1}",
+              "süt{süz:1}"
+            ],
+            [
+              "ö, ü",
+              "gözlük",
+              "gözlük{lü:1}",
+              "gözlük{süz:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "ev{li:1} — не «з домом», а «одружений, одружена»",
+        "saat: saat{li:1}, saat{siz:1} — слово запозичене, тому суфікс з i, а не з ı"
+      ],
+      "examples": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5",
+        "f1",
+        "f7"
+      ],
+      "confused": [
+        {
+          "text": "-lAr — множина, у ній лише a або e: evler. У -lI чотири голосні: evli.",
+          "rule": "a1-1/r1"
+        },
+        {
+          "text": "şekersiz kahve — «кава без цукру», а у güzelsiniz частина -siniz означає «ви».",
+          "rule": "a1-1/r2"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "title": "Річ для чогось: -lIk",
+      "suffixes": [
+        "-lIk"
+      ],
+      "keywords": [
+        "для",
+        "призначення",
+        "на двох",
+        "kişilik",
+        "gözlük",
+        "tuzluk"
+      ],
+      "short": "-lIk називає річ за призначенням: tuz — «сіль», tuzluk — «сільничка». Так само кажуть, на скільки вона: iki kişilik — «на двох».",
+      "gist": "Суфікс -lIk показує, для чого або на скільки призначена річ. Перед голосною k стає ğ: gözlük, але gözlüğüm.",
+      "formula": [
+        "tuz{luk:1}",
+        "kitap{lık:1}",
+        "göz{lük:1}",
+        "iki kişi{lik:1}",
+        "göz{lüğ:1}{üm:3}"
+      ],
+      "formulaNote": "tuzluk — сільничка, kitaplık — книжкова шафа, gözlük — окуляри, iki kişilik — на двох, gözlüğüm — мої окуляри.",
+      "tables": [
+        {
+          "caption": "Річ за призначенням",
+          "head": [
+            "Слово",
+            "Річ",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "şeker",
+              "şeker{lik:1}",
+              "цукорниця"
+            ],
+            [
+              "şemsiye",
+              "şemsiye{lik:1}",
+              "підставка для парасольок"
+            ],
+            [
+              "kitap",
+              "kitap{lık:1}",
+              "книжкова шафа"
+            ],
+            [
+              "tuz",
+              "tuz{luk:1}",
+              "сільничка"
+            ],
+            [
+              "göz",
+              "göz{lük:1}",
+              "окуляри"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "На скільки?",
+          "head": [
+            "Міра",
+            "З -lIk",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "iki kişi",
+              "iki kişi{lik:1} masa",
+              "столик на двох"
+            ],
+            [
+              "bir hafta",
+              "bir hafta{lık:1} bilet",
+              "квиток на тиждень"
+            ],
+            [
+              "üç gün",
+              "üç gün{lük:1} tur",
+              "триденна екскурсія"
+            ],
+            [
+              "on lira",
+              "on lira{lık:1} kart",
+              "картка на десять лір"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "h2",
+        "h5"
+      ],
+      "confused": [
+        {
+          "text": "tuzlu — «солоний», tuzluk — «сільничка». Остання літера k робить із прикметника річ.",
+          "rule": "a2-3/r3"
+        },
+        {
+          "text": "Інколи -lIk утворює назву якості: güzel — «гарний», güzellik — «краса». Це інше значення, його побачиш далі."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "a8",
+      "q": "Чому обрали саме це крісло?",
+      "options": [
+        "Воно сподобається котові",
+        "Воно найдешевше",
+        "Воно найбільше"
+      ],
+      "optionsLang": "uk",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "a2",
+      "options": [
+        "en",
+        "gibi",
+        "kadar"
+      ],
+      "why": "Порівнюємо два крісла: daha ucuz — «дешевше».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "a5",
+      "options": [
+        "da",
+        "a",
+        "ın"
+      ],
+      "why": "Те, з чим порівнюєш, бере -DAn: salonumuz-dan daha büyük.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "phrase": "b2",
+      "accept": [
+        "Otobüsten daha hızlı metro"
+      ],
+      "why": "Спершу те, з чим порівнюєш, потім daha і прикметник.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "listen",
+      "phrase": "a1",
+      "options": [
+        "Це крісло дуже гарне й дешеве.",
+        "Це крісло дуже зручне, але дороге."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "type",
+      "phrase": "a3",
+      "accept": [
+        "Ama bu koltuk daha rahat"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "phrase": "a4",
+      "options": [
+        "daha",
+        "çok",
+        "kadar"
+      ],
+      "why": "З усіх крісел це «най-»: en büyük.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "phrase": "b5",
+      "q": "Хто вищий: «Ablam benden daha kısa»?",
+      "options": [
+        "Той, хто говорить",
+        "Старша сестра",
+        "Обоє однакові"
+      ],
+      "optionsLang": "uk",
+      "why": "kısa — «низький на зріст»: сестра нижча.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "phrase": "b4",
+      "accept": [
+        "Nerede en yakın eczane"
+      ],
+      "extra": [
+        "daha"
+      ],
+      "why": "Одна найближча з усіх: en yakın.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "listen",
+      "phrase": "b1",
+      "options": [
+        "Сьогодні холодніше, ніж учора.",
+        "Учора було тепліше, ніж сьогодні."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "b3",
+      "q": "Сорочка завелика. Запитай про менший розмір.",
+      "hint": "beden — розмір одягу",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "b4",
+      "q": "Потрібні ліки. Запитай перехожих про найближчу аптеку.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "c8",
+      "q": "Сібель каже, що Левент готує, як її мама. Це похвала?",
+      "options": [
+        "Ні, мама не готує",
+        "Так, мама чудово готує",
+        "Так, мама працює в ресторані"
+      ],
+      "optionsLang": "uk",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e14",
+      "type": "gap",
+      "phrase": "c3",
+      "options": [
+        "daha",
+        "en",
+        "göre"
+      ],
+      "why": "Хліб схожий на камінь: taş gibi.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "c7",
+      "options": [
+        "daha",
+        "en",
+        "çok"
+      ],
+      "why": "Міра однакова: annem kadar iyi — «такий добрий, як мама».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "phrase": "d1",
+      "accept": [
+        "Babası gibi konuşuyor oğlum"
+      ],
+      "why": "gibi стоїть після слова, з яким порівнюєш.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "listen",
+      "phrase": "c5",
+      "options": [
+        "А чому суп солоний, як море?",
+        "А чому чай холодний, як лід?"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "type",
+      "phrase": "c3",
+      "accept": [
+        "Bu ekmek taş gibi",
+        "Fakat bu ekmek taş gibi"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "gap",
+      "phrase": "d3",
+      "options": [
+        "i",
+        "den",
+        "e"
+      ],
+      "why": "Займенник перед gibi стоїть у родовому відмінку: senin gibi.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "phrase": "d5",
+      "q": "Як правильно сказати «такий, як я»?",
+      "options": [
+        "benim kadar",
+        "ben kadar",
+        "bana kadar"
+      ],
+      "why": "Займенник бере родовий відмінок. bana kadar означало б «до мене».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "order",
+      "phrase": "d4",
+      "extra": [
+        "daha"
+      ],
+      "accept": [
+        "Öteki kadar pahalı değil bu otel"
+      ],
+      "why": "kadar… değil — «не такий, як».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "listen",
+      "phrase": "c4",
+      "options": [
+        "Це не печиво, а хліб.",
+        "Це не камінь, а печиво."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "d2",
+      "q": "Подруга боїться, що сумка важка. Скажи, що вона як пір’їнка.",
+      "hint": "tüy — пір’їна",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "d3",
+      "q": "Подрузі сумно. Скажи, що хочеш мати такого друга, як вона.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "f5",
+      "q": "Чому офіціант каже «склянка гарячої води»?",
+      "options": [
+        "Від кави майже нічого не лишилося",
+        "Кава скінчилася",
+        "Пинар замовила чай"
+      ],
+      "optionsLang": "uk",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "gap",
+      "phrase": "f1",
+      "options": [
+        "li",
+        "lu",
+        "süz"
+      ],
+      "why": "Після ü йде -lü: sütlü kahve — «кава з молоком».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "f4",
+      "options": [
+        "suz",
+        "sız",
+        "süz"
+      ],
+      "why": "Остання голосна i, тому -siz.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "order",
+      "phrase": "f7",
+      "accept": [
+        "Çikolatalı pasta getirin bir de"
+      ],
+      "extra": [
+        "çikolatasız"
+      ],
+      "why": "-lı означає «з чимось»: шоколадний.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "listen",
+      "phrase": "f2",
+      "options": [
+        "Так, з молоком і з цукром, будь ласка.",
+        "Ні, без молока, але з цукром, будь ласка."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "type",
+      "phrase": "g2",
+      "accept": [
+        "Biz balkonlu bir ev arıyoruz",
+        "Balkonlu ev arıyoruz"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "gap",
+      "phrase": "g3",
+      "options": [
+        "siz",
+        "lu",
+        "sız"
+      ],
+      "why": "Солі немає, а після u йде -suz.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "choice",
+      "phrase": "g5",
+      "q": "Як назвати чоловіка в окулярах?",
+      "options": [
+        "gözlüklü adam",
+        "gözlüksüz adam",
+        "gözlükler adam"
+      ],
+      "why": "-lü — «з чимось», -süz — «без», -ler — множина.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "order",
+      "phrase": "g1",
+      "accept": [
+        "Evde oturuyorum yağmurlu havada"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "listen",
+      "phrase": "f8",
+      "options": [
+        "Торт теж шоколадний?",
+        "Кава теж без цукру?"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "g4",
+      "q": "Телефон дзвонить увесь день. Скажи, що хочеш один день без нього.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "f2",
+      "q": "Офіціант питає про молоко. Відмовся й від молока, і від цукру.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "h6",
+      "q": "Яку помилку зробили Нілай і Джем удома?",
+      "options": [
+        "Поставили квіти в підставку для парасольок",
+        "Розбили вазу",
+        "Подарували чужу сільничку"
+      ],
+      "optionsLang": "uk",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e38",
+      "type": "gap",
+      "phrase": "h2",
+      "options": [
+        "lük",
+        "lık",
+        "lu"
+      ],
+      "why": "Після u йде -luk. tuzlu — «солоний», а річ — tuzluk.",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "h5",
+      "options": [
+        "lık",
+        "li",
+        "ler"
+      ],
+      "why": "Після e йде -lik: şemsiye-lik.",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "h1",
+      "accept": [
+        "Hediye arıyorum Nazan Hanım’a"
+      ],
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e41",
+      "type": "listen",
+      "phrase": "h3",
+      "options": [
+        "У неї вже є п’ять цукорниць.",
+        "У неї вже є дві сільнички."
+      ],
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e42",
+      "type": "type",
+      "phrase": "i2",
+      "accept": [
+        "Benim gözlüğüm nerede"
+      ],
+      "why": "Окуляри турецькою в однині, а k перед ü стає ğ.",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e43",
+      "type": "gap",
+      "phrase": "i1",
+      "options": [
+        "lik",
+        "lı",
+        "luk"
+      ],
+      "why": "Після a йде -lık: kitap-lık.",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e44",
+      "type": "choice",
+      "phrase": "i4",
+      "q": "Що означає «bir haftalık bilet»?",
+      "options": [
+        "Квиток на тиждень",
+        "Квиток за тиждень до поїздки",
+        "Квиток раз на тиждень"
+      ],
+      "optionsLang": "uk",
+      "why": "-lık тут каже, на скільки.",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e45",
+      "type": "order",
+      "phrase": "h8",
+      "extra": [
+        "kişi"
+      ],
+      "accept": [
+        "Tamam çay takımı alalım altı kişilik"
+      ],
+      "why": "altı kişilik стоїть перед назвою речі.",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e46",
+      "type": "listen",
+      "phrase": "i5",
+      "options": [
+        "Сільничка порожня, принеси солі.",
+        "Цукорниця повна, візьми цукру."
+      ],
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "i3",
+      "q": "Ви вдвох заходите до ресторану. Попроси столик.",
+      "hint": "iki kişi + -lIk",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e48",
+      "type": "say",
+      "phrase": "i2",
+      "q": "Окуляри знову зникли. Запитай рідних, де вони.",
+      "unit": "u4",
+      "rule": "r4"
+    },
+    {
+      "id": "e49",
+      "type": "choice",
+      "phrase": "m8",
+      "q": "Чим дідусеві не сподобався смартфон наприкінці?",
+      "options": [
+        "Заряду вистачає лише на день",
+        "У нього немає чохла",
+        "Він занадто дешевий"
+      ],
+      "optionsLang": "uk",
+      "unit": "u5"
+    },
+    {
+      "id": "e50",
+      "type": "gap",
+      "phrase": "m1",
+      "options": [
+        "lü",
+        "luk",
+        "suz"
+      ],
+      "why": "Телефон із кнопками: після u йде -lu.",
+      "unit": "u5",
+      "rule": "r3"
+    },
+    {
+      "id": "e51",
+      "type": "gap",
+      "phrase": "m5",
+      "options": [
+        "daha",
+        "en",
+        "için"
+      ],
+      "why": "Питає про однакову міцність: kadar sağlam.",
+      "unit": "u5",
+      "rule": "r2"
+    },
+    {
+      "id": "e52",
+      "type": "order",
+      "phrase": "m4",
+      "accept": [
+        "Dede bu en hafif telefon"
+      ],
+      "extra": [
+        "daha"
+      ],
+      "why": "Найлегший з усіх: en hafif.",
+      "unit": "u5",
+      "rule": "r1"
+    },
+    {
+      "id": "e53",
+      "type": "type",
+      "phrase": "m3",
+      "accept": [
+        "Çok büyük tepsi gibi bu"
+      ],
+      "unit": "u5",
+      "rule": "r2"
+    },
+    {
+      "id": "e54",
+      "type": "listen",
+      "phrase": "m2",
+      "options": [
+        "Цей кнопковий телефон кращий, дядечку.",
+        "Цей смартфон дешевший, дядечку."
+      ],
+      "unit": "u5",
+      "rule": "r1"
+    },
+    {
+      "id": "e55",
+      "type": "gap",
+      "phrase": "m7",
+      "options": [
+        "lik",
+        "lü",
+        "süz"
+      ],
+      "why": "На скільки? Після ü йде -lük.",
+      "unit": "u5",
+      "rule": "r4"
+    },
+    {
+      "id": "e56",
+      "type": "listen",
+      "phrase": "m6",
+      "options": [
+        "Такий самий, і є міцний чохол.",
+        "Не такий, але є легкий чохол."
+      ],
+      "unit": "u5",
+      "rule": "r2"
+    },
+    {
+      "id": "e57",
+      "type": "choice",
+      "phrase": "m3",
+      "q": "На що, за словами дідуся, схожий телефон?",
+      "options": [
+        "На тацю",
+        "На камінь",
+        "На книжку"
+      ],
+      "optionsLang": "uk",
+      "unit": "u5",
+      "rule": "r2"
+    },
+    {
+      "id": "e58",
+      "type": "say",
+      "phrase": "m1",
+      "q": "Допоможи дідусеві: скажи продавцеві, що шукаєш кнопковий телефон.",
+      "hint": "Oğlum — звертання старшої людини, його можна пропустити.",
+      "unit": "u5",
+      "rule": "r3"
+    },
+    {
+      "id": "e59",
+      "type": "say",
+      "phrase": "s3",
+      "q": "Ти на рецепції готелю. Вам потрібен один номер на двох.",
+      "unit": "u5",
+      "rule": "r4"
+    },
+    {
+      "id": "e60",
+      "type": "order",
+      "phrase": "s7",
+      "accept": [
+        "Büyük mü balkonsuz oda da"
+      ],
+      "unit": "u5",
+      "rule": "r3"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A2",
+      "title": "Нове взуття",
+      "scene": "Старі черевики тиснуть. Час до крамниці.",
+      "partner": "Продавець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o1",
+              "next": "n2"
+            },
+            {
+              "phrase": "o2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Прошу, що вам показати з одягу?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o5",
+              "next": "n5"
+            },
+            {
+              "phrase": "o6",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Найдешевша модель ось ця. Подобається?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o7",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o9",
+              "next": "n9"
+            },
+            {
+              "phrase": "o10",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Тридцять дев’ятий буде завтра."
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o13",
+              "next": null
+            },
+            {
+              "phrase": "o14",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u3",
+      "level": "A2",
+      "title": "Обід у їдальні",
+      "scene": "Ти стоїш біля прилавка, позаду черга.",
+      "partner": "Кухар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q1",
+              "next": "n2"
+            },
+            {
+              "phrase": "q2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Вітаємо! Ви тут їстимете чи візьмете із собою?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q6",
+              "next": "n6"
+            },
+            {
+              "phrase": "q7",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "З хлібом чи без?"
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q8",
+              "next": "n8"
+            },
+            {
+              "phrase": "q9",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Є суп із куркою, дуже смачний."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q10",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q7",
+              "next": "n7"
+            },
+            {
+              "phrase": "q11",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "На жаль, уже скінчилося."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q13",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u5",
+      "level": "A2",
+      "title": "Номер у готелі",
+      "scene": "Ви приїхали вдвох і шукаєте, де переночувати.",
+      "partner": "Адміністраторка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s1",
+              "next": "n2"
+            },
+            {
+              "phrase": "s2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Вітаємо! На скільки днів ви приїхали?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s3",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s4",
+              "next": "n4"
+            },
+            {
+              "phrase": "s5",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "На жаль, номерів на двох немає."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s6",
+              "next": "n6"
+            },
+            {
+              "phrase": "s7",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s8",
+              "next": "n5"
+            },
+            {
+              "phrase": "s9",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Так, і в ньому теж є балкон."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q10",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s12",
+              "next": "n9"
+            },
+            {
+              "phrase": "s13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре, сніданок о восьмій."
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s14",
+              "next": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

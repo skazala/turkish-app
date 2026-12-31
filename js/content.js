@@ -73,12 +73,12 @@ async function fetchPack(e) {
 }
 
 function prepare(raw, e) {
-  const p = { units: [], dialogues: [], exercises: [], rules: [], words: {}, phrases: {}, ...raw, id: e.id };
+  const p = { units: [], dialogues: [], stories: [], exercises: [], rules: [], words: {}, phrases: {}, ...raw, id: e.id };
   p.title = e.title;
   p.isBlock = !!getIndex().blocks.find((b) => b.id === e.id);
   for (const [id, x] of Object.entries(p.phrases)) Object.assign(x, { id, ref: `${p.id}/${id}`, pack: p.id });
   for (const [id, x] of Object.entries(p.words)) Object.assign(x, { id, ref: `${p.id}/${id}`, pack: p.id, isWord: true });
-  for (const kind of ['units', 'dialogues', 'exercises', 'rules']) for (const x of p[kind]) Object.assign(x, { ref: `${p.id}/${x.id}`, pack: p.id });
+  for (const kind of ['units', 'dialogues', 'stories', 'exercises', 'rules']) for (const x of p[kind]) Object.assign(x, { ref: `${p.id}/${x.id}`, pack: p.id });
   return p;
 }
 
@@ -104,7 +104,7 @@ export function lookup(ref) {
   const [pid, id] = ref.split('/');
   const p = packs.get(pid);
   if (!p) return null;
-  return p.phrases[id] ?? p.words[id] ?? ['units', 'dialogues', 'exercises', 'rules'].reduce((r, k) => r ?? p[k].find((x) => x.id === id), null) ?? null;
+  return p.phrases[id] ?? p.words[id] ?? ['units', 'dialogues', 'stories', 'exercises', 'rules'].reduce((r, k) => r ?? p[k].find((x) => x.id === id), null) ?? null;
 }
 export const packOf = (ref) => packs.get(ref.split('/')[0]);
 

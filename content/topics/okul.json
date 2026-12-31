@@ -1,0 +1,2294 @@
+{
+  "format": 1,
+  "phrases": {
+    "a1": {
+      "tr": "Merhaba, sen yeni misin?",
+      "uk": "Привіт, ти новенька?",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Evet. Benim adım Sofiya.",
+      "uk": "Так. Мене звати Софія.",
+      "reviewed": false
+    },
+    "a3": {
+      "tr": "Ben Ege. Sınıfımız ikinci katta.",
+      "uk": "Я Еге. Наш клас на другому поверсі.",
+      "reviewed": false,
+      "gap": "Ben Ege. Sınıfımız ikinci kat{ta}."
+    },
+    "a4": {
+      "tr": "Teneffüs kaç dakika?",
+      "uk": "Скільки хвилин триває перерва?",
+      "reviewed": false
+    },
+    "a5": {
+      "tr": "On dakika. Kantin aşağıda.",
+      "uk": "Десять хвилин. Буфет унизу.",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Kantinde ne var?",
+      "uk": "А що є в буфеті?",
+      "reviewed": false,
+      "gap": "Kantin{de} ne var?"
+    },
+    "a7": {
+      "tr": "Tost, ayran ve uzun bir sıra!",
+      "uk": "Тости, айран і довга черга!",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "Ege, bugün ödev var mı?",
+      "uk": "Еге, сьогодні щось задали?",
+      "reviewed": false
+    },
+    "b2": {
+      "tr": "Var. Matematik ödevi, sayfa kırk iki.",
+      "uk": "Задали. Математика, сторінка сорок два.",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Kaç soru var?",
+      "uk": "Скільки там завдань?",
+      "reviewed": false
+    },
+    "b4": {
+      "tr": "On soru. Ben hepsini yaptım.",
+      "uk": "Десять. Я вже все зробив.",
+      "reviewed": false,
+      "gap": "On soru. Ben hepsini yap{tım}."
+    },
+    "b5": {
+      "tr": "Ne zaman yaptın?",
+      "uk": "Коли ти встиг?",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Türkçe dersinde! Öğretmen görmedi.",
+      "uk": "На уроці турецької! Учителька не помітила.",
+      "reviewed": false,
+      "gap": "Türkçe dersinde! Öğretmen gör{medi}."
+    },
+    "b7": {
+      "tr": "Ege, ben her şeyi gördüm.",
+      "uk": "Еге, я все бачила.",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Defterimi bulamıyorum!",
+      "uk": "Не можу знайти свій зошит!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bulamıyorum — «не можу знайти»: -amı додає значення «не можу»."
+    },
+    "c2": {
+      "tr": "Çantana baktın mı?",
+      "uk": "А в рюкзаку дивилася?",
+      "reviewed": false,
+      "gap": "Çanta{na} baktın mı?",
+      "level": "A2",
+      "note": "bakmak вимагає -(y)A: çantana — «у твій рюкзак»."
+    },
+    "c3": {
+      "tr": "Baktım, yok. Galiba sınıfta unutmuşum.",
+      "uk": "Дивилася, немає. Мабуть, забула в класі.",
+      "reviewed": false,
+      "gap": "Baktım, yok. Galiba sınıfta unut{muşum}.",
+      "level": "A2",
+      "note": "unutmuşum — «виявляється, я забула»: -muş показує здогад, а не спогад."
+    },
+    "c4": {
+      "tr": "Nasıl bir defter?",
+      "uk": "А який він?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "nasıl bir — «який»: так просять описати річ."
+    },
+    "c5": {
+      "tr": "Mavi. Üstünde bir kedi var.",
+      "uk": "Синій. На ньому кішка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "üstünde — «на ньому»: üst «верх» + -ün + -de."
+    },
+    "c6": {
+      "tr": "Kayıp eşya dolabına bakalım.",
+      "uk": "Погляньмо в шафі загублених речей.",
+      "reviewed": false,
+      "gap": "Kayıp eşya dolabına bak{alım}.",
+      "level": "A2",
+      "note": "bakalım — пропозиція зробити разом. kayıp eşya — «загублені речі»."
+    },
+    "c7": {
+      "tr": "Buldum! Ama biri kediye gözlük çizmiş!",
+      "uk": "Знайшла! Але хтось домалював кішці окуляри!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çizmiş — «хтось намалював»: Софія бачить лише малюнок, а не художника."
+    },
+    "c8": {
+      "tr": "Şey... Çok yakışmış, değil mi?",
+      "uk": "Е-е… Їй дуже личить, правда ж?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yakışmak — «личити». Так хвалять обновку: yakışmış."
+    },
+    "d1": {
+      "tr": "Cumartesi doğum günüm var. Gelebilir misin?",
+      "uk": "У суботу в мене день народження. Зможеш прийти?",
+      "reviewed": false,
+      "gap": "Cumartesi doğum günüm var. Gel{ebil}ir misin?",
+      "level": "A2",
+      "note": "gelebilir misin? — «зможеш прийти?», суфікс -ebil означає «могти»."
+    },
+    "d2": {
+      "tr": "Çok isterim! Annemden izin alayım.",
+      "uk": "Дуже хочу! Тільки відпрошуся в мами.",
+      "reviewed": false,
+      "gap": "Çok isterim! Annem{den} izin alayım.",
+      "level": "A2",
+      "note": "izin almak — «відпроситися», у кого — з -den: annemden. alayım — «візьму-но»."
+    },
+    "d3": {
+      "tr": "Parti saat üçte, bizim evde.",
+      "uk": "Свято о третій, у нас удома.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bizim evde — «у нас удома». У розмові кажуть bizim ev без закінчення -imiz."
+    },
+    "d4": {
+      "tr": "Sana ne hediye alayım?",
+      "uk": "Що тобі подарувати?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alayım? — «мені взяти?», тут — порада щодо подарунка."
+    },
+    "d5": {
+      "tr": "Hediye önemli değil, sen gel yeter.",
+      "uk": "Подарунок не важливий, головне — приходь.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sen gel yeter — «ти прийди, і цього досить», тепла розмовна фраза."
+    },
+    "d6": {
+      "tr": "Ege de gelecek mi?",
+      "uk": "А Еге теж прийде?",
+      "reviewed": false,
+      "gap": "Ege de gel{ecek} mi?",
+      "level": "A2",
+      "note": "gelecek — «прийде», майбутній час -(y)AcAk."
+    },
+    "d7": {
+      "tr": "Evet. Geçen yıl pastanın yarısını o yedi!",
+      "uk": "Так. Торік він з’їв пів торта!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "pastanın yarısı — «половина торта», пара з -(n)In. yedi — Дефне бачила це сама."
+    },
+    "d8": {
+      "tr": "O zaman iki pasta yapalım!",
+      "uk": "Тоді зробімо два торти!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapalım — «зробімо», пропозиція з -alım."
+    },
+    "f1": {
+      "tr": "Okuldan sonra maç yapalım mı?",
+      "uk": "Зіграємо матч після уроків?",
+      "reviewed": false,
+      "gap": "Okul{dan} sonra maç yapalım mı?",
+      "level": "A2",
+      "note": "okuldan sonra — «після школи»: -dan sonra. yapalım mı? — пропозиція."
+    },
+    "f2": {
+      "tr": "Olur, ama önce eve haber vereyim.",
+      "uk": "Давай, тільки спершу попереджу вдома.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "haber vermek — «повідомити», кому — з -(y)A: eve. vereyim — «повідомлю-но»."
+    },
+    "f3": {
+      "tr": "Bir kişi eksik, kalecimiz yok.",
+      "uk": "Бракує однієї людини: у нас немає воротаря.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "eksik — «бракує». Після числа слово лишається в однині: bir kişi."
+    },
+    "f4": {
+      "tr": "Ben kaleye geçerim!",
+      "uk": "Я стану на ворота!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olurum — «стану, буду»: аорист тут звучить як охоча обіцянка."
+    },
+    "f5": {
+      "tr": "Topu tutabilir misin?",
+      "uk": "А м’яч ловити вмієш?",
+      "reviewed": false,
+      "gap": "Topu tut{abil}ir misin?",
+      "level": "A2",
+      "note": "tutabilir misin? — «зможеш упіймати?», -abil означає «могти»."
+    },
+    "f6": {
+      "tr": "Tabii! Kardeşim her gün bana yastık atıyor.",
+      "uk": "Звісно! Брат щодня кидає в мене подушками.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bana atıyor — «кидає в мене»: у кого, стоїть з -(y)A."
+    },
+    "f7": {
+      "tr": "Harika! Bahçede buluşalım, top bende.",
+      "uk": "Чудово! Зустріньмося у дворі, м’яч у мене.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "top bende — «м’яч у мене», тобто я його маю при собі."
+    },
+    "g1": {
+      "tr": "Selam! Sen kaçıncı sınıftasın?",
+      "uk": "Привіт! Ти в якому класі?",
+      "reviewed": false
+    },
+    "g2": {
+      "tr": "Selam! Sen nerelisin?",
+      "uk": "Привіт! Звідки ти?",
+      "reviewed": false
+    },
+    "g3": {
+      "tr": "Altıncı sınıftayım.",
+      "uk": "У шостому.",
+      "reviewed": false
+    },
+    "g4": {
+      "tr": "Ukraynalıyım, ama burada yaşıyorum.",
+      "uk": "Я з України, але живу тут.",
+      "reviewed": false
+    },
+    "g5": {
+      "tr": "Güzel! Kantine gidiyoruz. Sen de geliyor musun?",
+      "uk": "Чудово! Ми йдемо в буфет. Ти з нами?",
+      "reviewed": false
+    },
+    "g6": {
+      "tr": "Güzel! Basketbol oynuyoruz. Sen de geliyor musun?",
+      "uk": "Чудово! Ми граємо в баскетбол. Ти з нами?",
+      "reviewed": false
+    },
+    "g7": {
+      "tr": "Evet, geliyorum!",
+      "uk": "Так, іду!",
+      "reviewed": false
+    },
+    "g8": {
+      "tr": "Hayır, ödevim var.",
+      "uk": "Ні, мені ще домашнє робити.",
+      "reviewed": false
+    },
+    "g9": {
+      "tr": "Süper! Arkadaşlarım da orada.",
+      "uk": "Супер! Мої друзі теж там.",
+      "reviewed": false
+    },
+    "g10": {
+      "tr": "Çok iyi! Daha on dakika var.",
+      "uk": "Чудово! Є ще десять хвилин.",
+      "reviewed": false
+    },
+    "g11": {
+      "tr": "Tamam, sonra görüşürüz.",
+      "uk": "Добре, ще побачимося.",
+      "reviewed": false
+    },
+    "g12": {
+      "tr": "Şimdi mi? Kolay gelsin!",
+      "uk": "Зараз? Ну, успіхів!",
+      "reviewed": false
+    },
+    "j1": {
+      "tr": "Merhaba! Bugün okula gelmedim. Ödev var mı?",
+      "uk": "Привіт! Мене сьогодні не було в школі. Щось задали?",
+      "reviewed": false
+    },
+    "j2": {
+      "tr": "Evet, İngilizce ödevi var.",
+      "uk": "Так, задали англійську.",
+      "reviewed": false
+    },
+    "j3": {
+      "tr": "Hayır, ama yarın sınav var.",
+      "uk": "Ні, але завтра контрольна.",
+      "reviewed": false
+    },
+    "j4": {
+      "tr": "Hangi sayfa?",
+      "uk": "Яка сторінка?",
+      "reviewed": false
+    },
+    "j5": {
+      "tr": "Sayfa yirmi beş, üç soru.",
+      "uk": "Сторінка двадцять п’ять, три завдання.",
+      "reviewed": false
+    },
+    "j6": {
+      "tr": "Sayfa elli iki, bir soru.",
+      "uk": "Сторінка п’ятдесят два, одне завдання.",
+      "reviewed": false
+    },
+    "j7": {
+      "tr": "Hangi dersten?",
+      "uk": "З якого предмета?",
+      "reviewed": false
+    },
+    "j8": {
+      "tr": "Matematikten.",
+      "uk": "З математики.",
+      "reviewed": false
+    },
+    "j9": {
+      "tr": "Tarihten, ama çok kolay.",
+      "uk": "З історії, але дуже легка.",
+      "reviewed": false
+    },
+    "j10": {
+      "tr": "Teşekkürler! Yarın geliyorum.",
+      "uk": "Дякую! Завтра прийду.",
+      "reviewed": false
+    },
+    "j11": {
+      "tr": "Sağ ol! Ama yarın da evdeyim, hastayım.",
+      "uk": "Дякую! Але завтра я теж удома, хворію.",
+      "reviewed": false
+    },
+    "j12": {
+      "tr": "Çok iyi, yarın görüşürüz!",
+      "uk": "Чудово, до завтра!",
+      "reviewed": false
+    },
+    "j13": {
+      "tr": "Süper! Seni bekliyoruz.",
+      "uk": "Супер! Чекаємо на тебе.",
+      "reviewed": false
+    },
+    "j14": {
+      "tr": "Geçmiş olsun!",
+      "uk": "Одужуй!",
+      "reviewed": false
+    },
+    "j15": {
+      "tr": "Tamam, yarın seni arıyorum.",
+      "uk": "Добре, завтра тобі зателефоную.",
+      "reviewed": false
+    },
+    "l1": {
+      "tr": "Merhaba, kalem kutumu kaybettim.",
+      "uk": "Добрий день, у мене загубився пенал.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kaybettim — минулий час від kaybetmek, «загубити». kalem kutusu — «пенал»."
+    },
+    "l2": {
+      "tr": "Ne renkti?",
+      "uk": "Якого він був кольору?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "renkti = renk + idi: «який був колір»."
+    },
+    "l3": {
+      "tr": "En son neredeydi?",
+      "uk": "Де він був востаннє?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "neredeydi = nerede + idi, «де був». en son — «востаннє»."
+    },
+    "l4": {
+      "tr": "Kırmızıydı, üstünde yıldızlar vardı.",
+      "uk": "Червоний, із зірками.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kırmızıydı, vardı — «був», «були»: idi приєднується до слова."
+    },
+    "l5": {
+      "tr": "Galiba spor salonundaydı.",
+      "uk": "Здається, у спортзалі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "spor salonundaydı = salonunda + idi, «був у спортзалі». galiba — «здається»."
+    },
+    "l6": {
+      "tr": "Bu mu? Temizlik görevlisi bulmuş.",
+      "uk": "Оцей? Його знайшла прибиральниця.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bulmuş — «знайшла»: чергова знає про це від іншої людини."
+    },
+    "l7": {
+      "tr": "Görmedim, ama öğretmenlere sorarım.",
+      "uk": "Не бачила, але запитаю вчителів.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sorarım — аорист: охоча обіцянка. sormak вимагає -(y)A: öğretmenlere."
+    },
+    "l8": {
+      "tr": "Oraya gidip bakabilirsin.",
+      "uk": "Можеш піти туди й подивитися.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gidip — «піти й…», -ip з’єднує дві дії. bakabilirsin — «можеш подивитися»."
+    },
+    "l9": {
+      "tr": "Oradan bunu getirdiler. Senin mi?",
+      "uk": "Звідти принесли оцей. Твій?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getirdiler — «принесли», -ler показує, що це «вони». oradan — «звідти»."
+    },
+    "l10": {
+      "tr": "Evet, bu benim! Çok teşekkür ederim.",
+      "uk": "Так, це мій! Дуже дякую.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bu benim — «це моє»: benim стоїть без іменника."
+    },
+    "l11": {
+      "tr": "Tamam, çok sağ olun.",
+      "uk": "Добре, дуже дякую.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sağ olun — «дякую» на «ви», до друга кажуть sağ ol."
+    },
+    "q1": {
+      "tr": "Pazar günü doğum günüm var. Gelir misin?",
+      "uk": "У неділю в мене день народження. Прийдеш?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelir misin? — ввічливе запрошення: аорист із питальною часткою."
+    },
+    "q2": {
+      "tr": "Tabii gelirim! Saat kaçta?",
+      "uk": "Звісно, прийду! О котрій?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelirim — аорист: «прийду», охоча згода."
+    },
+    "q3": {
+      "tr": "Çok isterim, ama o gün kursum var.",
+      "uk": "Дуже хочу, але того дня в мене гурток.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "isterim — «хотілося б», м’якше за istiyorum."
+    },
+    "q4": {
+      "tr": "Saat ikide, bizde.",
+      "uk": "О другій, у нас.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bizde — «у нас», тобто в нас удома."
+    },
+    "q5": {
+      "tr": "Kurstan sonra gelebilirsin.",
+      "uk": "Можеш прийти після гуртка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kurstan sonra — «після гуртка». gelebilirsin — «можеш прийти»."
+    },
+    "q6": {
+      "tr": "O zaman saat beşte gelirim.",
+      "uk": "Тоді прийду о п’ятій.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "o zaman — «тоді», gelirim — обіцянка прийти."
+    },
+    "q7": {
+      "tr": "Olur, anneme sorup sana yazarım.",
+      "uk": "Гаразд, запитаю в мами й напишу тобі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sorup yazarım — «запитаю й напишу»: -up з’єднує дві дії."
+    },
+    "q8": {
+      "tr": "Harika! Kardeşimi de getireyim mi?",
+      "uk": "Чудово! А брата теж привести?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getireyim mi? — «мені привести?». kardeşimi — кого, з -(y)I."
+    },
+    "q9": {
+      "tr": "Süper! Ben kurabiye yapıp getiririm.",
+      "uk": "Супер! Я спечу й принесу печиво.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapıp getiririm — «зроблю й принесу»: -ıp з’єднує дві дії."
+    },
+    "q10": {
+      "tr": "Tabii, birlikte gelin!",
+      "uk": "Звісно, приходьте разом!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gelin — «приходьте», звертання до двох. birlikte — «разом»."
+    },
+    "q11": {
+      "tr": "Çok iyi, seni bekliyorum!",
+      "uk": "Чудово, чекаю на тебе!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "beklemek — кого, з -(y)I: seni."
+    },
+    "r1": {
+      "tr": "Okuldan sonra boş musun?",
+      "uk": "Після уроків маєш час?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "boş musun? — «ти вільний, вільна?». okuldan sonra — «після школи»."
+    },
+    "r2": {
+      "tr": "Bugün bizimle oynamak ister misin?",
+      "uk": "Хочеш сьогодні з нами пограти?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "oynamak ister misin? — «хочеш грати?», ввічливе запрошення. bizimle — «з нами»."
+    },
+    "r3": {
+      "tr": "Evet! Ne oynayalım?",
+      "uk": "Так! У що пограємо?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "oynayalım — «пограймо». Гра стоїть без закінчення: futbol oynamak."
+    },
+    "r4": {
+      "tr": "Maalesef, önce ödevimi bitireyim.",
+      "uk": "На жаль, спершу мені треба закінчити уроки.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bitireyim — «закінчу-но»: намір із -(y)AyIm."
+    },
+    "r5": {
+      "tr": "Ya futbol ya da voleybol.",
+      "uk": "Або у футбол, або у волейбол.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ya … ya da … — «або …, або …»."
+    },
+    "r6": {
+      "tr": "Saklambaç oynayalım!",
+      "uk": "Пограймо в хованки!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "saklambaç — «хованки», від saklanmak, «ховатися»."
+    },
+    "r7": {
+      "tr": "Ödevi birlikte yapabiliriz.",
+      "uk": "Уроки можемо зробити разом.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapabiliriz — «можемо зробити»: -abil означає «могти»."
+    },
+    "r8": {
+      "tr": "Tamam, o zaman yarın oynarız.",
+      "uk": "Добре, тоді пограємо завтра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "oynarız — аорист: «пограємо», легка домовленість."
+    },
+    "r9": {
+      "tr": "Süper! Nerede buluşalım?",
+      "uk": "Супер! Де зустрінемося?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "buluşalım — «зустріньмося», у запитанні — «де зустрінемося?»."
+    },
+    "r10": {
+      "tr": "Okulun arkasında, saat dörtte.",
+      "uk": "За школою, о четвертій.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "okulun arkasında — «за школою», пара з -(n)In."
+    },
+    "r11": {
+      "tr": "Bizim evin önünde.",
+      "uk": "Перед нашим будинком.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bizim evin önünde — «перед нашим будинком»."
+    },
+    "r12": {
+      "tr": "Harika fikir, bize gel!",
+      "uk": "Чудова ідея, приходь до нас!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bize gel — «приходь до нас», куди — з -(y)A."
+    },
+    "r13": {
+      "tr": "Anlaştık, yarın görüşürüz!",
+      "uk": "Домовилися, до завтра!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "anlaştık — «домовилися», görüşürüz — «побачимося»."
+    },
+    "st1p1": {
+      "tr": "Ege bu sabah geç kalktı.",
+      "uk": "Сьогодні вранці Еге встав пізно.",
+      "reviewed": false
+    },
+    "st1p2": {
+      "tr": "Kahvaltı yapmadı, hemen okula gitti.",
+      "uk": "Він не поснідав і одразу пішов до школи.",
+      "reviewed": false
+    },
+    "st1p3": {
+      "tr": "İlk ders matematikti.",
+      "uk": "Першим уроком була математика.",
+      "reviewed": false
+    },
+    "st1p4": {
+      "tr": "Öğretmen sordu: “Ege, ödevin nerede?”",
+      "uk": "Учителька запитала: «Еге, де твоє домашнє завдання?»",
+      "reviewed": false
+    },
+    "st1p5": {
+      "tr": "Ege çantasına baktı, ama defteri yoktu.",
+      "uk": "Еге зазирнув у рюкзак, але зошита не було.",
+      "reviewed": false
+    },
+    "st1p6": {
+      "tr": "“Öğretmenim, ödevim hazır, ama defterim evde” dedi.",
+      "uk": "«Завдання готове, але зошит удома», — сказав він учительці.",
+      "reviewed": false
+    },
+    "st1p7": {
+      "tr": "Teneffüste annesi okula geldi.",
+      "uk": "На перерві до школи прийшла мама.",
+      "reviewed": false
+    },
+    "st1p8": {
+      "tr": "Elinde Ege’nin defteri vardı.",
+      "uk": "У руках у неї був зошит Еге.",
+      "reviewed": false
+    },
+    "st1p9": {
+      "tr": "Öğretmen defteri açtı. Sayfalar bomboştu!",
+      "uk": "Учителька розгорнула зошит. Сторінки були порожнісінькі!",
+      "reviewed": false
+    },
+    "st1p10": {
+      "tr": "Ege çok utandı ve ödevi kantinde yaptı.",
+      "uk": "Еге стало дуже соромно, і він зробив завдання в буфеті.",
+      "reviewed": false
+    },
+    "st2p1": {
+      "tr": "Defne bütün sınıfı doğum gününe davet etti.",
+      "uk": "Дефне запросила на день народження весь клас.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "davet etmek — запрошувати, куди — з -(y)A."
+    },
+    "st2p2": {
+      "tr": "Sofiya ona mavi, kedili bir defter aldı.",
+      "uk": "Софія купила їй синій зошит із котиком.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kedili — «з котиком»: -li означає «з чимось»."
+    },
+    "st2p3": {
+      "tr": "Ege, “Benim hediyem sürpriz olacak!” dedi.",
+      "uk": "Еге сказав: «Мій подарунок буде сюрпризом!»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olacak — «буде»: майбутній час."
+    },
+    "st2p4": {
+      "tr": "Çocuklar önce bahçede futbol oynadı, Sofiya kaleye geçti.",
+      "uk": "Спершу діти грали у дворі у футбол, Софія стала на ворота.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kaleye geçmek — стати на ворота."
+    },
+    "st2p5": {
+      "tr": "Sonra Defne’nin annesi herkesi masaya çağırdı.",
+      "uk": "Потім мама Дефне покликала всіх до столу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çağırmak — кликати, herkes — усі."
+    },
+    "st2p6": {
+      "tr": "Ama pastanın yarısı yoktu!",
+      "uk": "Але половини торта не було!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "pastanın yarısı — «половина торта»."
+    },
+    "st2p7": {
+      "tr": "Herkes Ege’ye baktı. Ege, “Bu sefer ben yemedim!” dedi.",
+      "uk": "Усі подивилися на Еге. «Цього разу це не я!» — сказав він.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bu sefer — «цього разу»."
+    },
+    "st2p8": {
+      "tr": "Masanın altında Defne’nin köpeği vardı, burnu kremalıydı.",
+      "uk": "Під столом був собака Дефне, і ніс у нього був у кремі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "masanın altında — «під столом», kremalı — «у кремі»."
+    },
+    "st2p9": {
+      "tr": "Ege çantasını açıp güldü: “İşte sürprizim: ikinci bir pasta!”",
+      "uk": "Еге відкрив рюкзак і засміявся: «А ось і мій сюрприз: другий торт!»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "açıp — «відкрив і…», işte — «ось»."
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "yeni",
+      "uk": "новий",
+      "phrase": "a1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "sınıf",
+      "uk": "клас",
+      "phrase": "a3",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "teneffüs",
+      "uk": "перерва",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "kantin",
+      "uk": "буфет",
+      "phrase": "a5",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "sıra",
+      "uk": "черга; парта",
+      "phrase": "a7",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "ödev",
+      "uk": "домашнє завдання",
+      "phrase": "b1",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "sayfa",
+      "uk": "сторінка",
+      "phrase": "b2",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "soru",
+      "uk": "запитання, завдання",
+      "phrase": "b3",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "ders",
+      "uk": "урок",
+      "phrase": "b6",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "öğretmen",
+      "uk": "учитель, учителька",
+      "phrase": "b6",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "defter",
+      "uk": "зошит",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "çanta",
+      "uk": "сумка, рюкзак",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "unutmak",
+      "uk": "забувати",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "kayıp",
+      "uk": "загублений",
+      "phrase": "c6",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "çizmek",
+      "uk": "малювати",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "yakışmak",
+      "uk": "личити",
+      "phrase": "c8",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "doğum günü",
+      "uk": "день народження",
+      "phrase": "d1",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "izin almak",
+      "uk": "відпроситися, отримати дозвіл",
+      "phrase": "d2",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "hediye",
+      "uk": "подарунок",
+      "phrase": "d4",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "önemli",
+      "uk": "важливий",
+      "phrase": "d5",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "pasta",
+      "uk": "торт",
+      "phrase": "d8",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "maç",
+      "uk": "матч",
+      "phrase": "f1",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "haber vermek",
+      "uk": "повідомити",
+      "phrase": "f2",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "eksik",
+      "uk": "якого бракує",
+      "phrase": "f3",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "kaleci",
+      "uk": "воротар",
+      "phrase": "f3",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "top",
+      "uk": "м’яч",
+      "phrase": "f5",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "tutmak",
+      "uk": "ловити, тримати",
+      "phrase": "f5",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "o1",
+      "title": "Перерва",
+      "level": "A1",
+      "scene": "У Софії перший день у новій школі. До неї підходить Еге.",
+      "minutes": 3,
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "lines": [
+        {
+          "who": "Еге",
+          "phrase": "a1"
+        },
+        {
+          "who": "Софія",
+          "phrase": "a2"
+        },
+        {
+          "who": "Еге",
+          "phrase": "a3"
+        },
+        {
+          "who": "Софія",
+          "phrase": "a4"
+        },
+        {
+          "who": "Еге",
+          "phrase": "a5"
+        },
+        {
+          "who": "Софія",
+          "phrase": "a6"
+        },
+        {
+          "who": "Еге",
+          "phrase": "a7"
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "title": "Домашнє завдання",
+      "level": "A1",
+      "scene": "Після останнього уроку Софія питає, що задали.",
+      "minutes": 3,
+      "words": [
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10"
+      ],
+      "lines": [
+        {
+          "who": "Софія",
+          "phrase": "b1"
+        },
+        {
+          "who": "Еге",
+          "phrase": "b2"
+        },
+        {
+          "who": "Софія",
+          "phrase": "b3"
+        },
+        {
+          "who": "Еге",
+          "phrase": "b4"
+        },
+        {
+          "who": "Софія",
+          "phrase": "b5"
+        },
+        {
+          "who": "Еге",
+          "phrase": "b6"
+        },
+        {
+          "who": "Учителька",
+          "phrase": "b7"
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "title": "Загублений зошит",
+      "level": "A2",
+      "scene": "Софія обшукала весь рюкзак. Еге чомусь дуже люб’язний.",
+      "minutes": 3,
+      "words": [
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+      ],
+      "lines": [
+        {
+          "who": "Софія",
+          "phrase": "c1"
+        },
+        {
+          "who": "Еге",
+          "phrase": "c2"
+        },
+        {
+          "who": "Софія",
+          "phrase": "c3"
+        },
+        {
+          "who": "Еге",
+          "phrase": "c4"
+        },
+        {
+          "who": "Софія",
+          "phrase": "c5"
+        },
+        {
+          "who": "Еге",
+          "phrase": "c6"
+        },
+        {
+          "who": "Софія",
+          "phrase": "c7"
+        },
+        {
+          "who": "Еге",
+          "phrase": "c8"
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "title": "Запрошення",
+      "level": "A2",
+      "scene": "Дефне кличе Софію на свято.",
+      "minutes": 3,
+      "words": [
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21"
+      ],
+      "lines": [
+        {
+          "who": "Дефне",
+          "phrase": "d1"
+        },
+        {
+          "who": "Софія",
+          "phrase": "d2"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "d3"
+        },
+        {
+          "who": "Софія",
+          "phrase": "d4"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "d5"
+        },
+        {
+          "who": "Софія",
+          "phrase": "d6"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "d7"
+        },
+        {
+          "who": "Софія",
+          "phrase": "d8"
+        }
+      ]
+    },
+    {
+      "id": "o5",
+      "title": "Гра після уроків",
+      "level": "A2",
+      "scene": "Команді Еге бракує гравця.",
+      "minutes": 3,
+      "words": [
+        "w22",
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27"
+      ],
+      "lines": [
+        {
+          "who": "Еге",
+          "phrase": "f1"
+        },
+        {
+          "who": "Софія",
+          "phrase": "f2"
+        },
+        {
+          "who": "Еге",
+          "phrase": "f3"
+        },
+        {
+          "who": "Софія",
+          "phrase": "f4"
+        },
+        {
+          "who": "Еге",
+          "phrase": "f5"
+        },
+        {
+          "who": "Софія",
+          "phrase": "f6"
+        },
+        {
+          "who": "Еге",
+          "phrase": "f7"
+        }
+      ]
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "a5",
+      "q": "Де буфет?",
+      "options": [
+        "Унизу",
+        "На другому поверсі",
+        "У дворі"
+      ],
+      "optionsLang": "uk",
+      "why": "Aşağıda — «унизу».",
+      "unit": "o1"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "a4",
+      "q": "Ти хочеш знати, чи встигнеш поїсти між уроками. Що запитаєш?",
+      "options": [
+        "Teneffüs kaç dakika?",
+        "Sınıfımız kaçıncı katta?",
+        "Bugün kaç ders var?"
+      ],
+      "why": "Teneffüs — «перерва», kaç dakika — «скільки хвилин».",
+      "unit": "o1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "a3",
+      "options": [
+        "te",
+        "da",
+        "tan"
+      ],
+      "why": "Де? Після глухого t стоїть t, після a йде a: kat-ta.",
+      "unit": "o1"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "a6",
+      "options": [
+        "da",
+        "den",
+        "e"
+      ],
+      "why": "Де? Після дзвінкого n стоїть d, після i йде e: kantin-de.",
+      "unit": "o1"
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "phrase": "a7",
+      "accept": [
+        "Ayran tost ve uzun bir sıra"
+      ],
+      "unit": "o1"
+    },
+    {
+      "id": "e6",
+      "type": "listen",
+      "phrase": "a3",
+      "options": [
+        "Я Еге. Наш клас на третьому поверсі.",
+        "Я Еге. Їдальня на другому поверсі."
+      ],
+      "unit": "o1"
+    },
+    {
+      "id": "e7",
+      "type": "type",
+      "phrase": "a4",
+      "accept": [
+        "Teneffüs kaç dakika sürüyor",
+        "Teneffüs kaç dakika sürer"
+      ],
+      "unit": "o1"
+    },
+    {
+      "id": "e8",
+      "type": "say",
+      "phrase": "a2",
+      "q": "Тебе питають, чи ти в класі недавно. Підтвердь і назви своє ім’я. У зразку це робить Софія.",
+      "unit": "o1"
+    },
+    {
+      "id": "e9",
+      "type": "say",
+      "phrase": "a6",
+      "q": "Запитай, що можна купити в буфеті.",
+      "unit": "o1"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "phrase": "b2",
+      "q": "Що задали?",
+      "options": [
+        "Математику, сторінку 42",
+        "Математику, сторінку 24",
+        "Турецьку, сторінку 42"
+      ],
+      "optionsLang": "uk",
+      "why": "Kırk iki — сорок два.",
+      "unit": "o2"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "phrase": "b7",
+      "q": "Що означають слова вчительки?",
+      "options": [
+        "Вона все бачила",
+        "Вона все перевірила",
+        "Вона все забула"
+      ],
+      "optionsLang": "uk",
+      "why": "Her şeyi gördüm — «я все бачила».",
+      "unit": "o2"
+    },
+    {
+      "id": "e12",
+      "type": "gap",
+      "phrase": "b4",
+      "options": [
+        "tim",
+        "tın",
+        "dım"
+      ],
+      "why": "Я зробив: після глухого p стоїть t, після a йде ı, а «я» — це -m: yap-tım.",
+      "unit": "o2"
+    },
+    {
+      "id": "e13",
+      "type": "gap",
+      "phrase": "b6",
+      "options": [
+        "dü",
+        "mez",
+        "müyor"
+      ],
+      "why": "Не помітила — минулий час із запереченням: gör-me-di.",
+      "unit": "o2"
+    },
+    {
+      "id": "e14",
+      "type": "order",
+      "phrase": "b1",
+      "accept": [
+        "Bugün ödev var mı Ege",
+        "Ege ödev var mı bugün"
+      ],
+      "unit": "o2"
+    },
+    {
+      "id": "e15",
+      "type": "listen",
+      "phrase": "b4",
+      "options": [
+        "Десять. Я ще нічого не зробив.",
+        "Двадцять. Я вже все зробив."
+      ],
+      "unit": "o2"
+    },
+    {
+      "id": "e16",
+      "type": "type",
+      "phrase": "b3",
+      "accept": [
+        "Orada kaç soru var"
+      ],
+      "unit": "o2"
+    },
+    {
+      "id": "e17",
+      "type": "say",
+      "phrase": "b1",
+      "q": "Запитай в Еге, чи сьогодні щось задали.",
+      "unit": "o2"
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "phrase": "c7",
+      "q": "Що сталося із зошитом?",
+      "options": [
+        "На ньому домалювали окуляри",
+        "Його порвали",
+        "На ньому намалювали собаку"
+      ],
+      "optionsLang": "uk",
+      "why": "Kediye gözlük çizmiş — «домалював кішці окуляри».",
+      "unit": "o3"
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "phrase": "c5",
+      "q": "Як упізнати зошит Софії?",
+      "options": [
+        "Він синій, із кішкою",
+        "Він синій, із зіркою",
+        "Він зелений, із кішкою"
+      ],
+      "optionsLang": "uk",
+      "why": "Mavi — «синій», üstünde bir kedi — «на ньому кішка».",
+      "unit": "o3"
+    },
+    {
+      "id": "e20",
+      "type": "gap",
+      "phrase": "c2",
+      "options": [
+        "nda",
+        "ndan",
+        "nı"
+      ],
+      "why": "Куди дивитися? Bakmak вимагає -(y)A: çanta-n-a.",
+      "unit": "o3"
+    },
+    {
+      "id": "e21",
+      "type": "gap",
+      "phrase": "c6",
+      "options": [
+        "elim",
+        "ıyor",
+        "mış"
+      ],
+      "why": "«Погляньмо» — це -alım, після a йде a: bak-alım.",
+      "unit": "o3"
+    },
+    {
+      "id": "e22",
+      "type": "order",
+      "phrase": "c3",
+      "accept": [
+        "Baktım yok Sınıfta unutmuşum galiba"
+      ],
+      "unit": "o3"
+    },
+    {
+      "id": "e23",
+      "type": "listen",
+      "phrase": "c3",
+      "options": [
+        "Дивилася, немає. Мабуть, забула в буфеті.",
+        "Не дивилася. Мабуть, лишила вдома."
+      ],
+      "unit": "o3"
+    },
+    {
+      "id": "e24",
+      "type": "type",
+      "phrase": "c1",
+      "accept": [
+        "Ben defterimi bulamıyorum"
+      ],
+      "unit": "o3"
+    },
+    {
+      "id": "e25",
+      "type": "say",
+      "phrase": "c1",
+      "q": "Уже дзвінок, а зошита ніде немає. Скажи про це другові.",
+      "unit": "o3"
+    },
+    {
+      "id": "e26",
+      "type": "say",
+      "phrase": "c6",
+      "q": "Запропонуй разом поглянути в шафі загублених речей.",
+      "unit": "o3"
+    },
+    {
+      "id": "e27",
+      "type": "choice",
+      "phrase": "d8",
+      "q": "Чому Софія пропонує два торти?",
+      "options": [
+        "Еге їсть за чотирьох",
+        "Гостей буде вдвічі більше",
+        "Один торт не вдався"
+      ],
+      "optionsLang": "uk",
+      "why": "Торік він з’їв половину: pastanın yarısını o yedi.",
+      "unit": "o4"
+    },
+    {
+      "id": "e28",
+      "type": "choice",
+      "phrase": "d3",
+      "q": "Де святкуватимуть?",
+      "options": [
+        "Удома в Дефне",
+        "У шкільному буфеті",
+        "У кондитерській"
+      ],
+      "optionsLang": "uk",
+      "why": "Bizim evde — «у нас удома».",
+      "unit": "o4"
+    },
+    {
+      "id": "e29",
+      "type": "gap",
+      "phrase": "d2",
+      "options": [
+        "e",
+        "i",
+        "de"
+      ],
+      "why": "Відпроситися в когось — izin almak з -DAn: annem-den.",
+      "unit": "o4"
+    },
+    {
+      "id": "e30",
+      "type": "gap",
+      "phrase": "d6",
+      "options": [
+        "iyor",
+        "miş",
+        "di"
+      ],
+      "why": "«Прийде» — майбутній час: gel-ecek.",
+      "unit": "o4"
+    },
+    {
+      "id": "e31",
+      "type": "gap",
+      "phrase": "d1",
+      "options": [
+        "abil",
+        "yebil",
+        "eme"
+      ],
+      "why": "«Зможеш» — -(y)Abil. Після приголосного y не потрібен, після e йде e: gel-ebil-ir.",
+      "unit": "o4"
+    },
+    {
+      "id": "e32",
+      "type": "order",
+      "phrase": "d3",
+      "accept": [
+        "Parti bizim evde saat üçte"
+      ],
+      "unit": "o4"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "d5",
+      "options": [
+        "Подарунок дуже гарний, дякую, що ти тут.",
+        "Подарунок не забудь, а торт у мене є."
+      ],
+      "unit": "o4"
+    },
+    {
+      "id": "e34",
+      "type": "type",
+      "phrase": "d6",
+      "accept": [
+        "Ege de geliyor mu",
+        "Ege de gelir mi"
+      ],
+      "unit": "o4"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "d1",
+      "q": "Запроси друга на день народження в суботу.",
+      "unit": "o4"
+    },
+    {
+      "id": "e36",
+      "type": "choice",
+      "phrase": "f6",
+      "q": "Де Софія навчилася ловити?",
+      "options": [
+        "Удома, з братом",
+        "У спортивній секції",
+        "На уроках фізкультури"
+      ],
+      "optionsLang": "uk",
+      "why": "Брат щодня кидає в неї подушками: yastık atıyor.",
+      "unit": "o5"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "f3",
+      "q": "Кого бракує команді?",
+      "options": [
+        "Воротаря",
+        "Тренера",
+        "Судді"
+      ],
+      "optionsLang": "uk",
+      "why": "Kalecimiz yok — «у нас немає воротаря».",
+      "unit": "o5"
+    },
+    {
+      "id": "e38",
+      "type": "gap",
+      "phrase": "f1",
+      "options": [
+        "da",
+        "a",
+        "un"
+      ],
+      "why": "Перед sonra стоїть -DAn: okul-dan sonra.",
+      "unit": "o5"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "f5",
+      "options": [
+        "ebil",
+        "yabil",
+        "ama"
+      ],
+      "why": "«Умієш» — -(y)Abil. Після приголосного y не потрібен, після u йде a: tut-abil-ir.",
+      "unit": "o5"
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "f7",
+      "accept": [
+        "Harika Top bende bahçede buluşalım"
+      ],
+      "unit": "o5"
+    },
+    {
+      "id": "e41",
+      "type": "listen",
+      "phrase": "f2",
+      "options": [
+        "Давай, тільки спершу зроблю уроки.",
+        "Ні, спершу мені треба додому."
+      ],
+      "unit": "o5"
+    },
+    {
+      "id": "e42",
+      "type": "type",
+      "phrase": "f4",
+      "accept": [
+        "Kaleci olurum",
+        "Kaleci ben olurum",
+        "Ben kaleci olacağım"
+      ],
+      "unit": "o5"
+    },
+    {
+      "id": "e43",
+      "type": "say",
+      "phrase": "f1",
+      "q": "Запропонуй друзям зіграти матч після уроків.",
+      "unit": "o5"
+    },
+    {
+      "id": "e44",
+      "type": "say",
+      "phrase": "f2",
+      "q": "Тебе кличуть грати. Погодься, але скажи, що спершу попередиш удома.",
+      "unit": "o5"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dk1",
+      "unit": "o1",
+      "level": "A1",
+      "title": "На перерві",
+      "scene": "До тебе підходить хлопець із сусіднього класу.",
+      "partner": "Хлопець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g1",
+              "next": "n2"
+            },
+            {
+              "phrase": "g2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Привіт! Як тебе звати?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g5",
+              "next": "n5"
+            },
+            {
+              "phrase": "g6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Чудово! Ми йдемо в бібліотеку. Ти з нами?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g7",
+              "next": "n6"
+            },
+            {
+              "phrase": "g8",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g9",
+              "next": null
+            },
+            {
+              "phrase": "g10",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Супер! Але за хвилину дзвінок."
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g11",
+              "next": null
+            },
+            {
+              "phrase": "g12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Шкода. А завтра?"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dk2",
+      "unit": "o2",
+      "level": "A1",
+      "title": "Що задали?",
+      "scene": "Ти сьогодні вдома. Зателефонуй однокласниці.",
+      "partner": "Однокласниця",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j2",
+              "next": "n3"
+            },
+            {
+              "phrase": "j3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Так, задали вірш напам’ять."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j7",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j5",
+              "next": "n7"
+            },
+            {
+              "phrase": "j6",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Сторінка п’ятнадцять, два завдання."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j8",
+              "next": "n7"
+            },
+            {
+              "phrase": "j9",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "З географії, і дуже складна."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j10",
+              "next": "n8"
+            },
+            {
+              "phrase": "j11",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j12",
+              "next": null
+            },
+            {
+              "phrase": "j13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре, до понеділка!"
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j14",
+              "next": null
+            },
+            {
+              "phrase": "j15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Тоді я зараз прийду до тебе."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dk3",
+      "unit": "o3",
+      "level": "A2",
+      "title": "Загублений пенал",
+      "scene": "Підійди до чергової вчительки й розкажи про пропажу.",
+      "partner": "Чергова",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l2",
+              "next": "n3"
+            },
+            {
+              "phrase": "l3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Коли це сталося?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l6",
+              "next": "n7"
+            },
+            {
+              "phrase": "l7",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Такий є, але синій."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "l8",
+              "next": "n8"
+            },
+            {
+              "phrase": "l9",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Спортзал уже зачинили."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l10",
+              "next": null
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "l11",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dk4",
+      "unit": "o4",
+      "level": "A2",
+      "title": "Прийдеш на свято?",
+      "scene": "Запроси подругу на свій день народження.",
+      "partner": "Подруга",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q2",
+              "next": "n3"
+            },
+            {
+              "phrase": "q3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Звісно! А хто ще буде?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q8",
+              "next": "n8"
+            },
+            {
+              "phrase": "q9",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Супер! Я принесу гітару."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q6",
+              "next": "n7"
+            },
+            {
+              "phrase": "q7",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Тоді прийду в суботу."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q11",
+              "next": null
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q10",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dk5",
+      "unit": "o5",
+      "level": "A2",
+      "title": "Після уроків",
+      "scene": "Друг кличе тебе надвір.",
+      "partner": "Друг",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r1",
+              "next": "n2"
+            },
+            {
+              "phrase": "r2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Ти сьогодні йдеш на тренування?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r3",
+              "next": "n3"
+            },
+            {
+              "phrase": "r4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r5",
+              "next": "n5"
+            },
+            {
+              "phrase": "r6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Пограймо в шахи!"
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r7",
+              "next": "n6"
+            },
+            {
+              "phrase": "r8",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Тоді ми почнемо без тебе."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r9",
+              "next": "n8"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r12",
+              "next": null
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r13",
+              "next": null
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r10",
+              "next": null
+            },
+            {
+              "phrase": "r11",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Біля стадіону, о п’ятій."
+          ]
+        }
+      }
+    }
+  ],
+  "phrasebook": [
+    "a4",
+    "b1",
+    "j7",
+    "c1",
+    "l1",
+    "q1",
+    "f1",
+    "r9"
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "title": "Зошит Еге",
+      "scene": "Ранок, коли все пішло не так.",
+      "level": "A1",
+      "after": [
+        "o1",
+        "o2"
+      ],
+      "text": [
+        [
+          "st1p1",
+          "st1p2",
+          "st1p3"
+        ],
+        [
+          "st1p4",
+          "st1p5",
+          "st1p6"
+        ],
+        [
+          "st1p7",
+          "st1p8",
+          "st1p9",
+          "st1p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Який урок був першим?",
+          "options": [
+            "Математика",
+            "Турецька",
+            "Історія"
+          ]
+        },
+        {
+          "q": "Хто приніс зошит?",
+          "options": [
+            "Мама",
+            "Сестра",
+            "Друг"
+          ]
+        },
+        {
+          "q": "Що було в зошиті?",
+          "options": [
+            "Нічого",
+            "Готове завдання",
+            "Малюнок кота"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "title": "Другий торт",
+      "scene": "День народження Дефне: хтось з’їв пів торта.",
+      "level": "A2",
+      "after": [
+        "o3",
+        "o4",
+        "o5"
+      ],
+      "text": [
+        [
+          "st2p1",
+          "st2p2",
+          "st2p3"
+        ],
+        [
+          "st2p4",
+          "st2p5",
+          "st2p6"
+        ],
+        [
+          "st2p7",
+          "st2p8",
+          "st2p9"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Що подарувала Софія?",
+          "options": [
+            "Зошит із котиком",
+            "М’яч",
+            "Торт"
+          ]
+        },
+        {
+          "q": "Хто з’їв торт?",
+          "options": [
+            "Собака",
+            "Еге",
+            "Софія"
+          ]
+        },
+        {
+          "q": "Що приніс Еге?",
+          "options": [
+            "Ще один торт",
+            "Футбольний м’яч",
+            "Окуляри для кішки"
+          ]
+        }
+      ]
+    }
+  ]
+}

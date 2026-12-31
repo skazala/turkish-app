@@ -14,11 +14,18 @@ const pw = require('playwright');
 const name = process.argv[2] ?? 'chromium';
 const part = process.argv[3] ?? 'all';
 const shots = process.argv[4];
-const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look'];
+const index = JSON.parse(readFileSync(join(import.meta.dirname, '../content/index.json'), 'utf8'));
+const rest = [...index.blocks, ...index.topics].filter((e) => e.file && !['a2-1', 'veteriner'].includes(e.id)).map((e) => e.id);
+const REST = Array.from({ length: Math.ceil(rest.length / 3) }, (_, i) => rest.slice(i * 3, i * 3 + 3));
+const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look', ...REST.map((_, i) => `rest${i + 1}`)];
 if (part === 'all') {
-  const codes = await Promise.all(PARTS.map((x) => new Promise((ok) => {
-    spawn(process.execPath, [import.meta.filename, name, x, ...(shots ? [shots] : [])], { stdio: 'inherit' }).once('exit', ok);
-  })));
+  // Не більше дев'яти браузерів одночасно, щоб не перевантажувати комп'ютер.
+  const codes = [], queue = [...PARTS];
+  await Promise.all(Array.from({ length: 9 }, async () => {
+    for (let x; (x = queue.shift());) codes.push(await new Promise((ok) => {
+      spawn(process.execPath, [import.meta.filename, name, x, ...(shots ? [shots] : [])], { stdio: 'inherit' }).once('exit', ok);
+    }));
+  }));
   process.exit(codes.some(Boolean) ? 1 : 0);
 }
 if (shots) mkdirSync(shots, { recursive: true });
@@ -89,6 +96,7 @@ async function play(page, opts = {}) {
       if (q('.flash')) return q('.rates') ? 'rate' : 'reveal';
       if (q('.unit')) return 'unit';
       if (q('.dialogue')) return 'dialogue';
+      if (q('.story')) return 'story';
       return q('.exercise')?.dataset.type;
     });
     const stamp = await page.evaluate(() => document.querySelector('.lesson-body')?.innerHTML.length);
@@ -103,6 +111,9 @@ async function play(page, opts = {}) {
       const o = page.locator('.dlg-stage .option:enabled');
       const primary = page.locator('.dlg-stage .btn.primary').filter({ hasNotText: 'Слухати' });
       if (await primary.count()) await primary.last().click(); else await o.first().click();
+    } else if (kind === 'story') {
+      const o = page.locator('.story .option[data-ok]:enabled');
+      if (await o.count()) await o.click(); else await page.locator('.story .btn.primary').last().click();
     } else if (['choice', 'gap', 'listen'].includes(kind)) await page.locator(wrong ? '.option:not([data-ok])' : '.option[data-ok]').first().click();
     else if (kind === 'order') { while (await page.locator('.order-bank .chip').count()) await page.locator('.order-bank .chip').first().click(); await click(page, 'Перевірити'); }
     else if (kind === 'type') { await page.fill('.answer', 'gec kalma'); await click(page, 'Перевірити'); }
@@ -119,7 +130,7 @@ const dbAll = (page, store) => page.evaluate(async (s) => (await import('./js/db
 // Кожен крок розмови каже, що робити; підказка про хід розмови є лише на початку.
 async function walkSteps(page, id) {
   await page.locator('.how').waitFor();
-  const want = id === 'a2-1' ? 2 : 3; // у першій розмові А2.1 репліка на початку одна, вибору немає
+  const want = id === 'veteriner' ? 3 : 2; // в інших розмовах вибору репліки на початку може не бути
   const seen = new Set();
   for (let i = 0; i < 12 && seen.size < want; i++) {
     const does = page.locator('.dlg-stage .do');
@@ -157,6 +168,29 @@ async function walkPack(page, id) {
   assert.ok(units >= 4 && talks >= 3);
   for (let i = 0; i < units; i++) { await open(0, i, '.unit'); if (i === 2) await shot(page, `23-${id}`); await play(page); }
   for (let i = 0; i < talks * 2; i++) { await open(1, i % talks, '.dialogue'); if (!i) await walkSteps(page, id); await play(page); }
+  const stories = page.locator('.list').nth(2).locator('.list-row');
+  await nav(page, `pack/${id}`);
+  await page.waitForSelector('.goals');
+  const n = index.topics.some((t) => t.id === id) ? await stories.count() : 0;
+  if (index.topics.some((t) => t.id === id)) assert.ok(n >= 2, 'у темі є історії');
+  for (let i = 0; i < n; i++) {
+    await open(2, i, '.story');
+    if (!i) {
+      await page.locator('.sent').nth(1).click();
+      assert.equal(await page.locator('.story-text .phrase .uk').isVisible(), true, 'дотик до речення показує переклад');
+      await shot(page, `25-${id}-story`);
+      const from = await page.evaluate(() => window.spoken.length);
+      await click(page, 'Слухати все');
+      const total = await page.locator('.sent').count();
+      await page.waitForFunction((k) => window.spoken.length >= k, from + total);
+      await click(page, 'До запитань');
+      await shot(page, `26-${id}-question`);
+    }
+    await play(page);
+  }
+  await nav(page, `pack/${id}`);
+  await page.waitForSelector('.goals');
+  await shot(page, `27-${id}-goals`);
 }
 
 const RUN = {
@@ -313,6 +347,14 @@ const RUN = {
   await newProfile(page, 'Перший', /^А1/);
   await walkPack(page, 'veteriner');
   },
+  // Решта розділів: по кілька в одній частині, щоб кожна вкладалася в хвилину.
+  ...Object.fromEntries(REST.map((ids, i) => [`rest${i + 1}`, async () => {
+    const { page } = await context();
+    await page.goto(URL0);
+    await page.waitForSelector('#name');
+    await newProfile(page, 'Перший');
+    for (const id of ids) await walkPack(page, id);
+  }])),
   async profiles() {
   const { page } = await context();
   await page.goto(URL0);

@@ -138,6 +138,14 @@ export default {
   'Видалення': 'Delete', 'Видалити цей профіль': 'Delete this profile', 'Видалити профіль «{name}»?': 'Delete the profile “{name}”?', 'Видалити назавжди': 'Delete forever',
   'Зникнуть {cards} і весь прогрес. Повернути їх можна буде лише з файлу копії.': 'You will lose {cards} and all progress. Only a backup file can bring them back.',
 
+  // Історії та «опановано»
+  'Прочитай або послухай історію': 'Read or listen to the story', 'Торкнися речення, щоб почути його й побачити переклад.': 'Tap a sentence to hear it and see the translation.',
+  'Слухати все': 'Play all', 'До запитань': 'To the questions', 'Про що історія? Запитання {a} з {b}': 'What is the story about? Question {a} of {b}',
+  'Тепер спробуй переказати історію двома-трьома реченнями вголос.': 'Now try retelling the story aloud in two or three sentences.', 'Повернутися до тексту': 'Back to the text',
+  'Історії': 'Stories', 'Цілий текст зі слів і фраз, які вже були в частинах.': 'A whole text built from words and phrases in the parts.', 'Краще після частин: {list}': 'Best after parts: {list}', 'прочитано': 'read',
+  'опановано': 'mastered', 'Опановано: {title}': 'Mastered: {title}', 'Опановано на рівні {level}': 'Mastered at level {level}', 'До «опановано» на рівні {level}': 'To master level {level}',
+  'Вправи без помилок': 'Exercises done right', 'Лишилося приблизно уроків по 20 хвилин: {n}.': 'About this many 20-minute lessons left: {n}.',
+
   // Помилки файлу копії
   'Це не файл копії: його не вдалося прочитати.': 'This isn’t a backup file: it couldn’t be read.', 'Це не файл копії цього додатка.': 'This isn’t a backup file from this app.',
   'Копію зроблено новішою версією додатка. Спершу онови додаток.': 'This backup was made by a newer version. Update the app first.',

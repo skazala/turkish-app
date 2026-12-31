@@ -1,0 +1,2324 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Merhaba! Hoş geldin!",
+      "uk": "Привіт! Ласкаво просимо!",
+      "reviewed": false
+    },
+    "p2": {
+      "tr": "Hoş bulduk!",
+      "uk": "Дякую за привітання!",
+      "reviewed": false
+    },
+    "p3": {
+      "tr": "Aa, kediler!",
+      "uk": "О, коти!",
+      "reviewed": false,
+      "mark": "Aa, kedi{ler:1}!"
+    },
+    "p4": {
+      "tr": "Evet, kediler ve kuşlar.",
+      "uk": "Так, коти і птахи.",
+      "reviewed": false,
+      "mark": "Evet, kedi{ler:1} ve kuş{lar:1}.",
+      "gap": "Evet, kediler ve kuş{lar}."
+    },
+    "p5": {
+      "tr": "Kuşlar küçük, kediler büyük.",
+      "uk": "Птахи маленькі, коти великі.",
+      "reviewed": false,
+      "mark": "Kuş{lar:1} küçük, kedi{ler:1} büyük."
+    },
+    "p6": {
+      "tr": "Çiçekler çok güzel!",
+      "uk": "Квіти дуже гарні!",
+      "reviewed": false,
+      "mark": "Çiçek{ler:1} çok güzel!",
+      "gap": "Çiçek{ler} çok güzel!"
+    },
+    "p7": {
+      "tr": "Teşekkürler! Ama kediler aç.",
+      "uk": "Дякую! Але коти голодні.",
+      "reviewed": false,
+      "mark": "Teşekkürler! Ama kedi{ler:1} aç."
+    },
+    "p8": {
+      "tr": "Kediler hep aç!",
+      "uk": "Коти завжди голодні!",
+      "reviewed": false,
+      "mark": "Kedi{ler:1} hep aç!"
+    },
+    "x1": {
+      "tr": "Evler eski, sokaklar temiz.",
+      "uk": "Будинки старі, вулиці чисті.",
+      "reviewed": false,
+      "mark": "Ev{ler:1} eski, sokak{lar:1} temiz.",
+      "gap": "Ev{ler} eski, sokaklar temiz."
+    },
+    "x2": {
+      "tr": "Çocuklar çok mutlu.",
+      "uk": "Діти дуже щасливі.",
+      "reviewed": false,
+      "mark": "Çocuk{lar:1} çok mutlu.",
+      "gap": "Çocuk{lar} çok mutlu."
+    },
+    "x3": {
+      "tr": "İyi günler!",
+      "uk": "Доброго дня!",
+      "reviewed": false,
+      "mark": "İyi gün{ler:1}!",
+      "gap": "İyi gün{ler}!"
+    },
+    "x4": {
+      "tr": "Arabalar yeni.",
+      "uk": "Машини нові.",
+      "reviewed": false,
+      "mark": "Araba{lar:1} yeni.",
+      "gap": "Araba{lar} yeni."
+    },
+    "s1": {
+      "tr": "Selam! Ben Oğuz.",
+      "uk": "Привіт! Я Оґуз.",
+      "reviewed": false
+    },
+    "s2": {
+      "tr": "Merhaba, ben Marta. Ukraynalıyım.",
+      "uk": "Привіт, я Марта. Я з України.",
+      "reviewed": false,
+      "mark": "Merhaba, ben Marta. Ukraynalı{yım:1}.",
+      "gap": "Merhaba, ben Marta. Ukraynalı{yım}."
+    },
+    "s3": {
+      "tr": "Memnun oldum! Ben İzmirliyim.",
+      "uk": "Дуже приємно! Я з Ізміра.",
+      "reviewed": false,
+      "mark": "Memnun oldum! Ben İzmirli{yim:1}."
+    },
+    "s4": {
+      "tr": "Ben de memnun oldum. Çok heyecanlıyım!",
+      "uk": "Мені теж дуже приємно. Я так хвилююся!",
+      "reviewed": false,
+      "mark": "Ben de memnun oldum. Çok heyecanlı{yım:1}!"
+    },
+    "s5": {
+      "tr": "Sen yenisin. Ben eski öğrenciyim.",
+      "uk": "Ти тут новенька. А я давній учень.",
+      "reviewed": false,
+      "mark": "Sen yeni{sin:1}. Ben eski öğrenci{yim:1}.",
+      "gap": "Sen yeni{sin}. Ben eski öğrenciyim."
+    },
+    "s6": {
+      "tr": "Merhaba! Ben Defne. Öğretmenim.",
+      "uk": "Доброго дня! Я Дефне. Я вчителька.",
+      "reviewed": false,
+      "mark": "Merhaba! Ben Defne. Öğretmen{im:1}."
+    },
+    "s7": {
+      "tr": "Aa! Ama çok gençsiniz!",
+      "uk": "Ой! Але ви така молода!",
+      "reviewed": false,
+      "mark": "Aa! Ama çok genç{siniz:1}!",
+      "gap": "Aa! Ama çok genç{siniz}!"
+    },
+    "s8": {
+      "tr": "Teşekkürler! Siz de çok naziksiniz.",
+      "uk": "Дякую! А ви дуже люб’язні.",
+      "reviewed": false,
+      "mark": "Teşekkürler! Siz de çok nazik{siniz:1}."
+    },
+    "y1": {
+      "tr": "Biz hazırız.",
+      "uk": "Ми готові.",
+      "reviewed": false,
+      "mark": "Biz hazır{ız:1}.",
+      "gap": "Biz hazır{ız}."
+    },
+    "y2": {
+      "tr": "Ben doktor değilim.",
+      "uk": "Я не лікар.",
+      "reviewed": false,
+      "mark": "Ben doktor değil{im:1}.",
+      "gap": "Ben doktor değil{im}."
+    },
+    "y3": {
+      "tr": "Çay sıcak değil.",
+      "uk": "Чай не гарячий.",
+      "reviewed": false,
+      "mark": "Çay sıcak {değil:2}."
+    },
+    "t1": {
+      "tr": "Oğuz, bu kahve mi?",
+      "uk": "Оґузе, це кава?",
+      "reviewed": false,
+      "mark": "Oğuz, bu kahve {mi:1}?",
+      "gap": "Oğuz, bu kahve {mi}?"
+    },
+    "t2": {
+      "tr": "Hayır, kahve değil. Çay.",
+      "uk": "Ні, це не кава. Чай.",
+      "reviewed": false,
+      "mark": "Hayır, kahve {değil:2}. Çay."
+    },
+    "t3": {
+      "tr": "Sıcak mı?",
+      "uk": "Гарячий?",
+      "reviewed": false,
+      "mark": "Sıcak {mı:1}?"
+    },
+    "t4": {
+      "tr": "Evet, çok sıcak!",
+      "uk": "Так, дуже гарячий!",
+      "reviewed": false
+    },
+    "t5": {
+      "tr": "Bu ne? Börek mi?",
+      "uk": "А це що? Бьорек?",
+      "reviewed": false,
+      "mark": "Bu ne? Börek {mi:1}?"
+    },
+    "t6": {
+      "tr": "Evet, peynirli börek. Aç mısın?",
+      "uk": "Так, бьорек із сиром. Хочеш їсти?",
+      "reviewed": false,
+      "mark": "Evet, peynirli börek. Aç {mı:1}{sın:3}?",
+      "gap": "Evet, peynirli börek. Aç mı{sın}?"
+    },
+    "t7": {
+      "tr": "Evet, çok açım!",
+      "uk": "Так, дуже хочу!",
+      "reviewed": false,
+      "mark": "Evet, çok aç{ım:3}!"
+    },
+    "t8": {
+      "tr": "Börek mi? Ben de açım!",
+      "uk": "Бьорек? Я теж хочу їсти!",
+      "reviewed": false,
+      "mark": "Börek {mi:1}? Ben de aç{ım:3}!"
+    },
+    "z1": {
+      "tr": "Hazır mısınız?",
+      "uk": "Ви готові?",
+      "reviewed": false,
+      "mark": "Hazır {mı:1}{sınız:3}?",
+      "gap": "Hazır {mı}sınız?"
+    },
+    "z2": {
+      "tr": "Doktor musun?",
+      "uk": "Ти лікар?",
+      "reviewed": false,
+      "mark": "Doktor {mu:1}{sun:3}?",
+      "gap": "Doktor {mu}sun?"
+    },
+    "z3": {
+      "tr": "Kediler küçük mü?",
+      "uk": "Коти маленькі?",
+      "reviewed": false,
+      "mark": "Kediler küçük {mü:1}?",
+      "gap": "Kediler küçük {mü}?"
+    },
+    "m1": {
+      "tr": "İyi akşamlar! Siz Defne Hanım mısınız?",
+      "uk": "Добрий вечір! Ви пані Дефне?",
+      "reviewed": false,
+      "mark": "İyi akşamlar! Siz Defne Hanım {mı:1}{sınız:3}?",
+      "gap": "İyi akşamlar! Siz Defne Hanım {mı}sınız?"
+    },
+    "m2": {
+      "tr": "Hayır, ben Defne değilim. Ben Marta.",
+      "uk": "Ні, я не Дефне. Я Марта.",
+      "reviewed": false,
+      "mark": "Hayır, ben Defne {değil:2}{im:3}. Ben Marta."
+    },
+    "m3": {
+      "tr": "Siz turist misiniz?",
+      "uk": "Ви туристка?",
+      "reviewed": false,
+      "mark": "Siz turist {mi:1}{siniz:3}?",
+      "gap": "Siz turist mi{siniz}?"
+    },
+    "m4": {
+      "tr": "Hayır, turist değilim. Öğrenciyim.",
+      "uk": "Ні, я не туристка. Я студентка.",
+      "reviewed": false,
+      "mark": "Hayır, turist {değil:2}{im:3}. Öğrenci{yim:3}."
+    },
+    "m5": {
+      "tr": "Siz de öğrenci misiniz?",
+      "uk": "Ви теж студент?",
+      "reviewed": false,
+      "mark": "Siz de öğrenci {mi:1}{siniz:3}?"
+    },
+    "m6": {
+      "tr": "Evet, biz öğrenciyiz. Defne Hanım öğretmen.",
+      "uk": "Так, ми студенти. Пані Дефне вчителька.",
+      "reviewed": false,
+      "mark": "Evet, biz öğrenci{yiz:3}. Defne Hanım öğretmen.",
+      "gap": "Evet, biz öğrenci{yiz}. Defne Hanım öğretmen."
+    },
+    "m7": {
+      "tr": "Çantalar çok ağır! Kitap mı?",
+      "uk": "Сумки дуже важкі! Книжки?",
+      "reviewed": false,
+      "mark": "Çanta{lar:1} çok ağır! Kitap {mı:1}?",
+      "gap": "Çanta{lar} çok ağır! Kitap mı?"
+    },
+    "m8": {
+      "tr": "Hayır, kitap değil. Börek!",
+      "uk": "Ні, не книжки. Бьорек!",
+      "reviewed": false,
+      "mark": "Hayır, kitap {değil:2}. Börek!"
+    },
+    "a1": {
+      "tr": "Merhaba! Ben İrem.",
+      "uk": "Привіт! Я Ірем.",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Selam! Hoş geldin! Ben İrem.",
+      "uk": "Привіт! Ласкаво просимо! Я Ірем.",
+      "reviewed": false
+    },
+    "a3": {
+      "tr": "Memnun oldum! Ben yeni öğrenciyim.",
+      "uk": "Дуже приємно! Я з новеньких.",
+      "reviewed": false
+    },
+    "a4": {
+      "tr": "Hoş bulduk! Memnun oldum.",
+      "uk": "Дякую! Дуже приємно.",
+      "reviewed": false
+    },
+    "a5": {
+      "tr": "Ben de memnun oldum. Nerelisin?",
+      "uk": "Мені теж приємно. Ти звідки?",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Ben de memnun oldum. Ankaralıyım.",
+      "uk": "Мені теж приємно. Я з Анкари.",
+      "reviewed": false
+    },
+    "a7": {
+      "tr": "Ukraynalıyım.",
+      "uk": "Я з України.",
+      "reviewed": false
+    },
+    "a8": {
+      "tr": "Ne güzel! Ben Ukraynalıyım.",
+      "uk": "Чудово! А я з України.",
+      "reviewed": false
+    },
+    "a9": {
+      "tr": "Harika! Ben çok heyecanlıyım. Ya sen?",
+      "uk": "Чудово! Я дуже хвилююся. А ти?",
+      "reviewed": false
+    },
+    "a10": {
+      "tr": "Harika! Ben çok yorgunum. Ya sen?",
+      "uk": "Чудово! Я дуже втомлена. А ти?",
+      "reviewed": false
+    },
+    "a11": {
+      "tr": "Ben de heyecanlıyım.",
+      "uk": "Я теж хвилююся.",
+      "reviewed": false
+    },
+    "a12": {
+      "tr": "Ben sakinim.",
+      "uk": "Я не хвилююся.",
+      "reviewed": false
+    },
+    "a13": {
+      "tr": "Ben de yorgunum.",
+      "uk": "Я теж без сил.",
+      "reviewed": false
+    },
+    "a14": {
+      "tr": "Ben yorgun değilim.",
+      "uk": "А в мене втоми немає.",
+      "reviewed": false
+    },
+    "a15": {
+      "tr": "Tamam. İyi dersler!",
+      "uk": "Добре. Гарного заняття!",
+      "reviewed": false
+    },
+    "a16": {
+      "tr": "Tamam. Görüşürüz!",
+      "uk": "Добре. До зустрічі!",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "Merhaba! Yorgun musun?",
+      "uk": "Привіт! Ти без сил?",
+      "reviewed": false,
+      "mark": "Merhaba! Yorgun {mu:1}{sun:3}?"
+    },
+    "b2": {
+      "tr": "Merhaba! Aç mısın?",
+      "uk": "Привіт! Хочеш їсти?",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Evet, çok yorgunum.",
+      "uk": "Так, я зовсім без сил.",
+      "reviewed": false
+    },
+    "b4": {
+      "tr": "Hayır, yorgun değilim.",
+      "uk": "Ні, втоми немає.",
+      "reviewed": false
+    },
+    "b5": {
+      "tr": "Evet, açım.",
+      "uk": "Так, хочу їсти.",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Hayır, aç değilim. Teşekkürler.",
+      "uk": "Ні, їсти не хочу. Дякую.",
+      "reviewed": false
+    },
+    "b7": {
+      "tr": "Çay mı, kahve mi?",
+      "uk": "Чай чи каву?",
+      "reviewed": false,
+      "mark": "Çay {mı:1}, kahve {mi:1}?",
+      "gap": "Çay {mı}, kahve mi?"
+    },
+    "b8": {
+      "tr": "Çay hazır. Buyur!",
+      "uk": "Чай готовий. Пригощайся!",
+      "reviewed": false
+    },
+    "b9": {
+      "tr": "Börek mi, simit mi?",
+      "uk": "Бьорек чи бублик?",
+      "reviewed": false
+    },
+    "b10": {
+      "tr": "Tamam! Peynirli mi, patatesli mi?",
+      "uk": "Добре! Із сиром чи з картоплею?",
+      "reviewed": false
+    },
+    "b11": {
+      "tr": "Börek, lütfen.",
+      "uk": "Бьорек, будь ласка.",
+      "reviewed": false
+    },
+    "b12": {
+      "tr": "Simit, lütfen.",
+      "uk": "Бублик, будь ласка.",
+      "reviewed": false
+    },
+    "b13": {
+      "tr": "Peynirli, lütfen.",
+      "uk": "Із сиром, будь ласка.",
+      "reviewed": false
+    },
+    "b14": {
+      "tr": "Patatesli, lütfen.",
+      "uk": "З картоплею, будь ласка.",
+      "reviewed": false
+    },
+    "b15": {
+      "tr": "Çay, lütfen. Teşekkürler!",
+      "uk": "Чай, будь ласка. Дякую!",
+      "reviewed": false
+    },
+    "b16": {
+      "tr": "Kahve, lütfen. Teşekkürler!",
+      "uk": "Каву, будь ласка. Дякую!",
+      "reviewed": false
+    },
+    "b17": {
+      "tr": "Teşekkürler! Çok sıcak mı?",
+      "uk": "Дякую! Дуже гарячий?",
+      "reviewed": false
+    },
+    "b18": {
+      "tr": "Hayır, çok sıcak değil.",
+      "uk": "Ні, не дуже гарячий.",
+      "reviewed": false
+    },
+    "b19": {
+      "tr": "Evet, çok sıcak. Dikkat!",
+      "uk": "Так, дуже гарячий. Обережно!",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Merhaba! Siz yeni komşu musunuz?",
+      "uk": "Добрий день! Ви з нових сусідів?",
+      "reviewed": false,
+      "mark": "Merhaba! Siz yeni komşu {mu:1}{sunuz:3}?"
+    },
+    "c2": {
+      "tr": "Merhaba! Siz misafir misiniz?",
+      "uk": "Добрий день! Ви в гості?",
+      "reviewed": false
+    },
+    "c3": {
+      "tr": "Evet, ben yeni komşuyum.",
+      "uk": "Так, я з нових сусідів.",
+      "reviewed": false
+    },
+    "c4": {
+      "tr": "Hayır, misafir değilim. Yeni komşuyum.",
+      "uk": "Ні, я не в гості. Я з нових сусідів.",
+      "reviewed": false
+    },
+    "c5": {
+      "tr": "Hoş geldiniz! Öğrenci misiniz?",
+      "uk": "Ласкаво просимо! Ви навчаєтеся?",
+      "reviewed": false
+    },
+    "c6": {
+      "tr": "Hoş geldiniz! Doktor musunuz?",
+      "uk": "Ласкаво просимо! Ви лікар?",
+      "reviewed": false
+    },
+    "c7": {
+      "tr": "Evet, öğrenciyim.",
+      "uk": "Так, я навчаюся.",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Hayır, öğrenci değilim.",
+      "uk": "Ні, я не навчаюся.",
+      "reviewed": false
+    },
+    "c9": {
+      "tr": "Evet, doktorum.",
+      "uk": "Так, я лікар.",
+      "reviewed": false
+    },
+    "c10": {
+      "tr": "Hayır, doktor değilim.",
+      "uk": "Ні, я не лікар.",
+      "reviewed": false
+    },
+    "c11": {
+      "tr": "Anladım. Yorgun musunuz?",
+      "uk": "Зрозуміло. Втомилися?",
+      "reviewed": false
+    },
+    "c12": {
+      "tr": "Anladım. Çantalar ağır mı?",
+      "uk": "Зрозуміло. Сумки важкі?",
+      "reviewed": false
+    },
+    "c13": {
+      "tr": "Evet, biraz yorgunum.",
+      "uk": "Так, є трохи втоми.",
+      "reviewed": false
+    },
+    "c14": {
+      "tr": "Evet, çok ağır.",
+      "uk": "Так, дуже важкі.",
+      "reviewed": false
+    },
+    "c15": {
+      "tr": "Hayır, ağır değil.",
+      "uk": "Ні, не важкі.",
+      "reviewed": false
+    },
+    "c16": {
+      "tr": "Tamam. Çay hazır, buyurun!",
+      "uk": "Добре. Чай готовий, заходьте!",
+      "reviewed": false
+    },
+    "c17": {
+      "tr": "Tamam. İyi akşamlar!",
+      "uk": "Добре. Гарного вечора!",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "kedi",
+      "uk": "кішка, кіт",
+      "phrase": "p3",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "kuş",
+      "uk": "птах",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "çiçek",
+      "uk": "квітка",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "büyük",
+      "uk": "великий",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "küçük",
+      "uk": "маленький",
+      "phrase": "z3",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "güzel",
+      "uk": "гарний",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "aç",
+      "uk": "голодний",
+      "phrase": "p8",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "çocuk",
+      "uk": "дитина",
+      "phrase": "x2",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "öğretmen",
+      "uk": "вчитель, вчителька",
+      "phrase": "s6",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "öğrenci",
+      "uk": "учень, студентка",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "yeni",
+      "uk": "новий",
+      "phrase": "x4",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "genç",
+      "uk": "молодий",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "nazik",
+      "uk": "люб’язний, ввічливий",
+      "phrase": "s8",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "heyecanlı",
+      "uk": "схвильований",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "doktor",
+      "uk": "лікар",
+      "phrase": "z2",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "kahve",
+      "uk": "кава",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "çay",
+      "uk": "чай",
+      "phrase": "y3",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "sıcak",
+      "uk": "гарячий",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "peynirli",
+      "uk": "із сиром",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "hazır",
+      "uk": "готовий",
+      "phrase": "y1",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "evet",
+      "uk": "так",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "hayır",
+      "uk": "ні",
+      "phrase": "t2",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "çanta",
+      "uk": "сумка",
+      "phrase": "m7",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "ağır",
+      "uk": "важкий",
+      "phrase": "m7",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "kitap",
+      "uk": "книжка",
+      "phrase": "m8",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "turist",
+      "uk": "турист, туристка",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "komşu",
+      "uk": "сусід, сусідка",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "yorgun",
+      "uk": "втомлений",
+      "phrase": "b1",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Коти у дворі",
+      "level": "A1",
+      "scene": "Марта щойно переїхала. У дворі її зустрічає сусідка Нермін.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Нермін",
+          "phrase": "p1"
+        },
+        {
+          "who": "Марта",
+          "phrase": "p2"
+        },
+        {
+          "who": "Марта",
+          "phrase": "p3"
+        },
+        {
+          "who": "Нермін",
+          "phrase": "p4"
+        },
+        {
+          "who": "Марта",
+          "phrase": "p5"
+        },
+        {
+          "who": "Марта",
+          "phrase": "p6"
+        },
+        {
+          "who": "Нермін",
+          "phrase": "p7"
+        },
+        {
+          "who": "Марта",
+          "phrase": "p8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Хто тут учитель?",
+      "level": "A1",
+      "scene": "Перший день на курсах. Марта й Оґуз чекають, коли прийде вчитель.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s2",
+        "s5",
+        "s7"
+      ],
+      "words": [
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15"
+      ],
+      "lines": [
+        {
+          "who": "Оґуз",
+          "phrase": "s1"
+        },
+        {
+          "who": "Марта",
+          "phrase": "s2"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "s3"
+        },
+        {
+          "who": "Марта",
+          "phrase": "s4"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "s5"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "s6"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "s7"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "s8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Що в термосі?",
+      "level": "A1",
+      "scene": "Перерва. Оґуз дістає термос і таємничу коробку.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t1",
+        "t3",
+        "t6"
+      ],
+      "words": [
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22"
+      ],
+      "lines": [
+        {
+          "who": "Марта",
+          "phrase": "t1"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "t2"
+        },
+        {
+          "who": "Марта",
+          "phrase": "t3"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "t4"
+        },
+        {
+          "who": "Марта",
+          "phrase": "t5"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "t6"
+        },
+        {
+          "who": "Марта",
+          "phrase": "t7"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Таксі після уроку",
+      "level": "A1",
+      "scene": "Таксист Халіль чекає на пані Дефне, а до машини підходять Марта й Оґуз. Тут усе разом: множина, «я є…» і питання.",
+      "minutes": 3,
+      "words": [
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28"
+      ],
+      "lines": [
+        {
+          "who": "Халіль",
+          "phrase": "m1"
+        },
+        {
+          "who": "Марта",
+          "phrase": "m2"
+        },
+        {
+          "who": "Халіль",
+          "phrase": "m3"
+        },
+        {
+          "who": "Марта",
+          "phrase": "m4"
+        },
+        {
+          "who": "Халіль",
+          "phrase": "m5"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "m6"
+        },
+        {
+          "who": "Халіль",
+          "phrase": "m7"
+        },
+        {
+          "who": "Оґуз",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Множина -lAr і гармонія голосних",
+      "suffixes": [
+        "-lAr",
+        "-ler",
+        "-lar"
+      ],
+      "keywords": [
+        "множина",
+        "гармонія голосних",
+        "багато",
+        "çoğul",
+        "ünlü uyumu"
+      ],
+      "short": "Дивись на останню голосну слова. Після e, i, ö, ü додай -ler, після a, ı, o, u додай -lar: kediler, kuşlar.",
+      "gist": "Голосна в суфіксі підлаштовується під останню голосну слова, щоб язик не стрибав у роті: це і є гармонія голосних. Одні суфікси мають дві форми (e або a), інші чотири (i, ı, u, ü).",
+      "formula": [
+        "e i ö ü → ev{ler:1}",
+        "a ı o u → kuş{lar:1}",
+        "kedi{ler:1}",
+        "araba{lar:1}"
+      ],
+      "formulaNote": "evler — будинки, kuşlar — птахи, kediler — коти, arabalar — машини. На письмі велика A в назві суфікса означає «e або a», велика I означає «i, ı, u або ü».",
+      "tables": [
+        {
+          "caption": "Дві форми: множина -lAr",
+          "head": [
+            "Остання голосна",
+            "Один",
+            "Багато"
+          ],
+          "rows": [
+            [
+              "e",
+              "ev",
+              "ev{ler:1}"
+            ],
+            [
+              "i",
+              "kedi",
+              "kedi{ler:1}"
+            ],
+            [
+              "ö",
+              "göz",
+              "göz{ler:1}"
+            ],
+            [
+              "ü",
+              "gün",
+              "gün{ler:1}"
+            ],
+            [
+              "a",
+              "araba",
+              "araba{lar:1}"
+            ],
+            [
+              "ı",
+              "kapı",
+              "kapı{lar:1}"
+            ],
+            [
+              "o",
+              "doktor",
+              "doktor{lar:1}"
+            ],
+            [
+              "u",
+              "kuş",
+              "kuş{lar:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Чотири форми: наприклад, «я є…»",
+          "head": [
+            "Остання голосна",
+            "У суфіксі",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "e, i",
+              "i",
+              "öğretmen{im:1}"
+            ],
+            [
+              "a, ı",
+              "ı",
+              "hazır{ım:1}"
+            ],
+            [
+              "o, u",
+              "u",
+              "doktor{um:1}"
+            ],
+            [
+              "ö, ü",
+              "ü",
+              "Türk{üm:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "saat: saat{ler:1}, хоча остання голосна a",
+        "Після числа множини немає: iki kedi — «двоє котів»"
+      ],
+      "examples": [
+        "p3",
+        "p5",
+        "p6",
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "confused": [
+        {
+          "text": "Дві форми має -lAr, а чотири має, наприклад, закінчення «я є…»: öğretmenim, doktorum.",
+          "rule": "a1-1/r2"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "«Я є…» і «не є»: -(y)Im, değil",
+      "suffixes": [
+        "-(y)Im",
+        "-sIn",
+        "-(y)Iz",
+        "-sInIz",
+        "değil"
+      ],
+      "keywords": [
+        "я є",
+        "хто я",
+        "професія",
+        "не",
+        "değil",
+        "ben"
+      ],
+      "short": "Закінчення на слові вже каже, хто це: öğretmenim — «я вчитель». Щоб заперечити, постав değil і додай закінчення до нього: öğretmen değilim.",
+      "gist": "Українською кажемо «я лікар», а турецькою «я» додається закінченням до самого слова: doktorum. Для «він / вона» закінчення немає, а «не» — це окреме слово değil.",
+      "formula": [
+        "doktor{um:1}",
+        "doktor{sun:1}",
+        "öğrenci{yim:1}",
+        "doktor {değil:2}{im:1}"
+      ],
+      "formulaNote": "doktorum — я лікар, doktorsun — ти лікар, öğrenciyim — я студент, doktor değilim — я не лікар.",
+      "tables": [
+        {
+          "caption": "Хто я, хто ти",
+          "head": [
+            "Хто",
+            "öğretmen",
+            "hazır",
+            "doktor",
+            "Türk"
+          ],
+          "rows": [
+            [
+              "ben",
+              "öğretmen{im:1}",
+              "hazır{ım:1}",
+              "doktor{um:1}",
+              "Türk{üm:1}"
+            ],
+            [
+              "sen",
+              "öğretmen{sin:1}",
+              "hazır{sın:1}",
+              "doktor{sun:1}",
+              "Türk{sün:1}"
+            ],
+            [
+              "o",
+              "öğretmen",
+              "hazır",
+              "doktor",
+              "Türk"
+            ],
+            [
+              "biz",
+              "öğretmen{iz:1}",
+              "hazır{ız:1}",
+              "doktor{uz:1}",
+              "Türk{üz:1}"
+            ],
+            [
+              "siz",
+              "öğretmen{siniz:1}",
+              "hazır{sınız:1}",
+              "doktor{sunuz:1}",
+              "Türk{sünüz:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Слово на голосну: з’являється y",
+          "head": [
+            "Хто",
+            "öğrenci",
+            "komşu"
+          ],
+          "rows": [
+            [
+              "ben",
+              "öğrenci{yim:1}",
+              "komşu{yum:1}"
+            ],
+            [
+              "sen",
+              "öğrenci{sin:1}",
+              "komşu{sun:1}"
+            ],
+            [
+              "biz",
+              "öğrenci{yiz:1}",
+              "komşu{yuz:1}"
+            ],
+            [
+              "siz",
+              "öğrenci{siniz:1}",
+              "komşu{sunuz:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Заперечення: değil завжди однакове",
+          "head": [
+            "Хто",
+            "Я не…"
+          ],
+          "rows": [
+            [
+              "ben",
+              "doktor {değil:2}{im:1}"
+            ],
+            [
+              "sen",
+              "doktor {değil:2}{sin:1}"
+            ],
+            [
+              "o",
+              "doktor {değil:2}"
+            ],
+            [
+              "biz",
+              "doktor {değil:2}{iz:1}"
+            ],
+            [
+              "siz",
+              "doktor {değil:2}{siniz:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "З іменем закінчення не потрібне: Ben Marta.",
+        "genç: genc{im:1}, бо ç між голосними стає c"
+      ],
+      "examples": [
+        "s2",
+        "s3",
+        "s5",
+        "s7",
+        "s8",
+        "y1",
+        "y2",
+        "y3"
+      ],
+      "confused": [
+        {
+          "text": "У питанні закінчення переходить на частку mI: Doktor musun?",
+          "rule": "a1-1/r3"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Питання: частка mI",
+      "suffixes": [
+        "mI",
+        "mi",
+        "mı",
+        "mu",
+        "mü"
+      ],
+      "keywords": [
+        "питання",
+        "чи",
+        "так чи ні",
+        "soru",
+        "evet",
+        "hayır"
+      ],
+      "short": "Щоб спитати, на що відповідають «так» або «ні», постав після слова mi, mı, mu чи mü. Пишеться окремо: Sıcak mı?",
+      "gist": "Частка mI перетворює речення на питання з відповіддю «так» або «ні» і стоїть після того слова, про яке питаємо. Пишеться окремо, але голосну бере від слова перед собою.",
+      "formula": [
+        "kahve {mi:1}?",
+        "sıcak {mı:1}?",
+        "doktor {mu:1}{sun:3}?",
+        "küçük {mü:1}?"
+      ],
+      "formulaNote": "kahve mi? — кава? sıcak mı? — гарячий? doktor musun? — ти лікар? küçük mü? — маленький?",
+      "tables": [
+        {
+          "caption": "Яку частку взяти",
+          "head": [
+            "Остання голосна",
+            "Частка",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "e, i",
+              "mi",
+              "kahve {mi:1}?"
+            ],
+            [
+              "a, ı",
+              "mı",
+              "çay {mı:1}?"
+            ],
+            [
+              "o, u",
+              "mu",
+              "doktor {mu:1}?"
+            ],
+            [
+              "ö, ü",
+              "mü",
+              "küçük {mü:1}?"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Питання про людину",
+          "head": [
+            "Хто",
+            "hazır",
+            "yorgun"
+          ],
+          "rows": [
+            [
+              "ben",
+              "hazır {mı:1}{yım:3}?",
+              "yorgun {mu:1}{yum:3}?"
+            ],
+            [
+              "sen",
+              "hazır {mı:1}{sın:3}?",
+              "yorgun {mu:1}{sun:3}?"
+            ],
+            [
+              "o",
+              "hazır {mı:1}?",
+              "yorgun {mu:1}?"
+            ],
+            [
+              "biz",
+              "hazır {mı:1}{yız:3}?",
+              "yorgun {mu:1}{yuz:3}?"
+            ],
+            [
+              "siz",
+              "hazır {mı:1}{sınız:3}?",
+              "yorgun {mu:1}{sunuz:3}?"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "t1",
+        "t3",
+        "t6",
+        "z1",
+        "z2",
+        "z3",
+        "b7",
+        "b1"
+      ],
+      "confused": [
+        {
+          "text": "Якщо є питальне слово (ne — «що»), частка mI не потрібна: Bu ne?"
+        },
+        {
+          "text": "Без питання закінчення стоїть на самому слові: Hazırsınız — «ви готові».",
+          "rule": "a1-1/r2"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p5",
+      "q": "Хто у дворі великий?",
+      "options": [
+        "Коти",
+        "Птахи",
+        "Діти"
+      ],
+      "optionsLang": "uk",
+      "why": "Kediler büyük — «коти великі», а птахи küçük.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "p4",
+      "options": [
+        "ler",
+        "lır",
+        "lur"
+      ],
+      "why": "Остання голосна в kuş — u, тому -lar.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "p6",
+      "options": [
+        "lar",
+        "lir",
+        "lur"
+      ],
+      "why": "Остання голосна в çiçek — e, тому -ler.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "phrase": "p8",
+      "q": "Як сказати «коти»?",
+      "options": [
+        "kediler",
+        "kedilar",
+        "kedi"
+      ],
+      "why": "Остання голосна в kedi — i, тому -ler.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "phrase": "p6",
+      "accept": [
+        "Çok güzel çiçekler"
+      ],
+      "why": "Спершу про що говоримо, потім яке воно.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "listen",
+      "phrase": "p7",
+      "options": [
+        "Дякую! Але діти голодні.",
+        "Дякую! Але коти маленькі."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "listen",
+      "phrase": "x4",
+      "options": [
+        "Машини старі.",
+        "Будинки нові."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "type",
+      "phrase": "p3",
+      "accept": [
+        "Kediler",
+        "A kediler"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "say",
+      "phrase": "p1",
+      "q": "У твій двір переїхала нова людина. Привітайся й скажи «ласкаво просимо».",
+      "unit": "u1"
+    },
+    {
+      "id": "e10",
+      "type": "say",
+      "phrase": "p2",
+      "q": "Тобі сказали: «Hoş geldin!» Дай відповідь.",
+      "hint": "На це є одна готова відповідь.",
+      "unit": "u1"
+    },
+    {
+      "id": "e11",
+      "type": "gap",
+      "phrase": "x2",
+      "options": [
+        "ler",
+        "lır",
+        "lur"
+      ],
+      "why": "Остання голосна в çocuk — u, тому -lar.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "order",
+      "phrase": "x2",
+      "accept": [
+        "Çok mutlu çocuklar"
+      ],
+      "why": "çok стоїть перед словом, яке підсилює: çok mutlu.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "s3",
+      "q": "Звідки Оґуз?",
+      "options": [
+        "З Ізміра",
+        "З Анкари",
+        "З України"
+      ],
+      "optionsLang": "uk",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e14",
+      "type": "gap",
+      "phrase": "s2",
+      "options": [
+        "sın",
+        "yum",
+        "yız"
+      ],
+      "why": "Марта говорить про себе, а слово закінчується на голосну: Ukraynalı-yım.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "s7",
+      "options": [
+        "im",
+        "sin",
+        "iz"
+      ],
+      "why": "Оґуз звертається на «ви»: -siniz.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "phrase": "s6",
+      "q": "Хто така Дефне?",
+      "options": [
+        "Вчителька",
+        "Нова студентка",
+        "Лікарка"
+      ],
+      "optionsLang": "uk",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "type",
+      "phrase": "y1",
+      "accept": [
+        "Hazırız"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "type",
+      "phrase": "y2",
+      "accept": [
+        "Doktor değilim"
+      ],
+      "why": "Закінчення «я» стоїть на değil.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "phrase": "a11",
+      "q": "Як сказати «я теж хвилююся»?",
+      "options": [
+        "Ben de heyecanlıyım.",
+        "Ben de heyecanlısın.",
+        "Ben heyecanlı değilim."
+      ],
+      "why": "ben de — «я теж», закінчення -yım — «я».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "listen",
+      "phrase": "s5",
+      "options": [
+        "Ти тут новенька. А я вчитель.",
+        "Я тут новенький. А ти давня учениця."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "listen",
+      "phrase": "a13",
+      "options": [
+        "Я теж хвилююся.",
+        "А в мене втоми немає."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "order",
+      "phrase": "s6",
+      "why": "Спершу вітання, потім ім’я, потім хто ти.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "s1",
+      "q": "Привітайся й назвися.",
+      "hint": "Замість Oğuz скажи своє ім’я.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "a7",
+      "q": "Тебе питають: «Nerelisin?» (ти звідки?). Скажи, що ти з України.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "t2",
+      "q": "Що в термосі?",
+      "options": [
+        "Чай",
+        "Кава",
+        "Вода"
+      ],
+      "optionsLang": "uk",
+      "why": "Kahve değil — «не кава».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "gap",
+      "phrase": "t1",
+      "options": [
+        "mı",
+        "mu",
+        "mü"
+      ],
+      "why": "Остання голосна в kahve — e, тому mi.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "z2",
+      "options": [
+        "mı",
+        "mi",
+        "mü"
+      ],
+      "why": "Остання голосна в doktor — o, тому mu.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "gap",
+      "phrase": "z3",
+      "options": [
+        "mi",
+        "mu",
+        "mı"
+      ],
+      "why": "Остання голосна в küçük — ü, тому mü.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "order",
+      "phrase": "t1",
+      "accept": [
+        "Bu kahve mi Oğuz"
+      ],
+      "extra": [
+        "mı"
+      ],
+      "why": "Частка mi стоїть одразу після слова, про яке питаємо.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "choice",
+      "phrase": "t6",
+      "q": "З чим бьорек?",
+      "options": [
+        "Із сиром",
+        "З картоплею",
+        "З м’ясом"
+      ],
+      "optionsLang": "uk",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "type",
+      "phrase": "t3",
+      "accept": [
+        "Sıcak mı bu",
+        "Bu sıcak mı"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "t8",
+      "options": [
+        "Бьорек? Ти теж хочеш їсти?",
+        "Кава? Я теж хочу пити!"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "b7",
+      "options": [
+        "Чай чи бублик?",
+        "Це чай, а не кава?"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "say",
+      "phrase": "b2",
+      "q": "Привітайся з другом і спитай, чи хоче він їсти.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "b15",
+      "q": "Тобі пропонують чай або каву. Попроси чай і подякуй.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "choice",
+      "phrase": "z1",
+      "q": "Як спитати кількох людей, чи вони готові?",
+      "options": [
+        "Hazır mısınız?",
+        "Hazır mısın?",
+        "Hazırsınız."
+      ],
+      "why": "-sınız — «ви», а mı робить речення питанням.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "m8",
+      "q": "Що лежить у важких сумках?",
+      "options": [
+        "Бьорек",
+        "Книжки",
+        "Чай"
+      ],
+      "optionsLang": "uk",
+      "why": "Kitap değil — «не книжки».",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e38",
+      "type": "gap",
+      "phrase": "m7",
+      "options": [
+        "ler",
+        "lır",
+        "lur"
+      ],
+      "why": "Остання голосна в çanta — a, тому -lar.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "m1",
+      "options": [
+        "mi",
+        "mu",
+        "mü"
+      ],
+      "why": "Остання голосна в Hanım — ı, тому mı.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "m6",
+      "options": [
+        "yim",
+        "siniz",
+        "sin"
+      ],
+      "why": "biz — «ми», тому -yiz.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e41",
+      "type": "order",
+      "phrase": "m4",
+      "accept": [
+        "Hayır öğrenciyim turist değilim"
+      ],
+      "why": "değil стоїть після слова, яке заперечуємо.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e42",
+      "type": "type",
+      "phrase": "c9",
+      "accept": [
+        "Evet ben doktorum"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e43",
+      "type": "type",
+      "phrase": "c14",
+      "accept": [
+        "Evet çok ağırlar"
+      ],
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e44",
+      "type": "listen",
+      "phrase": "m5",
+      "options": [
+        "Ви не студент?",
+        "Ви теж турист?"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e45",
+      "type": "listen",
+      "phrase": "m2",
+      "options": [
+        "Так, я Дефне. А ви Марта?",
+        "Ні, я не Марта. Я Дефне."
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e46",
+      "type": "say",
+      "phrase": "m3",
+      "q": "Ввічливо спитай людину з картою, чи вона туристка.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "c10",
+      "q": "Тебе питають: «Doktor musunuz?» Скажи, що ні.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e48",
+      "type": "choice",
+      "phrase": "c1",
+      "q": "Незнайома людина несе коробки до твого під’їзду. Як ввічливо спитати, чи це нова сусідка?",
+      "options": [
+        "Siz yeni komşu musunuz?",
+        "Sen yeni komşusun.",
+        "Biz yeni komşu muyuz?"
+      ],
+      "why": "Ввічливе «ви» — siz, закінчення -sunuz.",
+      "unit": "u4",
+      "rule": "r3"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u2",
+      "level": "A1",
+      "title": "Перше знайомство",
+      "scene": "Ти на курсах уперше. До тебе підходить Ірем.",
+      "partner": "Ірем",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a1",
+              "next": "n2"
+            },
+            {
+              "phrase": "a2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Привіт! А де Ірем?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a5",
+              "next": "n5"
+            },
+            {
+              "phrase": "a6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Мені теж приємно. Я вчителька."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a7",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a8",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a9",
+              "next": "n8"
+            },
+            {
+              "phrase": "a10",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Чудово! Я тут новенька. А ти?"
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a11",
+              "next": "n10"
+            },
+            {
+              "phrase": "a12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a13",
+              "next": "n10"
+            },
+            {
+              "phrase": "a14",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a15",
+              "next": null
+            },
+            {
+              "phrase": "a16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. Чай готовий!"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u3",
+      "level": "A1",
+      "title": "Чай на перерві",
+      "scene": "Перерва на курсах. Оґуз усіх пригощає.",
+      "partner": "Оґуз",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b1",
+              "next": "n2"
+            },
+            {
+              "phrase": "b2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Привіт! Ти вчитель?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b3",
+              "next": "n4"
+            },
+            {
+              "phrase": "b4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b5",
+              "next": "n5"
+            },
+            {
+              "phrase": "b6",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b7",
+              "next": "n8"
+            },
+            {
+              "phrase": "b8",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Чай не гарячий. Вибач!"
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b9",
+              "next": "n6"
+            },
+            {
+              "phrase": "b10",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Чай чи бублик?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b11",
+              "next": "n4"
+            },
+            {
+              "phrase": "b12",
+              "next": "n4"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b13",
+              "next": "n4"
+            },
+            {
+              "phrase": "b14",
+              "next": "n4"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b15",
+              "next": null
+            },
+            {
+              "phrase": "b16",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b17",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b18",
+              "next": null
+            },
+            {
+              "phrase": "b19",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Так, дуже смачний. Пригощайся!"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A1",
+      "title": "Сусідка на сходах",
+      "scene": "Ти заносиш сумки в нову квартиру. На сходах стоїть сусідка.",
+      "partner": "Сусідка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c1",
+              "next": "n2"
+            },
+            {
+              "phrase": "c2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Добрий день! Ви таксист?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c5",
+              "next": "n5"
+            },
+            {
+              "phrase": "c6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Ласкаво просимо! Ви голодні?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c7",
+              "next": "n7"
+            },
+            {
+              "phrase": "c8",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c9",
+              "next": "n7"
+            },
+            {
+              "phrase": "c10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c11",
+              "next": "n8"
+            },
+            {
+              "phrase": "c12",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Зрозуміло. Ви вчитель?"
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c13",
+              "next": "n10"
+            },
+            {
+              "phrase": "b4",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c14",
+              "next": "n10"
+            },
+            {
+              "phrase": "c15",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c16",
+              "next": null
+            },
+            {
+              "phrase": "c17",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. Кава не гаряча!"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2310 @@
+{
+  "format": 1,
+  "phrases": {
+    "a1": {
+      "tr": "Hoş geldiniz! Önlüğünüz var mı?",
+      "uk": "Ласкаво просимо! Фартух у вас є?",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Hoş bulduk. Hayır, önlüğüm yok.",
+      "uk": "Дякую! Ні, фартуха в мене немає.",
+      "reviewed": false,
+      "gap": "Hoş bulduk. Hayır, önlüğ{üm} yok."
+    },
+    "a3": {
+      "tr": "Sorun değil, askıda önlük var.",
+      "uk": "Не біда, на вішалці є фартух.",
+      "reviewed": false
+    },
+    "a4": {
+      "tr": "Bugün ne yapıyoruz?",
+      "uk": "Що ми сьогодні робимо?",
+      "reviewed": false
+    },
+    "a5": {
+      "tr": "Küçük bir kâse yapıyoruz.",
+      "uk": "Робимо маленьку миску.",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Bu kâse mi, tabak mı?",
+      "uk": "Це миска чи тарілка?",
+      "reviewed": false
+    },
+    "a7": {
+      "tr": "Şimdilik tabak!",
+      "uk": "Поки що тарілка!",
+      "reviewed": false
+    },
+    "a8": {
+      "tr": "Çok güzel. Kedim tabakları da seviyor.",
+      "uk": "Чудово. Мій кіт і тарілки любить.",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "Merhaba, seramik kursu burada mı?",
+      "uk": "Добрий день, курс кераміки тут?",
+      "reviewed": false
+    },
+    "b2": {
+      "tr": "Evet, burada. Kaydınız var mı?",
+      "uk": "Так, тут. Ви записані?",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Evet, hoş geldiniz! İlk dersiniz mi?",
+      "uk": "Так, ласкаво просимо! Це ваше перше заняття?",
+      "reviewed": false
+    },
+    "b4": {
+      "tr": "Evet, kaydım var.",
+      "uk": "Так, запис є.",
+      "reviewed": false
+    },
+    "b5": {
+      "tr": "Hayır, bugün sadece bakıyorum.",
+      "uk": "Ні, сьогодні я просто дивлюся.",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Tabii, buyurun. Çay da var.",
+      "uk": "Звісно, прошу. І чай є.",
+      "reviewed": false
+    },
+    "b7": {
+      "tr": "Tamam. Yarın boş yer var.",
+      "uk": "Добре. Завтра є вільне місце.",
+      "reviewed": false
+    },
+    "b8": {
+      "tr": "Evet, ilk dersim.",
+      "uk": "Так, перше.",
+      "reviewed": false
+    },
+    "b10": {
+      "tr": "Güzel. Önlükler askıda.",
+      "uk": "Добре. Фартухи на вішалці.",
+      "reviewed": false
+    },
+    "b11": {
+      "tr": "Harika. Çamur masada, başlıyoruz.",
+      "uk": "Чудово. Глина на столі, починаємо.",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Bu ne? Toprak mı?",
+      "uk": "Що це? Земля?",
+      "reviewed": false
+    },
+    "c2": {
+      "tr": "Hayır, bu kil. Atölyede ona çamur diyoruz.",
+      "uk": "Ні, це глина. У майстерні ми кажемо на неї «çamur».",
+      "reviewed": false
+    },
+    "c3": {
+      "tr": "Bu çamurda küçük taneler var.",
+      "uk": "У цій глині є дрібні зернятка.",
+      "reviewed": false
+    },
+    "c4": {
+      "tr": "Evet, onun içinde şamot var.",
+      "uk": "Так, у ній є шамот.",
+      "reviewed": false,
+      "gap": "Evet, onun için{de} şamot var."
+    },
+    "c5": {
+      "tr": "Bu gri su ne? Çorba mı?",
+      "uk": "А що це за сіра вода? Суп?",
+      "reviewed": false
+    },
+    "c6": {
+      "tr": "Hayır, o sır! Rengi fırında değişiyor.",
+      "uk": "Ні, це полива! Її колір змінюється в печі.",
+      "reviewed": false
+    },
+    "c7": {
+      "tr": "Fırın nerede?",
+      "uk": "А де піч?",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Arka odada. Şimdi çok sıcak.",
+      "uk": "У задній кімнаті. Зараз вона дуже гаряча.",
+      "reviewed": false
+    },
+    "d1": {
+      "tr": "Merhaba, çamur var mı?",
+      "uk": "Добрий день, глина є?",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Merhaba, sır arıyorum.",
+      "uk": "Добрий день, шукаю поливу.",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Var. Beyaz mı, kırmızı mı?",
+      "uk": "Є. Білу чи червону?",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Var. Şamotlu mu, şamotsuz mu?",
+      "uk": "Є. З шамотом чи без?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-lu — «з чимось», -suz — «без чогось»: şamotlu, «з шамотом», şamotsuz, «без шамоту»."
+    },
+    "d5": {
+      "tr": "Beyaz, lütfen.",
+      "uk": "Білу, будь ласка.",
+      "reviewed": false
+    },
+    "d7": {
+      "tr": "Şamotlu, lütfen.",
+      "uk": "З шамотом, будь ласка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "şamotlu — «з шамотом»: -lu означає «з чимось»."
+    },
+    "d8": {
+      "tr": "Hangi renk?",
+      "uk": "Якого кольору?",
+      "reviewed": false
+    },
+    "d10": {
+      "tr": "Mavi var mı?",
+      "uk": "Синя є?",
+      "reviewed": false
+    },
+    "d12": {
+      "tr": "Var, rafta üç kutu kaldı.",
+      "uk": "Є, на полиці лишилося три банки.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Maalesef, dün bitti.",
+      "uk": "На жаль, учора закінчилася.",
+      "reviewed": false
+    },
+    "d14": {
+      "tr": "Kaç kilo?",
+      "uk": "Скільки кілограмів?",
+      "reviewed": false
+    },
+    "d15": {
+      "tr": "Tamam. Bir paket on kilo, çok ağır!",
+      "uk": "Добре. Пакет — десять кілограмів, дуже важкий!",
+      "reviewed": false
+    },
+    "d16": {
+      "tr": "Beş kilo, lütfen.",
+      "uk": "П’ять кілограмів, будь ласка.",
+      "reviewed": false
+    },
+    "m1": {
+      "tr": "Önce çamuru iyice yoğurun, içinde hava kalmasın.",
+      "uk": "Спершу добре вимісіть глину, щоб усередині не лишилося повітря.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yoğurun — «місіть». kalmasın — «хай не лишиться»: -sın означає «нехай»."
+    },
+    "m2": {
+      "tr": "Hamur gibi mi yoğurayım?",
+      "uk": "Місити, як тісто?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hamur gibi — «як тісто». yoğurayım mı? — «мені місити?»; mi стоїть після того, про що питають."
+    },
+    "m3": {
+      "tr": "Evet. Sonra sucuk tekniğiyle bir kâse yapalım.",
+      "uk": "Так. А потім зробімо миску зі джгутів.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sucuk tekniği — ліплення з глиняних «ковбасок», джгутів. -yle — «за допомогою», yapalım — «зробімо»."
+    },
+    "m4": {
+      "tr": "Sucuk mu? Şimdi karnım acıktı!",
+      "uk": "Суджук? Аж їсти захотілося!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sucuk — гостра ковбаса, а в майстерні глиняний джгут. karnım acıktı — «я зголоднів, зголодніла»."
+    },
+    "m5": {
+      "tr": "Plaka için çamuru merdaneyle açıyoruz.",
+      "uk": "Для пласта розкачуємо глину качалкою.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "plaka — рівний пласт глини. merdaneyle — «качалкою»: -yle показує знаряддя."
+    },
+    "m6": {
+      "tr": "Çarkta ne zaman çalışacağız?",
+      "uk": "А коли працюватимемо на крузі?",
+      "reviewed": false,
+      "gap": "Çarkta ne zaman çalış{acağ}ız?",
+      "level": "A2",
+      "note": "çalışacağız — «ми працюватимемо», майбутній час."
+    },
+    "m7": {
+      "tr": "Çark daha zor. Önce çamuru merkezleyelim.",
+      "uk": "Круг складніший. Спершу відцентруймо глину.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "daha zor — «складніший». merkezleyelim — «відцентруймо», пропозиція на «ми»."
+    },
+    "m8": {
+      "tr": "Çamur kaçtı! Benden daha hızlı!",
+      "uk": "Глина втекла! Вона швидша за мене!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "benden daha hızlı — «швидша за мене»: -den стоїть біля того, з ким порівнюють."
+    },
+    "f1": {
+      "tr": "Bugün bir kupa yapmak istiyorum.",
+      "uk": "Сьогодні хочу зробити чашку.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapmak istiyorum — «хочу зробити». kupa — чашка з вушком, кухоль."
+    },
+    "f2": {
+      "tr": "Bugün çarkta çalışabilir miyim?",
+      "uk": "Можна мені сьогодні попрацювати на крузі?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çalışabilir miyim? — «чи можна мені попрацювати»."
+    },
+    "f3": {
+      "tr": "Hangi teknikle yapacaksınız?",
+      "uk": "У якій техніці робитимете?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "teknikle — «якою технікою». yapacaksınız — «ви зробите», майбутній час."
+    },
+    "f4": {
+      "tr": "Kulplu mu olsun, kulpsuz mu?",
+      "uk": "З вушком чи без?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kulp — «вушко, ручка». -lu — «з», -suz — «без». olsun — «хай буде»."
+    },
+    "f5": {
+      "tr": "Plakayla yapayım, daha kolay.",
+      "uk": "Зроблю з пласта, так легше.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "plakayla — «із пласта». yapayım — «зроблю-но», daha kolay — «легше»."
+    },
+    "f7": {
+      "tr": "Kulplu olsun, elim yanmasın.",
+      "uk": "З вушком, щоб не обпекти руку.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olsun — «хай буде», yanmasın — «хай не обпечеться»: те саме -sın із запереченням."
+    },
+    "f10": {
+      "tr": "Güzel. Duvarları çok ince yapmayın.",
+      "uk": "Добре. Не робіть стінки надто тонкими.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapmayın — «не робіть». duvar — «стіна», у посуду «стінка»."
+    },
+    "f11": {
+      "tr": "Tamam. Yarım kilo çamur alıp yoğurun.",
+      "uk": "Гаразд. Візьміть пів кілограма глини й вимісіть.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-ıp поєднує дві дії: alıp yoğurun, «візьміть і вимісіть»."
+    },
+    "f12": {
+      "tr": "Tabii. Ellerinizi ıslatın, yavaş yavaş başlayalım.",
+      "uk": "Звісно. Намочіть руки, і помаленьку почнімо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ıslatın — «намочіть». yavaş yavaş — «помаленьку», başlayalım — «почнімо»."
+    },
+    "f13": {
+      "tr": "Şu an çark dolu. Yarım saat sonra olur mu?",
+      "uk": "Зараз круг зайнятий. Може, за пів години?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yarım saat sonra — «за пів години». olur mu? — «підійде?»"
+    },
+    "f14": {
+      "tr": "Olur, o zaman çamur yoğurayım.",
+      "uk": "Гаразд, тоді я поки помішу глину.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yoğurayım — «помішу-но», -ayım повідомляє про свій намір."
+    },
+    "g1": {
+      "tr": "Kâsem çatlamış! Ne oldu?",
+      "uk": "Моя миска тріснула! Що сталося?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çatlamış — «тріснула»: -mış, бо Злата бачить лише наслідок."
+    },
+    "g2": {
+      "tr": "Çok hızlı kurumuş. Bir dahaki sefere üstünü örtelim.",
+      "uk": "Зашвидко висохла. Наступного разу накриймо її.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kurumuş — «висохла», висновок із того, що видно. örtelim — «накриймо»."
+    },
+    "g3": {
+      "tr": "Bunu yapıştırabilir miyiz?",
+      "uk": "Можемо її склеїти?",
+      "reviewed": false,
+      "gap": "Bunu yapıştır{abilir} miyiz?",
+      "level": "A2",
+      "note": "yapıştırabilir miyiz? — «чи можемо ми склеїти»."
+    },
+    "g4": {
+      "tr": "Artık olmaz. Suya atalım, yine çamur olur.",
+      "uk": "Уже ні. Киньмо її у воду, вона знову стане глиною.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olmaz — «не вийде». atalım — «киньмо». Невипалена глина розмокає, і з неї можна ліпити знову."
+    },
+    "g5": {
+      "tr": "Peki, kupam ne zaman pişecek?",
+      "uk": "А моя чашка коли випалиться?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "pişmek — «пектися, варитися», про кераміку «випалюватися». -ecek — майбутній час."
+    },
+    "g6": {
+      "tr": "Cuma günü bisküvi pişirimi var.",
+      "uk": "У п’ятницю перший випал.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bisküvi pişirimi — перший випал, ще без поливи. Після нього виріб твердий і пористий."
+    },
+    "g7": {
+      "tr": "Bisküvi mi? Çayı ben getireyim!",
+      "uk": "Печиво? Тоді з мене чай!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bisküvi — ще й «печиво». getireyim — «я принесу», пропозиція своєї дії."
+    },
+    "g8": {
+      "tr": "Bu bisküviyi yemeyin! Onu sırlayıp bir daha pişireceğiz.",
+      "uk": "Цього печива не їжте! Ми вкриємо його поливою й випалимо ще раз.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yemeyin — «не їжте». -yıp поєднує дії: sırlayıp pişireceğiz, «вкриємо поливою й випалимо»."
+    },
+    "h1": {
+      "tr": "Kupam fırından çıktı mı?",
+      "uk": "Мою чашку вже дістали з печі?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "fırından çıkmak — «вийти з печі»: так кажуть про готові вироби."
+    },
+    "h2": {
+      "tr": "Evet, çok güzel olmuş!",
+      "uk": "Так, вийшло дуже гарно!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olmuş — «вийшло»: -muş передає перше враження від побаченого."
+    },
+    "h3": {
+      "tr": "Çıktı, ama kulpu kırılmış.",
+      "uk": "Дістали, але вушко відламалося.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kırılmış — «зламалося»: -mış, бо видно лише наслідок. kulp — «вушко»."
+    },
+    "h5": {
+      "tr": "Çok sevindim! Eve götürebilir miyim?",
+      "uk": "Як приємно! Можна забрати її додому?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sevinmek — «радіти». götürebilir miyim? — «чи можна мені забрати»."
+    },
+    "h6": {
+      "tr": "Tamir edebilir miyiz?",
+      "uk": "Можемо полагодити?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tamir etmek — «лагодити». edebilir miyiz? — «чи можемо ми»."
+    },
+    "h7": {
+      "tr": "Olsun, kalemlik yaparım.",
+      "uk": "Нічого, буде підставка для олівців.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olsun — «нічого, хай так». kalemlik — «для олівців»: -lik називає річ за призначенням."
+    },
+    "h10": {
+      "tr": "Tabii, ama dikkat edin, hâlâ sıcak.",
+      "uk": "Звісно, але обережно, вона ще гаряча.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "dikkat edin — «будьте обережні». hâlâ — «досі, ще»."
+    },
+    "h11": {
+      "tr": "Önce altını zımparalayalım.",
+      "uk": "Спершу зашліфуймо денце.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "altı — «її низ, дно». zımparalamak — «шліфувати», -yalım — «зробімо»."
+    },
+    "h12": {
+      "tr": "Yapıştırırız, ama içine çay koymayın.",
+      "uk": "Склеїмо, але чаю в неї не наливайте.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapıştırırız — «склеїмо», обіцянка. koymayın — «не кладіть, не наливайте»."
+    },
+    "h13": {
+      "tr": "Maalesef olmaz. Yenisini yapalım.",
+      "uk": "На жаль, не вийде. Зробімо нову.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yenisi — «нова», замість повтору слова «чашка». yapalım — «зробімо»."
+    },
+    "h14": {
+      "tr": "Harika fikir! Atölyeye de bir tane yapın.",
+      "uk": "Чудова думка! Зробіть і для майстерні одну.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapın — «зробіть». bir tane — «одну штуку»."
+    },
+    "i1": {
+      "tr": "Ne kadar güzel bir vazo yapmışsın!",
+      "uk": "Яка гарна ваза в тебе вийшла!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ne kadar güzel — «яка гарна». yapmışsın — захоплення щойно побаченим: дослівно «ти, виявляється, зробила»."
+    },
+    "i2": {
+      "tr": "Teşekkürler, ama bu vazo değil, fil.",
+      "uk": "Дякую, але це не ваза, а слон.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "A değil, B — «не А, а Б»."
+    },
+    "i3": {
+      "tr": "Aa, evet! Hortumunu şimdi gördüm.",
+      "uk": "О, так! Хобот я помітив лише зараз.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hortum — «хобот» і «шланг». hortumunu — «його хобот»."
+    },
+    "i4": {
+      "tr": "Sen ne zamandır kursa geliyorsun?",
+      "uk": "А ти давно ходиш на курс?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ne zamandır? — «як давно вже?» Турецькою тут теперішній час."
+    },
+    "i5": {
+      "tr": "Üç aydır. Ama her vazom küllüğe benziyor.",
+      "uk": "Три місяці. Та кожна моя ваза схожа на попільничку.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "üç aydır — «вже три місяці». benzemek — «бути схожим», перед ним стоїть -e: küllük → küllüğe."
+    },
+    "i6": {
+      "tr": "Olsun, hediye sorunun yok!",
+      "uk": "Зате з подарунками клопоту немає!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olsun — «нічого, хай так». hediye sorunun — «твоя проблема з подарунками»."
+    },
+    "i7": {
+      "tr": "Bir çay molası verelim mi?",
+      "uk": "Влаштуймо перерву на чай?",
+      "reviewed": false,
+      "gap": "Bir çay molası ver{elim} mi?",
+      "level": "A2",
+      "note": "mola vermek — «робити перерву». verelim mi? — «зробімо?», пропозиція разом."
+    },
+    "i8": {
+      "tr": "Verelim. Ama fırçanı çaya batırma!",
+      "uk": "Влаштуймо. Тільки не вмочи пензель у чай!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "batırma — «не вмочай», прохання на «ти». fırçanı — «свій пензель»."
+    },
+    "j1": {
+      "tr": "Ne yapıyorsun? Çok güzel görünüyor.",
+      "uk": "Що ти робиш? Має дуже гарний вигляд.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "görünmek — «виглядати, мати вигляд»."
+    },
+    "j2": {
+      "tr": "Süngerini alabilir miyim?",
+      "uk": "Можна взяти твою губку?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alabilir miyim? — «чи можна мені взяти». süngerini — «твою губку»."
+    },
+    "j3": {
+      "tr": "Anneme bir vazo yapıyorum.",
+      "uk": "Роблю мамі вазу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "anneme — «моїй мамі»: anne + -m + -e."
+    },
+    "j4": {
+      "tr": "Ben de bilmiyorum. Fırından sonra göreceğiz.",
+      "uk": "І сам не знаю. Побачимо після печі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ben de — «я теж, і сам». göreceğiz — «побачимо», майбутній час."
+    },
+    "j5": {
+      "tr": "Tabii, al. Benim işim bitti.",
+      "uk": "Звісно, бери. Мені вже не треба.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "al — «бери», прохання на «ти». işim bitti — «я закінчив свою справу»."
+    },
+    "j6": {
+      "tr": "Bir dakika, kenarları düzeltiyorum.",
+      "uk": "Хвилинку, я вирівнюю краї.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "düzeltmek — «вирівнювати, виправляти». kenar — «край»."
+    },
+    "j7": {
+      "tr": "Çok sevinecek! Hangi renk olacak?",
+      "uk": "Вона дуже зрадіє! Якого кольору буде?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sevinecek — «зрадіє», olacak — «буде»: обидва слова в майбутньому часі."
+    },
+    "j8": {
+      "tr": "Bence kâse olacak.",
+      "uk": "Як на мене, буде миска.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bence — «на мою думку». olacak — «буде»."
+    },
+    "j10": {
+      "tr": "Acele etme, beklerim.",
+      "uk": "Не поспішай, я зачекаю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "acele etme — «не поспішай», на «ти». beklerim — «зачекаю», обіцянка."
+    },
+    "j11": {
+      "tr": "Yeşil. Annem en çok yeşili seviyor.",
+      "uk": "Зелена. Мама найбільше любить зелений.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "en çok — «найбільше». yeşili — «зелений» як предмет любові, тому з -i."
+    },
+    "j12": {
+      "tr": "Henüz bilmiyorum, sen seç!",
+      "uk": "Ще не знаю, вибери ти!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "seç — «вибери», прохання на «ти»: сама основа дієслова."
+    },
+    "j13": {
+      "tr": "Haklısın! Çorba da içeriz.",
+      "uk": "Твоя правда! Ще й супу з неї поїмо.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "haklısın — «ти маєш рацію». Суп турецькою «п’ють»: çorba içmek."
+    },
+    "j14": {
+      "tr": "Umarım! Geçen sefer tabak oldu.",
+      "uk": "Сподіваюся! Минулого разу вийшла тарілка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "umarım — «сподіваюся». geçen sefer — «минулого разу»."
+    },
+    "j15": {
+      "tr": "Verelim, çaylar benden!",
+      "uk": "Влаштуймо, чай із мене!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "benden — «від мене», тобто «я пригощаю»."
+    },
+    "j16": {
+      "tr": "Beş dakika sonra. Çamurum kurumasın.",
+      "uk": "За п’ять хвилин. Аби глина не висохла.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "beş dakika sonra — «за п’ять хвилин». kurumasın — «хай не висохне»."
+    },
+    "st1p1": {
+      "tr": "Bugün Zlata’nın ilk seramik dersi.",
+      "uk": "Сьогодні в Злати перше заняття з кераміки.",
+      "reviewed": false
+    },
+    "st1p2": {
+      "tr": "Atölyede dört kişi var.",
+      "uk": "У майстерні четверо людей.",
+      "reviewed": false
+    },
+    "st1p3": {
+      "tr": "Zlata önlüğünü giydi ve masaya oturdu.",
+      "uk": "Злата вдягла фартух і сіла за стіл.",
+      "reviewed": false
+    },
+    "st1p4": {
+      "tr": "Filiz Hanım ona beyaz çamur verdi.",
+      "uk": "Філіз-ханим дала їй білу глину.",
+      "reviewed": false
+    },
+    "st1p5": {
+      "tr": "Zlata bir kâse yaptı.",
+      "uk": "Злата зробила миску.",
+      "reviewed": false
+    },
+    "st1p6": {
+      "tr": "Kâse biraz küçük, biraz da yamuk.",
+      "uk": "Миска трохи замала й трохи крива.",
+      "reviewed": false
+    },
+    "st1p7": {
+      "tr": "Filiz Hanım güldü: “Çok tatlı bir fincan!”",
+      "uk": "Філіз-ханим засміялася: «Яка мила чашечка!»",
+      "reviewed": false
+    },
+    "st1p8": {
+      "tr": "Zlata da güldü: “Evet, bu bir fincan!”",
+      "uk": "Злата теж засміялася: «Так, це чашечка!»",
+      "reviewed": false
+    },
+    "st1p9": {
+      "tr": "Akşam annesine fotoğraf gönderdi.",
+      "uk": "Увечері вона надіслала мамі фото.",
+      "reviewed": false
+    },
+    "st1p10": {
+      "tr": "Annesi yazdı: “Ne güzel bir şapka!”",
+      "uk": "Мама написала: «Який гарний капелюшок!»",
+      "reviewed": false
+    },
+    "st2p1": {
+      "tr": "Kerem arkadaşı için bir vazo yapmak istedi.",
+      "uk": "Керем захотів зробити другові вазу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "için — «для», -mak istemek — хотіти щось зробити."
+    },
+    "st2p2": {
+      "tr": "Önce çamuru iyice yoğurdu, sonra çarkta çalıştı.",
+      "uk": "Спершу він добре вимісив глину, потім працював на крузі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "iyice — «як слід», çark — гончарний круг."
+    },
+    "st2p3": {
+      "tr": "Vazo çok güzel oldu, ama ertesi gün çatlamış!",
+      "uk": "Ваза вийшла дуже гарна, але наступного дня виявилося, що вона тріснула!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çatlamış — «виявилося, тріснула»: -mış показує результат, який побачили згодом."
+    },
+    "st2p4": {
+      "tr": "Kerem çatlağın üstüne çamurdan bir kulak yapıştırdı.",
+      "uk": "На тріщину Керем приліпив вухо з глини.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "çatlağın üstüne — «поверх тріщини», çamurdan — «із глини»."
+    },
+    "st2p5": {
+      "tr": "Öbür tarafa da bir kulak, öne uzun bir hortum yaptı.",
+      "uk": "З другого боку теж зробив вухо, а спереду довгий хобот.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "öbür taraf — «другий бік», hortum — хобот."
+    },
+    "st2p6": {
+      "tr": "Vazo artık bir file benziyor.",
+      "uk": "Тепер ваза схожа на слона.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "benzemek — бути схожим, на кого — з -(y)A: file."
+    },
+    "st2p7": {
+      "tr": "İlk pişirimden sonra Kerem fili mavi sırla kapladı.",
+      "uk": "Після першого випалу Керем укрив слона синьою поливою.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-dan sonra — «після», sırla — «поливою»."
+    },
+    "st2p8": {
+      "tr": "Fil fırından sapasağlam çıktı.",
+      "uk": "З печі слон вийшов цілісінький.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sapasağlam — «цілий-цілісінький», підсилене sağlam."
+    },
+    "st2p9": {
+      "tr": "Arkadaşı çok sevindi: “Hiç bu kadar güzel bir fil görmedim!”",
+      "uk": "Друг дуже зрадів: «Я ще ніколи не бачив такого гарного слона!»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hiç + заперечення — «ніколи», bu kadar — «такий»."
+    },
+    "st2p10": {
+      "tr": "Kerem vazo için hiçbir şey söylemedi.",
+      "uk": "Про вазу Керем нічого не сказав.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hiçbir şey + заперечення — «нічого»."
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "önlük",
+      "uk": "фартух",
+      "phrase": "a1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "askı",
+      "uk": "вішалка",
+      "phrase": "a3",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "yapmak",
+      "uk": "робити",
+      "phrase": "a4",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "kâse",
+      "uk": "миска, піала",
+      "phrase": "a5",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "tabak",
+      "uk": "тарілка",
+      "phrase": "a6",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "kil",
+      "uk": "глина (матеріал)",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "çamur",
+      "uk": "глина для ліплення; болото",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "şamot",
+      "uk": "шамот, дрібно мелена випалена глина",
+      "phrase": "c4",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "sır",
+      "uk": "полива, глазур; таємниця",
+      "phrase": "c6",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "fırın",
+      "uk": "піч; пекарня",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "renk",
+      "uk": "колір",
+      "phrase": "c6",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "yoğurmak",
+      "uk": "місити",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "sucuk tekniği",
+      "uk": "техніка джгутів",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "plaka",
+      "uk": "пласт глини",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "merdane",
+      "uk": "качалка",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "çark",
+      "uk": "гончарний круг",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "merkezlemek",
+      "uk": "центрувати",
+      "phrase": "m7",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "çatlamak",
+      "uk": "тріскатися",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "kurumak",
+      "uk": "сохнути",
+      "phrase": "g2",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "yapıştırmak",
+      "uk": "клеїти, приклеювати",
+      "phrase": "g3",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "pişmek",
+      "uk": "випалюватися; пектися, варитися",
+      "phrase": "g5",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "bisküvi pişirimi",
+      "uk": "перший випал, без поливи",
+      "phrase": "g6",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "sırlamak",
+      "uk": "вкривати поливою",
+      "phrase": "g8",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "vazo",
+      "uk": "ваза",
+      "phrase": "i1",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "hediye",
+      "uk": "подарунок",
+      "phrase": "i6",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "mola",
+      "uk": "перерва",
+      "phrase": "i7",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "fırça",
+      "uk": "пензель, щітка",
+      "phrase": "i8",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "sünger",
+      "uk": "губка",
+      "phrase": "j2",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Перше заняття",
+      "level": "A1",
+      "scene": "Злата вперше в майстерні. Викладачка Філіз уже наготувала глину.",
+      "minutes": 3,
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5"
+      ],
+      "lines": [
+        {
+          "who": "Філіз",
+          "phrase": "a1"
+        },
+        {
+          "who": "Злата",
+          "phrase": "a2"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "a3"
+        },
+        {
+          "who": "Злата",
+          "phrase": "a4"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "a5"
+        },
+        {
+          "who": "Злата",
+          "phrase": "a6"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "a7"
+        },
+        {
+          "who": "Злата",
+          "phrase": "a8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Глина, полива, піч",
+      "level": "A1",
+      "scene": "Злата роздивляється полиці й питає про все підряд.",
+      "minutes": 3,
+      "words": [
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11"
+      ],
+      "lines": [
+        {
+          "who": "Злата",
+          "phrase": "c1"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "c2"
+        },
+        {
+          "who": "Злата",
+          "phrase": "c3"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "c4"
+        },
+        {
+          "who": "Злата",
+          "phrase": "c5"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "c6"
+        },
+        {
+          "who": "Злата",
+          "phrase": "c7"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "c8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Джгут, пласт і круг",
+      "level": "A2",
+      "scene": "Злата хоче одразу за гончарний круг. Філіз починає з простішого.",
+      "minutes": 3,
+      "words": [
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "w17"
+      ],
+      "lines": [
+        {
+          "who": "Філіз",
+          "phrase": "m1"
+        },
+        {
+          "who": "Злата",
+          "phrase": "m2"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "m3"
+        },
+        {
+          "who": "Злата",
+          "phrase": "m4"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "m5"
+        },
+        {
+          "who": "Злата",
+          "phrase": "m6"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "m7"
+        },
+        {
+          "who": "Злата",
+          "phrase": "m8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Тріщина й перший випал",
+      "level": "A2",
+      "scene": "Минув тиждень. Миска Злати чекала на полиці — і не дочекалася.",
+      "minutes": 3,
+      "words": [
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23"
+      ],
+      "lines": [
+        {
+          "who": "Злата",
+          "phrase": "g1"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "g2"
+        },
+        {
+          "who": "Злата",
+          "phrase": "g3"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "g4"
+        },
+        {
+          "who": "Злата",
+          "phrase": "g5"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "g6"
+        },
+        {
+          "who": "Злата",
+          "phrase": "g7"
+        },
+        {
+          "who": "Філіз",
+          "phrase": "g8"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Розмова за столом",
+      "level": "A2",
+      "scene": "Керем сидить поруч і вже хвилину милується роботою Злати.",
+      "minutes": 3,
+      "words": [
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28"
+      ],
+      "lines": [
+        {
+          "who": "Керем",
+          "phrase": "i1"
+        },
+        {
+          "who": "Злата",
+          "phrase": "i2"
+        },
+        {
+          "who": "Керем",
+          "phrase": "i3"
+        },
+        {
+          "who": "Злата",
+          "phrase": "i4"
+        },
+        {
+          "who": "Керем",
+          "phrase": "i5"
+        },
+        {
+          "who": "Злата",
+          "phrase": "i6"
+        },
+        {
+          "who": "Керем",
+          "phrase": "i7"
+        },
+        {
+          "who": "Злата",
+          "phrase": "i8"
+        }
+      ]
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "a3",
+      "q": "Де Злата може взяти фартух?",
+      "options": [
+        "На вішалці",
+        "На столі",
+        "У Філіз удома"
+      ],
+      "optionsLang": "uk",
+      "why": "askı — «вішалка», askıda — «на вішалці».",
+      "unit": "u1"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "a1",
+      "q": "Тебе питають: «Önlüğünüz var mı?» Про що йдеться?",
+      "options": [
+        "Про фартух",
+        "Про глину",
+        "Про запис на курс"
+      ],
+      "optionsLang": "uk",
+      "why": "önlük — «фартух», önlüğünüz — «ваш фартух».",
+      "unit": "u1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "a2",
+      "options": [
+        "ım",
+        "ünüz",
+        "ler"
+      ],
+      "why": "«Мій фартух»: після ü йде ü, тому önlüğ-üm.",
+      "unit": "u1"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "phrase": "a5",
+      "accept": [
+        "Bir küçük kâse yapıyoruz"
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e5",
+      "type": "listen",
+      "phrase": "b3",
+      "options": [
+        "Так, ласкаво просимо! Ви записані?",
+        "Так, ласкаво просимо! Ви прийшли самі?"
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e6",
+      "type": "listen",
+      "phrase": "b7",
+      "options": [
+        "Добре. Завтра вільних місць немає.",
+        "Добре. Сьогодні є вільне місце."
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e7",
+      "type": "type",
+      "phrase": "a4",
+      "accept": [
+        "Biz bugün ne yapıyoruz"
+      ],
+      "unit": "u1"
+    },
+    {
+      "id": "e8",
+      "type": "say",
+      "phrase": "b1",
+      "q": "Ти заходиш у двері з глиняним котом на вивісці. Привітайся й запитай, чи це курс кераміки.",
+      "unit": "u1"
+    },
+    {
+      "id": "e9",
+      "type": "say",
+      "phrase": "a6",
+      "q": "Виріб сусіда по столу дуже плаский. Запитай, миска це чи тарілка.",
+      "unit": "u1"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "phrase": "c6",
+      "q": "Що насправді в банці з «супом»?",
+      "options": [
+        "Полива",
+        "Рідка глина",
+        "Вода для пензлів"
+      ],
+      "optionsLang": "uk",
+      "why": "sır — «полива, глазур». Це ж слово означає й «таємниця».",
+      "unit": "u2"
+    },
+    {
+      "id": "e11",
+      "type": "choice",
+      "phrase": "c2",
+      "q": "Яким словом у майстерні найчастіше називають глину?",
+      "options": [
+        "çamur",
+        "toprak",
+        "sır"
+      ],
+      "why": "kil — назва матеріалу, а про глину на столі кажуть çamur.",
+      "unit": "u2"
+    },
+    {
+      "id": "e12",
+      "type": "gap",
+      "phrase": "c4",
+      "options": [
+        "den",
+        "e",
+        "i"
+      ],
+      "why": "«Де?» — «усередині неї»: için-de.",
+      "unit": "u2"
+    },
+    {
+      "id": "e13",
+      "type": "order",
+      "phrase": "c3",
+      "accept": [
+        "Küçük taneler var bu çamurda"
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e14",
+      "type": "listen",
+      "phrase": "c8",
+      "options": [
+        "У задній кімнаті. Зараз вона холодна.",
+        "На кухні. Зараз вона дуже гаряча."
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e15",
+      "type": "listen",
+      "phrase": "d12",
+      "options": [
+        "Є, на полиці лишилося дві банки.",
+        "Немає, на полиці лише порожні банки."
+      ],
+      "unit": "u2"
+    },
+    {
+      "id": "e16",
+      "type": "type",
+      "phrase": "c7",
+      "unit": "u2"
+    },
+    {
+      "id": "e17",
+      "type": "say",
+      "phrase": "d2",
+      "q": "Ти в крамниці для кераміки. Скажи, що шукаєш поливу.",
+      "unit": "u2"
+    },
+    {
+      "id": "e18",
+      "type": "say",
+      "phrase": "d16",
+      "q": "Продавець питає: «Kaç kilo?» Тобі треба п’ять.",
+      "unit": "u2"
+    },
+    {
+      "id": "e19",
+      "type": "choice",
+      "phrase": "m1",
+      "q": "Навіщо добре місити глину?",
+      "options": [
+        "Щоб у ній не було повітря",
+        "Щоб вона змінила колір",
+        "Щоб вона швидше висохла"
+      ],
+      "optionsLang": "uk",
+      "why": "hava kalmasın — «хай не лишиться повітря».",
+      "unit": "u3"
+    },
+    {
+      "id": "e20",
+      "type": "choice",
+      "phrase": "m5",
+      "q": "Чим розкачують глину на пласт?",
+      "options": [
+        "merdane",
+        "çark",
+        "kulp"
+      ],
+      "why": "merdane — «качалка». çark — «круг», kulp — «вушко».",
+      "unit": "u3"
+    },
+    {
+      "id": "e21",
+      "type": "gap",
+      "phrase": "m6",
+      "options": [
+        "ıyor",
+        "tı",
+        "eceğ"
+      ],
+      "why": "Майбутній час після ı: çalış-acağ-ız.",
+      "unit": "u3"
+    },
+    {
+      "id": "e22",
+      "type": "order",
+      "phrase": "f1",
+      "accept": [
+        "Bir kupa yapmak istiyorum bugün"
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e23",
+      "type": "listen",
+      "phrase": "f4",
+      "options": [
+        "З кришкою чи без?",
+        "Велику чи маленьку?"
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e24",
+      "type": "listen",
+      "phrase": "f10",
+      "options": [
+        "Добре. Не робіть стінки надто товстими.",
+        "Добре. Зробіть дно трохи тоншим."
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e25",
+      "type": "type",
+      "phrase": "m2",
+      "accept": [
+        "Hamur gibi yoğurayım mı"
+      ],
+      "unit": "u3"
+    },
+    {
+      "id": "e26",
+      "type": "say",
+      "phrase": "f2",
+      "q": "Тобі кортить сісти за гончарний круг. Запитай дозволу на сьогодні.",
+      "unit": "u3"
+    },
+    {
+      "id": "e27",
+      "type": "say",
+      "phrase": "f7",
+      "q": "Тебе питають, чи робити вушко. Скажи, що так, і поясни навіщо.",
+      "unit": "u3"
+    },
+    {
+      "id": "e28",
+      "type": "choice",
+      "phrase": "g2",
+      "q": "Чому миска Злати тріснула?",
+      "options": [
+        "Вона зашвидко висохла",
+        "Вона впала з полиці",
+        "Піч була надто гаряча"
+      ],
+      "optionsLang": "uk",
+      "why": "hızlı kurumuş — «швидко висохла».",
+      "unit": "u4"
+    },
+    {
+      "id": "e29",
+      "type": "choice",
+      "phrase": "g6",
+      "q": "Що буде в п’ятницю?",
+      "options": [
+        "Перший випал",
+        "Чаювання з печивом",
+        "Заняття на крузі"
+      ],
+      "optionsLang": "uk",
+      "why": "bisküvi — і «печиво», і назва кераміки після першого випалу. pişirim — «випал».",
+      "unit": "u4"
+    },
+    {
+      "id": "e30",
+      "type": "gap",
+      "phrase": "g3",
+      "options": [
+        "ebilir",
+        "ıyor",
+        "acak"
+      ],
+      "why": "«Чи можемо?» Після ı йде a: yapıştır-abilir miyiz?",
+      "unit": "u4"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "g5",
+      "accept": [
+        "Peki ne zaman pişecek kupam"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "h3",
+      "options": [
+        "Дістали, але вона тріснула.",
+        "Ще ні, але вушко вже готове."
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "h10",
+      "options": [
+        "Звісно, вона вже холодна.",
+        "Ні, вона ще сира."
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e34",
+      "type": "type",
+      "phrase": "h6",
+      "unit": "u4"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "h1",
+      "q": "Ти чекаєш на свою чашку цілий тиждень. Запитай, чи вона вже з печі.",
+      "unit": "u4"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "h7",
+      "q": "Вушко відпало. Не журися: скажи, що буде підставка для олівців.",
+      "unit": "u4"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "i2",
+      "q": "Що насправді ліпить Злата?",
+      "options": [
+        "Слона",
+        "Вазу",
+        "Попільничку"
+      ],
+      "optionsLang": "uk",
+      "why": "vazo değil, fil — «не ваза, а слон».",
+      "unit": "u5"
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "i5",
+      "q": "Скільки Керем ходить на курс?",
+      "options": [
+        "Три місяці",
+        "Три тижні",
+        "Перший день"
+      ],
+      "optionsLang": "uk",
+      "why": "üç aydır — «вже три місяці»: ay — «місяць».",
+      "unit": "u5"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "i7",
+      "options": [
+        "alım",
+        "in",
+        "iyor"
+      ],
+      "why": "«Зробімо?» після e: ver-elim mi?",
+      "unit": "u5"
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "j3",
+      "accept": [
+        "Bir vazo yapıyorum anneme",
+        "Bir vazo anneme yapıyorum"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e41",
+      "type": "listen",
+      "phrase": "i8",
+      "options": [
+        "Влаштуймо. Тільки помий свій пензель!",
+        "Влаштуймо. Тільки не пролий чай на вазу!"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e42",
+      "type": "listen",
+      "phrase": "j6",
+      "options": [
+        "Хвилинку, я мию руки.",
+        "Хвилинку, я шукаю губку."
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e43",
+      "type": "type",
+      "phrase": "j10",
+      "accept": [
+        "Acele etme ben beklerim",
+        "Acele etme bekliyorum"
+      ],
+      "unit": "u5"
+    },
+    {
+      "id": "e44",
+      "type": "say",
+      "phrase": "j2",
+      "q": "Твоя губка десь поділася, а в сусіда по столу є. Попроси.",
+      "unit": "u5"
+    },
+    {
+      "id": "e45",
+      "type": "say",
+      "phrase": "i7",
+      "q": "Усі втомилися. Запропонуй перерву на чай.",
+      "unit": "u5"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "Біля дверей майстерні",
+      "scene": "Ти шукаєш курс кераміки. Двері відчинила викладачка.",
+      "partner": "Філіз",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b2",
+              "next": "n3"
+            },
+            {
+              "phrase": "b3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Ні, курс на другому поверсі."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b4",
+              "next": "n6"
+            },
+            {
+              "phrase": "b5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b8",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b6",
+              "next": null
+            },
+            {
+              "phrase": "b7",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "На жаль, ми вже зачиняємося."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b10",
+              "next": null
+            },
+            {
+              "phrase": "b11",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Заняття сьогодні не буде."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "Крамниця матеріалів",
+      "scene": "Тобі потрібна глина або полива. Вибери, по що ти сьогодні.",
+      "partner": "Продавець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            },
+            {
+              "phrase": "d2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d3",
+              "next": "n4"
+            },
+            {
+              "phrase": "d4",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Немає. Приходьте завтра."
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d8",
+              "next": "n7"
+            },
+            {
+              "phrase": "d12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Для миски чи для вази?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d7",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d14",
+              "next": "n10"
+            },
+            {
+              "phrase": "d15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. У вас є піч удома?"
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d10",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d12",
+              "next": null
+            },
+            {
+              "phrase": "d13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Є, але лише зелена."
+          ]
+        },
+        "n10": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d16",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u3",
+      "level": "A2",
+      "title": "Що ліпимо сьогодні?",
+      "scene": "Викладачка питає про твої плани на заняття.",
+      "partner": "Філіз",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f1",
+              "next": "n2"
+            },
+            {
+              "phrase": "f2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f3",
+              "next": "n4"
+            },
+            {
+              "phrase": "f4",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Для кого ця чашка?"
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f12",
+              "next": null
+            },
+            {
+              "phrase": "f13",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Ні, круг сьогодні зламався."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f5",
+              "next": "n7"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f7",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "f10",
+              "next": null
+            },
+            {
+              "phrase": "f11",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. Поливу виберемо завтра."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "f14",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl4",
+      "unit": "u4",
+      "level": "A2",
+      "title": "Після випалу",
+      "scene": "Учора був випал. Час забирати свою чашку.",
+      "partner": "Філіз",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h2",
+              "next": "n3"
+            },
+            {
+              "phrase": "h3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Ні, випал буде завтра."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h6",
+              "next": "n7"
+            },
+            {
+              "phrase": "h7",
+              "next": "n8"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h10",
+              "next": null
+            },
+            {
+              "phrase": "h11",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ні, спершу її треба пофарбувати."
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h12",
+              "next": null
+            },
+            {
+              "phrase": "h13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Так, але це коштує дорого."
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h14",
+              "next": null
+            },
+            {
+              "phrase": "h11",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Не треба, їх у нас забагато."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl5",
+      "unit": "u5",
+      "level": "A2",
+      "title": "Сусід по столу",
+      "scene": "Керем ліпить поруч. Заговори про його роботу або попроси губку.",
+      "partner": "Керем",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j1",
+              "next": "n2"
+            },
+            {
+              "phrase": "j2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j3",
+              "next": "n4"
+            },
+            {
+              "phrase": "j4",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Нічого особливого, просто відпочиваю."
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j5",
+              "next": "n6"
+            },
+            {
+              "phrase": "j6",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Вона не моя, запитай у Філіз."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j7",
+              "next": "n8"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j8",
+              "next": "n9"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "i7",
+              "next": "n10"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "j10",
+              "next": null
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j11",
+              "next": null
+            },
+            {
+              "phrase": "j12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Без кольору. Мама любить білий."
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j13",
+              "next": null
+            },
+            {
+              "phrase": "j14",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ні, це буде глечик."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "j15",
+              "next": null
+            },
+            {
+              "phrase": "j16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ні, я не п’ю чаю."
+          ]
+        }
+      }
+    }
+  ],
+  "phrasebook": [
+    "b1",
+    "f2",
+    "m6",
+    "j2",
+    "h1",
+    "c7",
+    "d1",
+    "i7"
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "title": "Перша миска",
+      "scene": "Злата ліпить миску. Чи не миску?",
+      "level": "A1",
+      "after": [
+        "u1",
+        "u2"
+      ],
+      "text": [
+        [
+          "st1p1",
+          "st1p2",
+          "st1p3"
+        ],
+        [
+          "st1p4",
+          "st1p5",
+          "st1p6"
+        ],
+        [
+          "st1p7",
+          "st1p8",
+          "st1p9",
+          "st1p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Що Злата хотіла зробити?",
+          "options": [
+            "Миску",
+            "Чашку",
+            "Капелюшок"
+          ]
+        },
+        {
+          "q": "Якою вийшла річ?",
+          "options": [
+            "Маленькою і кривою",
+            "Великою і важкою",
+            "Синьою і рівною"
+          ]
+        },
+        {
+          "q": "Що побачила на фото мама?",
+          "options": [
+            "Капелюшок",
+            "Миску",
+            "Тарілку"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "title": "Ваза для друга",
+      "scene": "Керем ліпить подарунок, а глина має власну думку.",
+      "level": "A2",
+      "after": [
+        "u3",
+        "u4",
+        "u5"
+      ],
+      "text": [
+        [
+          "st2p1",
+          "st2p2",
+          "st2p3"
+        ],
+        [
+          "st2p4",
+          "st2p5",
+          "st2p6"
+        ],
+        [
+          "st2p7",
+          "st2p8",
+          "st2p9",
+          "st2p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Навіщо Керем приліпив вухо?",
+          "options": [
+            "Щоб закрити тріщину",
+            "Щоб зробити ручку",
+            "Так попросив друг"
+          ]
+        },
+        {
+          "q": "Якого кольору слон?",
+          "options": [
+            "Синього",
+            "Зеленого",
+            "Білого"
+          ]
+        },
+        {
+          "q": "Чого друг так і не дізнався?",
+          "options": [
+            "Що слон мав бути вазою",
+            "Що слон тріснув у печі",
+            "Що слон купований"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -13,10 +13,10 @@ const CARD_SECONDS = 9; // з запасом: межу однаково трим
 
 export const cardLimit = (minutes) => Math.floor((PLANS[minutes].cards * 60) / CARD_SECONDS);
 
-// pool: [{ref, est, last, wrong, fresh}]. Спершу вправи до щойно вивченого, далі
+// pool: [{ref, est, last, wrong, fresh, first}]. Спершу щойно відкрита історія, потім вправи до щойно вивченого, далі
 // ті, де була помилка, далі ще не роблені, далі найдавніші.
 export function pickItems(pool, minutes, rng = Math.random) {
-  const rank = (x) => (x.fresh ? 0 : x.wrong ? 1 : x.last ? 3 : 2);
+  const rank = (x) => (x.first ? -1 : x.fresh ? 0 : x.wrong ? 1 : x.last ? 3 : 2);
   const sorted = shuffle(pool, rng).sort((a, b) => rank(a) - rank(b) || (a.last ?? 0) - (b.last ?? 0));
   const out = [];
   let left = minutes * 60 * 1.4;

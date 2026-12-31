@@ -8,6 +8,7 @@ import { state } from '../state.js';
 import { header, wordRow, phraseRow, STATUS_NAMES } from '../parts.js';
 import { loadProgress, saveProfile, levelName, isKnown, progressRow } from '../profiles.js';
 import { CHECKABLE } from '../exercises.js';
+import { goals, isOpen } from '../mastery.js';
 import { go } from '../router.js';
 
 export async function topics() {
@@ -16,7 +17,7 @@ export async function topics() {
   const idx = C.getIndex();
   const row = (e) => {
     const done = Object.keys(progress.unit).filter((r) => r.startsWith(`${e.id}/`)).length;
-    const status = !e.file ? t('готується') : isKnown(progress.block[e.id]) ? STATUS_NAMES.known : done ? t('пройдено частин: {n}', { n: done }) : '';
+    const status = !e.file ? t('готується') : isKnown(progress.block[e.id]) ? STATUS_NAMES.known : progress.mastered[e.id]?.level === p.level ? t('опановано') : done ? t('пройдено частин: {n}', { n: done }) : '';
     return h('a.list-row', { href: `#/pack/${e.id}`, class: e.file ? '' : 'soon' }, h('span', h('b', e.code ? `${e.code}  ${e.title}` : e.title), h('small', e.about)), h('span.status', status), icon('next'));
   };
   const mine = idx.topics.filter((t) => p.topics.includes(t.id));
@@ -55,6 +56,7 @@ export async function pack(id) {
         await db.put('progress', progressRow(p.id, 'block', id, { grammar: 'new', words: 'new', listening: 'new', source: 'manual', at: Date.now() }));
         go(`pack/${id}`);
       }) : checks >= S.CHECK_SIZE && btn('quiet', t('Уже знаю: перевірка з 5 запитань'), () => launch(() => S.createCheck(p, id)))),
+    progressTo(goals(pk, progress, p.level), p.level),
     h('h2', t('Частини')),
     h('div.list', pk.units.map((u) => h('button.list-row', {
       type: 'button',
@@ -62,9 +64,20 @@ export async function pack(id) {
     }, h('span', h('b', u.title), h('small', u.scene ?? '')), h('span.status', progress.unit[u.ref] ? t('пройдено') : levelName(u.level ?? e.level)), icon('next')))),
     pk.dialogues.length > 0 && [h('h2', t('Розмови')), h('div.list', pk.dialogues.map((d) => h('button.list-row', { type: 'button', onclick: () => launch(() => S.createPractice(p, [d.ref], d.title)) },
       h('span', h('b', d.title), h('small', d.scene)), h('span.status', levelName(d.level ?? e.level)), icon('next'))))],
+    pk.stories.length > 0 && [h('h2', t('Історії')), h('p.note', t('Цілий текст зі слів і фраз, які вже були в частинах.')), h('div.list', pk.stories.map((s) => h('button.list-row', { type: 'button', onclick: () => launch(() => S.createPractice(p, [s.ref], s.title)) },
+      h('span', h('b', s.title), h('small', isOpen(s, progress) ? s.scene : t('Краще після частин: {list}', { list: s.after.map((u) => pk.units.findIndex((x) => x.id === u) + 1).join(', ') }))), h('span.status', progress.story[s.ref] ? t('прочитано') : levelName(s.level)), icon('next'))))],
     pk.rules.length > 0 && [h('h2', t('Граматика')), h('div.list', pk.rules.map((r) => h('a.list-row', { href: `#/rule/${r.ref}` }, h('span', h('b', r.title)), icon('next'))))],
     pk.phrasebook?.length > 0 && [h('h2', t('Фрази напохваті')), pk.phrasebook.map((x) => phraseRow(pk.phrases[x]))],
     h('h2', t('Слова')), Object.values(pk.words).map(wordRow));
+}
+
+// Що лишилося, щоб сказати «цю тему я знаю».
+function progressTo(g, level) {
+  const rows = [['units', t('Частини')], ['exercises', t('Вправи без помилок')], ['dialogues', t('Розмови')], ['stories', t('Історії')]].filter(([k]) => g[k].need);
+  return h('section.goals',
+    h('h2', g.mastered ? t('Опановано на рівні {level}', { level: levelName(level) }) : t('До «опановано» на рівні {level}', { level: levelName(level) })),
+    rows.map(([k, name]) => h('div.goal', h('span', name), h('span.status', t('{a} з {b}', { a: g[k].done, b: g[k].need })), h('div.progress', h('i', { style: `width:${(g[k].done / g[k].need) * 100}%` })))),
+    !g.mastered && h('p.note', t('Лишилося приблизно уроків по 20 хвилин: {n}.', { n: g.lessons })));
 }
 
 // Окрема частина поза уроком: історія, потім її вправи.

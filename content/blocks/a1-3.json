@@ -1,0 +1,2319 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Alo, Tolga! Ne yapıyorsun?",
+      "uk": "Алло, Толґо! Що робиш?",
+      "reviewed": false,
+      "mark": "Alo, Tolga! Ne yap{ıyor:1}{sun:3}?",
+      "gap": "Alo, Tolga! Ne yap{ıyor}sun?"
+    },
+    "p2": {
+      "tr": "Kahvaltı hazırlıyorum.",
+      "uk": "Готую сніданок.",
+      "reviewed": false,
+      "mark": "Kahvaltı hazırl{ıyor:1}{um:3}.",
+      "gap": "Kahvaltı hazırlıyor{um}."
+    },
+    "p3": {
+      "tr": "Harika! Çocuklar ne yapıyor?",
+      "uk": "Чудово! А що роблять діти?",
+      "reviewed": false,
+      "mark": "Harika! Çocuklar ne yap{ıyor:1}?"
+    },
+    "p4": {
+      "tr": "Ece süt içiyor, Can kitap okuyor.",
+      "uk": "Едже п’є молоко, Джан читає книжку.",
+      "reviewed": false,
+      "mark": "Ece süt iç{iyor:1}, Can kitap oku{yor:1}.",
+      "gap": "Ece süt iç{iyor}, Can kitap okuyor."
+    },
+    "p5": {
+      "tr": "Köpek nerede?",
+      "uk": "А де собака?",
+      "reviewed": false
+    },
+    "p6": {
+      "tr": "Köpek mutfakta. Peynir yiyor!",
+      "uk": "Собака в кухні. Їсть сир!",
+      "reviewed": false,
+      "mark": "Köpek mutfakta. Peynir y{iyor:1}!"
+    },
+    "p7": {
+      "tr": "Peynir mi? Sen ne yapıyorsun?",
+      "uk": "Сир? А ти що робиш?",
+      "reviewed": false,
+      "mark": "Peynir mi? Sen ne yap{ıyor:1}{sun:3}?"
+    },
+    "p8": {
+      "tr": "Ben gülüyorum!",
+      "uk": "А я сміюся!",
+      "reviewed": false,
+      "mark": "Ben gül{üyor:1}{um:3}!",
+      "gap": "Ben gül{üyor}um!"
+    },
+    "x1": {
+      "tr": "Burada bekliyoruz.",
+      "uk": "Ми чекаємо тут.",
+      "reviewed": false,
+      "mark": "Burada bekl{iyor:1}{uz:3}.",
+      "gap": "Burada bekliyor{uz}."
+    },
+    "x2": {
+      "tr": "Türkçe konuşuyor musunuz?",
+      "uk": "Ви говорите турецькою?",
+      "reviewed": false,
+      "mark": "Türkçe konuş{uyor:1} mu{sunuz:3}?",
+      "gap": "Türkçe konuş{uyor} musunuz?"
+    },
+    "s1": {
+      "tr": "Baran, uyuyor musun?",
+      "uk": "Баране, ти спиш?",
+      "reviewed": false,
+      "mark": "Baran, uyu{yor:1} mu{sun:3}?"
+    },
+    "s2": {
+      "tr": "Hayır, uyumuyorum.",
+      "uk": "Ні, не сплю.",
+      "reviewed": false,
+      "mark": "Hayır, uyu{mu:2}{yor:1}{um:3}.",
+      "gap": "Hayır, uyu{mu}yorum."
+    },
+    "s3": {
+      "tr": "Çalışıyor musun?",
+      "uk": "Працюєш?",
+      "reviewed": false,
+      "mark": "Çalış{ıyor:1} mu{sun:3}?"
+    },
+    "s4": {
+      "tr": "Çalışmıyorum, film izliyorum.",
+      "uk": "Не працюю, дивлюся фільм.",
+      "reviewed": false,
+      "mark": "Çalış{mı:2}{yor:1}{um:3}, film izl{iyor:1}{um:3}.",
+      "gap": "Çalış{mı}yorum, film izliyorum."
+    },
+    "s5": {
+      "tr": "Film güzel mi?",
+      "uk": "Гарний фільм?",
+      "reviewed": false
+    },
+    "s6": {
+      "tr": "Bilmiyorum. Film Fransızca, anlamıyorum!",
+      "uk": "Не знаю. Він французькою, я не розумію!",
+      "reviewed": false,
+      "mark": "Bil{mi:2}{yor:1}{um:3}. Film Fransızca, anla{mı:2}{yor:1}{um:3}!",
+      "gap": "Bil{mi}yorum. Film Fransızca, anlamıyorum!"
+    },
+    "s7": {
+      "tr": "Peki, neden uyumuyorsun?",
+      "uk": "Гаразд, а чому ти не спиш?",
+      "reviewed": false,
+      "mark": "Peki, neden uyu{mu:2}{yor:1}{sun:3}?"
+    },
+    "s8": {
+      "tr": "Çünkü sen mesaj yazıyorsun!",
+      "uk": "Бо ти пишеш мені повідомлення!",
+      "reviewed": false,
+      "mark": "Çünkü sen mesaj yaz{ıyor:1}{sun:3}!",
+      "gap": "Çünkü sen mesaj yazıyor{sun}!"
+    },
+    "y1": {
+      "tr": "Kedi balık yemiyor.",
+      "uk": "Кішка не їсть рибу.",
+      "reviewed": false,
+      "mark": "Kedi balık ye{mi:2}{yor:1}.",
+      "gap": "Kedi balık ye{mi}yor."
+    },
+    "y2": {
+      "tr": "Gülmüyoruz.",
+      "uk": "Ми не сміємося.",
+      "reviewed": false,
+      "mark": "Gül{mü:2}{yor:1}{uz:3}.",
+      "gap": "Gül{mü}yoruz."
+    },
+    "t1": {
+      "tr": "Baran, saat kaç?",
+      "uk": "Баране, котра година?",
+      "reviewed": false
+    },
+    "t2": {
+      "tr": "Saat iki.",
+      "uk": "Друга година.",
+      "reviewed": false,
+      "mark": "Saat {iki:1}."
+    },
+    "t3": {
+      "tr": "Ders saat kaçta başlıyor?",
+      "uk": "А о котрій починається урок?",
+      "reviewed": false,
+      "mark": "Ders saat kaç{ta:1} başlıyor?",
+      "gap": "Ders saat kaç{ta} başlıyor?"
+    },
+    "t4": {
+      "tr": "Saat üçte başlıyor.",
+      "uk": "Починається о третій.",
+      "reviewed": false,
+      "mark": "Saat üç{te:1} başlıyor.",
+      "gap": "Saat üç{te} başlıyor."
+    },
+    "t5": {
+      "tr": "Otobüs kaçta geliyor?",
+      "uk": "О котрій приїжджає автобус?",
+      "reviewed": false,
+      "mark": "Otobüs kaç{ta:1} geliyor?"
+    },
+    "t6": {
+      "tr": "İki buçukta geliyor.",
+      "uk": "Приїжджає о пів на третю.",
+      "reviewed": false,
+      "mark": "İki buçuk{ta:1} geliyor.",
+      "gap": "İki buçuk{ta} geliyor."
+    },
+    "t7": {
+      "tr": "Baran, bu saat çalışmıyor!",
+      "uk": "Баране, цей годинник не працює!",
+      "reviewed": false
+    },
+    "t8": {
+      "tr": "Eyvah! Saat üç! Ders başlıyor!",
+      "uk": "Ой, лишенько! Уже третя! Урок починається!",
+      "reviewed": false,
+      "mark": "Eyvah! Saat {üç:1}! Ders başlıyor!"
+    },
+    "z1": {
+      "tr": "Saat yedi buçuk.",
+      "uk": "Пів на восьму.",
+      "reviewed": false,
+      "mark": "Saat yedi {buçuk:1}.",
+      "gap": "Saat yedi {buçuk}."
+    },
+    "z2": {
+      "tr": "Kafe dokuzda açılıyor.",
+      "uk": "Кафе відчиняється о дев’ятій.",
+      "reviewed": false,
+      "mark": "Kafe dokuz{da:1} açılıyor.",
+      "gap": "Kafe dokuz{da} açılıyor."
+    },
+    "m1": {
+      "tr": "Baba, saat kaç?",
+      "uk": "Тату, котра година?",
+      "reviewed": false
+    },
+    "m2": {
+      "tr": "Saat altı. Neden uyumuyorsun?",
+      "uk": "Шоста. Чому ти не спиш?",
+      "reviewed": false,
+      "mark": "Saat altı. Neden uyu{mu:2}{yor:1}{sun:3}?",
+      "gap": "Saat altı. Neden uyu{mu}yorsun?"
+    },
+    "m3": {
+      "tr": "Okul saat kaçta başlıyor?",
+      "uk": "О котрій починається школа?",
+      "reviewed": false,
+      "mark": "Okul saat kaç{ta:1} başl{ıyor:1}?"
+    },
+    "m4": {
+      "tr": "Dokuzda başlıyor.",
+      "uk": "Починається о дев’ятій.",
+      "reviewed": false,
+      "mark": "Dokuz{da:1} başl{ıyor:1}.",
+      "gap": "Dokuz{da} başlıyor."
+    },
+    "m5": {
+      "tr": "Ben hazırım. Çanta da hazır!",
+      "uk": "Я готова. І рюкзак готовий!",
+      "reviewed": false
+    },
+    "m6": {
+      "tr": "Ama bugün pazar, Ece. Öğretmenler çalışmıyor!",
+      "uk": "Але ж сьогодні неділя, Едже. Учителі не працюють!",
+      "reviewed": false,
+      "mark": "Ama bugün pazar, Ece. Öğretmenler çalış{mı:2}{yor:1}!",
+      "gap": "Ama bugün pazar, Ece. Öğretmenler çalış{mı}yor!"
+    },
+    "m7": {
+      "tr": "Aa! Peki, biz ne yapıyoruz?",
+      "uk": "Ой! А що ж ми робимо?",
+      "reviewed": false,
+      "mark": "Aa! Peki, biz ne yap{ıyor:1}{uz:3}?",
+      "gap": "Aa! Peki, biz ne yapıyor{uz}?"
+    },
+    "m8": {
+      "tr": "Ben uyuyorum. Sen de uyuyorsun!",
+      "uk": "Я сплю. І ти теж спиш!",
+      "reviewed": false,
+      "mark": "Ben uyu{yor:1}{um:3}. Sen de uyu{yor:1}{sun:3}!"
+    },
+    "a1": {
+      "tr": "Selam! Ne yapıyorsun?",
+      "uk": "Привіт! Що робиш?",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Selam! Çalışıyor musun?",
+      "uk": "Привіт! Працюєш?",
+      "reviewed": false
+    },
+    "a3": {
+      "tr": "Kitap okuyorum.",
+      "uk": "Читаю книжку.",
+      "reviewed": false
+    },
+    "a4": {
+      "tr": "Yemek yapıyorum.",
+      "uk": "Готую їсти.",
+      "reviewed": false
+    },
+    "a5": {
+      "tr": "Evet, çalışıyorum.",
+      "uk": "Так, працюю.",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Hayır, dinleniyorum.",
+      "uk": "Ні, відпочиваю.",
+      "reviewed": false
+    },
+    "a7": {
+      "tr": "Ben kahve içiyorum. Müzik dinliyor musun?",
+      "uk": "А я п’ю каву. Слухаєш музику?",
+      "reviewed": false
+    },
+    "a8": {
+      "tr": "Ben dizi izliyorum. Sen de izliyor musun?",
+      "uk": "А я дивлюся серіал. Ти теж дивишся?",
+      "reviewed": false
+    },
+    "a9": {
+      "tr": "Evet, dinliyorum.",
+      "uk": "Так, слухаю.",
+      "reviewed": false
+    },
+    "a10": {
+      "tr": "Hayır, dinlemiyorum.",
+      "uk": "Ні, не слухаю.",
+      "reviewed": false,
+      "mark": "Hayır, dinle{mi:2}{yor:1}{um:3}."
+    },
+    "a11": {
+      "tr": "Evet, ben de izliyorum.",
+      "uk": "Так, я теж дивлюся.",
+      "reviewed": false
+    },
+    "a12": {
+      "tr": "Hayır, izlemiyorum.",
+      "uk": "Ні, не дивлюся.",
+      "reviewed": false,
+      "mark": "Hayır, izle{mi:2}{yor:1}{um:3}."
+    },
+    "a13": {
+      "tr": "Anladım. Yarın geliyor musun?",
+      "uk": "Зрозуміло. Завтра прийдеш?",
+      "reviewed": false
+    },
+    "a14": {
+      "tr": "Anladım. Yarın çalışıyor musun?",
+      "uk": "Зрозуміло. Завтра працюєш?",
+      "reviewed": false
+    },
+    "a15": {
+      "tr": "Evet, geliyorum.",
+      "uk": "Так, прийду.",
+      "reviewed": false
+    },
+    "a16": {
+      "tr": "Hayır, gelmiyorum.",
+      "uk": "Ні, не прийду.",
+      "reviewed": false
+    },
+    "a17": {
+      "tr": "Evet, yarın çalışıyorum.",
+      "uk": "Так, завтра працюю.",
+      "reviewed": false
+    },
+    "a18": {
+      "tr": "Hayır, yarın çalışmıyorum.",
+      "uk": "Ні, завтра не працюю.",
+      "reviewed": false
+    },
+    "a19": {
+      "tr": "Tamam, görüşürüz!",
+      "uk": "Добре, до зустрічі!",
+      "reviewed": false
+    },
+    "a20": {
+      "tr": "Tamam. İyi akşamlar!",
+      "uk": "Добре. Гарного вечора!",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "İyi günler! Vapur saat kaçta kalkıyor?",
+      "uk": "Доброго дня! О котрій відходить пором?",
+      "reviewed": false
+    },
+    "b2": {
+      "tr": "Saat üçte kalkıyor.",
+      "uk": "Відходить о третій.",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Üç buçukta kalkıyor.",
+      "uk": "Відходить о пів на четверту.",
+      "reviewed": false,
+      "mark": "Üç buçuk{ta:1} kalkıyor."
+    },
+    "b4": {
+      "tr": "Bugün vapur yok. Yarın saat onda var.",
+      "uk": "Сьогодні порома немає. Завтра є о десятій.",
+      "reviewed": false
+    },
+    "b5": {
+      "tr": "Şimdi saat kaç?",
+      "uk": "А котра зараз година?",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Saat iki buçuk.",
+      "uk": "Пів на третю.",
+      "reviewed": false
+    },
+    "b7": {
+      "tr": "Tamam, bekliyorum. Kafe açık mı?",
+      "uk": "Добре, я зачекаю. Кафе відчинене?",
+      "reviewed": false
+    },
+    "b8": {
+      "tr": "Peki, otobüs saat kaçta kalkıyor?",
+      "uk": "Гаразд, а о котрій відходить автобус?",
+      "reviewed": false
+    },
+    "b9": {
+      "tr": "Evet, açık. Şurada.",
+      "uk": "Так, відчинене. Он там.",
+      "reviewed": false
+    },
+    "b10": {
+      "tr": "Maalesef, bugün kapalı.",
+      "uk": "На жаль, сьогодні зачинене.",
+      "reviewed": false
+    },
+    "b11": {
+      "tr": "Otobüs saat dörtte kalkıyor.",
+      "uk": "Автобус відходить о четвертій.",
+      "reviewed": false
+    },
+    "b12": {
+      "tr": "Otobüs beş buçukta kalkıyor.",
+      "uk": "Автобус відходить о пів на шосту.",
+      "reviewed": false
+    },
+    "b13": {
+      "tr": "Anladım, teşekkürler. İyi günler!",
+      "uk": "Зрозуміло, дякую. Гарного дня!",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Sabah saat kaçta kalkıyorsun?",
+      "uk": "О котрій ти встаєш уранці?",
+      "reviewed": false
+    },
+    "c2": {
+      "tr": "Akşam saat kaçta yatıyorsun?",
+      "uk": "О котрій ти лягаєш увечері?",
+      "reviewed": false
+    },
+    "c3": {
+      "tr": "Yedide kalkıyorum.",
+      "uk": "Встаю о сьомій.",
+      "reviewed": false
+    },
+    "c4": {
+      "tr": "Dokuz buçukta kalkıyorum.",
+      "uk": "Встаю о пів на десяту.",
+      "reviewed": false
+    },
+    "c5": {
+      "tr": "Saat on birde yatıyorum.",
+      "uk": "Лягаю об одинадцятій.",
+      "reviewed": false
+    },
+    "c6": {
+      "tr": "Çok geç yatıyorum.",
+      "uk": "Лягаю дуже пізно.",
+      "reviewed": false
+    },
+    "c7": {
+      "tr": "Anladım. Kahvaltı yapıyor musun?",
+      "uk": "Зрозуміло. А снідаєш?",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Anladım. Spor yapıyor musun?",
+      "uk": "Зрозуміло. А спортом займаєшся?",
+      "reviewed": false
+    },
+    "c9": {
+      "tr": "Evet, evde kahvaltı yapıyorum.",
+      "uk": "Так, снідаю вдома.",
+      "reviewed": false
+    },
+    "c10": {
+      "tr": "Hayır, sadece kahve içiyorum.",
+      "uk": "Ні, тільки п’ю каву.",
+      "reviewed": false
+    },
+    "c11": {
+      "tr": "Evet, parkta koşuyorum.",
+      "uk": "Так, бігаю в парку.",
+      "reviewed": false
+    },
+    "c12": {
+      "tr": "Hayır, spor yapmıyorum.",
+      "uk": "Ні, спортом не займаюся.",
+      "reviewed": false
+    },
+    "c13": {
+      "tr": "Ben de! Pazar günü ne yapıyorsun?",
+      "uk": "Я теж! А що робиш у неділю?",
+      "reviewed": false
+    },
+    "c14": {
+      "tr": "Tamam. Pazar günü çalışıyor musun?",
+      "uk": "Ясно. А в неділю працюєш?",
+      "reviewed": false
+    },
+    "c15": {
+      "tr": "Evde dinleniyorum.",
+      "uk": "Відпочиваю вдома.",
+      "reviewed": false
+    },
+    "c16": {
+      "tr": "Bazen çalışıyorum.",
+      "uk": "Інколи працюю.",
+      "reviewed": false
+    },
+    "c17": {
+      "tr": "Hayır, pazar günü çalışmıyorum.",
+      "uk": "Ні, у неділю не працюю.",
+      "reviewed": false
+    },
+    "c18": {
+      "tr": "Anladım. Yarın görüşürüz!",
+      "uk": "Зрозуміло. До завтра!",
+      "reviewed": false
+    },
+    "c19": {
+      "tr": "Aa, ders başlıyor! Görüşürüz!",
+      "uk": "О, урок починається! До зустрічі!",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "kahvaltı",
+      "uk": "сніданок",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "hazırlamak",
+      "uk": "готувати, підготувати",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "içmek",
+      "uk": "пити",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "okumak",
+      "uk": "читати",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "köpek",
+      "uk": "собака",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "yemek",
+      "uk": "їсти; їжа",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "gülmek",
+      "uk": "сміятися",
+      "phrase": "p8",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "beklemek",
+      "uk": "чекати",
+      "phrase": "x1",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "uyumak",
+      "uk": "спати",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "çalışmak",
+      "uk": "працювати",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "izlemek",
+      "uk": "дивитися",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "bilmek",
+      "uk": "знати",
+      "phrase": "s6",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "anlamak",
+      "uk": "розуміти",
+      "phrase": "s6",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "neden",
+      "uk": "чому",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "yazmak",
+      "uk": "писати",
+      "phrase": "s8",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "saat",
+      "uk": "година; годинник",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "ders",
+      "uk": "урок",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "başlamak",
+      "uk": "починати, починатися",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "otobüs",
+      "uk": "автобус",
+      "phrase": "t5",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "gelmek",
+      "uk": "приходити, приїжджати",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "buçuk",
+      "uk": "половина (після числа)",
+      "phrase": "z1",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "vapur",
+      "uk": "пором",
+      "phrase": "b1",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "bugün",
+      "uk": "сьогодні",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "pazar",
+      "uk": "неділя; базар",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "kalkmak",
+      "uk": "вставати; відходити",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "yatmak",
+      "uk": "лягати, лежати",
+      "phrase": "c5",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "dinlenmek",
+      "uk": "відпочивати",
+      "phrase": "c15",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "yarın",
+      "uk": "завтра",
+      "phrase": "a14",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Ранок без мами",
+      "level": "A1",
+      "scene": "Дефне у відрядженні й телефонує додому. Толґа сам із дітьми та собакою.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p2",
+        "p4",
+        "p8"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Дефне",
+          "phrase": "p1"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "p2"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "p3"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "p4"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "p5"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "p6"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "p7"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "p8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Не спиться",
+      "level": "A1",
+      "scene": "Північ. Джерен пише Баранові повідомлення.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "words": [
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15"
+      ],
+      "lines": [
+        {
+          "who": "Джерен",
+          "phrase": "s1"
+        },
+        {
+          "who": "Баран",
+          "phrase": "s2"
+        },
+        {
+          "who": "Джерен",
+          "phrase": "s3"
+        },
+        {
+          "who": "Баран",
+          "phrase": "s4"
+        },
+        {
+          "who": "Джерен",
+          "phrase": "s5"
+        },
+        {
+          "who": "Баран",
+          "phrase": "s6"
+        },
+        {
+          "who": "Джерен",
+          "phrase": "s7"
+        },
+        {
+          "who": "Баран",
+          "phrase": "s8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Котра година?",
+      "level": "A1",
+      "scene": "Джерен і Баран збираються на урок. Баран дивиться на старий настінний годинник.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t2",
+        "t4",
+        "t6"
+      ],
+      "words": [
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22"
+      ],
+      "lines": [
+        {
+          "who": "Джерен",
+          "phrase": "t1"
+        },
+        {
+          "who": "Баран",
+          "phrase": "t2"
+        },
+        {
+          "who": "Джерен",
+          "phrase": "t3"
+        },
+        {
+          "who": "Баран",
+          "phrase": "t4"
+        },
+        {
+          "who": "Джерен",
+          "phrase": "t5"
+        },
+        {
+          "who": "Баран",
+          "phrase": "t6"
+        },
+        {
+          "who": "Джерен",
+          "phrase": "t7"
+        },
+        {
+          "who": "Баран",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Шоста ранку",
+      "level": "A1",
+      "scene": "Едже вже одягнена й стоїть біля татового ліжка. Тут усе разом: дії, заперечення й година.",
+      "minutes": 3,
+      "words": [
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28"
+      ],
+      "lines": [
+        {
+          "who": "Едже",
+          "phrase": "m1"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "m2"
+        },
+        {
+          "who": "Едже",
+          "phrase": "m3"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "m4"
+        },
+        {
+          "who": "Едже",
+          "phrase": "m5"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "m6"
+        },
+        {
+          "who": "Едже",
+          "phrase": "m7"
+        },
+        {
+          "who": "Толґа",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Що зараз відбувається? Теперішній час -(I)yor",
+      "suffixes": [
+        "-(I)yor",
+        "-iyor",
+        "-ıyor",
+        "-uyor",
+        "-üyor"
+      ],
+      "keywords": [
+        "теперішній час",
+        "зараз",
+        "дієслово",
+        "şimdiki zaman",
+        "yapıyorum"
+      ],
+      "short": "Відкинь від дієслова -mek / -mak, додай -(I)yor і закінчення особи: gel-iyor-um — «я приходжу».",
+      "gist": "Суфікс -(I)yor показує, що дія триває зараз або є частиною теперішнього життя. Частина -yor ніколи не змінюється, а голосна перед нею підлаштовується під основу: i, ı, u або ü.",
+      "formula": [
+        "gel{iyor:1}{um:3}",
+        "yap{ıyor:1}{sun:3}",
+        "oku{yor:1}",
+        "bekl{iyor:1}{uz:3}"
+      ],
+      "formulaNote": "geliyorum — я приходжу, yapıyorsun — ти робиш, okuyor — він / вона читає, bekliyoruz — ми чекаємо.",
+      "tables": [
+        {
+          "caption": "Яка голосна",
+          "head": [
+            "Остання голосна",
+            "Дієслово",
+            "Він / вона"
+          ],
+          "rows": [
+            [
+              "e, i",
+              "gelmek, içmek",
+              "gel{iyor:1}, iç{iyor:1}"
+            ],
+            [
+              "a, ı",
+              "yapmak, çalışmak",
+              "yap{ıyor:1}, çalış{ıyor:1}"
+            ],
+            [
+              "o, u",
+              "koşmak, okumak",
+              "koş{uyor:1}, oku{yor:1}"
+            ],
+            [
+              "ö, ü",
+              "görmek, gülmek",
+              "gör{üyor:1}, gül{üyor:1}"
+            ],
+            [
+              "основа на -e",
+              "beklemek, izlemek",
+              "bekl{iyor:1}, izl{iyor:1}"
+            ],
+            [
+              "основа на -a",
+              "başlamak, hazırlamak",
+              "başl{ıyor:1}, hazırl{ıyor:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Хто робить",
+          "head": [
+            "Хто",
+            "yapmak",
+            "Питання"
+          ],
+          "rows": [
+            [
+              "ben",
+              "yap{ıyor:1}{um:3}",
+              "yap{ıyor:1} mu{yum:3}?"
+            ],
+            [
+              "sen",
+              "yap{ıyor:1}{sun:3}",
+              "yap{ıyor:1} mu{sun:3}?"
+            ],
+            [
+              "o",
+              "yap{ıyor:1}",
+              "yap{ıyor:1} mu?"
+            ],
+            [
+              "biz",
+              "yap{ıyor:1}{uz:3}",
+              "yap{ıyor:1} mu{yuz:3}?"
+            ],
+            [
+              "siz",
+              "yap{ıyor:1}{sunuz:3}",
+              "yap{ıyor:1} mu{sunuz:3}?"
+            ],
+            [
+              "onlar",
+              "yap{ıyor:1}{lar:3}",
+              "yap{ıyor:1}{lar:3} mı?"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "gitmek: gid{iyor:1}, t стає d",
+        "etmek: ed{iyor:1}",
+        "yemek: y{iyor:1}",
+        "demek: d{iyor:1}"
+      ],
+      "examples": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p6",
+        "p8",
+        "x1",
+        "x2"
+      ],
+      "confused": [
+        {
+          "text": "З прикметником або професією -(I)yor не потрібне: Yorgunum — «я без сил».",
+          "rule": "a1-1/r2"
+        },
+        {
+          "text": "Заперечення стоїть перед -yor: yapmıyorum.",
+          "rule": "a1-3/r2"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "«Не роблю»: заперечення -mIyor",
+      "suffixes": [
+        "-mIyor",
+        "-miyor",
+        "-mıyor",
+        "-muyor",
+        "-müyor"
+      ],
+      "keywords": [
+        "заперечення",
+        "не",
+        "olumsuz",
+        "теперішній час",
+        "bilmiyorum"
+      ],
+      "short": "Щоб сказати «не роблю», постав перед -yor суфікс -mi, -mı, -mu або -mü: çalış-mı-yor-um.",
+      "gist": "Заперечення сидить усередині дієслова: одразу після основи й перед -yor. Голосна в ньому повторює гармонію основи: bilmiyorum, anlamıyorum, uyumuyorum, gülmüyorum.",
+      "formula": [
+        "bil{mi:2}{yor:1}{um:3}",
+        "çalış{mı:2}{yor:1}{um:3}",
+        "uyu{mu:2}{yor:1}{um:3}",
+        "gül{mü:2}{yor:1}{um:3}"
+      ],
+      "formulaNote": "bilmiyorum — не знаю, çalışmıyorum — не працюю, uyumuyorum — не сплю, gülmüyorum — не сміюся.",
+      "tables": [
+        {
+          "caption": "Яка голосна",
+          "head": [
+            "Остання голосна",
+            "Так",
+            "Ні"
+          ],
+          "rows": [
+            [
+              "e, i",
+              "gel{iyor:1}",
+              "gel{mi:2}{yor:1}"
+            ],
+            [
+              "a, ı",
+              "yap{ıyor:1}",
+              "yap{mı:2}{yor:1}"
+            ],
+            [
+              "o, u",
+              "koş{uyor:1}",
+              "koş{mu:2}{yor:1}"
+            ],
+            [
+              "ö, ü",
+              "gül{üyor:1}",
+              "gül{mü:2}{yor:1}"
+            ],
+            [
+              "основа на -e",
+              "bekl{iyor:1}",
+              "bekle{mi:2}{yor:1}"
+            ],
+            [
+              "основа на -a",
+              "anl{ıyor:1}",
+              "anla{mı:2}{yor:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Хто не робить",
+          "head": [
+            "Хто",
+            "çalışmak"
+          ],
+          "rows": [
+            [
+              "ben",
+              "çalış{mı:2}{yor:1}{um:3}"
+            ],
+            [
+              "sen",
+              "çalış{mı:2}{yor:1}{sun:3}"
+            ],
+            [
+              "o",
+              "çalış{mı:2}{yor:1}"
+            ],
+            [
+              "biz",
+              "çalış{mı:2}{yor:1}{uz:3}"
+            ],
+            [
+              "siz",
+              "çalış{mı:2}{yor:1}{sunuz:3}"
+            ],
+            [
+              "onlar",
+              "çalış{mı:2}{yor:1}{lar:3}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "gitmek: gid{iyor:1}, але git{mi:2}{yor:1}",
+        "yemek: y{iyor:1}, але ye{mi:2}{yor:1}"
+      ],
+      "examples": [
+        "s2",
+        "s4",
+        "s6",
+        "s7",
+        "y1",
+        "y2",
+        "a10",
+        "m6"
+      ],
+      "confused": [
+        {
+          "text": "Değil заперечує іменники, прикметники й місце: yorgun değilim. А дієслово заперечує -mI-: çalışmıyorum.",
+          "rule": "a1-1/r2"
+        },
+        {
+          "text": "Питальна частка mi пишеться окремо й стоїть після -yor: Geliyor musun?",
+          "rule": "a1-1/r3"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Котра година й о котрій",
+      "suffixes": [
+        "saat",
+        "-DA",
+        "buçuk"
+      ],
+      "keywords": [
+        "година",
+        "час",
+        "котра година",
+        "о котрій",
+        "saat kaç",
+        "buçuk"
+      ],
+      "short": "Saat üç — «третя година». «О котрій» — це знайомий суфікс -DA на числі: saat üçte — «о третій».",
+      "gist": "Щоб назвати час, скажи saat і число, а для половини додай buçuk. Щоб сказати, коли щось відбувається, додай до останнього слова -DA.",
+      "formula": [
+        "Saat kaç?",
+        "Saat {üç:1}.",
+        "Saat kaç{ta:1}?",
+        "Saat üç{te:1}.",
+        "Üç {buçuk:1}{ta:1}."
+      ],
+      "formulaNote": "Котра година? Третя. О котрій? О третій. О пів на четверту.",
+      "tables": [
+        {
+          "caption": "Числа й «о котрій»",
+          "head": [
+            "Число",
+            "Saat kaç?",
+            "Saat kaçta?"
+          ],
+          "rows": [
+            [
+              "1",
+              "bir",
+              "bir{de:1}"
+            ],
+            [
+              "2",
+              "iki",
+              "iki{de:1}"
+            ],
+            [
+              "3",
+              "üç",
+              "üç{te:1}"
+            ],
+            [
+              "4",
+              "dört",
+              "dört{te:1}"
+            ],
+            [
+              "5",
+              "beş",
+              "beş{te:1}"
+            ],
+            [
+              "6",
+              "altı",
+              "altı{da:1}"
+            ],
+            [
+              "7",
+              "yedi",
+              "yedi{de:1}"
+            ],
+            [
+              "8",
+              "sekiz",
+              "sekiz{de:1}"
+            ],
+            [
+              "9",
+              "dokuz",
+              "dokuz{da:1}"
+            ],
+            [
+              "10",
+              "on",
+              "on{da:1}"
+            ],
+            [
+              "11",
+              "on bir",
+              "on bir{de:1}"
+            ],
+            [
+              "12",
+              "on iki",
+              "on iki{de:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Половина",
+          "head": [
+            "Час",
+            "Котра година",
+            "О котрій"
+          ],
+          "rows": [
+            [
+              "2:30",
+              "iki {buçuk:1}",
+              "iki buçuk{ta:1}"
+            ],
+            [
+              "7:30",
+              "yedi {buçuk:1}",
+              "yedi buçuk{ta:1}"
+            ],
+            [
+              "12:30",
+              "yarım",
+              "yarım{da:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Чверть: поки що запам’ятай готовими",
+          "head": [
+            "Час",
+            "Котра година"
+          ],
+          "rows": [
+            [
+              "3:15",
+              "üçü çeyrek geçiyor"
+            ],
+            [
+              "2:45",
+              "üçe çeyrek var"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "12:30 — це yarım, а не on iki buçuk"
+      ],
+      "examples": [
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6",
+        "z1",
+        "z2",
+        "b3"
+      ],
+      "confused": [
+        {
+          "text": "Українською 2:30 — «пів на третю», а турецькою рахують від години, що вже настала: iki buçuk, «дві з половиною»."
+        },
+        {
+          "text": "Той самий суфікс -DA відповідає і на питання «де?»: evde.",
+          "rule": "a1-2/r1"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p6",
+      "q": "Хто їсть сир?",
+      "options": [
+        "Собака",
+        "Едже",
+        "Толґа"
+      ],
+      "optionsLang": "uk",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "p1",
+      "options": [
+        "iyor",
+        "uyor",
+        "üyor"
+      ],
+      "why": "Остання голосна в yap — a, тому -ıyor.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "p4",
+      "options": [
+        "ıyor",
+        "uyor",
+        "üyor"
+      ],
+      "why": "Остання голосна в iç — i, тому -iyor.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "p8",
+      "options": [
+        "iyor",
+        "uyor",
+        "ıyor"
+      ],
+      "why": "Остання голосна в gül — ü, тому -üyor.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "phrase": "x1",
+      "options": [
+        "um",
+        "sun",
+        "sunuz"
+      ],
+      "why": "«Ми» після -yor — завжди -uz.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "phrase": "p4",
+      "accept": [
+        "Can kitap okuyor Ece süt içiyor"
+      ],
+      "why": "Дієслово стоїть наприкінці, після предмета.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "phrase": "x2",
+      "q": "Як ввічливо спитати незнайому людину, чи говорить вона турецькою?",
+      "options": [
+        "Türkçe konuşuyor musunuz?",
+        "Türkçe konuşuyorsunuz.",
+        "Türkçe konuşuyor musun?"
+      ],
+      "why": "«Ви» — musunuz, і частка стоїть окремо після -yor.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "type",
+      "phrase": "p2",
+      "accept": [
+        "Kahvaltı yapıyorum",
+        "Kahvaltıyı hazırlıyorum",
+        "Ben kahvaltı hazırlıyorum"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "listen",
+      "phrase": "p3",
+      "options": [
+        "Чудово! А де діти?",
+        "Чудово! А що їдять діти?"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "listen",
+      "phrase": "a3",
+      "options": [
+        "Пишу книжку.",
+        "Читаю повідомлення."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "a1",
+      "q": "Привітайся з другом і спитай, що він робить.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "a4",
+      "q": "Тебе питають: «Ne yapıyorsun?» Скажи, що готуєш їсти.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "s8",
+      "q": "Чому Баран не спить?",
+      "options": [
+        "Йому пише Джерен",
+        "Він багато працює",
+        "Фільм дуже гарний"
+      ],
+      "optionsLang": "uk",
+      "why": "Çünkü — «бо»: sen mesaj yazıyorsun.",
+      "unit": "u2",
+      "rule": "r1"
+    },
+    {
+      "id": "e14",
+      "type": "gap",
+      "phrase": "s2",
+      "options": [
+        "mi",
+        "mı",
+        "mü"
+      ],
+      "why": "Остання голосна в uyu — u, тому -mu.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "s4",
+      "options": [
+        "mi",
+        "mu",
+        "mü"
+      ],
+      "why": "Остання голосна в çalış — ı, тому -mı.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "gap",
+      "phrase": "y2",
+      "options": [
+        "mi",
+        "mı",
+        "mu"
+      ],
+      "why": "Остання голосна в gül — ü, тому -mü.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "phrase": "s7",
+      "accept": [
+        "Neden uyumuyorsun peki"
+      ],
+      "extra": [
+        "değil"
+      ],
+      "why": "Дієслово заперечує -mu- усередині, değil тут не потрібне.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "choice",
+      "phrase": "a16",
+      "q": "Тебе питають: «Yarın geliyor musun?» Як відмовитися?",
+      "options": [
+        "Hayır, gelmiyorum.",
+        "Hayır, gelmiyorsun.",
+        "Hayır, geliyor değil."
+      ],
+      "why": "-mi- перед -yor, а -um каже «я».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "type",
+      "phrase": "a12",
+      "accept": [
+        "Yok izlemiyorum"
+      ],
+      "why": "У запереченні e лишається на письмі: izle-mi-yor-um.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "type",
+      "phrase": "y1",
+      "accept": [
+        "Kedi balığı yemiyor"
+      ],
+      "why": "ye-mi-yor: тут основа ye не змінюється.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "listen",
+      "phrase": "s6",
+      "options": [
+        "Знаю. Він французькою, я розумію!",
+        "Не знаю. Він турецькою, я не дивлюся!"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "listen",
+      "phrase": "a18",
+      "options": [
+        "Так, завтра працюю.",
+        "Ні, завтра не прийду."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "s1",
+      "q": "Уже північ. Запиши Баранові голосове: спитай, чи він спить.",
+      "unit": "u2",
+      "rule": "r1"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "a10",
+      "q": "Тебе питають: «Müzik dinliyor musun?» Скажи, що ні.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "t7",
+      "q": "Чому вони запізнюються?",
+      "options": [
+        "Годинник зупинився",
+        "Автобус не приїхав",
+        "Урок починається о другій"
+      ],
+      "optionsLang": "uk",
+      "why": "Çalışmıyor про річ означає «не працює».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "gap",
+      "phrase": "t4",
+      "options": [
+        "ta",
+        "de",
+        "da"
+      ],
+      "why": "Після глухого ç стоїть t, після ü йде e: üç-te.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "t6",
+      "options": [
+        "te",
+        "da",
+        "de"
+      ],
+      "why": "Після глухого k стоїть t, після u йде a: buçuk-ta.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "gap",
+      "phrase": "z2",
+      "options": [
+        "de",
+        "ta",
+        "te"
+      ],
+      "why": "Після дзвінкого z стоїть d, після u йде a: dokuz-da.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "choice",
+      "phrase": "z1",
+      "q": "На годиннику 7:30. Що скажеш?",
+      "options": [
+        "Saat yedi buçuk.",
+        "Saat sekiz buçuk.",
+        "Saat yedi buçukta."
+      ],
+      "why": "Рахуємо від сьомої, що вже настала. Buçukta — це вже «о пів на».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "order",
+      "phrase": "t3",
+      "accept": [
+        "Saat kaçta başlıyor ders",
+        "Ders başlıyor saat kaçta",
+        "Saat kaçta ders başlıyor"
+      ],
+      "why": "Дієслово зазвичай наприкінці.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "type",
+      "phrase": "b5",
+      "accept": [
+        "Saat kaç şimdi"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "type",
+      "phrase": "b6",
+      "why": "2:30 — це iki buçuk, «дві з половиною».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "b2",
+      "options": [
+        "Відходить о четвертій.",
+        "Відходить о пів на четверту."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "listen",
+      "phrase": "b12",
+      "options": [
+        "Автобус відходить о п’ятій.",
+        "Автобус відходить о пів на п’яту."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "b1",
+      "q": "Ти на пристані. Привітайся й спитай, о котрій відходить пором.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "t5",
+      "q": "Спитай, о котрій приїжджає автобус.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "m6",
+      "q": "Чому Едже не треба до школи?",
+      "options": [
+        "Сьогодні неділя",
+        "Вона ще не готова",
+        "Уже дев’ята година"
+      ],
+      "optionsLang": "uk",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e38",
+      "type": "gap",
+      "phrase": "m2",
+      "options": [
+        "mı",
+        "mi",
+        "mü"
+      ],
+      "why": "Остання голосна в uyu — u, тому -mu.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "m4",
+      "options": [
+        "de",
+        "ta",
+        "te"
+      ],
+      "why": "Після z стоїть d, після u йде a: dokuz-da.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "m7",
+      "options": [
+        "um",
+        "sun",
+        "lar"
+      ],
+      "why": "biz — «ми», тому -uz.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e41",
+      "type": "order",
+      "phrase": "c14",
+      "accept": [
+        "Tamam çalışıyor musun pazar günü"
+      ],
+      "why": "Коли — на початку, дієслово з питанням — наприкінці.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e42",
+      "type": "order",
+      "phrase": "c10",
+      "why": "Предмет стоїть перед дієсловом: kahve içiyorum.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e43",
+      "type": "type",
+      "phrase": "c3",
+      "accept": [
+        "Saat yedide kalkıyorum",
+        "Ben yedide kalkıyorum"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e44",
+      "type": "type",
+      "phrase": "c12",
+      "accept": [
+        "Yok spor yapmıyorum"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e45",
+      "type": "listen",
+      "phrase": "m8",
+      "options": [
+        "Я не сплю. І ти не спиш!",
+        "Я сплю. А ти чому не спиш?"
+      ],
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e46",
+      "type": "listen",
+      "phrase": "c5",
+      "options": [
+        "Лягаю о десятій.",
+        "Встаю об одинадцятій."
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "c1",
+      "q": "Спитай нову знайому, о котрій вона встає вранці.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e48",
+      "type": "say",
+      "phrase": "c17",
+      "q": "Тебе питають: «Pazar günü çalışıyor musun?» Скажи, що ні.",
+      "unit": "u4",
+      "rule": "r2"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u2",
+      "level": "A1",
+      "title": "Що робиш?",
+      "scene": "Вечір. Телефонує подруга Джерен.",
+      "partner": "Джерен",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a1",
+              "next": "n2"
+            },
+            {
+              "phrase": "a2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Привіт! Ти де?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a3",
+              "next": "n4"
+            },
+            {
+              "phrase": "a4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a5",
+              "next": "n4"
+            },
+            {
+              "phrase": "a6",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a7",
+              "next": "n5"
+            },
+            {
+              "phrase": "a8",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "А я працюю. Ти теж не спиш?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a9",
+              "next": "n7"
+            },
+            {
+              "phrase": "a10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a11",
+              "next": "n7"
+            },
+            {
+              "phrase": "a12",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a13",
+              "next": "n8"
+            },
+            {
+              "phrase": "a14",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Зрозуміло. Завтра неділя?"
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a15",
+              "next": "n10"
+            },
+            {
+              "phrase": "a16",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a17",
+              "next": "n10"
+            },
+            {
+              "phrase": "a18",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a19",
+              "next": null
+            },
+            {
+              "phrase": "a20",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ні, я не знаю."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u3",
+      "level": "A1",
+      "title": "На пристані",
+      "scene": "Ти хочеш поплисти на острів. Підійди до віконця каси.",
+      "partner": "Касир",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b2",
+              "next": "n3"
+            },
+            {
+              "phrase": "b3",
+              "next": "n3"
+            },
+            {
+              "phrase": "b4",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Відходить о другій. Швидше!"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b5",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t2",
+              "next": "n6"
+            },
+            {
+              "phrase": "b6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Пів на другу."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b8",
+              "next": "n8"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b7",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b9",
+              "next": "n9"
+            },
+            {
+              "phrase": "b10",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Відчиняється о п’ятій."
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b11",
+              "next": "n9"
+            },
+            {
+              "phrase": "b12",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Автобуса сьогодні теж немає."
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b13",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A1",
+      "title": "Твій звичайний день",
+      "scene": "Перед уроком сусідка по парті Леман розпитує, як ти живеш.",
+      "partner": "Леман",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c1",
+              "next": "n2"
+            },
+            {
+              "phrase": "c2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "О котрій починається урок?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c3",
+              "next": "n4"
+            },
+            {
+              "phrase": "c4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c5",
+              "next": "n4"
+            },
+            {
+              "phrase": "c6",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c7",
+              "next": "n5"
+            },
+            {
+              "phrase": "c8",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Зрозуміло. А вранці читаєш?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c9",
+              "next": "n7"
+            },
+            {
+              "phrase": "c10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c11",
+              "next": "n7"
+            },
+            {
+              "phrase": "c12",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c13",
+              "next": "n8"
+            },
+            {
+              "phrase": "c14",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Я ні! А о котрій обідаєш?"
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c15",
+              "next": "n10"
+            },
+            {
+              "phrase": "c16",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c16",
+              "next": "n10"
+            },
+            {
+              "phrase": "c17",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c18",
+              "next": null
+            },
+            {
+              "phrase": "c19",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Зрозуміло. Я теж працюю!"
+          ]
+        }
+      }
+    }
+  ]
+}

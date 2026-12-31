@@ -1,33 +1,49 @@
 import * as db from './db.js';
 import * as content from './content.js';
 import { available, allPacks, getIndex, entry, lookup } from './content.js';
-import { loadProgress, progressRow, isKnown } from './profiles.js';
+import { loadProgress, progressRow, isKnown, levelIndex } from './profiles.js';
 import { cardsOf } from './cards.js';
 import { buildQueue } from './srs.js';
 import { planLesson, begin, cardLimit, pickItems } from './plan.js';
+import { isOpen, STORY_SECONDS, DIALOGUE_SECONDS } from './mastery.js';
 import { SECONDS, TALK, CHECKABLE, playable } from './exercises.js';
 
 export const CHECK_SIZE = 5;
 export const CHECK_PASS = 4;
 
-// Звідки брати нове: обраний матеріал, далі теми профілю, далі блоки програми по черзі.
-export function sourceOrder(profile, progress) {
-  const ids = [profile.focus, ...profile.topics, ...getIndex().blocks.map((b) => b.id)];
-  return [...new Set(ids)].filter((id) => id && entry(id)?.file && (id === profile.focus || !isKnown(progress.block[id])));
+// Звідки брати нове: обраний матеріал, теми профілю, блоки програми. Легші за рівень профілю блоки
+// стоять попереду, лише якщо тест показав у них прогалини, інакше чекають наприкінці.
+export function sourceOrder(profile, progress, { blocks } = getIndex(), has = (id) => !!entry(id)?.file) {
+  const easy = (b) => levelIndex(b.level) < levelIndex(profile.level);
+  const gaps = blocks.filter((b) => easy(b) && progress.block[b.id] && !isKnown(progress.block[b.id]));
+  const ids = [profile.focus, ...profile.topics, ...gaps.map((b) => b.id), ...blocks.filter((b) => !easy(b)).map((b) => b.id), ...blocks.map((b) => b.id)];
+  return [...new Set(ids)].filter((id) => id && has(id) && (id === profile.focus || !isKnown(progress.block[id])));
 }
 
+// Спершу частини не складніші за рівень профілю (в обраному вручну матеріалі будь-які), потім решта.
 export async function nextUnits(profile, progress) {
-  for (const id of sourceOrder(profile, progress)) {
-    const pack = await content.getPack(id).catch(() => null);
-    const left = pack?.units.filter((u) => !progress.unit[u.ref]) ?? [];
-    if (left.length) return { pack, units: left };
+  const packs = await content.getPacks(sourceOrder(profile, progress));
+  const fits = (pack, u) => pack.id === profile.focus || levelIndex(u.level ?? entry(pack.id).level) <= levelIndex(profile.level);
+  for (const all of [false, true]) {
+    for (const pack of packs) {
+      const left = pack.units.filter((u) => !progress.unit[u.ref] && (all || fits(pack, u)));
+      if (left.length) return { pack, units: left };
+    }
   }
   return { pack: null, units: [] };
 }
 
 const unitOf = (pack, x) => (x.unit ? `${pack.id}/${x.unit}` : null);
 
-function pools(packs, progress) {
+// Одна історія на урок: спершу непрочитана (з обраного матеріалу раніше), далі найдавніше прочитана.
+export function pickStory(packs, progress, focus) {
+  const open = packs.flatMap((p) => p.stories).filter((s) => isOpen(s, progress));
+  const at = (s) => progress.story[s.ref]?.at ?? 0;
+  const s = open.sort((a, b) => at(a) - at(b) || (b.pack === focus) - (a.pack === focus))[0];
+  return s ? { ref: s.ref, est: STORY_SECONDS, last: at(s) || undefined, first: !at(s), done: true } : null;
+}
+
+function pools(packs, progress, focus) {
   const exercises = [], talks = [];
   for (const pack of packs) {
     for (const ex of pack.exercises) {
@@ -39,9 +55,11 @@ function pools(packs, progress) {
     }
     for (const d of pack.dialogues) {
       const unit = unitOf(pack, d);
-      talks.push({ ref: d.ref, unit, est: 120, last: progress.dlg[d.ref]?.at, wrong: false, done: !!progress.unit[unit] });
+      talks.push({ ref: d.ref, unit, est: DIALOGUE_SECONDS, last: progress.dlg[d.ref]?.at, wrong: false, done: !!progress.unit[unit] });
     }
   }
+  const story = pickStory(packs, progress, focus);
+  if (story) talks.push(story);
   return { exercises, talks };
 }
 
@@ -50,7 +68,7 @@ export async function createLesson(profile, minutes) {
   const packs = await allPacks();
   const next = await nextUnits(profile, progress);
   const { queue } = buildQueue(await cardsOf(profile.id), Date.now(), cardLimit(minutes));
-  const { exercises, talks } = pools(packs, progress);
+  const { exercises, talks } = pools(packs, progress, profile.focus);
   // «Мало часу?» не має окремого слухання, тож короткі вправи на слух ідуть разом з іншими.
   const pool = minutes === 7 ? [...exercises, ...talks.filter((t) => t.est < 60)] : exercises;
   const sections = planLesson({

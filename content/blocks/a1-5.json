@@ -1,0 +1,2369 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Affedersiniz, bu otobüs nereye gidiyor?",
+      "uk": "Перепрошую, куди їде цей автобус?",
+      "reviewed": false,
+      "mark": "Affedersiniz, bu otobüs nere{ye:1} gidiyor?"
+    },
+    "p2": {
+      "tr": "Limana gidiyor. Siz nereye gidiyorsunuz?",
+      "uk": "До порту. А вам куди?",
+      "reviewed": false,
+      "mark": "Liman{a:1} gidiyor. Siz nere{ye:1} gidiyorsunuz?"
+    },
+    "p3": {
+      "tr": "Pazara gidiyorum. Bu otobüs oraya gidiyor mu?",
+      "uk": "Мені на базар. Цей автобус туди їде?",
+      "reviewed": false,
+      "mark": "Pazar{a:1} gidiyorum. Bu otobüs ora{ya:1} gidiyor mu?"
+    },
+    "p4": {
+      "tr": "Gidiyor. Önce okula, sonra hastaneye, sonra pazara.",
+      "uk": "Їде. Спершу до школи, потім до лікарні, а тоді на базар.",
+      "reviewed": false,
+      "mark": "Gidiyor. Önce okul{a:1}, sonra hastane{ye:1}, sonra pazar{a:1}."
+    },
+    "p5": {
+      "tr": "Pazar buraya yakın mı?",
+      "uk": "А базар звідси близько?",
+      "reviewed": false,
+      "mark": "Pazar bura{ya:1} yakın mı?"
+    },
+    "p6": {
+      "tr": "Çok yakın! Pazar karşıda.",
+      "uk": "Дуже близько! Базар навпроти.",
+      "reviewed": false
+    },
+    "p7": {
+      "tr": "Teşekkürler! O zaman otobüse binmiyorum.",
+      "uk": "Дякую! Тоді я не сідаю в автобус.",
+      "reviewed": false,
+      "mark": "Teşekkürler! O zaman otobüs{e:1} bin{m:2}iyorum."
+    },
+    "x1": {
+      "tr": "Eve gidiyorum.",
+      "uk": "Я йду додому.",
+      "reviewed": false,
+      "mark": "Ev{e:1} gidiyorum.",
+      "gap": "Ev{e} gidiyorum."
+    },
+    "x2": {
+      "tr": "Bu tramvay müzeye gidiyor mu?",
+      "uk": "Цей трамвай їде до музею?",
+      "reviewed": false,
+      "mark": "Bu tramvay müze{ye:1} gidiyor mu?",
+      "gap": "Bu tramvay müze{ye} gidiyor mu?"
+    },
+    "x3": {
+      "tr": "Akşam anneme telefon ediyorum.",
+      "uk": "Увечері я телефоную мамі.",
+      "reviewed": false,
+      "mark": "Akşam annem{e:1} telefon ediyorum.",
+      "gap": "Akşam annem{e} telefon ediyorum."
+    },
+    "x4": {
+      "tr": "Taksiye biniyoruz.",
+      "uk": "Ми сідаємо в таксі.",
+      "reviewed": false,
+      "mark": "Taksi{ye:1} biniyoruz.",
+      "gap": "Taksi{ye} biniyoruz."
+    },
+    "x6": {
+      "tr": "Sana bir hediye alıyorum.",
+      "uk": "Я купую тобі подарунок.",
+      "reviewed": false,
+      "mark": "San{a:1} bir hediye alıyorum."
+    },
+    "s1": {
+      "tr": "Buyurun! Domatesler köyden geliyor, taze!",
+      "uk": "Прошу! Помідори із села, свіжі!",
+      "reviewed": false,
+      "mark": "Buyurun! Domatesler köy{den:1} geliyor, taze!"
+    },
+    "s2": {
+      "tr": "Hangi köyden?",
+      "uk": "З якого села?",
+      "reviewed": false,
+      "mark": "Hangi köy{den:1}?"
+    },
+    "s3": {
+      "tr": "Annemin köyünden. Bu domatesler onun bahçesinden.",
+      "uk": "З маминого. Ці помідори з її городу.",
+      "reviewed": false,
+      "mark": "Annemin köyü{nden:1}. Bu domatesler onun bahçesi{nden:1}."
+    },
+    "s4": {
+      "tr": "Peynir de oradan mı?",
+      "uk": "І сир звідти?",
+      "reviewed": false,
+      "mark": "Peynir de ora{dan:1} mı?"
+    },
+    "s5": {
+      "tr": "Hayır, peynir marketten.",
+      "uk": "Ні, сир із супермаркету.",
+      "reviewed": false,
+      "mark": "Hayır, peynir market{ten:1}."
+    },
+    "s6": {
+      "tr": "Tamam. Bu domateslerden iki kilo, lütfen.",
+      "uk": "Гаразд. Цих помідорів два кілограми, будь ласка.",
+      "reviewed": false,
+      "mark": "Tamam. Bu domatesler{den:1} iki kilo, lütfen."
+    },
+    "s7": {
+      "tr": "Tabii! Poşet bizden.",
+      "uk": "Звісно! Пакет за наш рахунок.",
+      "reviewed": false,
+      "mark": "Tabii! Poşet biz{den:1}."
+    },
+    "s8": {
+      "tr": "Çok teşekkürler! Annenize selamlar!",
+      "uk": "Щиро дякую! Вітання вашій мамі!",
+      "reviewed": false,
+      "mark": "Çok teşekkürler! Anneniz{e:1} selamlar!"
+    },
+    "y1": {
+      "tr": "Evden çıkıyorum.",
+      "uk": "Я виходжу з дому.",
+      "reviewed": false,
+      "mark": "Ev{den:1} çıkıyorum.",
+      "gap": "Ev{den} çıkıyorum."
+    },
+    "y2": {
+      "tr": "Otobüsten iniyoruz.",
+      "uk": "Ми виходимо з автобуса.",
+      "reviewed": false,
+      "mark": "Otobüs{ten:1} iniyoruz.",
+      "gap": "Otobüs{ten} iniyoruz."
+    },
+    "y3": {
+      "tr": "Nereden geliyorsunuz?",
+      "uk": "Звідки ви їдете?",
+      "reviewed": false,
+      "mark": "Nere{den:1} geliyorsunuz?",
+      "gap": "Nere{den} geliyorsunuz?"
+    },
+    "y4": {
+      "tr": "Uçak Ankara’dan geliyor.",
+      "uk": "Літак прилітає з Анкари.",
+      "reviewed": false,
+      "mark": "Uçak Ankara’{dan:1} geliyor.",
+      "gap": "Uçak Ankara’{dan} geliyor."
+    },
+    "y5": {
+      "tr": "Kedim süpürgeden korkuyor.",
+      "uk": "Мій кіт боїться пилососа.",
+      "reviewed": false,
+      "mark": "Kedim süpürge{den:1} korkuyor."
+    },
+    "t1": {
+      "tr": "Babaannene ne alıyoruz?",
+      "uk": "Що купуємо твоїй бабусі?",
+      "reviewed": false
+    },
+    "t2": {
+      "tr": "Bir çanta. Şu kırmızı çantayı beğeniyor musun?",
+      "uk": "Сумку. Тобі подобається он та червона?",
+      "reviewed": false,
+      "mark": "Bir çanta. Şu kırmızı çanta{yı:1} beğeniyor musun?"
+    },
+    "t3": {
+      "tr": "Kırmızıyı değil, maviyi beğeniyorum.",
+      "uk": "Мені подобається не червона, а синя.",
+      "reviewed": false,
+      "mark": "Kırmızı{yı:1} değil, mavi{yi:1} beğeniyorum."
+    },
+    "t4": {
+      "tr": "Fiyatını görüyor musun?",
+      "uk": "А ціну бачиш?",
+      "reviewed": false,
+      "mark": "Fiyatı{nı:1} görüyor musun?"
+    },
+    "t5": {
+      "tr": "Görüyorum… Sıfırları sayıyorum.",
+      "uk": "Бачу… Рахую нулі.",
+      "reviewed": false,
+      "mark": "Görüyorum… Sıfırlar{ı:1} sayıyorum."
+    },
+    "t6": {
+      "tr": "Bugün indirim var. Bu çantayı yarı fiyatına veriyorum.",
+      "uk": "Сьогодні знижка. Віддаю цю сумку за пів ціни.",
+      "reviewed": false,
+      "mark": "Bugün indirim var. Bu çanta{yı:1} yarı fiyatına veriyorum."
+    },
+    "t7": {
+      "tr": "Harika! Maviyi alıyoruz.",
+      "uk": "Чудово! Беремо синю.",
+      "reviewed": false,
+      "mark": "Harika! Mavi{yi:1} alıyoruz."
+    },
+    "t8": {
+      "tr": "Ben de küçük çantayı alıyorum. Paşa’ya yatak!",
+      "uk": "А я беру маленьку сумку. Буде Паші ліжко!",
+      "reviewed": false,
+      "mark": "Ben de küçük çanta{yı:1} alıyorum. Paşa’ya yatak!"
+    },
+    "z1": {
+      "tr": "Bu şarkıyı çok seviyorum.",
+      "uk": "Я дуже люблю цю пісню.",
+      "reviewed": false,
+      "mark": "Bu şarkı{yı:1} çok seviyorum.",
+      "gap": "Bu şarkı{yı} çok seviyorum."
+    },
+    "z2": {
+      "tr": "Seni duymuyorum.",
+      "uk": "Я тебе не чую.",
+      "reviewed": false,
+      "mark": "Sen{i:1} duy{mu:2}yorum.",
+      "gap": "Sen{i} duymuyorum."
+    },
+    "z3": {
+      "tr": "Bu kitabı okuyorum.",
+      "uk": "Я читаю цю книжку.",
+      "reviewed": false,
+      "mark": "Bu kitab{ı:1} okuyorum.",
+      "gap": "Bu kitab{ı} okuyorum."
+    },
+    "z4": {
+      "tr": "Akşamları kitap okuyorum.",
+      "uk": "Вечорами я читаю книжки.",
+      "reviewed": false
+    },
+    "z6": {
+      "tr": "Elif’i tanıyor musun?",
+      "uk": "Ти знаєш Еліф?",
+      "reviewed": false,
+      "mark": "Elif’{i:1} tanıyor musun?",
+      "gap": "Elif’{i} tanıyor musun?"
+    },
+    "z7": {
+      "tr": "Otobüsü bekliyoruz.",
+      "uk": "Ми чекаємо на автобус.",
+      "reviewed": false,
+      "mark": "Otobüs{ü:1} bekliyoruz.",
+      "gap": "Otobüs{ü} bekliyoruz."
+    },
+    "m1": {
+      "tr": "Can, neredesin? Seni durakta bekliyorum.",
+      "uk": "Джане, ти де? Я чекаю на тебе на зупинці.",
+      "reviewed": false,
+      "mark": "Can, neredesin? Sen{i:1} durakta bekliyorum."
+    },
+    "m2": {
+      "tr": "Şimdi otobüsten iniyorum.",
+      "uk": "Саме виходжу з автобуса.",
+      "reviewed": false,
+      "mark": "Şimdi otobüs{ten:1} iniyorum."
+    },
+    "m3": {
+      "tr": "Otobüsü görüyorum ama çantayı görmüyorum.",
+      "uk": "Автобус бачу, а сумки не бачу.",
+      "reviewed": false,
+      "mark": "Otobüs{ü:1} görüyorum ama çanta{yı:1} gör{mü:2}yorum."
+    },
+    "m4": {
+      "tr": "Eyvah! Çanta otobüste, limana gidiyor!",
+      "uk": "Лишенько! Сумка в автобусі, вона їде в порт!",
+      "reviewed": false,
+      "mark": "Eyvah! Çanta otobüste, liman{a:1} gidiyor!"
+    },
+    "m5": {
+      "tr": "Taksi! Şu otobüsü takip ediyoruz!",
+      "uk": "Таксі! Їдемо за тим автобусом!",
+      "reviewed": false,
+      "mark": "Taksi! Şu otobüs{ü:1} takip ediyoruz!"
+    },
+    "m6": {
+      "tr": "Tamam! Ben o şoförü tanıyorum.",
+      "uk": "Гаразд! Я знаю того водія.",
+      "reviewed": false,
+      "mark": "Tamam! Ben o şoför{ü:1} tanıyorum."
+    },
+    "m7": {
+      "tr": "Onu nereden tanıyorsunuz?",
+      "uk": "А звідки ви його знаєте?",
+      "reviewed": false,
+      "mark": "On{u:1} nere{den:1} tanıyorsunuz?"
+    },
+    "m8": {
+      "tr": "Evden. O benim babam!",
+      "uk": "З дому. Це мій тато!",
+      "reviewed": false,
+      "mark": "Ev{den:1}. O benim babam!"
+    },
+    "g1": {
+      "tr": "Pazardan eve yürüyorum.",
+      "uk": "Я йду з базару додому.",
+      "reviewed": false,
+      "mark": "Pazar{dan:1} ev{e:1} yürüyorum.",
+      "gap": "Pazar{dan} eve yürüyorum."
+    },
+    "g2": {
+      "tr": "Müzeden parka kaç durak var?",
+      "uk": "Скільки зупинок від музею до парку?",
+      "reviewed": false,
+      "mark": "Müze{den:1} park{a:1} kaç durak var?",
+      "gap": "Müzeden park{a} kaç durak var?"
+    },
+    "g3": {
+      "tr": "Biletleri nereden alıyoruz?",
+      "uk": "Де ми купуємо квитки?",
+      "reviewed": false,
+      "mark": "Biletler{i:1} nere{den:1} alıyoruz?",
+      "gap": "Biletler{i} nereden alıyoruz?"
+    },
+    "g4": {
+      "tr": "Kartımı hep evde unutuyorum.",
+      "uk": "Я завжди забуваю картку вдома.",
+      "reviewed": false,
+      "mark": "Kartım{ı:1} hep evde unutuyorum.",
+      "gap": "Kartım{ı} hep evde unutuyorum."
+    },
+    "g6": {
+      "tr": "Sola mı dönüyoruz, sağa mı?",
+      "uk": "Нам ліворуч чи праворуч?",
+      "reviewed": false,
+      "mark": "Sol{a:1} mı dönüyoruz, sağ{a:1} mı?"
+    },
+    "k1": {
+      "tr": "Affedersiniz, bu otobüs müzeye gidiyor mu?",
+      "uk": "Перепрошую, цей автобус їде до музею?",
+      "reviewed": false
+    },
+    "k3": {
+      "tr": "Evet, oraya gidiyor.",
+      "uk": "Так, їде туди.",
+      "reviewed": false
+    },
+    "k4": {
+      "tr": "Hayır, merkeze gidiyor.",
+      "uk": "Ні, він їде в центр.",
+      "reviewed": false
+    },
+    "k5": {
+      "tr": "Çok iyi! Kaç durak var?",
+      "uk": "Чудово! А скільки зупинок?",
+      "reviewed": false
+    },
+    "k6": {
+      "tr": "Teşekkürler, biniyorum.",
+      "uk": "Дякую, сідаю.",
+      "reviewed": false
+    },
+    "k7": {
+      "tr": "Peki, oraya hangi otobüs gidiyor?",
+      "uk": "А який автобус туди їде?",
+      "reviewed": false
+    },
+    "k8": {
+      "tr": "Üç durak. Çok yakın.",
+      "uk": "Три зупинки. Це дуже близько.",
+      "reviewed": false
+    },
+    "k9": {
+      "tr": "On durak. Biraz uzak.",
+      "uk": "Десять зупинок. Далеченько.",
+      "reviewed": false
+    },
+    "k10": {
+      "tr": "Yedi numara. Durak karşıda.",
+      "uk": "Сьомий. Зупинка навпроти.",
+      "reviewed": false
+    },
+    "k11": {
+      "tr": "Otobüs yok ama tramvay var.",
+      "uk": "Автобуса немає, зате є трамвай.",
+      "reviewed": false
+    },
+    "k12": {
+      "tr": "Çok teşekkür ederim!",
+      "uk": "Щиро дякую!",
+      "reviewed": false
+    },
+    "k13": {
+      "tr": "Rica ederim. İyi yolculuklar!",
+      "uk": "Прошу. Щасливої дороги!",
+      "reviewed": false
+    },
+    "k14": {
+      "tr": "Bir şey değil. İyi günler!",
+      "uk": "Нема за що. Гарного дня!",
+      "reviewed": false
+    },
+    "q1": {
+      "tr": "Hoş geldiniz! Ne arıyorsunuz?",
+      "uk": "Вітаю! Що шукаєте?",
+      "reviewed": false
+    },
+    "q2": {
+      "tr": "Buyurun, hangisini beğeniyorsunuz?",
+      "uk": "Прошу, що вам подобається?",
+      "reviewed": false
+    },
+    "q3": {
+      "tr": "Şu ceketi çok beğeniyorum.",
+      "uk": "Мені дуже подобається он та куртка.",
+      "reviewed": false
+    },
+    "q4": {
+      "tr": "Bir kazak arıyorum.",
+      "uk": "Я шукаю светр.",
+      "reviewed": false
+    },
+    "q5": {
+      "tr": "Siyahı var, yeşili var. Hangisini alıyorsunuz?",
+      "uk": "Є чорний колір, є зелений. Який берете?",
+      "reviewed": false
+    },
+    "q6": {
+      "tr": "Bir tane var. Rengi gri.",
+      "uk": "Є лише один варіант, сірого кольору.",
+      "reviewed": false
+    },
+    "q7": {
+      "tr": "Yeşili alıyorum. Kaç lira?",
+      "uk": "Беру зелений. Скільки з мене?",
+      "reviewed": false
+    },
+    "q9": {
+      "tr": "Olsun, griyi de seviyorum. Kaç lira?",
+      "uk": "Нічого, сірий я теж люблю. Скільки коштує?",
+      "reviewed": false
+    },
+    "q10": {
+      "tr": "Altı yüz lira. Bugün indirim var.",
+      "uk": "Шістсот лір. Сьогодні знижка.",
+      "reviewed": false
+    },
+    "q11": {
+      "tr": "Dokuz yüz lira.",
+      "uk": "Дев’ятсот лір.",
+      "reviewed": false
+    },
+    "q12": {
+      "tr": "Tamam, alıyorum.",
+      "uk": "Добре, беру.",
+      "reviewed": false
+    },
+    "q13": {
+      "tr": "Çok pahalı. İndirim yok mu?",
+      "uk": "Дуже дорого. А знижки немає?",
+      "reviewed": false
+    },
+    "q14": {
+      "tr": "Size sekiz yüz lira.",
+      "uk": "Для вас вісімсот лір.",
+      "reviewed": false
+    },
+    "q15": {
+      "tr": "Maalesef bugün indirim yok.",
+      "uk": "На жаль, сьогодні знижки немає.",
+      "reviewed": false
+    },
+    "q16": {
+      "tr": "Güle güle kullanın!",
+      "uk": "Носіть на здоров’я!",
+      "reviewed": false
+    },
+    "q17": {
+      "tr": "Buyurun, poşetiniz. İyi günler!",
+      "uk": "Прошу, ваш пакет. Гарного дня!",
+      "reviewed": false
+    },
+    "d1": {
+      "tr": "Buyurun, nereye?",
+      "uk": "Прошу, куди їдемо?",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Hoş geldiniz! Adres neresi?",
+      "uk": "Вітаю! Яка адреса?",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Otele, lütfen.",
+      "uk": "До готелю, будь ласка.",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Havaalanına, lütfen.",
+      "uk": "До аеропорту, будь ласка.",
+      "reviewed": false
+    },
+    "d5": {
+      "tr": "Hangi otele?",
+      "uk": "До якого готелю?",
+      "reviewed": false
+    },
+    "d6": {
+      "tr": "Otelin adresini biliyor musunuz?",
+      "uk": "А адресу готелю знаєте?",
+      "reviewed": false
+    },
+    "d7": {
+      "tr": "Uçağınız saat kaçta?",
+      "uk": "О котрій ваш літак?",
+      "reviewed": false
+    },
+    "d8": {
+      "tr": "Bugün trafik var. Sahilden gidiyorum.",
+      "uk": "Сьогодні затори. Їду вздовж моря.",
+      "reviewed": false
+    },
+    "d9": {
+      "tr": "Mavi Kedi Oteli’ne.",
+      "uk": "До готелю «Синій кіт».",
+      "reviewed": false
+    },
+    "d10": {
+      "tr": "Evet, adres telefonumda. Buyurun.",
+      "uk": "Так, адреса в телефоні. Ось.",
+      "reviewed": false
+    },
+    "d11": {
+      "tr": "Saat beşte.",
+      "uk": "О п’ятій.",
+      "reviewed": false
+    },
+    "d12": {
+      "tr": "Tamam, acelem yok.",
+      "uk": "Добре, я не поспішаю.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Tamam, hemen gidiyoruz.",
+      "uk": "Гаразд, уже їдемо.",
+      "reviewed": false
+    },
+    "d14": {
+      "tr": "Tamam. Yol yirmi dakika.",
+      "uk": "Гаразд. Дорога займе двадцять хвилин.",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "liman",
+      "uk": "порт",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "pazar",
+      "uk": "базар",
+      "phrase": "p3",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "hastane",
+      "uk": "лікарня",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "önce",
+      "uk": "спершу",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "sonra",
+      "uk": "потім",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "yakın",
+      "uk": "близький, близько",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "karşıda",
+      "uk": "навпроти",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "binmek",
+      "uk": "сідати (в транспорт)",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "domates",
+      "uk": "помідор",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "köy",
+      "uk": "село",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "taze",
+      "uk": "свіжий",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "peynir",
+      "uk": "сир",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "market",
+      "uk": "супермаркет",
+      "phrase": "s5",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "poşet",
+      "uk": "пакет",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "korkmak",
+      "uk": "боятися",
+      "phrase": "y5",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "kırmızı",
+      "uk": "червоний",
+      "phrase": "t2",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "beğenmek",
+      "uk": "вподобати; «мені подобається»",
+      "phrase": "t2",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "fiyat",
+      "uk": "ціна",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "görmek",
+      "uk": "бачити",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "saymak",
+      "uk": "рахувати",
+      "phrase": "t5",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "sıfır",
+      "uk": "нуль",
+      "phrase": "t5",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "indirim",
+      "uk": "знижка",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "vermek",
+      "uk": "давати",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "durak",
+      "uk": "зупинка",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "beklemek",
+      "uk": "чекати",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "inmek",
+      "uk": "виходити (з транспорту)",
+      "phrase": "m2",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "takip etmek",
+      "uk": "їхати чи йти слідом",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "tanımak",
+      "uk": "знати (людину)",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "unutmak",
+      "uk": "забувати",
+      "phrase": "g4",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Автобус на базар",
+      "level": "A1",
+      "scene": "Джан хоче на базар і питає дорогу у водія.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p1",
+        "p4",
+        "p7"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Джан",
+          "phrase": "p1"
+        },
+        {
+          "who": "Водій",
+          "phrase": "p2"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p3"
+        },
+        {
+          "who": "Водій",
+          "phrase": "p4"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p5"
+        },
+        {
+          "who": "Водій",
+          "phrase": "p6"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p7"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Сир звідти?",
+      "level": "A1",
+      "scene": "Базар. Джан купує помідори, а продавець дуже чесний.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "words": [
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15"
+      ],
+      "lines": [
+        {
+          "who": "Продавець",
+          "phrase": "s1"
+        },
+        {
+          "who": "Джан",
+          "phrase": "s2"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "s3"
+        },
+        {
+          "who": "Джан",
+          "phrase": "s4"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "s5"
+        },
+        {
+          "who": "Джан",
+          "phrase": "s6"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "s7"
+        },
+        {
+          "who": "Джан",
+          "phrase": "s8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Червона чи синя?",
+      "level": "A1",
+      "scene": "Еліф і Джан вибирають подарунок для бабусі.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t2",
+        "t3",
+        "t6"
+      ],
+      "words": [
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23"
+      ],
+      "lines": [
+        {
+          "who": "Джан",
+          "phrase": "t1"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t2"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t3"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t4"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t5"
+        },
+        {
+          "who": "Продавець",
+          "phrase": "t6"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t7"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Сумка їде в порт",
+      "level": "A1",
+      "scene": "Еліф зустрічає Джана з подарунком для бабусі. Джан є, подарунка немає.",
+      "minutes": 3,
+      "notice": [
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "words": [
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29"
+      ],
+      "lines": [
+        {
+          "who": "Еліф",
+          "phrase": "m1"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m2"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "m3"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m4"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "m5"
+        },
+        {
+          "who": "Таксист",
+          "phrase": "m6"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m7"
+        },
+        {
+          "who": "Таксист",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Куди? Кому? Суфікс -(y)A",
+      "suffixes": [
+        "-(y)A",
+        "-(n)A"
+      ],
+      "keywords": [
+        "куди",
+        "кому",
+        "напрямний",
+        "nereye",
+        "yönelme"
+      ],
+      "short": "Напрямок показує -(y)A: eve — «додому», parka — «у парк». Після голосного з’являється y: müzeye.",
+      "gist": "Суфікс -(y)A відповідає на запитання «куди?» і «кому?». Після e, i, ö, ü додають -e, після a, ı, o, u — -a, а якщо слово закінчується на голосний, перед суфіксом стоїть y.",
+      "formula": [
+        "ev{e:1}",
+        "park{a:1}",
+        "müze{ye:1}",
+        "araba{ya:1}"
+      ],
+      "formulaNote": "eve — додому, parka — у парк, müzeye — до музею, arabaya — в машину.",
+      "tables": [
+        {
+          "caption": "Після приголосного",
+          "head": [
+            "Слово",
+            "куди? кому?"
+          ],
+          "rows": [
+            [
+              "ev",
+              "ev{e:1}"
+            ],
+            [
+              "otel",
+              "otel{e:1}"
+            ],
+            [
+              "köy",
+              "köy{e:1}"
+            ],
+            [
+              "otobüs",
+              "otobüs{e:1}"
+            ],
+            [
+              "park",
+              "park{a:1}"
+            ],
+            [
+              "kız",
+              "kız{a:1}"
+            ],
+            [
+              "okul",
+              "okul{a:1}"
+            ],
+            [
+              "salon",
+              "salon{a:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після голосного: y",
+          "head": [
+            "Слово",
+            "куди? кому?"
+          ],
+          "rows": [
+            [
+              "müze",
+              "müze{ye:1}"
+            ],
+            [
+              "taksi",
+              "taksi{ye:1}"
+            ],
+            [
+              "ütü",
+              "ütü{ye:1}"
+            ],
+            [
+              "banka",
+              "banka{ya:1}"
+            ],
+            [
+              "kapı",
+              "kapı{ya:1}"
+            ],
+            [
+              "komşu",
+              "komşu{ya:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Займенники й місця",
+          "head": [
+            "Слово",
+            "куди? кому?"
+          ],
+          "rows": [
+            [
+              "ben",
+              "ban{a:1}"
+            ],
+            [
+              "sen",
+              "san{a:1}"
+            ],
+            [
+              "o",
+              "on{a:1}"
+            ],
+            [
+              "biz",
+              "biz{e:1}"
+            ],
+            [
+              "siz",
+              "siz{e:1}"
+            ],
+            [
+              "bura",
+              "bura{ya:1}"
+            ],
+            [
+              "nere",
+              "nere{ye:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "ben → ban{a:1}, sen → san{a:1}: змінюється сама основа",
+        "Після «його, її» з’являється n: evi → evi{ne:1}",
+        "Кінцеві k, p, t, ç часто м’якшають: köpek → köpeğ{e:1}, kitap → kitab{a:1}"
+      ],
+      "examples": [
+        "p1",
+        "p2",
+        "p5",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x6"
+      ],
+      "confused": [
+        {
+          "text": "-DA відповідає на «де?», а не «куди?»: evdeyim — «я вдома», eve gidiyorum — «я йду додому».",
+          "rule": "a1-2/r1"
+        },
+        {
+          "text": "Yakın («близько») теж вимагає -(y)A, хоча українською кажемо «звідси»: buraya yakın."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Звідки? Суфікс -DAn",
+      "suffixes": [
+        "-DAn",
+        "-(n)DAn"
+      ],
+      "keywords": [
+        "звідки",
+        "вихідний",
+        "з",
+        "від",
+        "nereden",
+        "ayrılma"
+      ],
+      "short": "Звідки щось рухається чи походить, показує -DAn: evden — «з дому», marketten — «із супермаркету».",
+      "gist": "Суфікс -DAn відповідає на запитання «звідки?» і «від кого?». Після глухих приголосних ç, f, h, k, p, s, ş, t він починається з t, в інших випадках — із d.",
+      "formula": [
+        "ev{den:1}",
+        "okul{dan:1}",
+        "otobüs{ten:1}",
+        "park{tan:1}"
+      ],
+      "formulaNote": "evden — з дому, okuldan — зі школи, otobüsten — з автобуса, parktan — із парку.",
+      "tables": [
+        {
+          "caption": "Чотири форми",
+          "head": [
+            "Слово",
+            "звідки?"
+          ],
+          "rows": [
+            [
+              "ev",
+              "ev{den:1}"
+            ],
+            [
+              "müze",
+              "müze{den:1}"
+            ],
+            [
+              "köy",
+              "köy{den:1}"
+            ],
+            [
+              "okul",
+              "okul{dan:1}"
+            ],
+            [
+              "banka",
+              "banka{dan:1}"
+            ],
+            [
+              "market",
+              "market{ten:1}"
+            ],
+            [
+              "otobüs",
+              "otobüs{ten:1}"
+            ],
+            [
+              "park",
+              "park{tan:1}"
+            ],
+            [
+              "uçak",
+              "uçak{tan:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Три відмінки поряд",
+          "head": [
+            "Слово",
+            "куди?",
+            "де?",
+            "звідки?"
+          ],
+          "rows": [
+            [
+              "ev",
+              "ev{e:1}",
+              "ev{de:1}",
+              "ev{den:1}"
+            ],
+            [
+              "park",
+              "park{a:1}",
+              "park{ta:1}",
+              "park{tan:1}"
+            ],
+            [
+              "müze",
+              "müze{ye:1}",
+              "müze{de:1}",
+              "müze{den:1}"
+            ],
+            [
+              "nere",
+              "nere{ye:1}",
+              "nere{de:1}",
+              "nere{den:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "o → on{dan:1}",
+        "Після «його, її» з’являється n: köyü → köyü{nden:1}"
+      ],
+      "examples": [
+        "s2",
+        "s4",
+        "s5",
+        "y1",
+        "y2",
+        "y3",
+        "y4",
+        "y5"
+      ],
+      "confused": [
+        {
+          "text": "-DA означає «де?», -DAn — «звідки?». Різниця лише в кінцевому n: evde — «вдома», evden — «з дому».",
+          "rule": "a1-2/r1"
+        },
+        {
+          "text": "Українське «боюся чогось» турецькою теж потребує -DAn: süpürgeden korkuyor."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Кого? Що саме? Суфікс -(y)I",
+      "suffixes": [
+        "-(y)I",
+        "-(n)I"
+      ],
+      "keywords": [
+        "знахідний",
+        "кого",
+        "що саме",
+        "neyi",
+        "kimi",
+        "belirtme"
+      ],
+      "short": "Коли йдеться про конкретну річ чи людину, до неї додають -(y)I: bu kitabı okuyorum — «я читаю цю книжку».",
+      "gist": "Суфікс -(y)I отримує предмет, про який ясно, котрий він: «цей», «мій», названий на ім’я. Якщо йдеться про будь-який, суфікса немає: kitap okuyorum — «я читаю книжку».",
+      "formula": [
+        "ev{i:1}",
+        "otobüs{ü:1}",
+        "çanta{yı:1}",
+        "sen{i:1}"
+      ],
+      "formulaNote": "evi — (цей) дім, otobüsü — (цей) автобус, çantayı — (цю) сумку, seni — тебе.",
+      "tables": [
+        {
+          "caption": "Після приголосного",
+          "head": [
+            "Слово",
+            "кого? що саме?"
+          ],
+          "rows": [
+            [
+              "ev",
+              "ev{i:1}"
+            ],
+            [
+              "bilet",
+              "bilet{i:1}"
+            ],
+            [
+              "kız",
+              "kız{ı:1}"
+            ],
+            [
+              "park",
+              "park{ı:1}"
+            ],
+            [
+              "otobüs",
+              "otobüs{ü:1}"
+            ],
+            [
+              "şoför",
+              "şoför{ü:1}"
+            ],
+            [
+              "okul",
+              "okul{u:1}"
+            ],
+            [
+              "telefon",
+              "telefon{u:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після голосного: y",
+          "head": [
+            "Слово",
+            "кого? що саме?"
+          ],
+          "rows": [
+            [
+              "müze",
+              "müze{yi:1}"
+            ],
+            [
+              "kedi",
+              "kedi{yi:1}"
+            ],
+            [
+              "çanta",
+              "çanta{yı:1}"
+            ],
+            [
+              "şarkı",
+              "şarkı{yı:1}"
+            ],
+            [
+              "ütü",
+              "ütü{yü:1}"
+            ],
+            [
+              "komşu",
+              "komşu{yu:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Займенники",
+          "head": [
+            "Хто",
+            "кого?"
+          ],
+          "rows": [
+            [
+              "ben",
+              "ben{i:1}"
+            ],
+            [
+              "sen",
+              "sen{i:1}"
+            ],
+            [
+              "o",
+              "on{u:1}"
+            ],
+            [
+              "biz",
+              "biz{i:1}"
+            ],
+            [
+              "siz",
+              "siz{i:1}"
+            ],
+            [
+              "onlar",
+              "onlar{ı:1}"
+            ],
+            [
+              "kim",
+              "kim{i:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "Кінцеві k, p, t, ç часто м’якшають: kitap → kitab{ı:1}, köpek → köpeğ{i:1}",
+        "Після «його, її» з’являється n: fiyatı → fiyatı{nı:1}"
+      ],
+      "examples": [
+        "t2",
+        "t3",
+        "t7",
+        "z1",
+        "z2",
+        "z3",
+        "z6",
+        "z7"
+      ],
+      "confused": [
+        {
+          "text": "Evi — це і «його чи її дім», і знахідний відмінок «дім». Що саме, підказує речення.",
+          "rule": "a1-4/r1"
+        },
+        {
+          "text": "Binmek вимагає -(y)A, а не -(y)I: otobüse biniyorum — «сідаю в автобус».",
+          "rule": "a1-5/r1"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p7",
+      "q": "Чому Джан не сів в автобус?",
+      "options": [
+        "Базар був через дорогу",
+        "Автобус їхав лише до порту",
+        "У Джана не було квитка"
+      ],
+      "optionsLang": "uk",
+      "why": "Pazar karşıda — «базар навпроти».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "x1",
+      "options": [
+        "de",
+        "a",
+        "ye"
+      ],
+      "why": "Рух кудись — це -e. Evde означало б «удома».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "x2",
+      "options": [
+        "e",
+        "ya",
+        "de"
+      ],
+      "why": "Müze закінчується на голосний, тому потрібне y: müze-ye.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "phrase": "p5",
+      "extra": [
+        "burada"
+      ],
+      "why": "Yakın вимагає форми «куди?»: buraya yakın.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "phrase": "p2",
+      "q": "Куди прямує цей автобус?",
+      "options": [
+        "До порту",
+        "До аеропорту",
+        "До лікарні"
+      ],
+      "optionsLang": "uk",
+      "why": "Liman — «порт».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "listen",
+      "phrase": "p1",
+      "options": [
+        "Перепрошую, звідки їде цей автобус?",
+        "Перепрошую, коли їде цей автобус?"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "phrase": "x3",
+      "options": [
+        "ye",
+        "a",
+        "de"
+      ],
+      "why": "Кому? Annem закінчується на приголосний, після e йде e: annem-e.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "type",
+      "phrase": "x4",
+      "accept": [
+        "Biz taksiye biniyoruz"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "phrase": "x6",
+      "why": "Sana — «тобі», від sen.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "listen",
+      "phrase": "x6",
+      "options": [
+        "Я купую собі подарунок.",
+        "Ти купуєш мені подарунок."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "p3",
+      "q": "Скажи водієві, що тобі на базар, і запитай, чи він туди їде.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "x3",
+      "q": "Тебе питають про вечірні плани. Скажи, що телефонуєш мамі.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "s5",
+      "q": "Звідки в продавця сир?",
+      "options": [
+        "Із супермаркету",
+        "З маминого села",
+        "Із сусіднього прилавка"
+      ],
+      "optionsLang": "uk",
+      "why": "Домашні тут лише помідори: peynir marketten.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e14",
+      "type": "gap",
+      "phrase": "y2",
+      "options": [
+        "den",
+        "tan",
+        "e"
+      ],
+      "why": "Після глухого s стоїть t, після ü йде e: otobüs-ten.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "y1",
+      "options": [
+        "dan",
+        "ten",
+        "de"
+      ],
+      "why": "V дзвінке, тому d, а після e йде e: ev-den.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "order",
+      "phrase": "s4",
+      "extra": [
+        "orada"
+      ],
+      "why": "Oradan — «звідти», orada — «там».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "choice",
+      "phrase": "y3",
+      "q": "Ти хочеш дізнатися, звідки їдуть попутники. Що запитаєш?",
+      "options": [
+        "Nereden geliyorsunuz?",
+        "Nereye gidiyorsunuz?",
+        "Neredesiniz?"
+      ],
+      "why": "Nereden — «звідки», nereye — «куди», neredesiniz — «де ви».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "gap",
+      "phrase": "y4",
+      "options": [
+        "tan",
+        "den",
+        "ya"
+      ],
+      "why": "Рух звідкись після a: Ankara’dan. Ankara’ya означало б «до Анкари».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "listen",
+      "phrase": "y4",
+      "options": [
+        "Літак летить до Анкари.",
+        "Автобус їде з Анкари."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "listen",
+      "phrase": "s2",
+      "options": [
+        "До якого села?",
+        "У якому селі?"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "type",
+      "phrase": "y1",
+      "accept": [
+        "Ben evden çıkıyorum"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "order",
+      "phrase": "y5",
+      "why": "Korkmak вимагає -DAn: süpürgeden.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "s6",
+      "q": "Помідори гарні. Попроси два кілограми.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "y3",
+      "q": "Запитай у сусідів у потязі, звідки вони їдуть.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "t8",
+      "q": "Навіщо Джанові маленька сумка?",
+      "options": [
+        "Для кота",
+        "Для бабусі",
+        "Для подарунка Еліф"
+      ],
+      "optionsLang": "uk",
+      "why": "Paşa’ya yatak — «ліжко для Паші».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "gap",
+      "phrase": "z1",
+      "options": [
+        "ı",
+        "yi",
+        "ya"
+      ],
+      "why": "Після голосного потрібне y, після ı йде ı: şarkı-yı.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "z2",
+      "options": [
+        "in",
+        "e",
+        "yi"
+      ],
+      "why": "Кого не чую? Sen-i. Senin — «твій».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "choice",
+      "phrase": "z4",
+      "q": "Як сказати про звичку читати, без конкретної книжки?",
+      "options": [
+        "Akşamları kitap okuyorum.",
+        "Akşamları bu kitabı okuyorum.",
+        "Akşamları kitabımı okuyorum."
+      ],
+      "why": "Коли байдуже, котра це книжка, суфікса -(y)I немає.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "gap",
+      "phrase": "z3",
+      "options": [
+        "i",
+        "yı",
+        "u"
+      ],
+      "why": "Bu kitap — конкретна книжка, після a йде ı: kitab-ı.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "order",
+      "phrase": "t7",
+      "extra": [
+        "mavi"
+      ],
+      "why": "Синя — це котра саме? Тому maviyi.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "listen",
+      "phrase": "t3",
+      "options": [
+        "Мені подобається не синя, а червона.",
+        "Мені не подобається ні червона, ні синя."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "t6",
+      "options": [
+        "Сьогодні знижки немає. Ця сумка дорога.",
+        "Завтра знижка. Віддам цю сумку за пів ціни."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "type",
+      "phrase": "z7",
+      "accept": [
+        "Biz otobüsü bekliyoruz",
+        "Otobüs bekliyoruz"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "gap",
+      "phrase": "z6",
+      "options": [
+        "e",
+        "yi",
+        "in"
+      ],
+      "why": "Ім’я людини — завжди «кого саме»: Elif’i. Elif’e — «для Еліф, до Еліф».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "order",
+      "phrase": "z1",
+      "extra": [
+        "şarkı"
+      ],
+      "why": "Ця пісня конкретна: bu şarkıyı.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "z2",
+      "q": "Поганий зв’язок. Скажи подрузі, що ти її не чуєш.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "say",
+      "phrase": "t2",
+      "q": "Покажи другові червону сумку й запитай, чи вона йому подобається.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "m8",
+      "q": "Звідки таксист знає водія автобуса?",
+      "options": [
+        "Це його батько",
+        "Вони сусіди",
+        "Вони колеги"
+      ],
+      "optionsLang": "uk",
+      "why": "O benim babam — «він мій тато».",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "g1",
+      "options": [
+        "tan",
+        "a",
+        "da"
+      ],
+      "why": "Звідки? Після r стоїть d: pazar-dan. Напрямок уже показує eve.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "g2",
+      "options": [
+        "ı",
+        "ya",
+        "ta"
+      ],
+      "why": "Müzeden — звідки, parka — куди.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e41",
+      "type": "gap",
+      "phrase": "g3",
+      "options": [
+        "e",
+        "ı",
+        "yi"
+      ],
+      "why": "Що саме купуємо? Ці квитки: biletler-i.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e42",
+      "type": "order",
+      "phrase": "m3",
+      "accept": [
+        "Çantayı görmüyorum ama otobüsü görüyorum"
+      ],
+      "why": "Обидва предмети конкретні, тому мають -(y)I.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e43",
+      "type": "choice",
+      "phrase": "m2",
+      "q": "Ти біля дверей автобуса, він спинився на твоїй зупинці. Що скажеш у телефон?",
+      "options": [
+        "Şimdi otobüsten iniyorum.",
+        "Şimdi otobüse iniyorum.",
+        "Şimdi otobüsü iniyorum."
+      ],
+      "why": "Inmek — «виходити» звідкись, тому -DAn.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e44",
+      "type": "gap",
+      "phrase": "g4",
+      "options": [
+        "a",
+        "i",
+        "yı"
+      ],
+      "why": "Що саме забуваю? Свою картку: kartım-ı.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e45",
+      "type": "listen",
+      "phrase": "m4",
+      "options": [
+        "Лишенько! Сумка в порту, а автобус їде туди!",
+        "Лишенько! Сумка в таксі, воно їде в порт!"
+      ],
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e46",
+      "type": "listen",
+      "phrase": "g2",
+      "options": [
+        "Скільки зупинок від парку до музею?",
+        "Скільки хвилин від музею до парку?"
+      ],
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e47",
+      "type": "type",
+      "phrase": "g1",
+      "accept": [
+        "Pazardan eve gidiyorum",
+        "Ben pazardan eve yürüyorum"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e48",
+      "type": "order",
+      "phrase": "g6",
+      "accept": [
+        "Sağa mı dönüyoruz sola mı"
+      ],
+      "why": "Напрямок: sola, sağa.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e49",
+      "type": "say",
+      "phrase": "m1",
+      "q": "Ти вже на зупинці, а Джана немає. Зателефонуй йому, запитай, де він, і скажи, де чекаєш.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e50",
+      "type": "say",
+      "phrase": "g3",
+      "q": "Ви з друзями біля музею. Запитай, де купуємо квитки.",
+      "unit": "u4",
+      "rule": "r2"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "На зупинці",
+      "scene": "Ти чекаєш на зупинці в незнайомому районі. Поруч стоїть пані з візком для покупок.",
+      "partner": "Пані на зупинці",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k3",
+              "next": "n3"
+            },
+            {
+              "phrase": "k4",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Ні, він їде в гараж."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k5",
+              "next": "n5"
+            },
+            {
+              "phrase": "k6",
+              "next": "n8"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k7",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k8",
+              "next": "n7"
+            },
+            {
+              "phrase": "k9",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Дві зупинки, але там затори."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k10",
+              "next": "n7"
+            },
+            {
+              "phrase": "k11",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "П’ятий. Він уже тут."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k12",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k13",
+              "next": null
+            },
+            {
+              "phrase": "k14",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Прошу. Ваша зупинка наступна."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u3",
+      "level": "A1",
+      "title": "У крамниці одягу",
+      "scene": "Ти заходиш до крамниці. Продавчиня вже усміхається.",
+      "partner": "Продавчиня",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q1",
+              "next": "n2"
+            },
+            {
+              "phrase": "q2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Вітаю! Ми вже зачиняємося."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q3",
+              "next": "n3"
+            },
+            {
+              "phrase": "q4",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q5",
+              "next": "n4"
+            },
+            {
+              "phrase": "q6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Є білий колір, є синій. Який вам показати?"
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q7",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q9",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q10",
+              "next": "n7"
+            },
+            {
+              "phrase": "q11",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Сімсот лір. Оплата лише карткою."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q13",
+              "next": "n9"
+            },
+            {
+              "phrase": "q12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q14",
+              "next": "n7"
+            },
+            {
+              "phrase": "q15",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Для вас знайдеться інший колір."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q16",
+              "next": null
+            },
+            {
+              "phrase": "q17",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Пакета, на жаль, немає."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A1",
+      "title": "У таксі",
+      "scene": "Ти сідаєш у таксі з валізою.",
+      "partner": "Таксист",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            },
+            {
+              "phrase": "d2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Прошу, де ваша валіза?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d3",
+              "next": "n3"
+            },
+            {
+              "phrase": "d4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d5",
+              "next": "n5"
+            },
+            {
+              "phrase": "d6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Цей готель зачинений."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d7",
+              "next": "n7"
+            },
+            {
+              "phrase": "d8",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "А звідки прилітає ваш літак?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d9",
+              "next": "n9"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d10",
+              "next": "n9"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d11",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d12",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d13",
+              "next": null
+            },
+            {
+              "phrase": "d14",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Гаразд. Чекаю на вас тут."
+          ]
+        }
+      }
+    }
+  ]
+}

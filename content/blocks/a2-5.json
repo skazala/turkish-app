@@ -1,0 +1,2279 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Kerem, haberin var mı? Üst kata yeni bir komşu taşınmış.",
+      "uk": "Кереме, чув новину? На верхній поверх заселився новий сусід.",
+      "reviewed": false,
+      "mark": "Kerem, haberin var mı? Üst kata yeni bir komşu taşın{mış:1}."
+    },
+    "p2": {
+      "tr": "Öyle mi? Kimmiş?",
+      "uk": "Справді? І хто ж він?",
+      "reviewed": false,
+      "mark": "Öyle mi? Kim{miş:1}?"
+    },
+    "p3": {
+      "tr": "Adı Orhan’mış. İzmir’den gelmiş.",
+      "uk": "Кажуть, його звати Орхан. Приїхав з Ізміра.",
+      "reviewed": false,
+      "mark": "Adı Orhan’{mış:1}. İzmir’den gel{miş:1}."
+    },
+    "p4": {
+      "tr": "Nereden duydunuz?",
+      "uk": "Звідки ви знаєте?",
+      "reviewed": false
+    },
+    "p5": {
+      "tr": "Kapıcı söyledi. Adam gece üçte şarkı söylemiş!",
+      "uk": "Консьєрж сказав. Той чоловік о третій ночі співав!",
+      "reviewed": false,
+      "mark": "Kapıcı söyledi. Adam gece üçte şarkı söyle{miş:1}!"
+    },
+    "p6": {
+      "tr": "Gece üçte mi? Ben hiçbir şey duymadım.",
+      "uk": "О третій ночі? Я нічого не чув.",
+      "reviewed": false
+    },
+    "p7": {
+      "tr": "Polis bile gelmiş!",
+      "uk": "Навіть поліція приїжджала!",
+      "reviewed": false,
+      "mark": "Polis bile gel{miş:1}!"
+    },
+    "p8": {
+      "tr": "Merhaba, ben Orhan. Şarkıyı ben söylemedim, papağanım söyledi.",
+      "uk": "Добрий день, я Орхан. Співав не я, а мій папуга.",
+      "reviewed": false
+    },
+    "x1": {
+      "tr": "Ah, telefonum evde kalmış!",
+      "uk": "Ой, мій телефон лишився вдома!",
+      "reviewed": false,
+      "mark": "Ah, telefonum evde kal{mış:1}!",
+      "gap": "Ah, telefonum evde kal{mış}!"
+    },
+    "x2": {
+      "tr": "Yağmur yağmış, her yer ıslak.",
+      "uk": "Виявляється, йшов дощ: усюди мокро.",
+      "reviewed": false,
+      "mark": "Yağmur yağ{mış:1}, her yer ıslak.",
+      "gap": "Yağmur yağ{mış}, her yer ıslak."
+    },
+    "x3": {
+      "tr": "Ayşe hastaymış.",
+      "uk": "Кажуть, Айше хвора.",
+      "reviewed": false,
+      "mark": "Ayşe hasta{ymış:1}.",
+      "gap": "Ayşe hasta{ymış}."
+    },
+    "x4": {
+      "tr": "Maç iptal olmuş.",
+      "uk": "Кажуть, матч скасували.",
+      "reviewed": false,
+      "mark": "Maç iptal ol{muş:1}.",
+      "gap": "Maç iptal ol{muş}."
+    },
+    "x5": {
+      "tr": "Aa, kedi bütün peyniri yemiş!",
+      "uk": "Ой, кіт з’їв увесь сир!",
+      "reviewed": false,
+      "mark": "Aa, kedi bütün peyniri ye{miş:1}!"
+    },
+    "x6": {
+      "tr": "Toplantı yarınmış.",
+      "uk": "Виявляється, нарада завтра.",
+      "reviewed": false,
+      "mark": "Toplantı yarın{mış:1}."
+    },
+    "x7": {
+      "tr": "Ah, otobüste uyuyakalmışım!",
+      "uk": "Ой, мене зморило в автобусі!",
+      "reviewed": false,
+      "mark": "Ah, otobüste uyuyakal{mış:1}{ım:3}!"
+    },
+    "s1": {
+      "tr": "Umut, bak! Vazo kırılmış.",
+      "uk": "Умуте, дивись! Ваза розбилася.",
+      "reviewed": false,
+      "mark": "Umut, bak! Vazo kırıl{mış:1}."
+    },
+    "s2": {
+      "tr": "Ben kırmadım! Sabah masadaydı.",
+      "uk": "Це не я розбив! Уранці вона стояла на столі.",
+      "reviewed": false,
+      "mark": "Ben kır{ma:2}{dı:1}{m:3}! Sabah masadaydı."
+    },
+    "s3": {
+      "tr": "Pencere de açık kalmış.",
+      "uk": "І вікно лишилося відчинене.",
+      "reviewed": false,
+      "mark": "Pencere de açık kal{mış:1}."
+    },
+    "s4": {
+      "tr": "Ben pencereyi kapattım, eminim.",
+      "uk": "Я зачинив вікно, я певен.",
+      "reviewed": false,
+      "mark": "Ben pencereyi kapat{tı:1}{m:3}, eminim."
+    },
+    "s5": {
+      "tr": "Eve hırsız mı girmiş?",
+      "uk": "Невже до нас заліз злодій?",
+      "reviewed": false,
+      "mark": "Eve hırsız mı gir{miş:1}?"
+    },
+    "s6": {
+      "tr": "Tabağa bak, biri balığı yemiş.",
+      "uk": "Глянь на тарілку: хтось з’їв рибу.",
+      "reviewed": false,
+      "mark": "Tabağa bak, biri balığı ye{miş:1}."
+    },
+    "s7": {
+      "tr": "Yerde pati izleri var. Bunu Minnoş yapmış!",
+      "uk": "На підлозі сліди лап. Це все наробила Міннош!",
+      "reviewed": false,
+      "mark": "Yerde pati izleri var. Bunu Minnoş yap{mış:1}!"
+    },
+    "s8": {
+      "tr": "Dün komşunun balığını da yedi, gözümle gördüm.",
+      "uk": "Учора вона й сусідову рибу з’їла, я бачив на власні очі.",
+      "reviewed": false,
+      "mark": "Dün komşunun balığını da ye{di:1}, gözümle gör{dü:1}{m:3}."
+    },
+    "y1": {
+      "tr": "Gece kar yağdı, pencereden izledik.",
+      "uk": "Уночі йшов сніг, ми дивилися з вікна.",
+      "reviewed": false,
+      "mark": "Gece kar yağ{dı:1}, pencereden izle{di:1}{k:3}.",
+      "gap": "Gece kar yağ{dı}, pencereden izledik."
+    },
+    "y2": {
+      "tr": "Kar yağmış, her yer bembeyaz!",
+      "uk": "Випав сніг, усе білим-біле!",
+      "reviewed": false,
+      "mark": "Kar yağ{mış:1}, her yer bembeyaz!",
+      "gap": "Kar yağ{mış}, her yer bembeyaz!"
+    },
+    "y3": {
+      "tr": "Ali sınavı kazanmış, annesi söyledi.",
+      "uk": "Алі склав іспит, мені сказала його мама.",
+      "reviewed": false,
+      "mark": "Ali sınavı kazan{mış:1}, annesi söyledi.",
+      "gap": "Ali sınavı kazan{mış}, annesi söyledi."
+    },
+    "y4": {
+      "tr": "Film dokuzda başladı, biz de oradaydık.",
+      "uk": "Фільм почався о дев’ятій, ми були там.",
+      "reviewed": false,
+      "mark": "Film dokuzda başla{dı:1}, biz de oradaydık."
+    },
+    "y5": {
+      "tr": "Aa, film başlamış!",
+      "uk": "Ой, фільм уже почався!",
+      "reviewed": false,
+      "mark": "Aa, film başla{mış:1}!"
+    },
+    "y6": {
+      "tr": "Annem beni aramış, telefonum sessizdeydi.",
+      "uk": "Мама, виявляється, телефонувала, а телефон був на беззвучному.",
+      "reviewed": false,
+      "mark": "Annem beni ara{mış:1}, telefonum sessizdeydi."
+    },
+    "y7": {
+      "tr": "Eyvah, cüzdanımı evde unutmuşum!",
+      "uk": "Ой, гаманець забуто вдома!",
+      "reviewed": false,
+      "mark": "Eyvah, cüzdanımı evde unut{muş:1}{um:3}!",
+      "gap": "Eyvah, cüzdanımı evde unut{muşum}!"
+    },
+    "t1": {
+      "tr": "Burak, duydun mu? Elif nişanlanmış!",
+      "uk": "Бураку, чув? Еліф заручилася!",
+      "reviewed": false,
+      "mark": "Burak, duydun mu? Elif nişanlan{mış:4}!"
+    },
+    "t2": {
+      "tr": "Ciddi misin? Kiminle?",
+      "uk": "Серйозно? З ким?",
+      "reviewed": false,
+      "mark": "Ciddi misin? Kim{in:4}{le:1}?"
+    },
+    "t3": {
+      "tr": "Bir diş doktoruyla. Geçen yaz trende tanışmışlar.",
+      "uk": "Зі стоматологом. Кажуть, познайомилися минулого літа в поїзді.",
+      "reviewed": false,
+      "mark": "Bir diş doktoru{yla:1}. Geçen yaz trende tanışmışlar."
+    },
+    "t4": {
+      "tr": "Vay be! Düğün ne zaman?",
+      "uk": "Оце так! А коли весілля?",
+      "reviewed": false
+    },
+    "t5": {
+      "tr": "Haftaya, Bursa’da. Trenle mi gidelim, arabayla mı?",
+      "uk": "За тиждень, у Бурсі. Поїдемо поїздом чи машиною?",
+      "reviewed": false,
+      "mark": "Haftaya, Bursa’da. Tren{le:1} mi gidelim, araba{yla:1} mı?"
+    },
+    "t6": {
+      "tr": "Arabayla gidelim. Yolda benimle şarkı söylersin!",
+      "uk": "Їдьмо машиною. Дорогою співатимеш зі мною!",
+      "reviewed": false,
+      "mark": "Araba{yla:1} gidelim. Yolda ben{im:4}{le:1} şarkı söylersin!"
+    },
+    "t7": {
+      "tr": "Seninle mi? O zaman trenle gidelim.",
+      "uk": "З тобою? Тоді їдьмо поїздом.",
+      "reviewed": false,
+      "mark": "Sen{in:4}{le:1} mi? O zaman tren{le:1} gidelim."
+    },
+    "t8": {
+      "tr": "Peki. Trende de söylerim, ama kulaklıkla.",
+      "uk": "Гаразд. У поїзді я теж співатиму, але в навушниках.",
+      "reviewed": false,
+      "mark": "Peki. Trende de söylerim, ama kulaklık{la:1}."
+    },
+    "z1": {
+      "tr": "Çayı limonla içiyorum.",
+      "uk": "Я п’ю чай з лимоном.",
+      "reviewed": false,
+      "mark": "Çayı limon{la:1} içiyorum.",
+      "gap": "Çayı limon{la} içiyorum."
+    },
+    "z2": {
+      "tr": "Kartla ödeyeceğim.",
+      "uk": "Я заплачу карткою.",
+      "reviewed": false,
+      "mark": "Kart{la:1} ödeyeceğim.",
+      "gap": "Kart{la} ödeyeceğim."
+    },
+    "z3": {
+      "tr": "İşe otobüsle gidiyorum.",
+      "uk": "Я їжджу на роботу автобусом.",
+      "reviewed": false,
+      "mark": "İşe otobüs{le:1} gidiyorum.",
+      "gap": "İşe otobüs{le} gidiyorum."
+    },
+    "z4": {
+      "tr": "Kedimle konuşuyorum.",
+      "uk": "Я розмовляю зі своєю кішкою.",
+      "reviewed": false,
+      "mark": "Kedi{m:4}{le:1} konuşuyorum."
+    },
+    "z5": {
+      "tr": "Onunla dün tanıştık.",
+      "uk": "Ми познайомилися з ним учора.",
+      "reviewed": false,
+      "mark": "O{nun:4}{la:1} dün tanıştık."
+    },
+    "z6": {
+      "tr": "Makasla kes, bıçakla değil.",
+      "uk": "Ріж ножицями, а не ножем.",
+      "reviewed": false,
+      "mark": "Makas{la:1} kes, bıçak{la:1} değil."
+    },
+    "m1": {
+      "tr": "Cem, duydun mu? Yeni müdür bugün gelmiş.",
+      "uk": "Джеме, чув? Сьогодні приїхав новий директор.",
+      "reviewed": false,
+      "mark": "Cem, duydun mu? Yeni müdür bugün gel{miş:1}."
+    },
+    "m2": {
+      "tr": "Duydum. Çok sertmiş.",
+      "uk": "Чув. Кажуть, дуже суворий.",
+      "reviewed": false,
+      "mark": "Duy{du:1}{m:3}. Çok sert{miş:1}."
+    },
+    "m3": {
+      "tr": "Eski iş yerinde kahveyi yasaklamış!",
+      "uk": "На колишній роботі він заборонив каву!",
+      "reviewed": false,
+      "mark": "Eski iş yerinde kahveyi yasakla{mış:1}!"
+    },
+    "m4": {
+      "tr": "Kahveyi mi? Ben kahveyle yaşıyorum!",
+      "uk": "Каву? Та я на каві живу!",
+      "reviewed": false,
+      "mark": "Kahveyi mi? Ben kahve{yle:1} yaşıyorum!"
+    },
+    "m5": {
+      "tr": "Sen onu gördün mü?",
+      "uk": "А ти його бачив?",
+      "reviewed": false
+    },
+    "m6": {
+      "tr": "Hayır. Ama sabah asansörde bir adamla tanıştım.",
+      "uk": "Ні. Але вранці в ліфті я познайомився з одним чоловіком.",
+      "reviewed": false,
+      "mark": "Hayır. Ama sabah asansörde bir adam{la:1} tanış{tı:1}{m:3}."
+    },
+    "m7": {
+      "tr": "Eee, ne yaptınız?",
+      "uk": "Ну, і що ви робили?",
+      "reviewed": false
+    },
+    "m8": {
+      "tr": "Ona kahve makinemizi gösterdim. Meğer müdür oymuş!",
+      "uk": "Я показав йому, де в нас кавоварка. Виявляється, це й був директор!",
+      "reviewed": false,
+      "mark": "Ona kahve makinemizi göster{di:1}{m:3}. Meğer müdür o{ymuş:1}!"
+    },
+    "q1": {
+      "tr": "Dün müdürle konuştuk.",
+      "uk": "Учора ми розмовляли з директором.",
+      "reviewed": false,
+      "mark": "Dün müdür{le:1} konuş{tu:1}{k:3}.",
+      "gap": "Dün müdür{le} konuştuk."
+    },
+    "q2": {
+      "tr": "İşe bisikletle gelmiş.",
+      "uk": "Кажуть, він приїхав на роботу велосипедом.",
+      "reviewed": false,
+      "mark": "İşe bisiklet{le:1} gel{miş:1}.",
+      "gap": "İşe bisikletle gel{miş}."
+    },
+    "q3": {
+      "tr": "Bunu sana kim söyledi?",
+      "uk": "Хто тобі це сказав?",
+      "reviewed": false,
+      "mark": "Bunu sana kim söyle{di:1}?"
+    },
+    "q4": {
+      "tr": "Dedikodu yapma!",
+      "uk": "Не пліткуй!",
+      "reviewed": false
+    },
+    "d1": {
+      "tr": "Günaydın! Yeni bir haber var mı?",
+      "uk": "Доброго ранку! Є якісь новини?",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Var! Asansör bozulmuş.",
+      "uk": "Є! Кажуть, ліфт зламався.",
+      "reviewed": false,
+      "mark": "Var! Asansör bozul{muş:1}."
+    },
+    "d3": {
+      "tr": "Var! Gece su kesilmiş.",
+      "uk": "Є! Кажуть, уночі вимикали воду.",
+      "reviewed": false,
+      "mark": "Var! Gece su kesil{miş:1}."
+    },
+    "d4": {
+      "tr": "Eyvah! Ben altıncı katta oturuyorum.",
+      "uk": "Ой лишенько! А я живу на шостому поверсі.",
+      "reviewed": false
+    },
+    "d5": {
+      "tr": "Öyle mi? Hiç fark etmedim.",
+      "uk": "Справді? А мені й невтямки.",
+      "reviewed": false
+    },
+    "d6": {
+      "tr": "Merak etme, usta gelmiş bile.",
+      "uk": "Не хвилюйся, майстер уже приїхав.",
+      "reviewed": false,
+      "mark": "Merak etme, usta gel{miş:1} bile."
+    },
+    "d7": {
+      "tr": "Usta gelmiş, ama hemen gitmiş.",
+      "uk": "Майстер приїхав, але одразу поїхав.",
+      "reviewed": false,
+      "mark": "Usta gel{miş:1}, ama hemen git{miş:1}."
+    },
+    "d8": {
+      "tr": "Merak etme, şimdi su var.",
+      "uk": "Не хвилюйся, зараз вода є.",
+      "reviewed": false
+    },
+    "d9": {
+      "tr": "Şimdi de yok, az önce baktım.",
+      "uk": "Її й зараз немає, я щойно дивилася.",
+      "reviewed": false
+    },
+    "d10": {
+      "tr": "Oh, çok iyi! Teşekkürler.",
+      "uk": "Ох, як добре! Дякую.",
+      "reviewed": false
+    },
+    "d11": {
+      "tr": "Of ya! Şimdi ne yapalım?",
+      "uk": "От халепа! І що тепер робити?",
+      "reviewed": false
+    },
+    "d12": {
+      "tr": "Gel, bizde kahvaltı yap.",
+      "uk": "Ходи до нас снідати.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Bekleyelim, yarın düzelir.",
+      "uk": "Почекаймо, завтра все налагодиться.",
+      "reviewed": false
+    },
+    "d14": {
+      "tr": "Tamam, çok sağ olun.",
+      "uk": "Добре, дуже дякую.",
+      "reviewed": false
+    },
+    "g1": {
+      "tr": "Duydun mu? Selin evlenmiş!",
+      "uk": "Чуєш, Селін вийшла заміж!",
+      "reviewed": false,
+      "mark": "Duydun mu? Selin evlen{miş:1}!"
+    },
+    "g2": {
+      "tr": "Duydun mu? Selin iş değiştirmiş!",
+      "uk": "Чуєш, Селін змінила роботу!",
+      "reviewed": false,
+      "mark": "Duydun mu? Selin iş değiştir{miş:1}!"
+    },
+    "g3": {
+      "tr": "Gerçekten mi? Kiminle?",
+      "uk": "Справді? А за кого?",
+      "reviewed": false,
+      "mark": "Gerçekten mi? Kim{in:4}{le:1}?"
+    },
+    "g4": {
+      "tr": "Öyle mi? Şimdi nerede çalışıyor?",
+      "uk": "Справді? Де вона тепер працює?",
+      "reviewed": false
+    },
+    "g5": {
+      "tr": "Okul arkadaşıyla.",
+      "uk": "За шкільного друга.",
+      "reviewed": false,
+      "mark": "Okul arkadaşı{yla:1}."
+    },
+    "g6": {
+      "tr": "Bizim komşuyla!",
+      "uk": "За нашого сусіда!",
+      "reviewed": false,
+      "mark": "Bizim komşu{yla:1}!"
+    },
+    "g7": {
+      "tr": "Bir otelde. Müdür olmuş!",
+      "uk": "У готелі. Кажуть, стала директоркою!",
+      "reviewed": false,
+      "mark": "Bir otelde. Müdür ol{muş:1}!"
+    },
+    "g8": {
+      "tr": "Evde, bilgisayarla çalışıyor.",
+      "uk": "Удома, за комп’ютером.",
+      "reviewed": false,
+      "mark": "Evde, bilgisayar{la:1} çalışıyor."
+    },
+    "g9": {
+      "tr": "Çok sevindim! Onu arayalım mı?",
+      "uk": "Дуже за неї радію! Зателефонуймо їй?",
+      "reviewed": false
+    },
+    "g10": {
+      "tr": "Az önce aradım, telefonu kapalıydı.",
+      "uk": "Я щойно дзвонив, телефон був вимкнений.",
+      "reviewed": false,
+      "mark": "Az önce ara{dı:1}{m:3}, telefonu kapalıydı."
+    },
+    "g11": {
+      "tr": "Olur, akşam birlikte arayalım.",
+      "uk": "Давай, зателефонуймо ввечері разом.",
+      "reviewed": false
+    },
+    "g12": {
+      "tr": "O zaman mesaj yazalım.",
+      "uk": "Тоді напишімо повідомлення.",
+      "reviewed": false
+    },
+    "g13": {
+      "tr": "Tamam, akşam görüşürüz.",
+      "uk": "Добре, до вечора.",
+      "reviewed": false
+    },
+    "h1": {
+      "tr": "Merhaba, toplantı hangi odada?",
+      "uk": "Добрий день, у якому кабінеті нарада?",
+      "reviewed": false
+    },
+    "h2": {
+      "tr": "Toplantı iptal olmuş.",
+      "uk": "Нараду, кажуть, скасували.",
+      "reviewed": false,
+      "mark": "Toplantı iptal ol{muş:1}."
+    },
+    "h3": {
+      "tr": "Toplantı bitmiş bile.",
+      "uk": "Нарада, кажуть, уже закінчилася.",
+      "reviewed": false,
+      "mark": "Toplantı bit{miş:1} bile."
+    },
+    "h4": {
+      "tr": "Nasıl yani? Bana kimse söylemedi.",
+      "uk": "Як це? Мені ніхто не сказав.",
+      "reviewed": false
+    },
+    "h5": {
+      "tr": "Bitmiş mi? Otobüs çok geç geldi.",
+      "uk": "Закінчилася? Автобус приїхав дуже пізно.",
+      "reviewed": false
+    },
+    "h6": {
+      "tr": "Müdür size mesaj yazmış.",
+      "uk": "Директор, кажуть, вам писав.",
+      "reviewed": false,
+      "mark": "Müdür size mesaj yaz{mış:1}."
+    },
+    "h7": {
+      "tr": "Sekreter sizi aramış.",
+      "uk": "Секретарка, кажуть, вам телефонувала.",
+      "reviewed": false,
+      "mark": "Sekreter sizi ara{mış:1}."
+    },
+    "h8": {
+      "tr": "Ah, telefonum sessizdeymiş!",
+      "uk": "Ой, телефон був на беззвучному!",
+      "reviewed": false,
+      "mark": "Ah, telefonum sessizde{ymiş:1}!"
+    },
+    "h9": {
+      "tr": "Olur böyle şeyler. Çay içelim mi?",
+      "uk": "Буває. Вип’ємо чаю?",
+      "reviewed": false
+    },
+    "h10": {
+      "tr": "Müdür hâlâ burada. Onunla konuşun.",
+      "uk": "Директор ще тут. Поговоріть з ним.",
+      "reviewed": false,
+      "mark": "Müdür hâlâ burada. O{nun:4}{la:1} konuşun."
+    },
+    "h11": {
+      "tr": "Olur, teşekkür ederim.",
+      "uk": "Залюбки, дякую.",
+      "reviewed": false
+    },
+    "h12": {
+      "tr": "Çok iyi, hemen gideyim.",
+      "uk": "Дуже добре, піду зараз же.",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "komşu",
+      "uk": "сусід, сусідка",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "kat",
+      "uk": "поверх",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "taşınmak",
+      "uk": "переїжджати, заселятися",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "kapıcı",
+      "uk": "консьєрж, двірник у будинку",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "duymak",
+      "uk": "чути",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "şarkı söylemek",
+      "uk": "співати",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "bile",
+      "uk": "навіть",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "papağan",
+      "uk": "папуга",
+      "phrase": "p8",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "vazo",
+      "uk": "ваза",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "kırmak",
+      "uk": "розбивати, ламати",
+      "phrase": "s2",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "kapatmak",
+      "uk": "зачиняти, вимикати",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "emin",
+      "uk": "певний, упевнений",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "hırsız",
+      "uk": "злодій",
+      "phrase": "s5",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "pati",
+      "uk": "лапа",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "iz",
+      "uk": "слід",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "nişanlanmak",
+      "uk": "заручитися",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "diş doktoru",
+      "uk": "стоматолог",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "tanışmak",
+      "uk": "познайомитися",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "düğün",
+      "uk": "весілля",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "haftaya",
+      "uk": "за тиждень, наступного тижня",
+      "phrase": "t5",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "yol",
+      "uk": "дорога",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "kulaklık",
+      "uk": "навушники",
+      "phrase": "t8",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "müdür",
+      "uk": "директор, керівник",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "sert",
+      "uk": "суворий, твердий",
+      "phrase": "m2",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "iş yeri",
+      "uk": "місце роботи",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "yasaklamak",
+      "uk": "забороняти",
+      "phrase": "m3",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "asansör",
+      "uk": "ліфт",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "göstermek",
+      "uk": "показувати",
+      "phrase": "m8",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "meğer",
+      "uk": "виявляється",
+      "phrase": "m8",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Новий сусід",
+      "level": "A2",
+      "scene": "Севгі-ханим знає про будинок усе. Керем повертається з роботи й потрапляє на випуск новин.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p1",
+        "p3",
+        "p7"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Севгі",
+          "phrase": "p1"
+        },
+        {
+          "who": "Керем",
+          "phrase": "p2"
+        },
+        {
+          "who": "Севгі",
+          "phrase": "p3"
+        },
+        {
+          "who": "Керем",
+          "phrase": "p4"
+        },
+        {
+          "who": "Севгі",
+          "phrase": "p5"
+        },
+        {
+          "who": "Керем",
+          "phrase": "p6"
+        },
+        {
+          "who": "Севгі",
+          "phrase": "p7"
+        },
+        {
+          "who": "Орхан",
+          "phrase": "p8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Хто з’їв рибу?",
+      "level": "A2",
+      "scene": "Дефне й Умут повертаються додому. На кухні щось сталося.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s1",
+        "s4",
+        "s8"
+      ],
+      "words": [
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15"
+      ],
+      "lines": [
+        {
+          "who": "Дефне",
+          "phrase": "s1"
+        },
+        {
+          "who": "Умут",
+          "phrase": "s2"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "s3"
+        },
+        {
+          "who": "Умут",
+          "phrase": "s4"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "s5"
+        },
+        {
+          "who": "Умут",
+          "phrase": "s6"
+        },
+        {
+          "who": "Дефне",
+          "phrase": "s7"
+        },
+        {
+          "who": "Умут",
+          "phrase": "s8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Поїздом чи машиною?",
+      "level": "A2",
+      "scene": "Зейнеп приносить Буракові новину про спільну подругу.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t2",
+        "t5",
+        "t7"
+      ],
+      "words": [
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22"
+      ],
+      "lines": [
+        {
+          "who": "Зейнеп",
+          "phrase": "t1"
+        },
+        {
+          "who": "Бурак",
+          "phrase": "t2"
+        },
+        {
+          "who": "Зейнеп",
+          "phrase": "t3"
+        },
+        {
+          "who": "Бурак",
+          "phrase": "t4"
+        },
+        {
+          "who": "Зейнеп",
+          "phrase": "t5"
+        },
+        {
+          "who": "Бурак",
+          "phrase": "t6"
+        },
+        {
+          "who": "Зейнеп",
+          "phrase": "t7"
+        },
+        {
+          "who": "Бурак",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Новий директор",
+      "level": "A2",
+      "scene": "Пинар і Джем обговорюють чутки біля кавоварки. Тут -mIş, -DI та ile разом.",
+      "minutes": 3,
+      "notice": [
+        "m2",
+        "m6",
+        "m8"
+      ],
+      "words": [
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29"
+      ],
+      "lines": [
+        {
+          "who": "Пинар",
+          "phrase": "m1"
+        },
+        {
+          "who": "Джем",
+          "phrase": "m2"
+        },
+        {
+          "who": "Пинар",
+          "phrase": "m3"
+        },
+        {
+          "who": "Джем",
+          "phrase": "m4"
+        },
+        {
+          "who": "Пинар",
+          "phrase": "m5"
+        },
+        {
+          "who": "Джем",
+          "phrase": "m6"
+        },
+        {
+          "who": "Пинар",
+          "phrase": "m7"
+        },
+        {
+          "who": "Джем",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Кажуть, виявляється… Суфікс -mIş",
+      "suffixes": [
+        "-mIş",
+        "-(y)mIş"
+      ],
+      "keywords": [
+        "минулий",
+        "чутки",
+        "виявляється",
+        "кажуть",
+        "переказ",
+        "duyulan geçmiş zaman"
+      ],
+      "short": "Суфікс -mIş показує: ти дізнаєшся про подію від інших або з її наслідків. Gelmiş — «кажуть, приїхав» або «виявляється, приїхав».",
+      "gist": "Суфікс -mIş розповідає про те, що сталося без тебе: тобі це переказали або ти бачиш лише наслідок. Українською тут часто пасують слова «кажуть», «виявляється» чи здивоване «ой».",
+      "formula": [
+        "gel{miş:1}",
+        "gel{me:2}{miş:1}",
+        "uyu{muş:1}{um:3}",
+        "hasta{ymış:1}"
+      ],
+      "formulaNote": "gelmiş — кажуть, приїхав; gelmemiş — виявляється, не приїхав; uyumuşum — виявляється, сон мене здолав; hastaymış — кажуть, хворіє.",
+      "tables": [
+        {
+          "caption": "Голосна в суфіксі",
+          "head": [
+            "Дієслово",
+            "він / вона",
+            "заперечення"
+          ],
+          "rows": [
+            [
+              "gelmek",
+              "gel{miş:1}",
+              "gel{me:2}{miş:1}"
+            ],
+            [
+              "almak",
+              "al{mış:1}",
+              "al{ma:2}{mış:1}"
+            ],
+            [
+              "görmek",
+              "gör{müş:1}",
+              "gör{me:2}{miş:1}"
+            ],
+            [
+              "duymak",
+              "duy{muş:1}",
+              "duy{ma:2}{mış:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Особи",
+          "head": [
+            "Хто",
+            "gelmek",
+            "unutmak"
+          ],
+          "rows": [
+            [
+              "ben",
+              "gel{miş:1}{im:3}",
+              "unut{muş:1}{um:3}"
+            ],
+            [
+              "sen",
+              "gel{miş:1}{sin:3}",
+              "unut{muş:1}{sun:3}"
+            ],
+            [
+              "o",
+              "gel{miş:1}",
+              "unut{muş:1}"
+            ],
+            [
+              "biz",
+              "gel{miş:1}{iz:3}",
+              "unut{muş:1}{uz:3}"
+            ],
+            [
+              "siz",
+              "gel{miş:1}{siniz:3}",
+              "unut{muş:1}{sunuz:3}"
+            ],
+            [
+              "onlar",
+              "gel{miş:1}{ler:3}",
+              "unut{muş:1}{lar:3}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після імен, прикметників, var і yok",
+          "head": [
+            "Слово",
+            "кажуть, що…"
+          ],
+          "rows": [
+            [
+              "hasta",
+              "hasta{ymış:1}"
+            ],
+            [
+              "evde",
+              "evde{ymiş:1}"
+            ],
+            [
+              "yarın",
+              "yarın{mış:1}"
+            ],
+            [
+              "müdür",
+              "müdür{müş:1}"
+            ],
+            [
+              "yok",
+              "yok{muş:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "p7"
+      ],
+      "confused": [
+        {
+          "text": "-DI каже про те, що ти знаєш напевно: geldi — «приїхав». -mIş — про те, що відомо від інших або за слідами: gelmiş.",
+          "rule": "a2-5/r2"
+        },
+        {
+          "text": "Після назв, прикметників, var і yok схоже поводиться idi: hastaydı — «хворіла», я це знаю; hastaymış — «кажуть, хворіє».",
+          "rule": "a1-6/r2"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Бачу чи дізнаюся? -DI і -mIş",
+      "suffixes": [
+        "-DI",
+        "-mIş"
+      ],
+      "keywords": [
+        "минулий",
+        "різниця",
+        "свідок",
+        "наслідок",
+        "görülen",
+        "duyulan"
+      ],
+      "short": "На твоїх очах — -DI: kar yağdı. Ти бачиш лише наслідок або чуєш від інших — -mIş: kar yağmış.",
+      "gist": "Обидва суфікси говорять про минуле, але по-різному пояснюють, звідки ти це знаєш. -DI ставлять, коли подія сталася на твоїх очах або це твердий факт, а -mIş — коли про неї розповіли чи підказав слід.",
+      "formula": [
+        "yağ{dı:1}",
+        "yağ{mış:1}",
+        "gel{me:2}{di:1}",
+        "gel{me:2}{miş:1}"
+      ],
+      "formulaNote": "yağdı — йшов, я це бачу на власні очі; yağmış — ішов, бо довкола мокро; gelmedi — не приїхав; gelmemiş — виявляється, не приїхав.",
+      "tables": [
+        {
+          "caption": "Та сама подія",
+          "head": [
+            "Дієслово",
+            "на моїх очах",
+            "чую або бачу слід"
+          ],
+          "rows": [
+            [
+              "gelmek",
+              "gel{di:1}",
+              "gel{miş:1}"
+            ],
+            [
+              "yağmak",
+              "yağ{dı:1}",
+              "yağ{mış:1}"
+            ],
+            [
+              "görmek",
+              "gör{dü:1}",
+              "gör{müş:1}"
+            ],
+            [
+              "unutmak",
+              "unut{tu:1}",
+              "unut{muş:1}"
+            ],
+            [
+              "başlamak",
+              "başla{dı:1}",
+              "başla{mış:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Що підказує вибір",
+          "head": [
+            "Підказка",
+            "Форма"
+          ],
+          "rows": [
+            [
+              "gözümle gördüm",
+              "ye{di:1}"
+            ],
+            [
+              "oradaydık",
+              "başla{dı:1}"
+            ],
+            [
+              "annesi söyledi",
+              "kazan{mış:1}"
+            ],
+            [
+              "her yer bembeyaz",
+              "yağ{mış:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "y1",
+        "y2",
+        "y3",
+        "y4",
+        "y5",
+        "y6",
+        "y7",
+        "s6"
+      ],
+      "confused": [
+        {
+          "text": "Як утворити -DI і коли він стає -tI.",
+          "rule": "a1-6/r1"
+        },
+        {
+          "text": "Усі форми -mIş з особами.",
+          "rule": "a2-5/r1"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "З ким і чим? ile, -(y)lA",
+      "suffixes": [
+        "ile",
+        "-(y)lA"
+      ],
+      "keywords": [
+        "разом",
+        "транспорт",
+        "знаряддя",
+        "kiminle",
+        "neyle",
+        "birlikte"
+      ],
+      "short": "З ким, чим або на чому — -(y)lA: arkadaşımla «з другом», trenle «поїздом». Після голосного з’являється y: arabayla.",
+      "gist": "Слово ile означає «з кимось» або «чимось» і зазвичай зливається з попереднім словом у -(y)lA. Так називають супутника, транспорт і знаряддя.",
+      "formula": [
+        "tren{le:1}",
+        "otobüs{le:1}",
+        "araba{yla:1}",
+        "kedi{m:4}{le:1}",
+        "ben{im:4}{le:1}"
+      ],
+      "formulaNote": "trenle — поїздом; otobüsle — автобусом; arabayla — машиною; kedimle — зі своєю кішкою; benimle — зі мною.",
+      "tables": [
+        {
+          "caption": "Після приголосних і голосних",
+          "head": [
+            "Слово",
+            "окремо",
+            "разом"
+          ],
+          "rows": [
+            [
+              "tren",
+              "tren ile",
+              "tren{le:1}"
+            ],
+            [
+              "kart",
+              "kart ile",
+              "kart{la:1}"
+            ],
+            [
+              "kahve",
+              "kahve ile",
+              "kahve{yle:1}"
+            ],
+            [
+              "araba",
+              "araba ile",
+              "araba{yla:1}"
+            ],
+            [
+              "doktoru",
+              "doktoru ile",
+              "doktoru{yla:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Займенники",
+          "head": [
+            "Хто",
+            "з ким?"
+          ],
+          "rows": [
+            [
+              "ben",
+              "ben{im:4}{le:1}"
+            ],
+            [
+              "sen",
+              "sen{in:4}{le:1}"
+            ],
+            [
+              "o",
+              "o{nun:4}{la:1}"
+            ],
+            [
+              "biz",
+              "biz{im:4}{le:1}"
+            ],
+            [
+              "siz",
+              "siz{in:4}{le:1}"
+            ],
+            [
+              "onlar",
+              "onlar{la:1}"
+            ],
+            [
+              "kim",
+              "kim{in:4}{le:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "bu: bu{nun:4}{la:1}, şu: şu{nun:4}{la:1}"
+      ],
+      "examples": [
+        "z1",
+        "z2",
+        "z3",
+        "z4",
+        "z5",
+        "z6",
+        "t2",
+        "t5"
+      ],
+      "confused": [
+        {
+          "text": "-lI описує, що входить до складу чи яким є предмет: limonlu çay — «лимонний чай». -(y)lA каже, з чим п’ють: limonla.",
+          "rule": "a2-3/r3"
+        },
+        {
+          "text": "Місце називає -DA: trende — «у поїзді», trenle — «поїздом».",
+          "rule": "a1-2/r1"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p5",
+      "q": "Звідки Севгі-ханим знає про нічний спів?",
+      "options": [
+        "Їй розповів консьєрж",
+        "Її розбудив шум",
+        "Їй поскаржився Керем"
+      ],
+      "optionsLang": "uk",
+      "why": "Kapıcı söyledi — «консьєрж сказав». Тому далі söylemiş: сама вона цього не чула.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "p8",
+      "q": "Хто насправді співав уночі?",
+      "options": [
+        "Папуга",
+        "Орхан",
+        "Поліціянт"
+      ],
+      "optionsLang": "uk",
+      "why": "Papağanım söyledi — «співав мій папуга».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "x1",
+      "options": [
+        "miş",
+        "muş",
+        "müş"
+      ],
+      "why": "Остання голосна a, тому -mış: kal-mış.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "x4",
+      "options": [
+        "mış",
+        "miş",
+        "müş"
+      ],
+      "why": "Остання голосна o, тому -muş: ol-muş.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "phrase": "x3",
+      "options": [
+        "ymiş",
+        "ymuş",
+        "ymüş"
+      ],
+      "why": "Hasta закінчується на голосний, тож потрібен y, а після a йде ı: hasta-ymış.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "phrase": "p7",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "phrase": "x5",
+      "accept": [
+        "Aa bütün peyniri kedi yemiş"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "listen",
+      "phrase": "x6",
+      "options": [
+        "Виявляється, нарада сьогодні.",
+        "Виявляється, нараду скасували."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "listen",
+      "phrase": "p3",
+      "options": [
+        "Кажуть, його звати Орхан. Поїхав до Ізміра.",
+        "Кажуть, його звати Озан. Приїхав з Ізміра."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "type",
+      "phrase": "x3",
+      "accept": [
+        "Ayşe hastaymış"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "x7",
+      "q": "Ти прокидаєшся на кінцевій зупинці. Скажи здивовано, що тебе зморило в автобусі.",
+      "hint": "uyuyakalmak — ненароком заснути",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "p1",
+      "q": "Перекажи Керемові новину: на верхній поверх заселився новий сусід.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "s7",
+      "q": "За чим Дефне здогадалася, хто винен?",
+      "options": [
+        "За слідами лап",
+        "За розбитою вазою",
+        "За словами сусіда"
+      ],
+      "optionsLang": "uk",
+      "why": "Pati izleri — «сліди лап». Дефне бачить лише слід, тому каже yapmış.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "phrase": "y5",
+      "q": "Ти заходиш до зали, а на екрані вже йде фільм. Що скажеш?",
+      "options": [
+        "Film başlamış!",
+        "Film başlayacak!",
+        "Film başlamamış!"
+      ],
+      "why": "Початок минув без тебе, ти бачиш лише наслідок: başlamış.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "phrase": "s8",
+      "q": "Чому Умут каже про вчорашню рибу yedi, а не yemiş?",
+      "options": [
+        "Він бачив це сам",
+        "Йому розповів сусід",
+        "Він лише здогадується"
+      ],
+      "optionsLang": "uk",
+      "why": "Gözümle gördüm — «бачив на власні очі», тому -DI.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "gap",
+      "phrase": "y1",
+      "options": [
+        "mış",
+        "di",
+        "du"
+      ],
+      "why": "Ми дивилися на сніг самі, тому -DI. Після a йде ı: yağ-dı.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "gap",
+      "phrase": "y2",
+      "options": [
+        "miş",
+        "muş",
+        "dı"
+      ],
+      "why": "Снігопад ніхто не бачив, видно лише білу вулицю, тому -mış: yağ-mış.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "gap",
+      "phrase": "y7",
+      "options": [
+        "mışım",
+        "müşüm",
+        "mişim"
+      ],
+      "why": "Після u йде u: unut-muş. Закінчення «я» — -um.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "phrase": "s6",
+      "accept": [
+        "Tabağa bak balığı biri yemiş"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "order",
+      "phrase": "s3",
+      "extra": [
+        "kalacak"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "listen",
+      "phrase": "y4",
+      "options": [
+        "Фільм почався о дев’ятій, ми запізнилися.",
+        "Фільм почався о десятій, ми були там."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "listen",
+      "phrase": "y6",
+      "options": [
+        "Мама, виявляється, приходила, а мене не було вдома.",
+        "Мама, виявляється, написала, а телефон був удома."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "type",
+      "phrase": "y5",
+      "accept": [
+        "Film başlamış",
+        "Ah film başlamış",
+        "Aa film çoktan başlamış",
+        "Film çoktan başlamış"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "y3",
+      "q": "Скажи, що Алі склав іспит і що ти знаєш це від його мами.",
+      "hint": "sınavı kazanmak — скласти іспит",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "t3",
+      "q": "Де Еліф познайомилася з нареченим?",
+      "options": [
+        "У поїзді",
+        "У клініці",
+        "На весіллі"
+      ],
+      "optionsLang": "uk",
+      "why": "Trende tanışmışlar — «познайомилися в поїзді».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "choice",
+      "phrase": "t7",
+      "q": "Чому Зейнеп раптом обирає поїзд?",
+      "options": [
+        "Не хоче співати з Бураком",
+        "Поїзд дешевший",
+        "Машина зламалася"
+      ],
+      "optionsLang": "uk",
+      "why": "Бурак пропонує співати в машині, а вона перепитує: seninle mi? — «з тобою?».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "z1",
+      "options": [
+        "yla",
+        "le",
+        "yle"
+      ],
+      "why": "Limon закінчується на приголосний, тож y не потрібен. Після o йде a: limon-la.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "gap",
+      "phrase": "z3",
+      "options": [
+        "la",
+        "yle",
+        "de"
+      ],
+      "why": "Транспорт називає -(y)lA. Після ü йде e: otobüs-le.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "gap",
+      "phrase": "z2",
+      "options": [
+        "le",
+        "ta",
+        "yla"
+      ],
+      "why": "Чим платити? Kart-la: після a йде a, а приголосному y не потрібен.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "order",
+      "phrase": "z5",
+      "accept": [
+        "Dün onunla tanıştık"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "z6",
+      "accept": [
+        "Bıçakla değil makasla kes"
+      ],
+      "extra": [
+        "makas"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "t5",
+      "options": [
+        "За тиждень, у Бурсі. Поїдемо автобусом чи машиною?",
+        "Завтра, у Бурсі. Поїдемо поїздом чи машиною?"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "z6",
+      "options": [
+        "Ріж ножем, а не ножицями.",
+        "Візьми ножиці, а не ніж."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "type",
+      "phrase": "z4",
+      "accept": [
+        "Ben kedimle konuşuyorum",
+        "Kedim ile konuşuyorum"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "t2",
+      "q": "Друг каже, що одружується. Здивуйся й запитай, з ким.",
+      "hint": "kim — хто",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "z3",
+      "q": "Скажи, що їздиш на роботу автобусом.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "m8",
+      "q": "З ким Джем познайомився в ліфті?",
+      "options": [
+        "З новим директором",
+        "З новим сусідом",
+        "З майстром, що лагодить ліфт"
+      ],
+      "optionsLang": "uk",
+      "why": "Meğer müdür oymuş — «виявляється, це й був директор».",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "m3",
+      "q": "Що, за чутками, зробив директор на колишній роботі?",
+      "options": [
+        "Заборонив каву",
+        "Купив кавоварку",
+        "Звільнив працівників"
+      ],
+      "optionsLang": "uk",
+      "why": "Yasaklamış — «заборонив», і Пинар знає це лише від інших.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "q1",
+      "options": [
+        "yle",
+        "la",
+        "de"
+      ],
+      "why": "З ким? Müdür закінчується на приголосний, після ü йде e: müdür-le.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "q2",
+      "options": [
+        "mış",
+        "müş",
+        "ecek"
+      ],
+      "why": "Після e йде i: gel-miş. Майбутнє gelecek тут не пасує: він уже приїхав.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e41",
+      "type": "order",
+      "phrase": "q3",
+      "accept": [
+        "Bunu kim söyledi sana",
+        "Sana bunu kim söyledi",
+        "Kim söyledi bunu sana"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e42",
+      "type": "order",
+      "phrase": "m1",
+      "accept": [
+        "Cem duydun mu Bugün yeni müdür gelmiş"
+      ],
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e43",
+      "type": "listen",
+      "phrase": "m2",
+      "options": [
+        "Чув. Кажуть, дуже веселий.",
+        "Не чув. А він суворий?"
+      ],
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e44",
+      "type": "listen",
+      "phrase": "m6",
+      "options": [
+        "Ні. Але вранці в ліфті я побачив директора.",
+        "Ні. Але вчора на сходах я познайомився з одним чоловіком."
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e45",
+      "type": "type",
+      "phrase": "q4",
+      "accept": [
+        "Dedikodu yapmayın"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e46",
+      "type": "type",
+      "phrase": "m5",
+      "accept": [
+        "Onu gördün mü",
+        "Sen gördün mü onu"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "q3",
+      "q": "Тобі переказали дивну чутку. Запитай, хто це сказав.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e48",
+      "type": "say",
+      "phrase": "m4",
+      "q": "Кажуть, у вас заборонять каву. Обурся: ти ж на каві живеш!",
+      "unit": "u4",
+      "rule": "r3"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A2",
+      "title": "Сусідка з новинами",
+      "scene": "Уранці ти зустрічаєш у під’їзді сусідку, яка знає все.",
+      "partner": "Сусідка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d2",
+              "next": "n3"
+            },
+            {
+              "phrase": "d3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Є! Кажуть, у під’їзді помили вікна."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d5",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d6",
+              "next": "n7"
+            },
+            {
+              "phrase": "d7",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Майстра ще ніхто не викликав."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d8",
+              "next": "n7"
+            },
+            {
+              "phrase": "d9",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Вода є, але тільки холодна."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d10",
+              "next": null
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d11",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d12",
+              "next": "n10"
+            },
+            {
+              "phrase": "d13",
+              "next": "n10"
+            }
+          ],
+          "distractors": [
+            "Зателефонуй господареві квартири."
+          ]
+        },
+        "n10": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d14",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u3",
+      "level": "A2",
+      "title": "Новина про Селін",
+      "scene": "Емре щойно дізнався щось про вашу спільну знайому.",
+      "partner": "Емре",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g1",
+              "next": "n2"
+            },
+            {
+              "phrase": "g2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Чуєш, Селін купила машину!"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g5",
+              "next": "n6"
+            },
+            {
+              "phrase": "g6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "За колегу по роботі."
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g7",
+              "next": "n6"
+            },
+            {
+              "phrase": "g8",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "У школі. Кажуть, стала вчителькою!"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "g10",
+              "next": "n8"
+            },
+            {
+              "phrase": "g11",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Не треба, вона вже їде сюди."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g12",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "g13",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A2",
+      "title": "Де всі?",
+      "scene": "Ти приходиш на нараду, а в коридорі лише охоронець.",
+      "partner": "Охоронець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h2",
+              "next": "n3"
+            },
+            {
+              "phrase": "h3",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Нараду, кажуть, перенесли на завтра."
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h6",
+              "next": "n6"
+            },
+            {
+              "phrase": "h7",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Секретарка, кажуть, вас шукала."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "x1",
+              "next": "n7"
+            },
+            {
+              "phrase": "h8",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "h9",
+              "next": "n8"
+            },
+            {
+              "phrase": "h10",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Приходьте завтра о дев’ятій."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h11",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "h12",
+              "next": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

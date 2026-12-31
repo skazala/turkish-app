@@ -1,0 +1,2377 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "Bu fotoğrafta kimler var?",
+      "uk": "Хто на цій світлині?",
+      "reviewed": false
+    },
+    "p2": {
+      "tr": "Annem, babam, erkek kardeşim ve ben.",
+      "uk": "Мама, тато, молодший брат і я.",
+      "reviewed": false,
+      "mark": "Anne{m:1}, baba{m:1}, erkek kardeş{im:1} ve ben."
+    },
+    "p3": {
+      "tr": "Deden de burada mı?",
+      "uk": "А твій дідусь теж тут?",
+      "reviewed": false,
+      "mark": "Dede{n:1} de burada mı?"
+    },
+    "p4": {
+      "tr": "Evet, dedemiz ortada oturuyor.",
+      "uk": "Так, наш дідусь сидить посередині.",
+      "reviewed": false,
+      "mark": "Evet, dede{miz:1} ortada oturuyor."
+    },
+    "p5": {
+      "tr": "Peki, bu kedi kim?",
+      "uk": "А цей кіт хто такий?",
+      "reviewed": false
+    },
+    "p6": {
+      "tr": "O bizim patronumuz! Adı Paşa.",
+      "uk": "Це наш начальник! Його звати Паша.",
+      "reviewed": false,
+      "mark": "O bizim patron{umuz:1}! Ad{ı:1} Paşa."
+    },
+    "p7": {
+      "tr": "Kediniz çok ciddi bakıyor.",
+      "uk": "Ваш кіт дуже серйозно дивиться.",
+      "reviewed": false,
+      "mark": "Kedi{niz:1} çok ciddi bakıyor."
+    },
+    "p8": {
+      "tr": "Tabii, koltuğunda dedem oturuyor!",
+      "uk": "Ще б пак, у його кріслі сидить дідусь!",
+      "reviewed": false,
+      "mark": "Tabii, koltuğ{u:1}{nda:4} dede{m:1} oturuyor!"
+    },
+    "x1": {
+      "tr": "Kız kardeşim İzmir’de yaşıyor.",
+      "uk": "Моя сестра живе в Ізмірі.",
+      "reviewed": false,
+      "mark": "Kız kardeş{im:1} İzmir’de yaşıyor.",
+      "gap": "Kız kardeş{im} İzmir’de yaşıyor."
+    },
+    "x2": {
+      "tr": "Telefonun masada.",
+      "uk": "Твій телефон на столі.",
+      "reviewed": false,
+      "mark": "Telefon{un:1} masada.",
+      "gap": "Telefon{un} masada."
+    },
+    "x3": {
+      "tr": "Abin kaç yaşında?",
+      "uk": "Скільки років твоєму старшому братові?",
+      "reviewed": false,
+      "mark": "Abi{n:1} kaç yaşında?"
+    },
+    "x5": {
+      "tr": "Adınız ne?",
+      "uk": "Як вас звати?",
+      "reviewed": false,
+      "mark": "Ad{ınız:1} ne?"
+    },
+    "x6": {
+      "tr": "Evimiz küçük ama sıcak.",
+      "uk": "Наш дім маленький, але теплий.",
+      "reviewed": false,
+      "mark": "Ev{imiz:1} küçük ama sıcak.",
+      "gap": "Ev{imiz} küçük ama sıcak."
+    },
+    "s1": {
+      "tr": "Bu şemsiye kimin?",
+      "uk": "Чия це парасолька?",
+      "reviewed": false,
+      "mark": "Bu şemsiye kim{in:1}?"
+    },
+    "s2": {
+      "tr": "Benim değil. Belki halamın.",
+      "uk": "Не моя. Може, тітчина.",
+      "reviewed": false,
+      "mark": "Ben{im:1} değil. Belki hala{m:4}{ın:1}."
+    },
+    "s3": {
+      "tr": "Peki, bu gözlük kimin?",
+      "uk": "А чиї це окуляри?",
+      "reviewed": false,
+      "mark": "Peki, bu gözlük kim{in:1}?"
+    },
+    "s4": {
+      "tr": "Dedemin. O yine gözlük arıyor.",
+      "uk": "Дідусеві. Він знову шукає окуляри.",
+      "reviewed": false,
+      "mark": "Dede{m:4}{in:1}. O yine gözlük arıyor."
+    },
+    "s5": {
+      "tr": "Bu eldivenler Ayşe’nin mi?",
+      "uk": "Це Айшині рукавички?",
+      "reviewed": false,
+      "mark": "Bu eldivenler Ayşe’{nin:1} mi?"
+    },
+    "s6": {
+      "tr": "Hayır, Murat’ın.",
+      "uk": "Ні, Муратові.",
+      "reviewed": false,
+      "mark": "Hayır, Murat’{ın:1}."
+    },
+    "s7": {
+      "tr": "Ya bu tek çorap kimin?",
+      "uk": "А ця одна шкарпетка чия?",
+      "reviewed": false,
+      "mark": "Ya bu tek çorap kim{in:1}?"
+    },
+    "s8": {
+      "tr": "Kedinin! Bu onun oyuncağı.",
+      "uk": "Котова! Це його іграшка.",
+      "reviewed": false,
+      "mark": "Kedi{nin:1}! Bu on{un:1} oyuncağ{ı:4}."
+    },
+    "y1": {
+      "tr": "Bu araba komşunun.",
+      "uk": "Ця машина сусідова.",
+      "reviewed": false,
+      "mark": "Bu araba komşu{nun:1}.",
+      "gap": "Bu araba komşu{nun}."
+    },
+    "y2": {
+      "tr": "Bu kitap senin mi?",
+      "uk": "Ця книжка твоя?",
+      "reviewed": false,
+      "mark": "Bu kitap sen{in:1} mi?",
+      "gap": "Bu kitap sen{in} mi?"
+    },
+    "y4": {
+      "tr": "Bu telefon Selin’in.",
+      "uk": "Цей телефон належить Селін.",
+      "reviewed": false,
+      "mark": "Bu telefon Selin’{in:1}.",
+      "gap": "Bu telefon Selin’{in}."
+    },
+    "y6": {
+      "tr": "Bu oda çocukların.",
+      "uk": "Ця кімната дитяча.",
+      "reviewed": false,
+      "mark": "Bu oda çocuklar{ın:1}.",
+      "gap": "Bu oda çocuklar{ın}."
+    },
+    "t1": {
+      "tr": "Elif, sokaktayım. Evinizin numarası kaç?",
+      "uk": "Еліф, я вже на вулиці. Який номер вашого будинку?",
+      "reviewed": false,
+      "mark": "Elif, sokaktayım. Ev{iniz:4}{in:1} numara{sı:1} kaç?"
+    },
+    "t2": {
+      "tr": "On iki. Kapının rengi mavi.",
+      "uk": "Дванадцять. Двері синього кольору.",
+      "reviewed": false,
+      "mark": "On iki. Kapı{nın:1} reng{i:1} mavi."
+    },
+    "t3": {
+      "tr": "Burada üç mavi kapı var!",
+      "uk": "Тут троє синіх дверей!",
+      "reviewed": false
+    },
+    "t4": {
+      "tr": "Kapının yanında dedemin bisikleti var.",
+      "uk": "Біля дверей стоїть дідусів велосипед.",
+      "reviewed": false,
+      "mark": "Kapı{nın:1} yan{ı:1}{nda:4} dede{m:4}{in:1} bisiklet{i:1} var."
+    },
+    "t5": {
+      "tr": "Bisiklet yok. Bir kedi var.",
+      "uk": "Велосипеда немає. Є кіт.",
+      "reviewed": false
+    },
+    "t6": {
+      "tr": "Kedinin kuyruğu beyaz mı?",
+      "uk": "А хвіст у кота білий?",
+      "reviewed": false,
+      "mark": "Kedi{nin:1} kuyruğ{u:1} beyaz mı?"
+    },
+    "t7": {
+      "tr": "Sadece kuyruğunun ucu beyaz.",
+      "uk": "Лише кінчик хвоста білий.",
+      "reviewed": false,
+      "mark": "Sadece kuyruğ{u:1}{nun:1} uc{u:1} beyaz."
+    },
+    "t8": {
+      "tr": "Tamam, o Paşa! Bizim kapımız orada.",
+      "uk": "Усе, це Паша! Наші двері там.",
+      "reviewed": false,
+      "mark": "Tamam, o Paşa! Biz{im:1} kapı{mız:1} orada."
+    },
+    "z1": {
+      "tr": "Arkadaşımın annesi öğretmen.",
+      "uk": "Мама мого друга — вчителька.",
+      "reviewed": false,
+      "mark": "Arkadaş{ım:4}{ın:1} anne{si:1} öğretmen.",
+      "gap": "Arkadaşımın anne{si} öğretmen."
+    },
+    "z2": {
+      "tr": "Evin kapısı açık.",
+      "uk": "Двері будинку відчинені.",
+      "reviewed": false,
+      "mark": "Ev{in:1} kapı{sı:1} açık.",
+      "gap": "Ev{in} kapısı açık."
+    },
+    "z3": {
+      "tr": "Elif’in kardeşi çok komik.",
+      "uk": "Брат Еліф дуже кумедний.",
+      "reviewed": false,
+      "mark": "Elif’{in:1} kardeş{i:1} çok komik.",
+      "gap": "Elif’in kardeş{i} çok komik."
+    },
+    "z5": {
+      "tr": "Dayımın iki çocuğu var.",
+      "uk": "У мого дядька двоє дітей.",
+      "reviewed": false,
+      "mark": "Dayı{m:4}{ın:1} iki çocuğ{u:1} var."
+    },
+    "z6": {
+      "tr": "Bu yemeğin adı ne?",
+      "uk": "Як називається ця страва?",
+      "reviewed": false,
+      "mark": "Bu yemeğ{in:1} ad{ı:1} ne?",
+      "gap": "Bu yemeğ{in} adı ne?"
+    },
+    "z7": {
+      "tr": "Annemin evinde dört oda var.",
+      "uk": "У мами вдома чотири кімнати.",
+      "reviewed": false,
+      "mark": "Anne{m:4}{in:1} ev{i:1}{nde:4} dört oda var."
+    },
+    "m1": {
+      "tr": "Hoş geldin oğlum! Adın ne?",
+      "uk": "Ласкаво просимо, синку! Як тебе звати?",
+      "reviewed": false,
+      "mark": "Hoş geldin oğl{um:1}! Ad{ın:1} ne?"
+    },
+    "m2": {
+      "tr": "Adım Can. Elif’in arkadaşıyım.",
+      "uk": "Мене звати Джан. Я друг Еліф.",
+      "reviewed": false,
+      "mark": "Ad{ım:1} Can. Elif’{in:1} arkadaş{ı:1}y{ım:3}."
+    },
+    "m3": {
+      "tr": "Annen, baban nasıl, iyi mi?",
+      "uk": "Як мама, як тато, здорові?",
+      "reviewed": false,
+      "mark": "Anne{n:1}, baba{n:1} nasıl, iyi mi?"
+    },
+    "m4": {
+      "tr": "İyiler, teşekkür ederim. Böreğiniz harika!",
+      "uk": "Здорові, дякую. Ваш бьорек чудовий!",
+      "reviewed": false,
+      "mark": "İyiler, teşekkür ederim. Böreğ{iniz:1} harika!"
+    },
+    "m5": {
+      "tr": "Afiyet olsun! Tabağın neden boş?",
+      "uk": "Смачного! А тарілка чому порожня?",
+      "reviewed": false,
+      "mark": "Afiyet olsun! Tabağ{ın:1} neden boş?"
+    },
+    "m6": {
+      "tr": "Babaanne, Can’ın önünde üç tabak var!",
+      "uk": "Бабусю, перед Джаном уже три тарілки!",
+      "reviewed": false,
+      "mark": "Babaanne, Can’{ın:1} ön{ü:1}{nde:4} üç tabak var!"
+    },
+    "m7": {
+      "tr": "Boş tabaklar onun değil, kedinin.",
+      "uk": "Порожні тарілки не його, а котові.",
+      "reviewed": false,
+      "mark": "Boş tabaklar on{un:1} değil, kedi{nin:1}."
+    },
+    "m8": {
+      "tr": "Paşa’nın hayatı çok güzel!",
+      "uk": "Гарне в Паші життя!",
+      "reviewed": false,
+      "mark": "Paşa’{nın:1} hayat{ı:1} çok güzel!"
+    },
+    "g1": {
+      "tr": "Bugün annemin doğum günü.",
+      "uk": "Сьогодні в мами день народження.",
+      "reviewed": false,
+      "mark": "Bugün anne{m:4}{in:1} doğum gün{ü:1}.",
+      "gap": "Bugün annem{in} doğum günü."
+    },
+    "g3": {
+      "tr": "Sizin bahçeniz var mı?",
+      "uk": "У вас є сад?",
+      "reviewed": false,
+      "mark": "Siz{in:1} bahçe{niz:1} var mı?",
+      "gap": "Sizin bahçe{niz} var mı?"
+    },
+    "g5": {
+      "tr": "Ailemiz çok kalabalık.",
+      "uk": "У нас велика родина.",
+      "reviewed": false,
+      "mark": "Aile{miz:1} çok kalabalık.",
+      "gap": "Aile{miz} çok kalabalık."
+    },
+    "g6": {
+      "tr": "Babamın kahvesi nerede?",
+      "uk": "Де татова кава?",
+      "reviewed": false,
+      "mark": "Baba{m:4}{ın:1} kahve{si:1} nerede?"
+    },
+    "g7": {
+      "tr": "Dedemin adı Yusuf.",
+      "uk": "Мого дідуся звати Юсуф.",
+      "reviewed": false,
+      "mark": "Dede{m:4}{in:1} ad{ı:1} Yusuf."
+    },
+    "k1": {
+      "tr": "Kardeşin var mı?",
+      "uk": "У тебе є брати чи сестри?",
+      "reviewed": false
+    },
+    "k2": {
+      "tr": "Ailen nerede yaşıyor?",
+      "uk": "Де живе твоя родина?",
+      "reviewed": false
+    },
+    "k3": {
+      "tr": "Evet, bir ablam var.",
+      "uk": "Так, є старша сестра.",
+      "reviewed": false
+    },
+    "k4": {
+      "tr": "Hayır, kardeşim yok.",
+      "uk": "Ні, братів і сестер у мене немає.",
+      "reviewed": false
+    },
+    "k5": {
+      "tr": "Ailem Ukrayna’da yaşıyor.",
+      "uk": "Моя родина живе в Україні.",
+      "reviewed": false
+    },
+    "k7": {
+      "tr": "Ne güzel! Ablanın adı ne?",
+      "uk": "Як гарно! А як звати сестру?",
+      "reviewed": false
+    },
+    "k8": {
+      "tr": "Ablan ne iş yapıyor?",
+      "uk": "А ким працює твоя сестра?",
+      "reviewed": false
+    },
+    "k9": {
+      "tr": "Adı Olena.",
+      "uk": "Її звати Олена.",
+      "reviewed": false
+    },
+    "k10": {
+      "tr": "Ablam bankada çalışıyor.",
+      "uk": "Сестра працює в банку.",
+      "reviewed": false
+    },
+    "k11": {
+      "tr": "Peki, kedin var mı?",
+      "uk": "А кіт у тебе є?",
+      "reviewed": false
+    },
+    "k12": {
+      "tr": "Peki, evde hayvan var mı?",
+      "uk": "А тварини вдома є?",
+      "reviewed": false
+    },
+    "k13": {
+      "tr": "Evet, bir kedim var. Adı Limon.",
+      "uk": "Так, є кіт. Його звати Лимон.",
+      "reviewed": false
+    },
+    "k14": {
+      "tr": "Kedim yok ama köpeğim var.",
+      "uk": "Кота немає, зате є собака.",
+      "reviewed": false
+    },
+    "k15": {
+      "tr": "Ne tatlı! Benim de kedim var.",
+      "uk": "Яка краса! У мене теж є кіт.",
+      "reviewed": false
+    },
+    "k16": {
+      "tr": "Ne güzel! Bizim evde üç kedi var.",
+      "uk": "Як гарно! А в нас удома троє котів.",
+      "reviewed": false
+    },
+    "q1": {
+      "tr": "Affedersiniz, bu telefon sizin mi?",
+      "uk": "Перепрошую, це ваш телефон?",
+      "reviewed": false
+    },
+    "q2": {
+      "tr": "Affedersiniz, bu çanta sizin mi?",
+      "uk": "Перепрошую, це ваша сумка?",
+      "reviewed": false
+    },
+    "q3": {
+      "tr": "Evet, benim. Teşekkür ederim!",
+      "uk": "Так, мій. Дякую!",
+      "reviewed": false
+    },
+    "q4": {
+      "tr": "Hayır, benim telefonum burada.",
+      "uk": "Ні, мій телефон тут.",
+      "reviewed": false
+    },
+    "q5": {
+      "tr": "Hayır, benim değil.",
+      "uk": "Ні, не моя.",
+      "reviewed": false
+    },
+    "q6": {
+      "tr": "Evet, benim çantam. Teşekkürler!",
+      "uk": "Так, це моя сумка. Дякую!",
+      "reviewed": false
+    },
+    "q7": {
+      "tr": "Rica ederim. Bu anahtar da sizin mi?",
+      "uk": "Прошу. А цей ключ теж ваш?",
+      "reviewed": false
+    },
+    "q8": {
+      "tr": "Rica ederim. İyi günler!",
+      "uk": "Прошу. Гарного дня!",
+      "reviewed": false
+    },
+    "q9": {
+      "tr": "Peki, kimin acaba?",
+      "uk": "А чиє ж тоді?",
+      "reviewed": false
+    },
+    "q10": {
+      "tr": "Arkadaşınızın mı?",
+      "uk": "Може, когось із ваших друзів?",
+      "reviewed": false
+    },
+    "q11": {
+      "tr": "Evet, o da benim.",
+      "uk": "Так, він теж мій.",
+      "reviewed": false
+    },
+    "q12": {
+      "tr": "Belki şu kadının.",
+      "uk": "Може, он тієї жінки.",
+      "reviewed": false
+    },
+    "q13": {
+      "tr": "Hayır, arkadaşımın değil.",
+      "uk": "Ні, це річ не моїх друзів.",
+      "reviewed": false
+    },
+    "q14": {
+      "tr": "Tamam, sağ olun. İyi günler!",
+      "uk": "Гаразд, дякую. Гарного дня!",
+      "reviewed": false
+    },
+    "q15": {
+      "tr": "Tamam, teşekkür ederim.",
+      "uk": "Добре, дякую.",
+      "reviewed": false
+    },
+    "d1": {
+      "tr": "Hoş geldin! Sen Elif’in arkadaşı mısın?",
+      "uk": "Вітаю! Ви з Еліф друзі?",
+      "reviewed": false
+    },
+    "d2": {
+      "tr": "Hoş geldin! Senin adın ne?",
+      "uk": "Вітаю! А тебе як звати?",
+      "reviewed": false
+    },
+    "d3": {
+      "tr": "Hoş bulduk! Evet, arkadaşıyım.",
+      "uk": "Дякую! Так, ми дружимо.",
+      "reviewed": false
+    },
+    "d4": {
+      "tr": "Hoş bulduk! Benim adım Saşa.",
+      "uk": "Дякую! Мене звати Саша.",
+      "reviewed": false
+    },
+    "d5": {
+      "tr": "Çorbamız da var, böreğimiz de. Hangisi?",
+      "uk": "У нас є і суп, і бьорек. Що тобі?",
+      "reviewed": false
+    },
+    "d6": {
+      "tr": "Çay mı, kahve mi?",
+      "uk": "Чай чи кава?",
+      "reviewed": false
+    },
+    "d7": {
+      "tr": "Börek, lütfen.",
+      "uk": "Бьорек, будь ласка.",
+      "reviewed": false
+    },
+    "d9": {
+      "tr": "Çay, lütfen.",
+      "uk": "Чай, будь ласка.",
+      "reviewed": false
+    },
+    "d10": {
+      "tr": "Afiyet olsun! Ailen nasıl?",
+      "uk": "Смачного! Як твоя родина?",
+      "reviewed": false
+    },
+    "d11": {
+      "tr": "Afiyet olsun! Bu tatlı da senin.",
+      "uk": "Смачного! І цей десерт теж твій.",
+      "reviewed": false
+    },
+    "d12": {
+      "tr": "Ailem iyi, teşekkür ederim.",
+      "uk": "У моїх усе добре, дякую.",
+      "reviewed": false
+    },
+    "d13": {
+      "tr": "Benim mi? Çok teşekkür ederim!",
+      "uk": "Мій? Щиро дякую!",
+      "reviewed": false
+    },
+    "d14": {
+      "tr": "Burası senin de evin.",
+      "uk": "Почувайся тут як удома.",
+      "reviewed": false
+    },
+    "d15": {
+      "tr": "Bizim sofra hep böyle kalabalık!",
+      "uk": "У нас за столом завжди так людно!",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "fotoğraf",
+      "uk": "світлина, фото",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "erkek kardeş",
+      "uk": "(молодший) брат",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "kız kardeş",
+      "uk": "(молодша) сестра",
+      "phrase": "x1",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "dede",
+      "uk": "дідусь",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "ortada",
+      "uk": "посередині",
+      "phrase": "p4",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "patron",
+      "uk": "начальник, начальниця",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "ciddi",
+      "uk": "серйозний",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "abi",
+      "uk": "старший брат",
+      "phrase": "x3",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "şemsiye",
+      "uk": "парасолька",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "hala",
+      "uk": "тітка (татова сестра)",
+      "phrase": "s2",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "gözlük",
+      "uk": "окуляри",
+      "phrase": "s3",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "aramak",
+      "uk": "шукати; телефонувати",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "eldiven",
+      "uk": "рукавичка",
+      "phrase": "s5",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "çorap",
+      "uk": "шкарпетка",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "oyuncak",
+      "uk": "іграшка",
+      "phrase": "s8",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "sokak",
+      "uk": "вулиця",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "numara",
+      "uk": "номер",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "renk",
+      "uk": "колір",
+      "phrase": "t2",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "mavi",
+      "uk": "синій, блакитний",
+      "phrase": "t2",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "bisiklet",
+      "uk": "велосипед",
+      "phrase": "t4",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "kuyruk",
+      "uk": "хвіст",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "beyaz",
+      "uk": "білий",
+      "phrase": "t6",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "dayı",
+      "uk": "дядько (мамин брат)",
+      "phrase": "z5",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "babaanne",
+      "uk": "бабуся (татова мама)",
+      "phrase": "m6",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "arkadaş",
+      "uk": "друг, подруга",
+      "phrase": "m2",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "börek",
+      "uk": "бьорек, листковий пиріг",
+      "phrase": "m4",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "tabak",
+      "uk": "тарілка",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "boş",
+      "uk": "порожній",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "kalabalık",
+      "uk": "людно; багатолюдний",
+      "phrase": "g5",
+      "reviewed": false
+    },
+    "w30": {
+      "tr": "hayat",
+      "uk": "життя",
+      "phrase": "m8",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Сімейне фото",
+      "level": "A1",
+      "scene": "Еліф показує Джанові родинну світлину.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8"
+      ],
+      "lines": [
+        {
+          "who": "Джан",
+          "phrase": "p1"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "p2"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p3"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "p4"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p5"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "p6"
+        },
+        {
+          "who": "Джан",
+          "phrase": "p7"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "p8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Чия шкарпетка?",
+      "level": "A1",
+      "scene": "Гості розійшлися, а речі лишилися. Еліф і її брат Емре розбирають їх у коридорі.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "words": [
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15"
+      ],
+      "lines": [
+        {
+          "who": "Еліф",
+          "phrase": "s1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "s2"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "s3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "s4"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "s5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "s6"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "s7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "s8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Троє синіх дверей",
+      "level": "A1",
+      "scene": "Джан іде в гості до Еліф і телефонує їй з вулиці.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t2",
+        "t6",
+        "t7"
+      ],
+      "words": [
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23"
+      ],
+      "lines": [
+        {
+          "who": "Джан",
+          "phrase": "t1"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t2"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t3"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t4"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t5"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t6"
+        },
+        {
+          "who": "Джан",
+          "phrase": "t7"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Повна тарілка",
+      "level": "A1",
+      "scene": "Джан уперше на вечері в родині Еліф. Головна за столом бабуся.",
+      "minutes": 3,
+      "notice": [
+        "m2",
+        "m5",
+        "m7"
+      ],
+      "words": [
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28",
+        "w29",
+        "w30"
+      ],
+      "lines": [
+        {
+          "who": "Бабуся",
+          "phrase": "m1"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m2"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "m3"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m4"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "m5"
+        },
+        {
+          "who": "Еліф",
+          "phrase": "m6"
+        },
+        {
+          "who": "Бабуся",
+          "phrase": "m7"
+        },
+        {
+          "who": "Джан",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Мій, твій, наш: присвійні суфікси",
+      "suffixes": [
+        "-(I)m",
+        "-(I)n",
+        "-(s)I",
+        "-(I)mIz",
+        "-(I)nIz",
+        "-lArI"
+      ],
+      "keywords": [
+        "мій",
+        "твій",
+        "належність",
+        "присвійні",
+        "benim",
+        "iyelik"
+      ],
+      "short": "Чиє це, показує суфікс на самій речі: ev — «дім», evim — «мій дім», evin — «твій дім». Слово benim («мій») можна пропустити.",
+      "gist": "У турецькій «мій, твій, наш» — це суфікс наприкінці слова: annem — «моя мама». Окремі слова benim, senin додають лише тоді, коли важливо підкреслити, чиє саме.",
+      "formula": [
+        "ev{im:1}",
+        "ev{in:1}",
+        "ev{i:1}",
+        "anne{m:1}",
+        "anne{si:1}"
+      ],
+      "formulaNote": "evim — мій дім, evin — твій дім, evi — його чи її дім, annem — моя мама, annesi — його чи її мама.",
+      "tables": [
+        {
+          "caption": "Після приголосного",
+          "head": [
+            "Чиє",
+            "ev",
+            "kız",
+            "telefon",
+            "gün"
+          ],
+          "rows": [
+            [
+              "мій",
+              "ev{im:1}",
+              "kız{ım:1}",
+              "telefon{um:1}",
+              "gün{üm:1}"
+            ],
+            [
+              "твій",
+              "ev{in:1}",
+              "kız{ın:1}",
+              "telefon{un:1}",
+              "gün{ün:1}"
+            ],
+            [
+              "його, її",
+              "ev{i:1}",
+              "kız{ı:1}",
+              "telefon{u:1}",
+              "gün{ü:1}"
+            ],
+            [
+              "наш",
+              "ev{imiz:1}",
+              "kız{ımız:1}",
+              "telefon{umuz:1}",
+              "gün{ümüz:1}"
+            ],
+            [
+              "ваш",
+              "ev{iniz:1}",
+              "kız{ınız:1}",
+              "telefon{unuz:1}",
+              "gün{ünüz:1}"
+            ],
+            [
+              "їхній",
+              "ev{leri:1}",
+              "kız{ları:1}",
+              "telefon{ları:1}",
+              "gün{leri:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після голосного",
+          "head": [
+            "Чиє",
+            "anne",
+            "araba",
+            "komşu",
+            "ütü"
+          ],
+          "rows": [
+            [
+              "мій",
+              "anne{m:1}",
+              "araba{m:1}",
+              "komşu{m:1}",
+              "ütü{m:1}"
+            ],
+            [
+              "твій",
+              "anne{n:1}",
+              "araba{n:1}",
+              "komşu{n:1}",
+              "ütü{n:1}"
+            ],
+            [
+              "його, її",
+              "anne{si:1}",
+              "araba{sı:1}",
+              "komşu{su:1}",
+              "ütü{sü:1}"
+            ],
+            [
+              "наш",
+              "anne{miz:1}",
+              "araba{mız:1}",
+              "komşu{muz:1}",
+              "ütü{müz:1}"
+            ],
+            [
+              "ваш",
+              "anne{niz:1}",
+              "araba{nız:1}",
+              "komşu{nuz:1}",
+              "ütü{nüz:1}"
+            ],
+            [
+              "їхній",
+              "anne{leri:1}",
+              "araba{ları:1}",
+              "komşu{ları:1}",
+              "ütü{leri:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Кінцевий приголосний м’якшає",
+          "head": [
+            "Слово",
+            "мій",
+            "його, її"
+          ],
+          "rows": [
+            [
+              "kitap",
+              "kitab{ım:1}",
+              "kitab{ı:1}"
+            ],
+            [
+              "ağaç",
+              "ağac{ım:1}",
+              "ağac{ı:1}"
+            ],
+            [
+              "köpek",
+              "köpeğ{im:1}",
+              "köpeğ{i:1}"
+            ],
+            [
+              "koltuk",
+              "koltuğ{um:1}",
+              "koltuğ{u:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "su («вода»): suy{um:1}, suy{u:1}",
+        "oğul («син»): oğl{um:1}, oğl{u:1}",
+        "isim («ім’я»): ism{im:1}, ism{i:1}"
+      ],
+      "examples": [
+        "p2",
+        "p3",
+        "p4",
+        "p7",
+        "x1",
+        "x2",
+        "x3",
+        "x6"
+      ],
+      "confused": [
+        {
+          "text": "Öğretmenim може означати і «мій учитель», і «я вчитель»: присвійний суфікс збігся з особовим закінченням. Допомагає контекст.",
+          "rule": "a1-1/r2"
+        },
+        {
+          "text": "Evin — це і «твій дім», і родовий відмінок «дому».",
+          "rule": "a1-4/r2"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Чий? Родовий -(n)In",
+      "suffixes": [
+        "-(n)In",
+        "-nIn"
+      ],
+      "keywords": [
+        "чий",
+        "родовий",
+        "kimin",
+        "benim",
+        "належить"
+      ],
+      "short": "Власника позначає -(n)In: Murat’ın — «Муратів». Після голосного з’являється n: Ayşe’nin.",
+      "gist": "Суфікс -(n)In додають до того, хто чимось володіє, і він відповідає на запитання kimin? — «чий?». Після приголосного це -in, -ın, -un, -ün, після голосного — -nin, -nın, -nun, -nün.",
+      "formula": [
+        "Murat’{ın:1}",
+        "Ayşe’{nin:1}",
+        "komşu{nun:1}",
+        "kim{in:1}?"
+      ],
+      "formulaNote": "Murat’ın — Муратів, Ayşe’nin — Айшин, komşunun — сусідів, kimin? — чий?",
+      "tables": [
+        {
+          "caption": "Після приголосного",
+          "head": [
+            "Слово",
+            "чий?"
+          ],
+          "rows": [
+            [
+              "Selin",
+              "Selin’{in:1}"
+            ],
+            [
+              "Murat",
+              "Murat’{ın:1}"
+            ],
+            [
+              "doktor",
+              "doktor{un:1}"
+            ],
+            [
+              "Gül",
+              "Gül’{ün:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Після голосного",
+          "head": [
+            "Слово",
+            "чий?"
+          ],
+          "rows": [
+            [
+              "kedi",
+              "kedi{nin:1}"
+            ],
+            [
+              "hala",
+              "hala{nın:1}"
+            ],
+            [
+              "komşu",
+              "komşu{nun:1}"
+            ],
+            [
+              "ütü",
+              "ütü{nün:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Займенники",
+          "head": [
+            "Хто",
+            "чий?"
+          ],
+          "rows": [
+            [
+              "ben",
+              "ben{im:1}"
+            ],
+            [
+              "sen",
+              "sen{in:1}"
+            ],
+            [
+              "o",
+              "on{un:1}"
+            ],
+            [
+              "biz",
+              "biz{im:1}"
+            ],
+            [
+              "siz",
+              "siz{in:1}"
+            ],
+            [
+              "onlar",
+              "onlar{ın:1}"
+            ],
+            [
+              "kim",
+              "kim{in:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "ben: ben{im:1}, а не benin",
+        "biz: biz{im:1}, а не bizin",
+        "su: su{yun:1}"
+      ],
+      "examples": [
+        "s1",
+        "s2",
+        "s5",
+        "s6",
+        "y1",
+        "y2",
+        "y4",
+        "y6"
+      ],
+      "confused": [
+        {
+          "text": "Evin без контексту може бути і «твій дім», і «дому». У другому випадку далі йде річ: evin kapısı — «двері дому».",
+          "rule": "a1-4/r1"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Чийсь + щось: evin kapısı",
+      "suffixes": [
+        "-(n)In -(s)I",
+        "-(s)I",
+        "-(s)InDA"
+      ],
+      "keywords": [
+        "чийсь",
+        "пара",
+        "двері дому",
+        "мамина кава",
+        "tamlama"
+      ],
+      "short": "Суфікси отримують обидва слова: власник -(n)In, річ -(s)I. Elif’in kardeşi — «брат Еліф».",
+      "gist": "У парі «чийсь + щось» спершу стоїть власник із -(n)In, потім річ із -(s)I: kedinin kuyruğu — «хвіст кота». Один суфікс без другого лишає пару незавершеною.",
+      "formula": [
+        "ev{in:1} kapı{sı:1}",
+        "Elif’{in:1} kardeş{i:1}",
+        "anne{m:4}{in:1} ev{i:1}{nde:4}"
+      ],
+      "formulaNote": "evin kapısı — двері дому, Elif’in kardeşi — брат Еліф, annemin evinde — у маминому домі.",
+      "tables": [
+        {
+          "caption": "Річ закінчується на приголосний: -I",
+          "head": [
+            "Хто",
+            "Що",
+            "Разом"
+          ],
+          "rows": [
+            [
+              "Elif",
+              "ev",
+              "Elif’{in:1} ev{i:1}"
+            ],
+            [
+              "Murat",
+              "kız",
+              "Murat’{ın:1} kız{ı:1}"
+            ],
+            [
+              "kedi",
+              "koltuk",
+              "kedi{nin:1} koltuğ{u:1}"
+            ],
+            [
+              "Ayşe",
+              "gün",
+              "Ayşe’{nin:1} gün{ü:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Річ закінчується на голосний: -sI",
+          "head": [
+            "Хто",
+            "Що",
+            "Разом"
+          ],
+          "rows": [
+            [
+              "Elif",
+              "anne",
+              "Elif’{in:1} anne{si:1}"
+            ],
+            [
+              "ev",
+              "kapı",
+              "ev{in:1} kapı{sı:1}"
+            ],
+            [
+              "Murat",
+              "komşu",
+              "Murat’{ın:1} komşu{su:1}"
+            ],
+            [
+              "babam",
+              "ütü",
+              "babam{ın:1} ütü{sü:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Де саме? Перед -DA з’являється n",
+          "head": [
+            "Разом",
+            "де?"
+          ],
+          "rows": [
+            [
+              "annemin evi",
+              "annemin evi{nde:4}"
+            ],
+            [
+              "kapının yanı",
+              "kapının yanı{nda:4}"
+            ],
+            [
+              "masanın üstü",
+              "masanın üstü{nde:4}"
+            ],
+            [
+              "koltuğun altı",
+              "koltuğun altı{nda:4}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "su: evin suy{u:1}",
+        "bizim ev — розмовний варіант замість bizim evimiz, без суфікса на речі"
+      ],
+      "examples": [
+        "t2",
+        "t4",
+        "t6",
+        "z1",
+        "z2",
+        "z3",
+        "z5",
+        "z7"
+      ],
+      "confused": [
+        {
+          "text": "«У когось є щось» — це та сама пара плюс var: dayımın iki çocuğu var — «у мого дядька двоє дітей».",
+          "rule": "a1-2/r2"
+        },
+        {
+          "text": "Коли власник — «я» чи «ти», на речі стоїть інший суфікс: benim evim, senin evin.",
+          "rule": "a1-4/r1"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p6",
+      "q": "Кого Еліф називає начальником?",
+      "options": [
+        "Кота Пашу",
+        "Дідуся",
+        "Тата"
+      ],
+      "optionsLang": "uk",
+      "why": "Кіт сидить на фото з таким виглядом, ніби він головний.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "x1",
+      "options": [
+        "m",
+        "ım",
+        "um"
+      ],
+      "why": "Після приголосного потрібна голосна, а після e йде i: kardeş-im.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "phrase": "x2",
+      "q": "Подруга шукає свій телефон, а ти його бачиш. Що скажеш?",
+      "options": [
+        "Telefonun masada.",
+        "Telefonum masada.",
+        "Telefonumuz masada."
+      ],
+      "why": "-un — «твій», -um — «мій», -umuz — «наш».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "x6",
+      "options": [
+        "miz",
+        "ımız",
+        "ümüz"
+      ],
+      "why": "Після приголосного — повна форма, після e йде i: ev-imiz.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "phrase": "x1",
+      "accept": [
+        "İzmir’de kız kardeşim yaşıyor"
+      ],
+      "why": "Дієслово стоїть наприкінці.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "listen",
+      "phrase": "p3",
+      "options": [
+        "А твій дідусь теж там?",
+        "А наш дідусь теж тут?"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "type",
+      "phrase": "x5",
+      "accept": [
+        "Sizin adınız ne?",
+        "Adınız nedir?",
+        "İsminiz ne?"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "phrase": "p7",
+      "extra": [
+        "kedi"
+      ],
+      "why": "Kediniz — «ваш кіт», одним словом.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "listen",
+      "phrase": "x3",
+      "options": [
+        "Скільки років твоєму дідусеві?",
+        "Скільки років твоїй сестрі?"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "say",
+      "phrase": "x6",
+      "q": "Опиши дім, де ти живеш із родиною: він маленький, але теплий.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "p1",
+      "q": "Тобі показують групове фото. Запитай, хто на ньому.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "phrase": "p8",
+      "q": "Чому кіт такий серйозний?",
+      "options": [
+        "Його крісло зайняте",
+        "Він голодний",
+        "Він не любить фотографуватися"
+      ],
+      "optionsLang": "uk",
+      "why": "Koltuğunda — «у його кріслі».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "s4",
+      "q": "Що зараз робить дідусь?",
+      "options": [
+        "Шукає окуляри",
+        "Читає книжку",
+        "Шукає парасольку"
+      ],
+      "optionsLang": "uk",
+      "why": "Arıyor — «шукає».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e14",
+      "type": "gap",
+      "phrase": "y1",
+      "options": [
+        "un",
+        "nın",
+        "nin"
+      ],
+      "why": "Після голосного потрібне n, після u йде u: komşu-nun.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "y2",
+      "options": [
+        "im",
+        "nin",
+        "un"
+      ],
+      "why": "Sen → senin. Суфікс -im мають лише ben і biz.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "choice",
+      "phrase": "s1",
+      "q": "Бачиш чужу парасольку. Як запитати, хто її власник?",
+      "options": [
+        "Bu şemsiye kimin?",
+        "Bu şemsiye kim?",
+        "Bu şemsiye nerede?"
+      ],
+      "why": "Kim — «хто», kimin — «чий».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "phrase": "s7",
+      "why": "Запитання kimin стоїть наприкінці, на місці відповіді.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "gap",
+      "phrase": "y4",
+      "options": [
+        "nin",
+        "ın",
+        "un"
+      ],
+      "why": "Ім’я закінчується на приголосний, остання голосна i: Selin’in.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "listen",
+      "phrase": "s6",
+      "options": [
+        "Так, Муратові.",
+        "Ні, Мурат удома."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "listen",
+      "phrase": "s5",
+      "options": [
+        "Це Айшині окуляри?",
+        "Айше шукає рукавички?"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "type",
+      "phrase": "q5",
+      "accept": [
+        "Hayır, bu benim değil",
+        "Yok, benim değil"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "gap",
+      "phrase": "y6",
+      "options": [
+        "in",
+        "nın",
+        "un"
+      ],
+      "why": "Після -lar іде ın: çocuklar-ın.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "y2",
+      "q": "Хтось залишив книжку. Запитай у подруги, чи це її.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "s2",
+      "q": "Тебе питають про парасольку. Скажи, що вона не твоя, а, мабуть, тітчина.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "t8",
+      "q": "Як Еліф зрозуміла, що Джан біля її дверей?",
+      "options": [
+        "Упізнала кота",
+        "Побачила велосипед",
+        "Почула дзвінок у двері"
+      ],
+      "optionsLang": "uk",
+      "why": "Велосипеда Джан не знайшов, зате описав хвіст Паші.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e26",
+      "type": "gap",
+      "phrase": "z1",
+      "options": [
+        "i",
+        "sı",
+        "yi"
+      ],
+      "why": "Anne закінчується на голосний, тому -si.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "z2",
+      "options": [
+        "nin",
+        "ın",
+        "i"
+      ],
+      "why": "Власник тут «будинок»: ev-in. Річ уже має свій суфікс: kapı-sı.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "order",
+      "phrase": "z7",
+      "why": "Спершу власник, потім річ: annemin evinde.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "choice",
+      "phrase": "z3",
+      "q": "Як правильно сказати «брат Еліф»?",
+      "options": [
+        "Elif’in kardeşi",
+        "Elif kardeşin",
+        "Elif’in kardeşin"
+      ],
+      "why": "Суфікси мають обидва слова: -in у власника, -i у речі чи людини.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "gap",
+      "phrase": "z3",
+      "options": [
+        "si",
+        "ı",
+        "in"
+      ],
+      "why": "Kardeş закінчується на приголосний, після e йде i: kardeş-i.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "listen",
+      "phrase": "z5",
+      "options": [
+        "У мого дядька двоє котів.",
+        "У моєї тітки двоє дітей."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "t4",
+      "options": [
+        "Дідусів велосипед стоїть у домі.",
+        "Біля дверей стоїть дідусева машина."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "type",
+      "phrase": "z6",
+      "accept": [
+        "Yemeğin adı ne?",
+        "Bu yemeğin ismi ne?",
+        "Bu yemeğin adı nedir?"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "order",
+      "phrase": "t6",
+      "extra": [
+        "kedi"
+      ],
+      "why": "Власник має родовий суфікс: kedinin kuyruğu.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "z6",
+      "q": "У ресторані принесли щось смачне й невідоме. Запитай, як це називається.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "t2",
+      "q": "Поясни гостеві: номер дванадцять, двері синього кольору.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "m7",
+      "q": "Чиї, за словами бабусі, порожні тарілки?",
+      "options": [
+        "Котові",
+        "Джанові",
+        "Дідусеві"
+      ],
+      "optionsLang": "uk",
+      "why": "Kedinin — «котові», onun değil — «не його».",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e38",
+      "type": "gap",
+      "phrase": "g1",
+      "options": [
+        "nin",
+        "ın",
+        "i"
+      ],
+      "why": "Annem закінчується на приголосний m: annem-in.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "g3",
+      "options": [
+        "iniz",
+        "nız",
+        "si"
+      ],
+      "why": "Sizin вимагає «ваш», а після голосного e лишається -niz.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "m8",
+      "why": "Власник і річ стоять поруч: Paşa’nın hayatı.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e41",
+      "type": "choice",
+      "phrase": "m4",
+      "q": "Хочеш похвалити бьорек господині. Що скажеш?",
+      "options": [
+        "Böreğiniz harika!",
+        "Böreğim harika!",
+        "Böreğin mi harika?"
+      ],
+      "why": "-iniz — ввічливе «ваш».",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e42",
+      "type": "gap",
+      "phrase": "g5",
+      "options": [
+        "imiz",
+        "mız",
+        "müz"
+      ],
+      "why": "Aile закінчується на e, тому -miz без зайвої голосної.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e43",
+      "type": "listen",
+      "phrase": "g6",
+      "options": [
+        "Де мамина кава?",
+        "Де татів чай?"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e44",
+      "type": "listen",
+      "phrase": "m6",
+      "options": [
+        "Бабусю, у Джана вже три тарілки супу!",
+        "Бабусю, перед котом уже три тарілки!"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e45",
+      "type": "type",
+      "phrase": "g7",
+      "accept": [
+        "Benim dedemin adı Yusuf",
+        "Dedemin ismi Yusuf"
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e46",
+      "type": "order",
+      "phrase": "g6",
+      "accept": [
+        "Nerede babamın kahvesi"
+      ],
+      "extra": [
+        "babam"
+      ],
+      "why": "«Татова» — це babam + ın.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "g1",
+      "q": "Скажи друзям, чому ти сьогодні з квітами: у мами свято.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e48",
+      "type": "say",
+      "phrase": "g5",
+      "q": "Тебе питають про родину. Скажи, що вона в тебе велика.",
+      "hint": "kalabalık",
+      "unit": "u4",
+      "rule": "r1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "Розкажи про родину",
+      "scene": "Нова сусідка Невін хоче познайомитися ближче.",
+      "partner": "Невін",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k1",
+              "next": "n2"
+            },
+            {
+              "phrase": "k2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "У тебе є діти?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k3",
+              "next": "n4"
+            },
+            {
+              "phrase": "k4",
+              "next": "n7"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k5",
+              "next": "n7"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k7",
+              "next": "n5"
+            },
+            {
+              "phrase": "k8",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Як гарно! А скільки років сестрі?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k11",
+              "next": "n8"
+            },
+            {
+              "phrase": "k12",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "А машина в тебе є?"
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "k13",
+              "next": "n9"
+            },
+            {
+              "phrase": "k14",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "k15",
+              "next": null
+            },
+            {
+              "phrase": "k16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Як гарно! А в нас удома немає тварин."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "Забута річ",
+      "scene": "Ти в кафе. Підходить офіціант із чимось у руках.",
+      "partner": "Офіціант",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q1",
+              "next": "n2"
+            },
+            {
+              "phrase": "q2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Перепрошую, це ваш столик?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q3",
+              "next": "n4"
+            },
+            {
+              "phrase": "q4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q6",
+              "next": "n4"
+            },
+            {
+              "phrase": "q5",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q7",
+              "next": "n6"
+            },
+            {
+              "phrase": "q8",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Прошу. А ваш ключ на столі."
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q9",
+              "next": "n7"
+            },
+            {
+              "phrase": "q10",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "А де ж тоді ваше?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q11",
+              "next": "n9"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q12",
+              "next": "n9"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q13",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q14",
+              "next": null
+            },
+            {
+              "phrase": "q15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Гаразд, зачекайте тут."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A1",
+      "title": "У гостях",
+      "scene": "Ти на вечері в Еліф. Двері відчиняє її мама.",
+      "partner": "Мама Еліф",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d1",
+              "next": "n2"
+            },
+            {
+              "phrase": "d2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Вітаю! А Еліф із тобою?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d5",
+              "next": "n5"
+            },
+            {
+              "phrase": "d6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Чай на столі чи на кухні?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d7",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d10",
+              "next": "n8"
+            },
+            {
+              "phrase": "d11",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Смачного! Це тарілка Еліф."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "d13",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "d14",
+              "next": null
+            },
+            {
+              "phrase": "d15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "У нас удома сьогодні тихо."
+          ]
+        }
+      }
+    }
+  ]
+}

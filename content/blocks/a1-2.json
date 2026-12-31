@@ -1,0 +1,2172 @@
+{
+  "format": 1,
+  "phrases": {
+    "p1": {
+      "tr": "İpek, gözlük nerede?",
+      "uk": "Іпек, де окуляри?",
+      "reviewed": false
+    },
+    "p2": {
+      "tr": "Masada.",
+      "uk": "На столі.",
+      "reviewed": false,
+      "mark": "Masa{da:1}."
+    },
+    "p3": {
+      "tr": "Masada değil. Çantada mı?",
+      "uk": "На столі немає. Може, у сумці?",
+      "reviewed": false,
+      "mark": "Masa{da:1} değil. Çanta{da:1} mı?",
+      "gap": "Masa{da} değil. Çantada mı?"
+    },
+    "p4": {
+      "tr": "Hayır, çanta bende.",
+      "uk": "Ні, сумка в мене.",
+      "reviewed": false,
+      "mark": "Hayır, çanta ben{de:1}.",
+      "gap": "Hayır, çanta ben{de}."
+    },
+    "p5": {
+      "tr": "Mutfakta mı?",
+      "uk": "У кухні?",
+      "reviewed": false,
+      "mark": "Mutfak{ta:1} mı?"
+    },
+    "p6": {
+      "tr": "Hayır. Telefon mutfakta.",
+      "uk": "Ні. У кухні телефон.",
+      "reviewed": false,
+      "mark": "Hayır. Telefon mutfak{ta:1}.",
+      "gap": "Hayır. Telefon mutfak{ta}."
+    },
+    "p7": {
+      "tr": "Peki, banyoda mı?",
+      "uk": "Гаразд, а у ванній?",
+      "reviewed": false,
+      "mark": "Peki, banyo{da:1} mı?"
+    },
+    "p8": {
+      "tr": "Serkan, gözlük sende!",
+      "uk": "Серкане, окуляри на тобі!",
+      "reviewed": false,
+      "mark": "Serkan, gözlük sen{de:1}!"
+    },
+    "x1": {
+      "tr": "Çocuklar parkta.",
+      "uk": "Діти в парку.",
+      "reviewed": false,
+      "mark": "Çocuklar park{ta:1}.",
+      "gap": "Çocuklar park{ta}."
+    },
+    "x2": {
+      "tr": "Anahtar cekette.",
+      "uk": "Ключ у куртці.",
+      "reviewed": false,
+      "mark": "Anahtar ceket{te:1}.",
+      "gap": "Anahtar ceket{te}."
+    },
+    "x3": {
+      "tr": "Kedi koltukta.",
+      "uk": "Кішка на дивані.",
+      "reviewed": false,
+      "mark": "Kedi koltuk{ta:1}.",
+      "gap": "Kedi koltuk{ta}."
+    },
+    "x4": {
+      "tr": "Evdeyiz.",
+      "uk": "Ми вдома.",
+      "reviewed": false,
+      "mark": "Ev{de:1}{yiz:3}.",
+      "gap": "Ev{de}yiz."
+    },
+    "s1": {
+      "tr": "Serkan, evde ekmek var mı?",
+      "uk": "Серкане, удома є хліб?",
+      "reviewed": false,
+      "mark": "Serkan, evde ekmek {var:1} mı?"
+    },
+    "s2": {
+      "tr": "Var. Ama peynir yok.",
+      "uk": "Є. Але немає сиру.",
+      "reviewed": false,
+      "mark": "{Var:1}. Ama peynir {yok:2}.",
+      "gap": "Var. Ama peynir {yok}."
+    },
+    "s3": {
+      "tr": "Buzdolabında ne var?",
+      "uk": "А що є в холодильнику?",
+      "reviewed": false,
+      "mark": "Buzdolabında ne {var:1}?"
+    },
+    "s4": {
+      "tr": "Buzdolabında iki yumurta var.",
+      "uk": "У холодильнику два яйця.",
+      "reviewed": false,
+      "mark": "Buzdolabında iki yumurta {var:1}.",
+      "gap": "Buzdolabında iki yumurta {var}."
+    },
+    "s5": {
+      "tr": "Süt var mı?",
+      "uk": "А молоко є?",
+      "reviewed": false,
+      "mark": "Süt {var:1} mı?",
+      "gap": "Süt var {mı}?"
+    },
+    "s6": {
+      "tr": "Süt yok. Kedi burada, çok mutlu!",
+      "uk": "Молока немає. Кішка тут, і вона дуже щаслива!",
+      "reviewed": false,
+      "mark": "Süt {yok:2}. Kedi burada, çok mutlu!"
+    },
+    "s7": {
+      "tr": "Bu sokakta fırın var mı?",
+      "uk": "А на цій вулиці є пекарня?",
+      "reviewed": false,
+      "mark": "Bu sokakta fırın {var:1} mı?"
+    },
+    "s8": {
+      "tr": "Fırın yok ama kafe var!",
+      "uk": "Пекарні немає, зате є кафе!",
+      "reviewed": false,
+      "mark": "Fırın {yok:2} ama kafe {var:1}!",
+      "gap": "Fırın {yok} ama kafe var!"
+    },
+    "y1": {
+      "tr": "Bugün ders yok.",
+      "uk": "Сьогодні немає уроку.",
+      "reviewed": false,
+      "mark": "Bugün ders {yok:2}."
+    },
+    "y2": {
+      "tr": "Sorun yok.",
+      "uk": "Немає проблем.",
+      "reviewed": false,
+      "mark": "Sorun {yok:2}."
+    },
+    "t1": {
+      "tr": "Yusuf Bey, şu büyük bina ne?",
+      "uk": "Пане Юсуфе, що то за велика будівля?",
+      "reviewed": false,
+      "mark": "Yusuf Bey, {şu:1} büyük bina ne?",
+      "gap": "Yusuf Bey, {şu} büyük bina ne?"
+    },
+    "t2": {
+      "tr": "O mu? O yeni hastane.",
+      "uk": "Та? То нова лікарня.",
+      "reviewed": false,
+      "mark": "{O:1} mu? {O:1} yeni hastane."
+    },
+    "t3": {
+      "tr": "Şu küçük ev çok güzel!",
+      "uk": "Он той маленький будинок дуже гарний!",
+      "reviewed": false,
+      "mark": "{Şu:1} küçük ev çok güzel!"
+    },
+    "t4": {
+      "tr": "O ev değil, küçük bir kafe.",
+      "uk": "То не будинок, то маленьке кафе.",
+      "reviewed": false,
+      "mark": "{O:1} ev değil, küçük {bir:4} kafe.",
+      "gap": "O ev değil, küçük {bir} kafe."
+    },
+    "t5": {
+      "tr": "Kafede tatlı var mı?",
+      "uk": "А солодке в кафе є?",
+      "reviewed": false
+    },
+    "t6": {
+      "tr": "Var. Baklava çok güzel.",
+      "uk": "Є. Пахлава дуже смачна.",
+      "reviewed": false
+    },
+    "t7": {
+      "tr": "Peki, deniz nerede?",
+      "uk": "Гаразд, а де море?",
+      "reviewed": false
+    },
+    "t8": {
+      "tr": "Deniz mi? Deniz Antalya’da!",
+      "uk": "Море? Море в Анталії!",
+      "reviewed": false
+    },
+    "z1": {
+      "tr": "Bu büyük bir şehir.",
+      "uk": "Це велике місто.",
+      "reviewed": false,
+      "mark": "{Bu:1} büyük {bir:4} şehir.",
+      "gap": "{Bu} büyük bir şehir."
+    },
+    "z2": {
+      "tr": "Bu şehir büyük.",
+      "uk": "Це місто велике.",
+      "reviewed": false,
+      "mark": "{Bu:1} şehir büyük."
+    },
+    "z3": {
+      "tr": "Bu sokak çok sessiz.",
+      "uk": "Ця вулиця дуже тиха.",
+      "reviewed": false,
+      "mark": "{Bu:1} sokak çok sessiz."
+    },
+    "z4": {
+      "tr": "Kırmızı araba burada.",
+      "uk": "Червона машина тут.",
+      "reviewed": false,
+      "mark": "Kırmızı araba burada."
+    },
+    "m1": {
+      "tr": "Merhaba, ben kuryeyim. Ev nerede?",
+      "uk": "Добрий день, я кур’єр. Де ваш будинок?",
+      "reviewed": false
+    },
+    "m2": {
+      "tr": "Merhaba! Ev Çiçek Sokak’ta.",
+      "uk": "Добрий день! Будинок на вулиці Чичек.",
+      "reviewed": false,
+      "mark": "Merhaba! Ev Çiçek Sokak’{ta:1}.",
+      "gap": "Merhaba! Ev Çiçek Sokak’{ta}."
+    },
+    "m3": {
+      "tr": "Çiçek Sokak’tayım. Burada iki bina var.",
+      "uk": "Я на вулиці Чичек. Тут дві будівлі.",
+      "reviewed": false,
+      "mark": "Çiçek Sokak’{ta:1}{yım:3}. Bura{da:1} iki bina {var:1}.",
+      "gap": "Çiçek Sokak’tayım. Burada iki bina {var}."
+    },
+    "m4": {
+      "tr": "Büyük bina değil, küçük bina.",
+      "uk": "Не велика будівля, а маленька.",
+      "reviewed": false
+    },
+    "m5": {
+      "tr": "Tamam. Kapıda bir kedi var.",
+      "uk": "Гаразд. Біля дверей якась кішка.",
+      "reviewed": false,
+      "mark": "Tamam. Kapı{da:1} {bir:4} kedi {var:1}.",
+      "gap": "Tamam. Kapı{da} bir kedi var."
+    },
+    "m6": {
+      "tr": "Evet, o Pamuk.",
+      "uk": "Так, то Памук.",
+      "reviewed": false,
+      "mark": "Evet, {o:1} Pamuk."
+    },
+    "m7": {
+      "tr": "Ama burada zil yok!",
+      "uk": "Але тут немає дзвінка!",
+      "reviewed": false,
+      "mark": "Ama burada zil {yok:2}!",
+      "gap": "Ama burada zil {yok}!"
+    },
+    "m8": {
+      "tr": "Zil yok ama Pamuk var!",
+      "uk": "Дзвінка немає, зате є Памук!",
+      "reviewed": false,
+      "mark": "Zil {yok:2} ama Pamuk {var:1}!"
+    },
+    "a1": {
+      "tr": "Merhaba! Neredesin?",
+      "uk": "Привіт! Ти де?",
+      "reviewed": false
+    },
+    "a2": {
+      "tr": "Selam! Evde misin?",
+      "uk": "Привіт! Ти вдома?",
+      "reviewed": false
+    },
+    "a3": {
+      "tr": "Evdeyim.",
+      "uk": "Я вдома.",
+      "reviewed": false,
+      "mark": "Ev{de:1}{yim:3}.",
+      "gap": "Ev{de}yim."
+    },
+    "a4": {
+      "tr": "Parktayım.",
+      "uk": "Я в парку.",
+      "reviewed": false,
+      "mark": "Park{ta:1}{yım:3}."
+    },
+    "a5": {
+      "tr": "Evet, evdeyim.",
+      "uk": "Так, я вдома.",
+      "reviewed": false
+    },
+    "a6": {
+      "tr": "Hayır, parktayım.",
+      "uk": "Ні, я в парку.",
+      "reviewed": false
+    },
+    "a7": {
+      "tr": "Ben de evdeyim. İrem nerede?",
+      "uk": "Я теж удома. А де Ірем?",
+      "reviewed": false
+    },
+    "a8": {
+      "tr": "Ben kafedeyim. İrem evde mi?",
+      "uk": "А я в кафе. Ірем удома?",
+      "reviewed": false
+    },
+    "a9": {
+      "tr": "Ben de parktayım! İrem nerede?",
+      "uk": "Я теж у парку! А де Ірем?",
+      "reviewed": false
+    },
+    "a10": {
+      "tr": "Ben kafedeyim. İrem de parkta mı?",
+      "uk": "А я в кафе. Ірем теж у парку?",
+      "reviewed": false
+    },
+    "a11": {
+      "tr": "İrem okulda.",
+      "uk": "Ірем у школі.",
+      "reviewed": false
+    },
+    "a12": {
+      "tr": "İrem işte.",
+      "uk": "Ірем на роботі.",
+      "reviewed": false
+    },
+    "a13": {
+      "tr": "Hayır, İrem okulda.",
+      "uk": "Ні, Ірем у школі.",
+      "reviewed": false
+    },
+    "a14": {
+      "tr": "Evet, İrem de burada.",
+      "uk": "Так, Ірем теж тут.",
+      "reviewed": false
+    },
+    "a15": {
+      "tr": "Tamam, teşekkürler! Görüşürüz!",
+      "uk": "Добре, дякую! До зустрічі!",
+      "reviewed": false
+    },
+    "a16": {
+      "tr": "Anladım. İyi günler!",
+      "uk": "Зрозуміло. Гарного дня!",
+      "reviewed": false
+    },
+    "b1": {
+      "tr": "Hoş geldiniz! Buyurun.",
+      "uk": "Ласкаво просимо! Слухаю вас.",
+      "reviewed": false
+    },
+    "b2": {
+      "tr": "İyi günler! Buyurun.",
+      "uk": "Доброго дня! Слухаю вас.",
+      "reviewed": false
+    },
+    "b3": {
+      "tr": "Merhaba! Ekmek var mı?",
+      "uk": "Добрий день! Хліб є?",
+      "reviewed": false
+    },
+    "b4": {
+      "tr": "Merhaba! Süt var mı?",
+      "uk": "Добрий день! Молоко є?",
+      "reviewed": false
+    },
+    "b5": {
+      "tr": "Var. Taze ekmek burada.",
+      "uk": "Є. Свіжий хліб тут.",
+      "reviewed": false
+    },
+    "b6": {
+      "tr": "Ekmek yok ama simit var.",
+      "uk": "Хліба немає, але є бублики.",
+      "reviewed": false
+    },
+    "b7": {
+      "tr": "Var. Süt dolapta.",
+      "uk": "Є. Молоко в холодильнику.",
+      "reviewed": false
+    },
+    "b8": {
+      "tr": "Maalesef, süt yok. Ayran var.",
+      "uk": "На жаль, молока немає. Є айран.",
+      "reviewed": false
+    },
+    "b9": {
+      "tr": "Çok güzel! Peynir var mı?",
+      "uk": "Чудово! А сир є?",
+      "reviewed": false
+    },
+    "b10": {
+      "tr": "Teşekkürler! İyi günler!",
+      "uk": "Дякую! Гарного дня!",
+      "reviewed": false
+    },
+    "b11": {
+      "tr": "Tamam, olur. Peynir var mı?",
+      "uk": "Гаразд, підійде. А сир є?",
+      "reviewed": false
+    },
+    "b12": {
+      "tr": "Yok, teşekkürler. İyi günler!",
+      "uk": "Ні, дякую. Гарного дня!",
+      "reviewed": false
+    },
+    "b13": {
+      "tr": "Evet, var. Peynir şurada.",
+      "uk": "Так, є. Сир он там.",
+      "reviewed": false
+    },
+    "b14": {
+      "tr": "Peynir yok ama zeytin var.",
+      "uk": "Сиру немає, але є оливки.",
+      "reviewed": false
+    },
+    "b15": {
+      "tr": "Teşekkür ederim. Kolay gelsin!",
+      "uk": "Дякую. Гарної роботи!",
+      "reviewed": false
+    },
+    "b16": {
+      "tr": "Tamam, olur. Teşekkürler!",
+      "uk": "Гаразд, підійде. Дякую!",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Affedersiniz, burada hastane var mı?",
+      "uk": "Перепрошую, тут є лікарня?",
+      "reviewed": false
+    },
+    "c2": {
+      "tr": "Affedersiniz, burada eczane var mı?",
+      "uk": "Перепрошую, тут є аптека?",
+      "reviewed": false
+    },
+    "c3": {
+      "tr": "Evet, var. Şu büyük bina hastane.",
+      "uk": "Так, є. Он та велика будівля — лікарня.",
+      "reviewed": false
+    },
+    "c4": {
+      "tr": "Burada hastane yok ama eczane var.",
+      "uk": "Лікарні тут немає, але є аптека.",
+      "reviewed": false
+    },
+    "c5": {
+      "tr": "Evet, var. Şu küçük bina eczane.",
+      "uk": "Так, є. Он та маленька будівля — аптека.",
+      "reviewed": false
+    },
+    "c6": {
+      "tr": "Burada eczane yok ama hastane var.",
+      "uk": "Аптеки тут немає, але є лікарня.",
+      "reviewed": false
+    },
+    "c7": {
+      "tr": "Şu beyaz bina mı?",
+      "uk": "Он та біла будівля?",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Evet, o beyaz bina.",
+      "uk": "Так, та біла будівля.",
+      "reviewed": false
+    },
+    "c9": {
+      "tr": "Hayır, beyaz bina okul. Şu sarı bina.",
+      "uk": "Ні, біла будівля — це школа. Он та жовта.",
+      "reviewed": false
+    },
+    "c10": {
+      "tr": "Tamam. Nerede?",
+      "uk": "Добре. А де вона?",
+      "reviewed": false
+    },
+    "c11": {
+      "tr": "Şu sokakta.",
+      "uk": "Он на тій вулиці.",
+      "reviewed": false
+    },
+    "c12": {
+      "tr": "Meydanda. Şu kırmızı bina.",
+      "uk": "На площі. Он та червона будівля.",
+      "reviewed": false
+    },
+    "c13": {
+      "tr": "Çok teşekkür ederim!",
+      "uk": "Дуже дякую!",
+      "reviewed": false
+    },
+    "c14": {
+      "tr": "Rica ederim. İyi günler!",
+      "uk": "Прошу. Гарного дня!",
+      "reviewed": false
+    },
+    "c15": {
+      "tr": "Bir şey değil. Geçmiş olsun!",
+      "uk": "Нема за що. Одужуйте!",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "masa",
+      "uk": "стіл",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "gözlük",
+      "uk": "окуляри",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "mutfak",
+      "uk": "кухня",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "banyo",
+      "uk": "ванна кімната",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "telefon",
+      "uk": "телефон",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "anahtar",
+      "uk": "ключ",
+      "phrase": "x2",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "koltuk",
+      "uk": "диван, крісло",
+      "phrase": "x3",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "ekmek",
+      "uk": "хліб",
+      "phrase": "s1",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "peynir",
+      "uk": "сир",
+      "phrase": "s2",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "buzdolabı",
+      "uk": "холодильник",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "yumurta",
+      "uk": "яйце",
+      "phrase": "s4",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "süt",
+      "uk": "молоко",
+      "phrase": "s5",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "sokak",
+      "uk": "вулиця",
+      "phrase": "s7",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "fırın",
+      "uk": "пекарня; духовка",
+      "phrase": "s8",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "bina",
+      "uk": "будівля",
+      "phrase": "t1",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "hastane",
+      "uk": "лікарня",
+      "phrase": "t2",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "deniz",
+      "uk": "море",
+      "phrase": "t7",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "tatlı",
+      "uk": "солодке, десерт",
+      "phrase": "t5",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "şehir",
+      "uk": "місто",
+      "phrase": "z1",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "sessiz",
+      "uk": "тихий",
+      "phrase": "z3",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "kırmızı",
+      "uk": "червоний",
+      "phrase": "z4",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "kurye",
+      "uk": "кур’єр",
+      "phrase": "m1",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "kapı",
+      "uk": "двері",
+      "phrase": "m5",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "zil",
+      "uk": "дзвінок (на дверях)",
+      "phrase": "m7",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "eczane",
+      "uk": "аптека",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "okul",
+      "uk": "школа",
+      "phrase": "a11",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "beyaz",
+      "uk": "білий",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "meydan",
+      "uk": "площа",
+      "phrase": "c12",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Де окуляри?",
+      "level": "A1",
+      "scene": "Серкан шукає окуляри по всій квартирі. Вони в нього на лобі.",
+      "minutes": 3,
+      "rule": "r1",
+      "notice": [
+        "p2",
+        "p4",
+        "p6"
+      ],
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7"
+      ],
+      "lines": [
+        {
+          "who": "Серкан",
+          "phrase": "p1"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "p2"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "p3"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "p4"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "p5"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "p6"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "p7"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "p8"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Перший сніданок",
+      "level": "A1",
+      "scene": "Перший ранок у новій квартирі. Іпек лежить, а Серкан зазирає в холодильник.",
+      "minutes": 3,
+      "rule": "r2",
+      "notice": [
+        "s2",
+        "s5",
+        "s8"
+      ],
+      "words": [
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14"
+      ],
+      "lines": [
+        {
+          "who": "Іпек",
+          "phrase": "s1"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "s2"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "s3"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "s4"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "s5"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "s6"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "s7"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "s8"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "А де море?",
+      "level": "A1",
+      "scene": "В оголошенні про квартиру було слово «море». Іпек і Серкан стоять на балконі в Анкарі, а сусід Юсуф показує їм район.",
+      "minutes": 3,
+      "rule": "r3",
+      "notice": [
+        "t1",
+        "t3",
+        "t4"
+      ],
+      "words": [
+        "w15",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21"
+      ],
+      "lines": [
+        {
+          "who": "Іпек",
+          "phrase": "t1"
+        },
+        {
+          "who": "Юсуф",
+          "phrase": "t2"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "t3"
+        },
+        {
+          "who": "Юсуф",
+          "phrase": "t4"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "t5"
+        },
+        {
+          "who": "Юсуф",
+          "phrase": "t6"
+        },
+        {
+          "who": "Іпек",
+          "phrase": "t7"
+        },
+        {
+          "who": "Юсуф",
+          "phrase": "t8"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Дзвінок без дзвінка",
+      "level": "A1",
+      "scene": "Серкан замовив піцу. Кур’єр телефонує, бо не може знайти будинок. Тут усе разом: де, є і немає, порядок слів.",
+      "minutes": 3,
+      "words": [
+        "w22",
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28"
+      ],
+      "lines": [
+        {
+          "who": "Кур’єр",
+          "phrase": "m1"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "m2"
+        },
+        {
+          "who": "Кур’єр",
+          "phrase": "m3"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "m4"
+        },
+        {
+          "who": "Кур’єр",
+          "phrase": "m5"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "m6"
+        },
+        {
+          "who": "Кур’єр",
+          "phrase": "m7"
+        },
+        {
+          "who": "Серкан",
+          "phrase": "m8"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Де? Суфікс -DA",
+      "suffixes": [
+        "-DA",
+        "-de",
+        "-da",
+        "-te",
+        "-ta"
+      ],
+      "keywords": [
+        "де",
+        "місце",
+        "nerede",
+        "місцевий відмінок",
+        "burada"
+      ],
+      "short": "На питання «де?» відповідає суфікс -de / -da: evde — «удома». Після глухих приголосних (p, ç, t, k, f, h, s, ş) він стає -te / -ta: parkta.",
+      "gist": "Українські «в», «на» та «біля» в турецькій часто замінює один суфікс -DA на кінці слова. Голосна йде за гармонією (e або a), а після глухого приголосного d стає t.",
+      "formula": [
+        "ev{de:1}",
+        "masa{da:1}",
+        "ceket{te:1}",
+        "park{ta:1}"
+      ],
+      "formulaNote": "evde — удома, masada — на столі, cekette — у куртці, parkta — у парку.",
+      "tables": [
+        {
+          "caption": "Чотири форми",
+          "head": [
+            "Кінець слова",
+            "Після e, i, ö, ü",
+            "Після a, ı, o, u"
+          ],
+          "rows": [
+            [
+              "голосний або дзвінкий",
+              "ev{de:1}, şehir{de:1}",
+              "masa{da:1}, okul{da:1}"
+            ],
+            [
+              "глухий: p ç t k f h s ş",
+              "ceket{te:1}, iş{te:1}",
+              "park{ta:1}, koltuk{ta:1}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Хто де",
+          "head": [
+            "Хто",
+            "evde",
+            "parkta"
+          ],
+          "rows": [
+            [
+              "ben",
+              "ev{de:1}{yim:3}",
+              "park{ta:1}{yım:3}"
+            ],
+            [
+              "sen",
+              "ev{de:1}{sin:3}",
+              "park{ta:1}{sın:3}"
+            ],
+            [
+              "o",
+              "ev{de:1}",
+              "park{ta:1}"
+            ],
+            [
+              "biz",
+              "ev{de:1}{yiz:3}",
+              "park{ta:1}{yız:3}"
+            ],
+            [
+              "siz",
+              "ev{de:1}{siniz:3}",
+              "park{ta:1}{sınız:3}"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "У кого",
+          "head": [
+            "Хто",
+            "У кого"
+          ],
+          "rows": [
+            [
+              "ben",
+              "ben{de:1}"
+            ],
+            [
+              "sen",
+              "sen{de:1}"
+            ],
+            [
+              "o",
+              "on{da:1}"
+            ],
+            [
+              "biz",
+              "biz{de:1}"
+            ],
+            [
+              "siz",
+              "siz{de:1}"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [
+        "o: on{da:1}, з’являється n",
+        "buzdolabı: buzdolabı{n:4}{da:1}, теж із n",
+        "Після власних назв ставимо апостроф: Antalya’{da:1}"
+      ],
+      "examples": [
+        "p2",
+        "p4",
+        "p6",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "a3"
+      ],
+      "confused": [
+        {
+          "text": "Окреме слово de / da означає «теж»: Ben de evdeyim — «я теж удома». Воно пишеться окремо й ніколи не стає te / ta."
+        },
+        {
+          "text": "Щоб сказати, що десь щось є, додай var: Masada kitap var.",
+          "rule": "a1-2/r2"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Є і немає: var, yok",
+      "suffixes": [
+        "var",
+        "yok"
+      ],
+      "keywords": [
+        "є",
+        "немає",
+        "наявність",
+        "мати",
+        "var mı",
+        "yok"
+      ],
+      "short": "Var — «є», yok — «немає». Обидва стоять наприкінці речення: Süt var. Süt yok.",
+      "gist": "Щоб сказати, що щось є або чогось немає, постав наприкінці var або yok. Вони не змінюються: одна річ чи багато, форма та сама.",
+      "formula": [
+        "Süt {var:1}.",
+        "Süt {yok:2}.",
+        "Süt {var:1} mı?",
+        "Evde süt {var:1}."
+      ],
+      "formulaNote": "Молоко є. Молока немає. Молоко є? Удома є молоко.",
+      "tables": [
+        {
+          "caption": "Три речення",
+          "head": [
+            "Що",
+            "Є",
+            "Немає",
+            "Чи є?"
+          ],
+          "rows": [
+            [
+              "ekmek",
+              "Ekmek {var:1}.",
+              "Ekmek {yok:2}.",
+              "Ekmek {var:1} mı?"
+            ],
+            [
+              "ders",
+              "Ders {var:1}.",
+              "Ders {yok:2}.",
+              "Ders {var:1} mı?"
+            ],
+            [
+              "evde kedi",
+              "Evde kedi {var:1}.",
+              "Evde kedi {yok:2}.",
+              "Evde kedi {var:1} mı?"
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "s1",
+        "s2",
+        "s4",
+        "s5",
+        "s6",
+        "s8",
+        "y1",
+        "y2"
+      ],
+      "confused": [
+        {
+          "text": "Değil заперечує, хто це, яке воно чи де: Süt burada değil — «молоко не тут». А yok каже, що чогось немає взагалі: Süt yok.",
+          "rule": "a1-1/r2"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Порядок слів і bu / şu / o",
+      "suffixes": [
+        "bu",
+        "şu",
+        "o"
+      ],
+      "keywords": [
+        "порядок слів",
+        "цей",
+        "той",
+        "bir",
+        "прикметник",
+        "вказівні слова"
+      ],
+      "short": "Яке — перед тим, що: büyük bina. Головне про нього — наприкінці: Bina büyük. Bu — «це, цей», şu — «он той», o — «той».",
+      "gist": "Опис завжди стоїть перед предметом і не змінюється, а те, що ми повідомляємо, йде в кінець речення. Bu, şu та o стоять на самому початку й теж не змінюються: bu ev, bu evler.",
+      "formula": [
+        "{bu:1} ev",
+        "{şu:1} ev",
+        "{o:1} ev",
+        "büyük {bir:4} ev"
+      ],
+      "formulaNote": "bu ev — цей будинок, şu ev — он той, на який показую, o ev — той, про який ми вже говоримо або який далеко, büyük bir ev — (якийсь) великий будинок.",
+      "tables": [
+        {
+          "caption": "Цей і той",
+          "head": [
+            "Слово",
+            "Коли",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "{bu:1}",
+              "поруч зі мною",
+              "{bu:1} masa"
+            ],
+            [
+              "{şu:1}",
+              "показую на нього",
+              "{şu:1} bina"
+            ],
+            [
+              "{o:1}",
+              "далеко або вже згадали",
+              "{o:1} kafe"
+            ]
+          ],
+          "reviewed": false
+        },
+        {
+          "caption": "Де стоїть опис",
+          "head": [
+            "Турецькою",
+            "Українською"
+          ],
+          "rows": [
+            [
+              "büyük şehir",
+              "велике місто"
+            ],
+            [
+              "büyük {bir:4} şehir",
+              "(якесь) велике місто"
+            ],
+            [
+              "Şehir büyük.",
+              "Місто велике."
+            ],
+            [
+              "{Bu:1} şehir büyük.",
+              "Це місто велике."
+            ],
+            [
+              "{Bu:1} büyük {bir:4} şehir.",
+              "Це велике місто."
+            ]
+          ],
+          "reviewed": false
+        }
+      ],
+      "exceptions": [],
+      "examples": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "z1",
+        "z2",
+        "z3",
+        "z4"
+      ],
+      "confused": [
+        {
+          "text": "Слово o означає і «той», і «він / вона»: O öğretmen — «він учитель».",
+          "rule": "a1-1/r2"
+        },
+        {
+          "text": "Місце стоїть перед var і yok: Burada kafe var.",
+          "rule": "a1-2/r2"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "p6",
+      "q": "Де телефон?",
+      "options": [
+        "У кухні",
+        "У сумці",
+        "У ванній"
+      ],
+      "optionsLang": "uk",
+      "why": "mutfak-ta — «у кухні».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "phrase": "p3",
+      "options": [
+        "de",
+        "ta",
+        "te"
+      ],
+      "why": "Після голосної стоїть d, після a йде a: masa-da.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "p6",
+      "options": [
+        "da",
+        "de",
+        "te"
+      ],
+      "why": "Після глухого k стоїть t, після a йде a: mutfak-ta.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "x2",
+      "options": [
+        "de",
+        "da",
+        "ta"
+      ],
+      "why": "Після глухого t стоїть t, після e йде e: ceket-te.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "phrase": "x3",
+      "options": [
+        "da",
+        "de",
+        "te"
+      ],
+      "why": "Після глухого k стоїть t, після u йде a: koltuk-ta.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "phrase": "p4",
+      "q": "У кого сумка?",
+      "options": [
+        "В Іпек",
+        "У Серкана",
+        "Ні в кого"
+      ],
+      "optionsLang": "uk",
+      "why": "Іпек каже bende — «у мене».",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "phrase": "p4",
+      "accept": [
+        "Hayır bende çanta"
+      ],
+      "why": "Звичайний порядок: спершу що, потім де.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e8",
+      "type": "type",
+      "phrase": "p2",
+      "why": "Після голосної a: -da.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e9",
+      "type": "type",
+      "phrase": "x4",
+      "accept": [
+        "Biz evdeyiz"
+      ],
+      "why": "Спершу -de, потім «ми»: ev-de-yiz.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e10",
+      "type": "listen",
+      "phrase": "p8",
+      "options": [
+        "Серкане, окуляри в мене!",
+        "Серкане, окуляри у ванній!"
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e11",
+      "type": "listen",
+      "phrase": "a12",
+      "options": [
+        "Ірем удома.",
+        "Ірем у школі."
+      ],
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "p1",
+      "q": "Спитай Іпек, де окуляри.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e13",
+      "type": "say",
+      "phrase": "a4",
+      "q": "Друг телефонує: «Neredesin?» Скажи, що ти в парку.",
+      "unit": "u1",
+      "rule": "r1"
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "phrase": "s6",
+      "q": "Куди, схоже, поділося молоко?",
+      "options": [
+        "Його випила кішка",
+        "Його випив Серкан",
+        "Воно на столі"
+      ],
+      "optionsLang": "uk",
+      "why": "Молока немає, а кішка дуже щаслива.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "s2",
+      "options": [
+        "var",
+        "değil",
+        "mı"
+      ],
+      "why": "Ama («але») показує, що далі навпаки: хліб є, а сиру немає.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e16",
+      "type": "gap",
+      "phrase": "s4",
+      "options": [
+        "yok",
+        "değil",
+        "iki"
+      ],
+      "why": "Var — «є». Число iki вже стоїть перед yumurta.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e17",
+      "type": "gap",
+      "phrase": "s5",
+      "options": [
+        "mi",
+        "mu",
+        "mü"
+      ],
+      "why": "Остання голосна у var — a, тому mı.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "phrase": "s4",
+      "accept": [
+        "İki yumurta var buzdolabında"
+      ],
+      "why": "Спершу де, потім що, а var наприкінці.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "phrase": "s7",
+      "accept": [
+        "Fırın var mı bu sokakta"
+      ],
+      "extra": [
+        "yok"
+      ],
+      "why": "Місце — на початку, var mı — наприкінці.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e20",
+      "type": "type",
+      "phrase": "y1",
+      "accept": [
+        "Ders yok bugün"
+      ],
+      "why": "Yok стоїть наприкінці.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e21",
+      "type": "type",
+      "phrase": "y2",
+      "accept": [
+        "Problem yok"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e22",
+      "type": "listen",
+      "phrase": "s8",
+      "options": [
+        "Кафе немає, зате є пекарня!",
+        "Пекарня є, а кафе немає!"
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e23",
+      "type": "listen",
+      "phrase": "b8",
+      "options": [
+        "На жаль, айрану немає. Є молоко.",
+        "Так, молоко є. Айран теж є."
+      ],
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "b3",
+      "q": "Зайди в крамницю, привітайся й спитай, чи є хліб.",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "b12",
+      "q": "Продавець пропонує тобі ще щось, а тобі не треба. Що сказати?",
+      "options": [
+        "Yok, teşekkürler.",
+        "Var, teşekkürler.",
+        "Değil, teşekkürler."
+      ],
+      "why": "У розмові yok часто означає просто «ні».",
+      "unit": "u2",
+      "rule": "r2"
+    },
+    {
+      "id": "e26",
+      "type": "choice",
+      "phrase": "t4",
+      "q": "Що насправді в маленькому будинку?",
+      "options": [
+        "Кафе",
+        "Лікарня",
+        "Квартира"
+      ],
+      "optionsLang": "uk",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e27",
+      "type": "choice",
+      "phrase": "z2",
+      "q": "Як сказати: «Це місто велике»?",
+      "options": [
+        "Bu şehir büyük.",
+        "Bu büyük bir şehir.",
+        "Büyük bu şehir bir."
+      ],
+      "why": "Те, що повідомляємо, йде в кінець: … büyük. А bu büyük bir şehir — «це велике місто».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e28",
+      "type": "gap",
+      "phrase": "t1",
+      "options": [
+        "bir",
+        "ne",
+        "mı"
+      ],
+      "why": "Іпек показує на будівлю: şu — «он та».",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e29",
+      "type": "gap",
+      "phrase": "t4",
+      "options": [
+        "bu",
+        "var",
+        "mi"
+      ],
+      "why": "Bir між описом і предметом означає «якийсь, один»: küçük bir kafe.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e30",
+      "type": "order",
+      "phrase": "t3",
+      "why": "Спершу опис, потім предмет: şu küçük ev. Головне — наприкінці.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "z1",
+      "extra": [
+        "var"
+      ],
+      "why": "Bir стоїть між описом і предметом.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e32",
+      "type": "type",
+      "phrase": "z3",
+      "why": "Bu sokak — «ця вулиця», опис наприкінці.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e33",
+      "type": "type",
+      "phrase": "t7",
+      "accept": [
+        "Peki nerede deniz"
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e34",
+      "type": "listen",
+      "phrase": "z4",
+      "options": [
+        "Червона машина там.",
+        "Біла машина тут."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e35",
+      "type": "listen",
+      "phrase": "t2",
+      "options": [
+        "Та? То стара лікарня.",
+        "Та? То нова школа."
+      ],
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "z1",
+      "q": "Подруга питає про твоє місто. Скажи, що це велике місто.",
+      "unit": "u3",
+      "rule": "r3"
+    },
+    {
+      "id": "e37",
+      "type": "say",
+      "phrase": "t5",
+      "q": "Спитай, чи є в кафе солодке.",
+      "unit": "u3",
+      "rule": "r2"
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "m4",
+      "q": "У якій будівлі живе Серкан?",
+      "options": [
+        "У маленькій",
+        "У великій",
+        "У білій"
+      ],
+      "optionsLang": "uk",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "m2",
+      "options": [
+        "da",
+        "de",
+        "te"
+      ],
+      "why": "Після глухого k стоїть t, після a йде a. Після назви ставимо апостроф.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "m5",
+      "options": [
+        "ta",
+        "de",
+        "te"
+      ],
+      "why": "Після голосної стоїть d, після ı йде a: kapı-da.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e41",
+      "type": "gap",
+      "phrase": "m7",
+      "options": [
+        "var",
+        "değil",
+        "bir"
+      ],
+      "why": "Ama каже про перешкоду: дзвінка немає.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e42",
+      "type": "order",
+      "phrase": "c3",
+      "accept": [
+        "Var evet şu büyük bina hastane",
+        "Evet var hastane şu büyük bina"
+      ],
+      "why": "Опис стоїть перед предметом: şu büyük bina.",
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e43",
+      "type": "type",
+      "phrase": "a3",
+      "accept": [
+        "Ben evdeyim"
+      ],
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e44",
+      "type": "type",
+      "phrase": "c13",
+      "accept": [
+        "Çok teşekkürler",
+        "Çok sağ olun",
+        "Çok sağ ol"
+      ],
+      "unit": "u4"
+    },
+    {
+      "id": "e45",
+      "type": "listen",
+      "phrase": "m8",
+      "options": [
+        "Памук немає, зате є дзвінок!",
+        "Дзвінок є, але немає Памук!"
+      ],
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e46",
+      "type": "listen",
+      "phrase": "c9",
+      "options": [
+        "Так, біла будівля — це школа. Он та червона.",
+        "Ні, жовта будівля — це школа. Он та біла."
+      ],
+      "unit": "u4",
+      "rule": "r3"
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "c2",
+      "q": "Зупини перехожу людину й спитай, чи є тут аптека.",
+      "unit": "u4",
+      "rule": "r2"
+    },
+    {
+      "id": "e48",
+      "type": "say",
+      "phrase": "m1",
+      "q": "Ти сьогодні кур’єр. Подзвони, назвися й спитай, де будинок.",
+      "unit": "u4",
+      "rule": "r1"
+    },
+    {
+      "id": "e49",
+      "type": "choice",
+      "phrase": "c11",
+      "q": "Ти питаєш, де аптека. Яка відповідь каже, де вона?",
+      "options": [
+        "Şu sokakta.",
+        "Şu sokak.",
+        "Şu sokak var."
+      ],
+      "why": "На питання «де?» відповідає -ta: sokakta.",
+      "unit": "u4",
+      "rule": "r1"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "Ти де?",
+      "scene": "Телефонує подруга Джерен.",
+      "partner": "Джерен",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a1",
+              "next": "n2"
+            },
+            {
+              "phrase": "a2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Привіт! Як справи?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a3",
+              "next": "n4"
+            },
+            {
+              "phrase": "a4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a5",
+              "next": "n4"
+            },
+            {
+              "phrase": "a6",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a7",
+              "next": "n6"
+            },
+            {
+              "phrase": "a8",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Я на роботі. А де ключ?"
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a9",
+              "next": "n6"
+            },
+            {
+              "phrase": "a10",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Я вдома. А ти в кафе?"
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a11",
+              "next": "n8"
+            },
+            {
+              "phrase": "a12",
+              "next": "n8"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "a13",
+              "next": "n8"
+            },
+            {
+              "phrase": "a14",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "a15",
+              "next": null
+            },
+            {
+              "phrase": "a16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Добре. Я теж у школі!"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "У крамниці біля дому",
+      "scene": "Ти в маленькій крамниці й хочеш купити щось на сніданок.",
+      "partner": "Продавець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b1",
+              "next": "n2"
+            },
+            {
+              "phrase": "b2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Доброго дня! Ми зачинені."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b3",
+              "next": "n3"
+            },
+            {
+              "phrase": "b4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b5",
+              "next": "n5"
+            },
+            {
+              "phrase": "b6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Хліб є, але несвіжий."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b7",
+              "next": "n5"
+            },
+            {
+              "phrase": "b8",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Є. Молоко на столі."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b9",
+              "next": "n7"
+            },
+            {
+              "phrase": "b10",
+              "next": null
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b11",
+              "next": "n7"
+            },
+            {
+              "phrase": "b12",
+              "next": null
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "b13",
+              "next": "n8"
+            },
+            {
+              "phrase": "b14",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Сиру й оливок немає."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b15",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "b16",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u4",
+      "level": "A1",
+      "title": "Дорога в новому місті",
+      "scene": "Ти в незнайомому районі. Повз іде перехожа.",
+      "partner": "Перехожа",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c1",
+              "next": "n2"
+            },
+            {
+              "phrase": "c2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c3",
+              "next": "n4"
+            },
+            {
+              "phrase": "c4",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Так, є. Лікарня на площі."
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c5",
+              "next": "n4"
+            },
+            {
+              "phrase": "c6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Так, є. Аптека в лікарні."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c7",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c8",
+              "next": "n8"
+            },
+            {
+              "phrase": "c9",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Ні, біла будівля — це кафе."
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c11",
+              "next": "n8"
+            },
+            {
+              "phrase": "c12",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "У парку. Он той білий будинок."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "c13",
+              "next": "n9"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "c14",
+              "next": null
+            },
+            {
+              "phrase": "c15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Перепрошую, я теж не місцева."
+          ]
+        }
+      }
+    }
+  ]
+}

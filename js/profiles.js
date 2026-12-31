@@ -44,7 +44,7 @@ export function defaultMinutes(profile, now = new Date()) {
 export const progressId = (pid, kind, ref) => `${pid}|${kind}|${ref}`;
 
 export async function loadProgress(pid) {
-  const map = { unit: {}, ex: {}, block: {}, dlg: {} };
+  const map = { unit: {}, ex: {}, block: {}, dlg: {}, story: {}, mastered: {} };
   for (const r of await db.byProfile('progress', pid)) (map[r.kind] ??= {})[r.ref] = r;
   return map;
 }
