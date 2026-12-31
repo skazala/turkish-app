@@ -1,3 +1,4 @@
+import { t } from './i18n.js';
 import { h, btn, replace } from './ui.js';
 import { lookup } from './content.js';
 import { phraseRow, autoplay } from './parts.js';
@@ -19,7 +20,7 @@ export function renderDialogue(d, { saved, seen = {}, onSave, onSeen, done }) {
   const stage = h('div.dlg-stage');
   const root = h('section.dialogue', { 'data-ref': d.ref }, h('h2', d.title), h('p.scene', d.scene), log, stage);
 
-  const line = (id, who) => h('div.dlg-line', { class: who }, phraseRow(P(id), { who: who === 'me' ? 'Ти' : d.partner }));
+  const line = (id, who) => h('div.dlg-line', { class: who }, phraseRow(P(id), { who: who === 'me' ? t('Ти') : d.partner }));
   for (const x of s.log) log.append(line(x.phrase, x.who));
 
   function go(phrase, who, next) {
@@ -34,10 +35,10 @@ export function renderDialogue(d, { saved, seen = {}, onSave, onSeen, done }) {
   function step() {
     const node = d.nodes[s.at];
     if (!node) {
-      return replace(stage, h('div.verdict.ok', h('p.verdict-title', 'Розмову завершено'),
-        s.asked ? h('p', `Зрозуміло на слух: ${s.right} з ${s.asked}`) : null,
-        h('p', 'Наступного разу співрозмовник відповість інакше.'),
-        btn('primary', 'Далі', () => done({ right: s.right, asked: s.asked }))));
+      return replace(stage, h('div.verdict.ok', h('p.verdict-title', t('Розмову завершено')),
+        s.asked ? h('p', t('Зрозуміло на слух: {a} з {b}', { a: s.right, b: s.asked })) : null,
+        h('p', t('Наступного разу співрозмовник відповість інакше.')),
+        btn('primary', t('Далі'), () => done({ right: s.right, asked: s.asked }))));
     }
     if (node.who === 'me') mine(node); else theirs(node);
     stage.scrollIntoView({ block: 'end', behavior: 'smooth' });
@@ -55,17 +56,17 @@ export function renderDialogue(d, { saved, seen = {}, onSave, onSeen, done }) {
     const others = [...new Set([...node.variants.filter((x) => x !== v).map((x) => P(x.phrase).uk), ...(node.distractors ?? [])])].slice(0, 2);
     const audible = canHear(p);
     const box = h('div.stack');
-    const reveal = () => replace(stage, h('div.stack', phraseRow(p, { who: d.partner }), btn('primary', 'Далі', () => go(v.phrase, 'them', v.next))));
-    box.append(h('p.task', audible ? `${d.partner} відповідає. Що ти чуєш?` : `${d.partner} відповідає:`));
+    const reveal = () => replace(stage, h('div.stack', phraseRow(p, { who: d.partner }), btn('primary', t('Далі'), () => go(v.phrase, 'them', v.next))));
+    box.append(h('p.task', audible ? t('{who} відповідає. Що ти чуєш?', { who: d.partner }) : t('{who} відповідає:', { who: d.partner })));
     if (audible) box.append(listenButtons(p)); else box.append(h('p.big', { lang: 'tr' }, p.tr));
     if (others.length) {
       box.append(options([p.uk, ...others], (ok) => {
         s.asked++;
         if (ok) s.right++;
-        box.append(btn('primary', 'Показати текст', reveal));
+        box.append(btn('primary', t('Показати текст'), reveal));
         onSave?.({ ...s, at: s.at });
       }));
-    } else box.append(btn('primary', 'Показати текст', reveal));
+    } else box.append(btn('primary', t('Показати текст'), reveal));
     replace(stage, box);
     if (audible) autoplay(p);
   }
@@ -73,15 +74,15 @@ export function renderDialogue(d, { saved, seen = {}, onSave, onSeen, done }) {
   function mine(node) {
     const say = (o) => {
       const p = P(o.phrase);
-      replace(stage, h('div.stack', h('p.task', 'Скажи вголос'), h('p.big', p.uk),
-        btn('primary', 'Показати зразок', () => {
+      replace(stage, h('div.stack', h('p.task', t('Скажи вголос')), h('p.big', p.uk),
+        btn('primary', t('Показати зразок'), () => {
           autoplay(p);
-          replace(stage, h('div.stack', phraseRow(p, { who: 'Ти' }), btn('primary', 'Далі', () => go(o.phrase, 'me', o.next))));
+          replace(stage, h('div.stack', phraseRow(p, { who: t('Ти') }), btn('primary', t('Далі'), () => go(o.phrase, 'me', o.next))));
         }),
-        node.options.length > 1 && btn('link', 'Сказати інше', () => mine(node))));
+        node.options.length > 1 && btn('link', t('Сказати інше'), () => mine(node))));
     };
     if (node.options.length === 1) return say(node.options[0]);
-    replace(stage, h('div.stack', h('p.task', 'Що скажеш?'), node.options.map((o) => btn('option', P(o.phrase).uk, () => say(o)))));
+    replace(stage, h('div.stack', h('p.task', t('Що скажеш?')), node.options.map((o) => btn('option', P(o.phrase).uk, () => say(o)))));
   }
 
   step();

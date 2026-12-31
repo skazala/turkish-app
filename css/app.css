@@ -1,19 +1,19 @@
 /* Кольори ізнікської кераміки: кобальт, бірюза, червоний болюс на світлій глазурі. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --ground: #eef3f6; --surface: #fff; --ink: #14273a; --soft: #536779; --line: #cfdbe3;
   --cobalt: #1d4f9c; --on-cobalt: #fff; --wash: #dfe9f5;
   --good: #0b7566; --good-wash: #d9efea; --bad: #b3392b; --bad-wash: #f8e2de; --warn: #8a5a00; --warn-wash: #faedcd;
   --c1: #0b7a75; --c2: #c23b2a; --c3: #7a3fa0; --c4: #9a6200;
   --r: 14px; --gap: 12px;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ground: #0d1a26; --surface: #152636; --ink: #e8f0f5; --soft: #9fb3c2; --line: #2a4054;
-    --cobalt: #7fb0f5; --on-cobalt: #0b1a2b; --wash: #1c3550;
-    --good: #5fd0bb; --good-wash: #12382f; --bad: #ff9a8a; --bad-wash: #43211d; --warn: #f0c060; --warn-wash: #3a2e12;
-    --c1: #4fd0c6; --c2: #ff8f7d; --c3: #cf9df0; --c4: #f0bb5a;
-  }
+/* data-theme ставить js/theme.js: за вибором у розділі «Ще» або за темою телефона. */
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --ground: #0d1a26; --surface: #152636; --ink: #e8f0f5; --soft: #9fb3c2; --line: #2a4054;
+  --cobalt: #7fb0f5; --on-cobalt: #0b1a2b; --wash: #1c3550;
+  --good: #5fd0bb; --good-wash: #12382f; --bad: #ff9a8a; --bad-wash: #43211d; --warn: #f0c060; --warn-wash: #3a2e12;
+  --c1: #4fd0c6; --c2: #ff8f7d; --c3: #cf9df0; --c4: #f0bb5a;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -50,7 +50,9 @@ button { cursor: pointer; touch-action: manipulation; }
 
 .tabs { position: fixed; inset: auto 0 0; display: flex; justify-content: center; background: var(--surface); border-top: 1px solid var(--line); padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); z-index: 5; }
 .tabs a { flex: 1; max-width: 120px; min-height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none; color: var(--soft); font-size: .74rem; border-radius: 10px; }
+.tabs .icon { box-sizing: content-box; padding: 3px 14px; border-radius: 99px; stroke-width: 1.6; }
 .tabs a[aria-current] { color: var(--cobalt); font-weight: 650; }
+.tabs a[aria-current] .icon { background: var(--wash); fill: currentColor; fill-opacity: .22; }
 
 /* Смуга з восьмикутних зірок, як фриз із кахлів */
 .tile-band { height: 28px; border-radius: 8px; background-color: var(--cobalt); opacity: .92; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.75' stroke-width='1.3'%3E%3Cpath d='M7 7h14v14H7z'/%3E%3Cpath d='M14 4.100 23.900 14 14 23.900 4.100 14z'/%3E%3C/g%3E%3Ccircle cx='14' cy='14' r='2.500' fill='%23f2b7ab'/%3E%3C/svg%3E"); background-position: center; }
@@ -126,7 +128,7 @@ button { cursor: pointer; touch-action: manipulation; }
 .formula { display: flex; flex-wrap: wrap; gap: 8px; } .formula p { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 6px 14px; }
 .table { margin: 0; } .table figcaption { color: var(--soft); margin-bottom: 6px; } .table-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
 table { border-collapse: collapse; width: 100%; } th, td { padding: 10px 12px; text-align: left; white-space: nowrap; } thead th { font-size: .84rem; color: var(--soft); font-weight: 500; } tbody tr { border-top: 1px solid var(--line); } tbody th { font-weight: 500; }
-ul { margin: 0; padding-left: 20px; }
+ul { margin: 0; padding-left: 20px; } .tips { display: grid; gap: 6px; font-size: .92rem; color: var(--soft); }
 
 .map { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
 .map-row { display: grid; grid-template-columns: 1fr repeat(3, 66px); gap: 4px; align-items: center; padding: 9px 10px; color: var(--ink); text-decoration: none; font-size: .92rem; } .map-row + .map-row { border-top: 1px solid var(--line); }

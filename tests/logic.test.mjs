@@ -208,3 +208,16 @@ test('тест рівня знаходить межу з точністю бли
   assert.equal(simulate(18, seeded(3)).r.level, 'B1');
   assert.equal(simulate(8, seeded(3), ['grammar', 'words']).r.map['a1-1'].listening, 'unchecked');
 });
+
+test('кожен напис інтерфейсу має англійський переклад з тими самими змінними', async () => {
+  const { readdirSync, readFileSync } = await import('node:fs');
+  const en = (await import('../js/en.js')).default;
+  const js = new URL('../js/', import.meta.url);
+  const src = readdirSync(js, { recursive: true }).filter((f) => f.endsWith('.js') && f !== 'en.js').map((f) => readFileSync(new URL(f, js), 'utf8')).join('\n');
+  const used = [...src.matchAll(/\bt\('([^']*)'/g)].map((m) => m[1]);
+  assert.ok(used.length > 200);
+  assert.deepEqual([...new Set(used)].filter((k) => !en[k]), [], 'немає перекладу');
+  assert.deepEqual(Object.keys(en).filter((k) => !src.includes(`'${k}'`)), [], 'зайві переклади');
+  const vars = (x) => [...x.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
+  for (const [k, v] of Object.entries(en)) { assert.deepEqual(vars(v), vars(k), k); assert.ok(!/[а-яіїєґ]/i.test(v), v); }
+});

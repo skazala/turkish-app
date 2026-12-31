@@ -14,7 +14,9 @@
       "code": "А1.1",
       "level": "A1",
       "title": "Знайомство",
+      "title_en": "Getting acquainted",
       "about": "Гармонія голосних і множина -lAr, «я є…», питання mI",
+      "about_en": "Vowel harmony and the plural -lAr, “I am…”, the question particle mI",
       "file": null
     },
     {
@@ -22,7 +24,9 @@
       "code": "А1.2",
       "level": "A1",
       "title": "Дім і місто",
+      "title_en": "Home and city",
       "about": "Місцевий -DA, var / yok, порядок слів",
+      "about_en": "Locative -DA, var / yok, word order",
       "file": null
     },
     {
@@ -30,7 +34,9 @@
       "code": "А1.3",
       "level": "A1",
       "title": "Мій день",
+      "title_en": "My day",
       "about": "Теперішній -(I)yor, заперечення, час на годиннику",
+      "about_en": "Present -(I)yor, negation, telling the time",
       "file": null
     },
     {
@@ -38,7 +44,9 @@
       "code": "А1.4",
       "level": "A1",
       "title": "Родина",
+      "title_en": "Family",
       "about": "Присвійні суфікси, родовий -(n)In, пари «чийсь + щось»",
+      "about_en": "Possessive suffixes, genitive -(n)In, “someone’s something” pairs",
       "file": null
     },
     {
@@ -46,7 +54,9 @@
       "code": "А1.5",
       "level": "A1",
       "title": "Дорога і покупки",
+      "title_en": "Getting around and shopping",
       "about": "Напрямний -(y)A, вихідний -DAn, знахідний -(y)I",
+      "about_en": "Dative -(y)A, ablative -DAn, accusative -(y)I",
       "file": null
     },
     {
@@ -54,7 +64,9 @@
       "code": "А1.6",
       "level": "A1",
       "title": "Учора",
+      "title_en": "Yesterday",
       "about": "Минулий -DI, idi, дати й числа",
+      "about_en": "Past -DI, idi, dates and numbers",
       "file": null
     },
     {
@@ -62,7 +74,9 @@
       "code": "А2.1",
       "level": "A2",
       "title": "Прохання й пропозиції",
+      "title_en": "Requests and suggestions",
       "about": "Наказовий, -(y)AyIm / -(y)AlIm, lütfen",
+      "about_en": "Imperative, -(y)AyIm / -(y)AlIm, lütfen",
       "file": "blocks/a2-1.json",
       "rev": "3a355815ad"
     },
@@ -71,7 +85,9 @@
       "code": "А2.2",
       "level": "A2",
       "title": "Плани",
+      "title_en": "Plans",
       "about": "Майбутній -(y)AcAk, -mAk istemek, -DAn önce / sonra",
+      "about_en": "Future -(y)AcAk, -mAk istemek, -DAn önce / sonra",
       "file": null
     },
     {
@@ -79,7 +95,9 @@
       "code": "А2.3",
       "level": "A2",
       "title": "Порівняння, вибір товару",
+      "title_en": "Comparing and choosing",
       "about": "daha / en, gibi / kadar, -lI, -sIz, -lIk",
+      "about_en": "daha / en, gibi / kadar, -lI, -sIz, -lIk",
       "file": null
     },
     {
@@ -87,7 +105,9 @@
       "code": "А2.4",
       "level": "A2",
       "title": "Звички, сервіс",
+      "title_en": "Habits and service",
       "about": "Аорист -(A/I)r, його заперечення, ввічливе прохання",
+      "about_en": "Aorist -(A/I)r, its negation, polite requests",
       "file": null
     },
     {
@@ -95,7 +115,9 @@
       "code": "А2.5",
       "level": "A2",
       "title": "Новини від інших",
+      "title_en": "News from others",
       "about": "Минулий -mIş, відмінність від -DI, ile",
+      "about_en": "Past -mIş and how it differs from -DI, ile",
       "file": null
     },
     {
@@ -103,7 +125,9 @@
       "code": "А2.6",
       "level": "A2",
       "title": "Що я можу",
+      "title_en": "What I can do",
       "about": "Можливість -(y)Abil, -(y)Ip, сполучники",
+      "about_en": "Ability -(y)Abil, -(y)Ip, conjunctions",
       "file": null
     },
     {
@@ -111,7 +135,9 @@
       "code": "В1.1",
       "level": "B1",
       "title": "Одночасні дії",
+      "title_en": "Things at the same time",
       "about": "-(y)ken, -(y)ArAk, -(I)yordu",
+      "about_en": "-(y)ken, -(y)ArAk, -(I)yordu",
       "file": null
     },
     {
@@ -119,7 +145,9 @@
       "code": "В1.2",
       "level": "B1",
       "title": "Робота, інструкції",
+      "title_en": "Work and instructions",
       "about": "-mAk і -mA, -(y)Iş, переказ прохання",
+      "about_en": "-mAk and -mA, -(y)Iş, passing on a request",
       "file": null
     },
     {
@@ -127,7 +155,9 @@
       "code": "В1.3",
       "level": "B1",
       "title": "Обов’язки, здоров’я",
+      "title_en": "Duties and health",
       "about": "-mAlI, lazım / gerek, zorunda",
+      "about_en": "-mAlI, lazım / gerek, zorunda",
       "file": null
     },
     {
@@ -135,7 +165,9 @@
       "code": "В1.4",
       "level": "B1",
       "title": "Мета, причина, поступка",
+      "title_en": "Purpose, reason, concession",
       "about": "-mAk için, -DIğI için, -mAsInA rağmen",
+      "about_en": "-mAk için, -DIğI için, -mAsInA rağmen",
       "file": null
     },
     {
@@ -143,7 +175,9 @@
       "code": "В1.5",
       "level": "B1",
       "title": "Умови й побажання",
+      "title_en": "Conditions and wishes",
       "about": "-sA, умова, -(y)IncA",
+      "about_en": "-sA, conditionals, -(y)IncA",
       "file": null
     },
     {
@@ -151,7 +185,9 @@
       "code": "В1.6",
       "level": "B1",
       "title": "Досвід, тривалі події",
+      "title_en": "Experience and long events",
       "about": "-DIğIndAn beri, -(y)AlI, дієприкметники -(y)An / -DIk",
+      "about_en": "-DIğIndAn beri, -(y)AlI, participles -(y)An / -DIk",
       "file": null
     }
   ],
@@ -159,32 +195,42 @@
     {
       "id": "veteriner",
       "title": "У ветеринара",
+      "title_en": "At the vet",
       "about": "Запис, огляд, ліки, щеплення",
+      "about_en": "Booking, check-up, medicine, vaccination",
       "file": "topics/veteriner.json",
       "rev": "a970ac0d3e"
     },
     {
       "id": "devlet",
       "title": "Держустанови",
+      "title_en": "Government offices",
       "about": "Дозвіл на проживання, газова компанія",
+      "about_en": "Residence permit, gas company",
       "file": null
     },
     {
       "id": "doktor",
       "title": "У лікаря",
+      "title_en": "At the doctor’s",
       "about": "Терапевт, окуліст, невролог",
+      "about_en": "GP, eye doctor, neurologist",
       "file": null
     },
     {
       "id": "seramik",
       "title": "Курс кераміки",
+      "title_en": "Pottery class",
       "about": "Матеріали, техніки, розмови в майстерні",
+      "about_en": "Materials, techniques, talk in the studio",
       "file": null
     },
     {
       "id": "okul",
       "title": "Школа й друзі",
+      "title_en": "School and friends",
       "about": "Уроки, перерва, запрошення",
+      "about_en": "Lessons, break time, invitations",
       "file": null
     }
   ]

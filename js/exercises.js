@@ -1,3 +1,4 @@
+import { t } from './i18n.js';
 import { h, btn, replace, add } from './ui.js';
 import { shuffle } from './random.js';
 import { compareAnswer, parseMarkup } from './text.js';
@@ -22,10 +23,10 @@ export function renderExercise(ex, done) {
 
 function verdict(root, ok, { why, phrase, text, done }) {
   add(root, h('div.verdict', { class: ok ? 'ok' : 'bad', role: 'status' },
-    h('p.verdict-title', text ?? (ok ? 'Правильно' : 'Ще ні')),
+    h('p.verdict-title', text ?? (ok ? t('Правильно') : t('Ще ні'))),
     phrase && phraseRow(phrase),
     why && h('p', why),
-    btn('primary', 'Далі', () => done(ok))));
+    btn('primary', t('Далі'), () => done(ok))));
   root.querySelector('.verdict').scrollIntoView({ block: 'end', behavior: 'smooth' });
 }
 
@@ -56,16 +57,16 @@ const TYPES = {
   gap(root, ex, done) {
     const p = phraseOf(ex);
     const right = parseMarkup(p.gap).find((x) => x.c).text;
-    add(root, task('Встав пропущене'), gapLine(p.gap), h('p.uk', p.uk),
+    add(root, task(t('Встав пропущене')), gapLine(p.gap), h('p.uk', p.uk),
       options([right, ...ex.options], (ok) => verdict(root, ok, { why: ex.why, phrase: { ...p, mark: p.gap }, done }), { lang: 'tr' }));
   },
 
   order(root, ex, done) {
     const p = phraseOf(ex);
     const words = p.tr.replace(/[.,!?…]/g, '').split(/\s+/);
-    const line = h('div.order-line', { lang: 'tr', 'aria-label': 'Твоє речення' });
+    const line = h('div.order-line', { lang: 'tr', 'aria-label': t('Твоє речення') });
     const bank = h('div.order-bank', { lang: 'tr' });
-    const check = btn('primary', 'Перевірити', () => {
+    const check = btn('primary', t('Перевірити'), () => {
       const got = [...line.children].map((x) => x.textContent).join(' ');
       const ok = [p.tr, ...(ex.accept ?? [])].some((a) => compareAnswer(got, a) === 'exact');
       for (const x of [...line.children, ...bank.children]) x.disabled = true;
@@ -79,19 +80,19 @@ const TYPES = {
       });
       bank.append(chip);
     }
-    add(root, task('Склади речення'), h('p.big', p.uk), line, bank, check);
+    add(root, task(t('Склади речення')), h('p.big', p.uk), line, bank, check);
   },
 
   listen(root, ex, done) {
     const p = phraseOf(ex);
-    add(root, task('Послухай і вибери значення'), listenButtons(p),
+    add(root, task(t('Послухай і вибери значення')), listenButtons(p),
       options([p.uk, ...ex.options], (ok) => verdict(root, ok, { why: ex.why, phrase: p, done })));
     autoplay(p);
   },
 
   type(root, ex, done) {
     const p = phraseOf(ex);
-    const input = h('input.answer', { lang: 'tr', autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'done', 'aria-label': 'Відповідь турецькою' });
+    const input = h('input.answer', { lang: 'tr', autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'done', 'aria-label': t('Відповідь турецькою') });
     const letters = h('div.letters', { lang: 'tr' }, ['ç', 'ğ', 'ı', 'ö', 'ş', 'ü'].map((c) => btn('chip', c, () => {
       input.setRangeText(c, input.selectionStart, input.selectionEnd, 'end');
       input.focus();
@@ -103,28 +104,28 @@ const TYPES = {
         const r = compareAnswer(input.value, [p.tr, ...(ex.accept ?? [])]);
         input.disabled = true;
         for (const el of form.querySelectorAll('button')) el.disabled = true;
-        verdict(root, r !== 'wrong', { why: ex.why, phrase: p, done, text: r === 'letters' ? 'Правильно, але зверни увагу на літери' : null });
+        verdict(root, r !== 'wrong', { why: ex.why, phrase: p, done, text: r === 'letters' ? t('Правильно, але зверни увагу на літери') : null });
       },
-    }, input, letters, h('button.btn.primary', { type: 'submit' }, 'Перевірити'));
-    add(root, task('Напиши турецькою'), h('p.big', p.uk), form);
+    }, input, letters, h('button.btn.primary', { type: 'submit' }, t('Перевірити')));
+    add(root, task(t('Напиши турецькою')), h('p.big', p.uk), form);
   },
 
   // Мовлення без оцінки: скажи вголос і порівняй зі зразком.
   say(root, ex, done) {
     const p = phraseOf(ex);
     const box = h('div.stack');
-    add(root, task('Скажи вголос'), h('p.big', ex.q ?? p.uk), ex.hint && h('p.note', ex.hint), box);
-    replace(box, btn('primary', 'Показати зразок', () => {
+    add(root, task(t('Скажи вголос')), h('p.big', ex.q ?? p.uk), ex.hint && h('p.note', ex.hint), box);
+    replace(box, btn('primary', t('Показати зразок'), () => {
       autoplay(p);
-      replace(box, phraseRow(p), h('p.task', 'Повтори вголос. Як вийшло?'),
-        h('div.row', btn('quiet', 'Ще потренувати', () => done(false)), btn('primary', 'Вийшло', () => done(true))));
+      replace(box, phraseRow(p), h('p.task', t('Повтори вголос. Як вийшло?')),
+        h('div.row', btn('quiet', t('Ще потренувати'), () => done(false)), btn('primary', t('Вийшло'), () => done(true))));
     }));
   },
 };
 
 export function gapLine(markup, reveal = false) {
   if (reveal) return h('p.big', colored(markup));
-  return h('p.big', { lang: 'tr' }, parseMarkup(markup).map((x) => (x.c ? h('span.blank', { 'aria-label': 'пропуск' }, '\u00a0') : x.text)));
+  return h('p.big', { lang: 'tr' }, parseMarkup(markup).map((x) => (x.c ? h('span.blank', { 'aria-label': t('пропуск') }, '\u00a0') : x.text)));
 }
 
-export const listenButtons = (item) => h('div.listen', btn('primary', 'Слухати', () => playItem(item)), btn('quiet', 'Повільно', () => playItem(item, { slow: true })));
+export const listenButtons = (item) => h('div.listen', btn('primary', t('Слухати'), () => playItem(item)), btn('quiet', t('Повільно'), () => playItem(item, { slow: true })));

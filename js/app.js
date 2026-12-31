@@ -1,3 +1,4 @@
+import { t, lang } from './i18n.js';
 import { h, icon, replace, btn, iconButton } from './ui.js';
 import { state } from './state.js';
 import { getActive, listProfiles, setActive } from './profiles.js';
@@ -19,7 +20,7 @@ const SCREENS = {
   home, daily, lesson, test, setup, topics, pack, reference, rule, cards, more, profiles,
   'profile-new': profileNew, 'choose-topics': chooseTopics, 'card-new': cardNew,
 };
-const TABS = [['home', 'Сьогодні', 'home'], ['topics', 'Теми', 'topics'], ['reference', 'Довідник', 'book'], ['cards', 'Картки', 'cards'], ['more', 'Ще', 'more']];
+const TABS = [['home', t('Сьогодні'), 'tea'], ['topics', t('Теми'), 'talk'], ['reference', t('Довідник'), 'book'], ['cards', t('Картки'), 'cards'], ['more', t('Ще'), 'tune']];
 const PARENT = { daily: 'home', pack: 'topics', rule: 'reference', 'card-new': 'cards' };
 const NO_TABS = ['lesson', 'test', 'setup', 'profile-new', 'choose-topics', 'profiles'];
 
@@ -46,7 +47,7 @@ async function render() {
     el = await SCREENS[name](...args);
   } catch (e) {
     console.error(e);
-    el = h('div.screen', h('h1', 'Не вдалося відкрити'), h('p', 'Прогрес збережено. Спробуй відкрити цей екран ще раз.'), btn('primary', 'На головну', () => go('home')));
+    el = h('div.screen', h('h1', t('Не вдалося відкрити')), h('p', t('Прогрес збережено. Спробуй відкрити цей екран ще раз.')), btn('primary', t('На головну'), () => go('home')));
   }
   if (my !== turn) return el.cleanup?.();
   shown = el;
@@ -62,8 +63,8 @@ async function render() {
 function watchUpdates(reg) {
   const offer = (worker) => {
     document.querySelector('.update')?.remove();
-    document.body.append(h('div.update', { role: 'status' }, h('span', 'Є нова версія. Прогрес збережеться.'), btn('quiet', 'Оновити', () => worker.postMessage('activate')),
-      iconButton('close', 'Пізніше', (e) => e.currentTarget.parentNode.remove())));
+    document.body.append(h('div.update', { role: 'status' }, h('span', t('Є нова версія. Прогрес збережеться.')), btn('quiet', t('Оновити'), () => worker.postMessage('activate')),
+      iconButton('close', t('Пізніше'), (e) => e.currentTarget.parentNode.remove())));
   };
   if (reg.waiting && reg.active) offer(reg.waiting);
   reg.addEventListener('updatefound', () => {
@@ -75,19 +76,22 @@ function watchUpdates(reg) {
 }
 
 async function start() {
+  document.documentElement.lang = lang;
+  document.title = t('Турецька з історій');
+  nav.setAttribute('aria-label', t('Розділи'));
   if ('serviceWorker' in navigator) {
     let had = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) location.reload(); had = true; });
-    navigator.serviceWorker.register('sw.js').then(watchUpdates).catch((e) => console.warn('Без service worker', e));
+    navigator.serviceWorker.register('sw.js').then(watchUpdates).catch((e) => console.warn(t('Без service worker'), e));
   }
   try {
     await loadIndex();
     await selectProfile(await getActive());
   } catch (e) {
     console.error(e);
-    replace(main, h('div.screen', h('h1', e instanceof NewerDataError ? 'Потрібне оновлення' : 'Не вдалося запустити'),
-      h('p', e instanceof NewerDataError ? 'Прогрес на пристрої збережено новішою версією додатка. Він цілий. Закрий додаток, увімкни мережу й відкрий знову.' : 'Для першого запуску потрібна мережа. Перевір з’єднання та спробуй ще раз.'),
-      btn('primary', 'Спробувати ще раз', () => location.reload())));
+    replace(main, h('div.screen', h('h1', e instanceof NewerDataError ? t('Потрібне оновлення') : t('Не вдалося запустити')),
+      h('p', e instanceof NewerDataError ? t('Прогрес на пристрої збережено новішою версією додатка. Він цілий. Закрий додаток, увімкни мережу й відкрий знову.') : t('Для першого запуску потрібна мережа. Перевір з’єднання та спробуй ще раз.')),
+      btn('primary', t('Спробувати ще раз'), () => location.reload())));
     return;
   }
   addEventListener('hashchange', render);

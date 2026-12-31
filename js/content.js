@@ -1,3 +1,5 @@
+import { lang } from './i18n.js';
+
 // Завантаження вмісту. Код нічого не знає про конкретні блоки й теми:
 // усе береться з content/index.json. Кожен пакет лежить у власному кеші «pack:<id>».
 const ROOT = new URL('../content/', import.meta.url);
@@ -20,16 +22,28 @@ async function fetchWithin(url, ms, opts = {}) {
 
 export async function loadIndex() {
   if (index) return index;
+  index = named(await readIndex());
+  return index;
+}
+
+// Назви блоків і тем мовою інтерфейсу.
+function named(idx) {
+  if (lang !== 'en') return idx;
+  for (const e of [...idx.blocks, ...idx.topics]) Object.assign(e, { title: e.title_en ?? e.title, about: e.about_en ?? e.about, ...(e.code && { code: e.code.replace('А', 'A').replace('В', 'B') }) });
+  return idx;
+}
+
+async function readIndex() {
   const url = new URL('index.json', ROOT).href;
   try {
-    index = await (await fetchWithin(url, 4000, { cache: 'no-cache' })).json();
-    (await inPack('index'))?.put(url, new Response(JSON.stringify(index)));
+    const fresh = await (await fetchWithin(url, 4000, { cache: 'no-cache' })).json();
+    (await inPack('index'))?.put(url, new Response(JSON.stringify(fresh)));
+    return fresh;
   } catch (e) {
     const saved = hasCaches && (await caches.match(url));
     if (!saved) throw e;
-    index = await saved.json();
+    return saved.json();
   }
-  return index;
 }
 
 export const getIndex = () => index;

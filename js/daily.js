@@ -1,9 +1,10 @@
+import { t } from './i18n.js';
 import * as db from './db.js';
 import { getPack } from './content.js';
 import { levelIndex, progressId, progressRow } from './profiles.js';
 import { shuffle, seeded } from './random.js';
 
-export const KINDS = { slang: 'Сленг', saying: 'Вислів', rhyme: 'Віршик', meme: 'Мем', sentence: 'Речення' };
+export const KINDS = { slang: t('Сленг'), saying: t('Вислів'), rhyme: t('Віршик'), meme: t('Мем'), sentence: t('Речення') };
 
 export function dayKey(now = new Date()) {
   const two = (n) => String(n).padStart(2, '0');

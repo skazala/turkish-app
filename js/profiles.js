@@ -1,7 +1,8 @@
+import { lang } from './i18n.js';
 import * as db from './db.js';
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2'];
-export const levelName = (l) => l.replace('A', 'А').replace('B', 'В'); // у написах кирилиця, як у програмі
+export const levelName = (l) => (lang === 'en' ? l : l.replace('A', 'А').replace('B', 'В')); // у написах кирилиця, як у програмі
 export const levelIndex = (l) => LEVELS.indexOf(l);
 
 export const newId = () => (crypto.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(36).slice(2)}`);

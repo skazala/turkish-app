@@ -1,9 +1,10 @@
+import { t } from './i18n.js';
 import * as db from './db.js';
 import { lookup } from './content.js';
 import { newId } from './profiles.js';
 import { newState, rate, buildQueue, startOfDay } from './srs.js';
 
-export const KIND_NAMES = { tr: 'з турецької', uk: 'з української', listen: 'на слух', gap: 'пропущений суфікс' };
+export const KIND_NAMES = { tr: t('з турецької'), uk: t('з української'), listen: t('на слух'), gap: t('пропущений суфікс') };
 const DAY = 86400000;
 
 // Знімок тексту лежить у самій картці, тому вона працює, навіть якщо пакета немає.

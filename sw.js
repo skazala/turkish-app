@@ -1,6 +1,6 @@
 // Рядки між позначками пише tools/stamp.mjs. Після змін у коді: npm run stamp
 /* stamp */
-const VERSION = '701871acb0';
+const VERSION = '06c028204f';
 const SHELL = [
   'index.html',
   'manifest.webmanifest',
@@ -16,9 +16,12 @@ const SHELL = [
   'js/content.js',
   'js/daily.js',
   'js/db.js',
+  'js/device.js',
   'js/dialogue.js',
+  'js/en.js',
   'js/exercises.js',
   'js/format.js',
+  'js/i18n.js',
   'js/leveltest.js',
   'js/parts.js',
   'js/plan.js',
@@ -38,6 +41,7 @@ const SHELL = [
   'js/srs.js',
   'js/state.js',
   'js/text.js',
+  'js/theme.js',
   'js/ui.js',
   'vendor/ts-fsrs/ts-fsrs.mjs'
 ];

@@ -14,7 +14,7 @@ const pw = require('playwright');
 const name = process.argv[2] ?? 'chromium';
 const part = process.argv[3] ?? 'all';
 const shots = process.argv[4];
-const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet'];
+const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look'];
 if (part === 'all') {
   const codes = await Promise.all(PARTS.map((x) => new Promise((ok) => {
     spawn(process.execPath, [import.meta.filename, name, x, ...(shots ? [shots] : [])], { stdio: 'inherit' }).once('exit', ok);
@@ -42,7 +42,7 @@ async function context({ voice = true, ...opts } = {}) {
     // Підставний голос: записує, що й коли просили прочитати.
     window.spoken = [];
     const list = voice ? [{ lang: 'en-US', name: 'Eng', voiceURI: 'en', localService: true }, { lang: 'tr-TR', name: 'Yelda', voiceURI: 'tr', localService: true }] : [{ lang: 'en-US', name: 'Eng', voiceURI: 'en', localService: true }];
-    const synth = { speaking: false, pending: false, getVoices: () => list, addEventListener() {}, resume() {}, cancel() {}, speak(u) { window.spoken.push({ text: u.text, rate: u.rate, voice: u.voice?.lang, active: navigator.userActivation?.hasBeenActive }); setTimeout(() => { u.onstart?.(); u.onend?.(); }, 5); } };
+    const synth = { speaking: false, pending: false, getVoices: () => list, addEventListener() {}, resume() {}, cancel() {}, speak(u) { if (u.volume !== 0) window.spoken.push({ text: u.text, rate: u.rate, voice: u.voice?.lang, active: navigator.userActivation?.hasBeenActive }); setTimeout(() => { u.onstart?.(); u.onend?.(); }, 5); } };
     Object.defineProperty(window, 'speechSynthesis', { value: synth });
     window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
   }, voice);
@@ -437,6 +437,86 @@ const RUN = {
   assert.deepEqual((await b.page.evaluate(() => window.spoken)).filter((x) => x.text.trim()), [], 'чужим голосом турецьку не читаємо');
   await b.c.close();
 
+  },
+  async look() {
+  const { page } = await context();
+  // Українське лишається тільки в навчальному вмісті: усе інше має бути англійською.
+  const english = async (n) => {
+    const left = await page.evaluate(() => {
+      const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      const out = [];
+      while (w.nextNode()) if (/[а-яіїєґ]/i.test(w.currentNode.data) && !['OPTION', 'NOSCRIPT'].includes(w.currentNode.parentNode.tagName) && w.currentNode.data !== 'Українська') out.push(w.currentNode.data);
+      for (const el of document.querySelectorAll('[aria-label],[placeholder],[title]')) for (const a of ['aria-label', 'placeholder', 'title']) if (/[а-яіїєґ]/i.test(el.getAttribute(a) ?? '')) out.push(el.getAttribute(a));
+      return out;
+    });
+    assert.deepEqual(left, [], `${n}: не перекладено`);
+    await shot(page, `30-en-${n}`);
+  };
+  step('англійська: перемикач на першому екрані');
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await Promise.all([page.waitForEvent('load'), click(page, 'English')]);
+  await page.waitForSelector('#name');
+  await english('start');
+  await page.fill('#name', 'Test');
+  await click(page, 'Next');
+  await page.waitForSelector('.option');
+  await english('setup');
+  await click(page, /^A2/);
+  await page.waitForSelector('.pick');
+  await english('choose');
+  await click(page, 'Done');
+  await page.waitForSelector('.home');
+  for (const x of ['topics', 'cards', 'card-new', 'profiles', 'profile-new', 'test']) { await nav(page, x); await page.waitForTimeout(150); if (x !== 'profile-new') await english(x); }
+  await nav(page, 'home');
+  await shot(page, '31-en-home');
+  await nav(page, 'more');
+  await page.waitForSelector('.map');
+  assert.equal(await page.evaluate(() => document.documentElement.lang), 'en');
+
+  step('теми: темна, світла, як у телефоні');
+  const theme = () => page.evaluate(() => [document.documentElement.dataset.theme, getComputedStyle(document.body).backgroundColor, document.querySelector('meta[name=theme-color]').content]);
+  const pick = (v) => page.locator('select').filter({ has: page.locator(`option[value=${v}]`) }).selectOption(v);
+  await pick('dark');
+  assert.deepEqual(await theme(), ['dark', 'rgb(13, 26, 38)', '#0d1a26']);
+  await shot(page, '32-dark-more');
+  await page.reload();
+  await page.waitForSelector('.map');
+  assert.equal((await theme())[0], 'dark', 'вибір пережив перезапуск');
+  await nav(page, 'home');
+  await shot(page, '33-dark-home');
+  await nav(page, 'more');
+  await page.waitForSelector('.map');
+  await pick('auto');
+  assert.equal((await theme())[0], 'light');
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.waitForTimeout(100);
+  assert.equal((await theme())[0], 'dark');
+  await pick('light');
+  assert.equal((await theme())[0], 'light', 'світла тримається й на темному телефоні');
+
+  step('звук: перевірка, поради, запасна спроба');
+  await click(page, 'Test the voice');
+  await page.getByText('the phone read the phrase').waitFor();
+  assert.ok(await page.locator('.tips li').count() >= 3, 'поради видно завжди');
+  await click(page, 'Test the beep');
+  await page.getByText(/^The beep (was played|didn’t start)/).waitFor();
+  await page.evaluate(() => {
+    window.tries = [];
+    speechSynthesis.speak = (u) => { window.tries.push(u.voice?.name ?? null); if (!u.voice) setTimeout(() => { u.onstart(); u.onend(); }, 5); };
+  });
+  await click(page, 'Test the voice');
+  await page.getByText('the phone read the phrase').waitFor();
+  assert.deepEqual(await page.evaluate(() => window.tries), ['Yelda', null], 'якщо голос мовчить, пробуємо без нього');
+  await page.evaluate(() => { speechSynthesis.speak = () => {}; });
+  await click(page, 'Test the voice');
+  await page.getByText('The voice didn’t start').waitFor();
+
+  step('назад на українську');
+  await Promise.all([page.waitForEvent('load'), pick('uk')]);
+  await page.waitForSelector('.map');
+  assert.match(await page.locator('h1').first().textContent(), /Ще/);
+  await shot(page, '34-uk-more');
   },
 };
 

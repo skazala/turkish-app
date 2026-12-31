@@ -1,3 +1,4 @@
+import { t } from './i18n.js';
 import { fsrs, createEmptyCard, Rating, State } from '../vendor/ts-fsrs/ts-fsrs.mjs';
 
 export { Rating, State };
@@ -78,10 +79,10 @@ export function buildQueue(cards, now, max = Infinity) {
 }
 
 export function formatInterval(ms) {
-  if (ms < 3600000) return `${Math.max(1, Math.round(ms / 60000))} хв`;
-  if (ms < DAY) return `${Math.round(ms / 3600000)} год`;
+  if (ms < 3600000) return t('{n} хв', { n: Math.max(1, Math.round(ms / 60000)) });
+  if (ms < DAY) return t('{n} год', { n: Math.round(ms / 3600000) });
   const d = Math.round(ms / DAY);
-  if (d < 30) return `${d} дн`;
-  if (d < 365) return `${Math.round(d / 30)} міс`;
-  return `${Math.round(d / 365)} р`;
+  if (d < 30) return t('{n} дн', { n: d });
+  if (d < 365) return t('{n} міс', { n: Math.round(d / 30) });
+  return t('{n} р', { n: Math.round(d / 365) });
 }
