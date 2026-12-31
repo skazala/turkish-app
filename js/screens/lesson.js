@@ -4,7 +4,7 @@ import * as S from '../session.js';
 import * as db from '../db.js';
 import { lookup, packOf, getPacks } from '../content.js';
 import { currentItem, advance, requeue, dropUnit } from '../plan.js';
-import { applyRating, resolve, KIND_NAMES } from '../cards.js';
+import { applyRating, resolve } from '../cards.js';
 import { Rating, intervals, formatInterval, State } from '../srs.js';
 import { renderExercise, gapLine, listenButtons } from '../exercises.js';
 import { renderDialogue } from '../dialogue.js';
@@ -111,8 +111,16 @@ export default async function lesson() {
       listen: () => (heard ? [listenButtons(c)] : [h('p.big', tr(c.tr))]),
       gap: () => [c.gap ? gapLine(c.gap) : h('p.big', tr(c.tr)), h('p.uk', c.uk)],
     }[card.kind]();
+    // Що робити з карткою: відповідь дають подумки або вголос, потім оцінюють себе.
+    const [what, how] = {
+      tr: [t('Згадай, що це означає'), t('Скажи переклад подумки або вголос, потім перевір себе.')],
+      uk: [t('Згадай, як це турецькою'), t('Скажи вголос, потім перевір себе.')],
+      listen: [t('Послухай і згадай, що це означає'), t('Скажи переклад подумки або вголос, потім перевір себе.')],
+      gap: [t('Згадай пропущений суфікс'), t('Скажи всю фразу вголос, потім перевір себе.')],
+    }[card.kind === 'listen' && !heard ? 'tr' : card.kind];
+    const prompt = h('div.prompt', h('p.do', what), h('p.note', how));
     const answer = h('div.card-answer');
-    const face = h('section.flash', { 'data-kind': card.kind }, h('p.task', t('Картка {kind}', { kind: KIND_NAMES[card.kind] })), front, answer);
+    const face = h('section.flash', { 'data-kind': card.kind }, prompt, front, answer);
     const foot = h('div.lesson-foot', btn('primary', t('Показати відповідь'), reveal));
     replace(body, face, foot);
     if (card.kind === 'tr' || (card.kind === 'listen' && heard)) autoplay(c);
@@ -126,6 +134,7 @@ export default async function lesson() {
         c.unreviewed && unreviewed());
       if (card.kind === 'uk' || card.kind === 'gap') autoplay(c);
       const gaps = intervals(card.fsrs, Date.now());
+      replace(prompt, h('p.do', t('Чи легко було згадати?')), h('p.note', t('Від цього залежить, коли картка повернеться. Якщо не вийшло, натисни «Знову».')));
       replace(foot, h('div.rates', [[Rating.Again, t('Знову'), 'again'], [Rating.Hard, t('Важко'), 'hard'], [Rating.Good, t('Добре'), 'good'], [Rating.Easy, t('Легко'), 'easy']]
         .map(([r, name, cls]) => h(`button.rate.${cls}`, { type: 'button', onclick: (e) => grade(r, e) }, h('b', name), h('small', formatInterval(gaps[r]))))));
     }

@@ -39,7 +39,10 @@ export default {
 
   // Урок
   'Нове': 'New', 'Вправи': 'Exercises', 'Слухання й мовлення': 'Listening and speaking', 'Перервати урок': 'Pause lesson',
-  'Перевірка: {a} з {b}': 'Check: {a} of {b}', 'Картка {kind}': 'Card: {kind}', 'Показати відповідь': 'Show answer',
+  'Перевірка: {a} з {b}': 'Check: {a} of {b}', 'Показати відповідь': 'Show answer',
+  'Згадай, що це означає': 'Recall what this means', 'Згадай, як це турецькою': 'Recall this in Turkish', 'Послухай і згадай, що це означає': 'Listen and recall what it means', 'Згадай пропущений суфікс': 'Recall the missing suffix',
+  'Скажи переклад подумки або вголос, потім перевір себе.': 'Say the translation silently or aloud, then check yourself.', 'Скажи вголос, потім перевір себе.': 'Say it aloud, then check yourself.', 'Скажи всю фразу вголос, потім перевір себе.': 'Say the whole phrase aloud, then check yourself.',
+  'Чи легко було згадати?': 'How easy was it to recall?', 'Від цього залежить, коли картка повернеться. Якщо не вийшло, натисни «Знову».': 'This decides when the card comes back. If you couldn’t recall it, tap Again.',
   'Знову': 'Again', 'Важко': 'Hard', 'Добре': 'Good', 'Легко': 'Easy',
   'Послухай і зрозумій': 'Listen and understand', 'Поміть у репліках': 'Notice it in the lines', 'Повна таблиця є в довіднику.': 'The full table is in Grammar.',
   'Слова з цієї частини': 'Words from this part', 'Познач плюсом ті, які хочеш повторювати.': 'Tap the plus on the ones you want to review.',

@@ -1,6 +1,6 @@
 // Рядки між позначками пише tools/stamp.mjs. Після змін у коді: npm run stamp
 /* stamp */
-const VERSION = 'd83793e2ec';
+const VERSION = '3e97d851e6';
 const SHELL = [
   'index.html',
   'manifest.webmanifest',

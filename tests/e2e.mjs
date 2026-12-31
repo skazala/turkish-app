@@ -226,7 +226,11 @@ const RUN = {
   await shot(page, '09-home-after');
   await click(page, 'Лише картки');
   await page.waitForSelector('.flash');
+  const asked = await page.locator('.prompt .do').textContent();
+  assert.match(asked, /Згадай|згадай/);
+  await shot(page, '10-card-front');
   await click(page, 'Показати відповідь');
+  assert.match(await page.locator('.prompt .do').textContent(), /Чи легко/);
   await shot(page, '10-card');
   await page.locator('.rate.again').click();
   const cardsLog = await play(page);
