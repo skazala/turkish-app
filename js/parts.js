@@ -72,6 +72,12 @@ export function showFull(item) {
   d.showModal();
 }
 
+// «i» справа: показує й ховає переклад.
+export const infoButton = (uk) => iconButton('info', t('Переклад'), (e) => {
+  uk.hidden = !uk.hidden;
+  e.currentTarget.setAttribute('aria-expanded', String(!uk.hidden));
+}, { class: 'info', 'aria-expanded': 'false' });
+
 export function phraseRow(item, { markup, hideUk = false, who } = {}) {
   const harder = levelMark(item);
   const uk = h('div', { hidden: hideUk }, h('p.uk', { lang: 'uk' }, item.uk), harder && item.note && h('p.note', item.note));
@@ -83,7 +89,7 @@ export function phraseRow(item, { markup, hideUk = false, who } = {}) {
       playButtons(item),
       item.ref && addButton(item),
       iconButton('show', t('Показати на весь екран'), () => showFull(item)),
-      hideUk && btn('link', t('Переклад'), (e) => { uk.hidden = !uk.hidden; e.currentTarget.textContent = uk.hidden ? t('Переклад') : t('Сховати'); }),
+      hideUk && infoButton(uk),
       !who && item.reviewed === false && unreviewed()));
 }
 

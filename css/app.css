@@ -114,6 +114,8 @@ button { cursor: pointer; touch-action: manipulation; }
 .order-line .chip:disabled { opacity: 1; }
 .options { display: flex; flex-direction: column; gap: 8px; }
 .btn.option { text-align: left; background: var(--surface); border-color: var(--line); font-weight: 500; min-height: 54px; }
+.option-row { position: relative; } .option-row .option { padding-right: 54px; font-weight: 600; } .option-row .uk { display: block; font-weight: 400; } .option-row .info { position: absolute; right: 5px; top: 50%; translate: 0 -50%; }
+.phrase-tools .info { margin-left: auto; margin-right: -8px; } .info[aria-expanded=true] .icon { fill: currentColor; fill-opacity: .22; }
 .btn.option:disabled { opacity: 1; } .btn.option.right { border-color: var(--good); background: var(--good-wash); } .btn.option.wrong { border-color: var(--bad); background: var(--bad-wash); }
 .verdict { border-radius: var(--r); padding: 14px; display: flex; flex-direction: column; gap: 10px; scroll-margin-bottom: 16px; }
 .verdict.ok { background: var(--good-wash); } .verdict.bad { background: var(--bad-wash); } .verdict-title { font-weight: 700; } .ok .verdict-title { color: var(--good); } .bad .verdict-title { color: var(--bad); }

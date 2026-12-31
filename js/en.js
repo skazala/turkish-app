@@ -31,7 +31,7 @@ export default {
 
   // Фрази та звук
   'Слухати': 'Listen', 'Повільно': 'Slow', 'Слухати повільно': 'Listen slowly', 'Показати на весь екран': 'Show full screen',
-  'Переклад': 'Translation', 'Сховати': 'Hide', 'Додати в картки': 'Add to cards', 'Додано в картки': 'Added to cards', 'Уже в картках': 'In your cards', 'Уже є в картках': 'Already in your cards',
+  'Переклад': 'Translation', 'Додати в картки': 'Add to cards', 'Додано в картки': 'Added to cards', 'Уже в картках': 'In your cards', 'Уже є в картках': 'Already in your cards',
   'не вичитано': 'not proofread', 'Носій мови ще не перевірив цей текст': 'A native speaker hasn’t checked this text yet',
   'На цьому пристрої немає турецького голосу. Як додати, написано в розділі «Ще».': 'This device has no Turkish voice. See More → Sound for how to add one.',
   'Звук не запустився. Як виправити, написано в розділі «Ще».': 'The sound didn’t start. See More → Sound for how to fix it.',
@@ -59,8 +59,8 @@ export default {
   'Повтори вголос. Як вийшло?': 'Repeat it aloud. How did it go?', 'Ще потренувати': 'Practise more', 'Вийшло': 'Got it', 'пропуск': 'blank',
   'Ти': 'You', 'Розмову завершено': 'Conversation complete', 'Зрозуміло на слух: {a} з {b}': 'Understood by ear: {a} of {b}',
   'Наступного разу співрозмовник відповість інакше.': 'Next time the other person will answer differently.',
-  'Це розмова по черзі. Ти вибираєш, що сказати, і кажеш це турецькою. Потім слухаєш відповідь і вибираєш, що вона означає.': 'You take turns in this conversation. Choose what to say and say it in Turkish. Then listen to the answer and choose what it means.',
-  'Твоя черга': 'Your turn', 'Вибери, що хочеш сказати': 'Choose what you want to say', 'Не знаєш, як сказати? Подивись зразок і повтори.': 'Not sure how? Look at the model and repeat it.', 'Порівняй зі своїм варіантом і повтори': 'Compare with your version and repeat',
+  'Це розмова по черзі. Ти вибираєш репліку й кажеш її вголос. Потім слухаєш відповідь і вибираєш, що вона означає. Кнопка «i» показує переклад.': 'You take turns in this conversation. Choose a line and say it aloud. Then listen to the answer and choose what it means. The “i” button shows the translation.',
+  'Твоя черга': 'Your turn', 'Вибери, що хочеш сказати': 'Choose what you want to say', 'Послухай і повтори вголос': 'Listen and repeat aloud',
   '{who} відповідає': '{who} answers', 'Послухай і вибери, що це означає': 'Listen and choose what it means', 'Прочитай і вибери, що це означає': 'Read and choose what it means',
   'Правильно!': 'Correct!', 'Ні, правильний варіант зелений.': 'No, the correct option is green.', 'Показати турецький текст': 'Show the Turkish text', 'Сказати інше': 'Say something else',
 

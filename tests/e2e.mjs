@@ -119,20 +119,27 @@ const dbAll = (page, store) => page.evaluate(async (s) => (await import('./js/db
 // Кожен крок розмови каже, що робити; підказка про хід розмови є лише на початку.
 async function walkSteps(page, id) {
   await page.locator('.how').waitFor();
+  const want = id === 'a2-1' ? 2 : 3; // у першій розмові А2.1 репліка на початку одна, вибору немає
   const seen = new Set();
-  for (let i = 0; i < 12 && seen.size < 4; i++) {
+  for (let i = 0; i < 12 && seen.size < want; i++) {
     const does = page.locator('.dlg-stage .do');
     if (await does.count()) {
       const text = await does.first().textContent();
+      if (/Вибери, що хочеш/.test(text)) {
+        const row = page.locator('.option-row').first();
+        assert.equal(await row.locator('.uk').isVisible(), false, 'спершу лише турецькою');
+        await row.locator('.info').click();
+        assert.equal(await row.locator('.uk').isVisible(), true);
+      }
+      if (/повтори/.test(text)) assert.equal(await page.locator('.dlg-stage .uk').isVisible(), false);
       if (!seen.has(text)) { seen.add(text); await shot(page, `24-${id}-talk${seen.size}`); }
     }
     const primary = page.locator('.dlg-stage .btn.primary').filter({ hasNotText: 'Слухати' });
     if (await primary.count()) await primary.last().click(); else await page.locator('.dlg-stage .option:enabled').first().click();
     await page.waitForTimeout(30);
   }
-  // У першій розмові А2.1 репліка на початку одна, тому кроку з вибором немає.
-  assert.equal(seen.size, id === 'a2-1' ? 3 : 4, [...seen].join('; '));
-  assert.equal(await page.locator('.how').count(), 0);
+  assert.equal(seen.size, want, [...seen].join('; '));
+  assert.equal(await page.locator('.how').count(), 0, 'підказка зникає після першої репліки');
 }
 
 // Проходить кожну частину й кожну розмову розділу (розмови двічі: відповіді різні).

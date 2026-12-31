@@ -1,7 +1,7 @@
 import { t } from './i18n.js';
 import { h, btn, replace } from './ui.js';
 import { lookup } from './content.js';
-import { phraseRow, autoplay } from './parts.js';
+import { phraseRow, autoplay, infoButton } from './parts.js';
 import { options, listenButtons } from './exercises.js';
 import { canHear } from './audio.js';
 
@@ -18,9 +18,9 @@ export function renderDialogue(d, { saved, seen = {}, onSave, onSeen, done }) {
   const s = saved ?? { at: d.start, log: [], pick: null, right: 0, asked: 0 };
   const log = h('div.dlg-log');
   const stage = h('div.dlg-stage');
-  const root = h('section.dialogue', { 'data-ref': d.ref }, h('h2', d.title), h('p.scene', d.scene), !s.log.length && h('p.how', t('Це розмова по черзі. Ти вибираєш, що сказати, і кажеш це турецькою. Потім слухаєш відповідь і вибираєш, що вона означає.')), log, stage);
+  const root = h('section.dialogue', { 'data-ref': d.ref }, h('h2', d.title), h('p.scene', d.scene), !s.log.length && h('p.how', t('Це розмова по черзі. Ти вибираєш репліку й кажеш її вголос. Потім слухаєш відповідь і вибираєш, що вона означає. Кнопка «i» показує переклад.')), log, stage);
 
-  const line = (id, who) => h('div.dlg-line', { class: who }, phraseRow(P(id), { who: who === 'me' ? t('Ти') : d.partner }));
+  const line = (id, who) => h('div.dlg-line', { class: who }, phraseRow(P(id), { who: who === 'me' ? t('Ти') : d.partner, hideUk: true }));
   for (const x of s.log) log.append(line(x.phrase, x.who));
 
   function go(phrase, who, next) {
@@ -57,7 +57,7 @@ export function renderDialogue(d, { saved, seen = {}, onSave, onSeen, done }) {
     const others = [...new Set([...node.variants.filter((x) => x !== v).map((x) => P(x.phrase).uk), ...(node.distractors ?? [])])].slice(0, 2);
     const audible = canHear(p);
     const box = h('div.stack');
-    const reveal = () => replace(stage, h('div.stack', phraseRow(p, { who: d.partner }), btn('primary', t('Далі'), () => go(v.phrase, 'them', v.next))));
+    const reveal = () => replace(stage, h('div.stack', phraseRow(p, { who: d.partner, hideUk: true }), btn('primary', t('Далі'), () => go(v.phrase, 'them', v.next))));
     box.append(h('p.task', t('{who} відповідає', { who: d.partner })));
     box.append(h('p.do', audible ? t('Послухай і вибери, що це означає') : t('Прочитай і вибери, що це означає')));
     if (audible) box.append(listenButtons(p)); else box.append(h('p.big', { lang: 'tr' }, p.tr));
@@ -76,15 +76,18 @@ export function renderDialogue(d, { saved, seen = {}, onSave, onSeen, done }) {
   function mine(node) {
     const say = (o) => {
       const p = P(o.phrase);
-      replace(stage, h('div.stack', h('p.task', t('Твоя черга')), h('p.do', t('Скажи це турецькою вголос')), h('p.big', p.uk), h('p.note', t('Не знаєш, як сказати? Подивись зразок і повтори.')),
-        btn('primary', t('Показати зразок'), () => {
-          autoplay(p);
-          replace(stage, h('div.stack', h('p.do', t('Порівняй зі своїм варіантом і повтори')), phraseRow(p, { who: t('Ти') }), btn('primary', t('Далі'), () => go(o.phrase, 'me', o.next))));
-        }),
+      replace(stage, h('div.stack', h('p.task', t('Твоя черга')), h('p.do', t('Послухай і повтори вголос')),
+        phraseRow(p, { who: t('Ти'), hideUk: true }),
+        btn('primary', t('Далі'), () => go(o.phrase, 'me', o.next)),
         node.options.length > 1 && btn('link', t('Сказати інше'), () => mine(node))));
+      autoplay(p);
     };
     if (node.options.length === 1) return say(node.options[0]);
-    replace(stage, h('div.stack', h('p.task', t('Твоя черга')), h('p.do', t('Вибери, що хочеш сказати')), node.options.map((o) => btn('option', P(o.phrase).uk, () => say(o)))));
+    replace(stage, h('div.stack', h('p.task', t('Твоя черга')), h('p.do', t('Вибери, що хочеш сказати')), node.options.map((o) => {
+      const p = P(o.phrase);
+      const uk = h('span.uk', { lang: 'uk', hidden: true }, p.uk);
+      return h('div.option-row', btn('option', [h('span', { lang: 'tr' }, p.tr), uk], () => say(o)), infoButton(uk));
+    })));
   }
 
   step();
