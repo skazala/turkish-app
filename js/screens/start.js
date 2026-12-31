@@ -1,5 +1,5 @@
 import { t, lang, setLang } from '../i18n.js';
-import { h, btn, replace } from '../ui.js';
+import { h, btn, replace, frieze } from '../ui.js';
 import { createProfile, LEVELS, levelName, saveProfile } from '../profiles.js';
 import { state } from '../state.js';
 import { getIndex } from '../content.js';
@@ -31,7 +31,7 @@ export async function profileNew() {
       go('setup');
     },
   }, h('label', { for: 'name' }, t('Ім’я профілю')), name, h('button.btn.primary', { type: 'submit' }, t('Далі')));
-  return h('div.screen.start', h('div.tile-band'), h('h1', first ? t('Турецька з історій') : t('Новий профіль')),
+  return h('div.screen.start', frieze(), h('h1', first ? t('Турецька з історій') : t('Новий профіль')),
     first && h('p.lead', t('Коротка історія, з неї речення, з речень картки. Рівні А1–В1.')),
     first && installHint(), form,
     h('p.note', t('Прогрес зберігається лише на цьому пристрої й нікуди не надсилається.')),

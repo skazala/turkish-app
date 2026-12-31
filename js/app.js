@@ -20,7 +20,7 @@ const SCREENS = {
   home, daily, lesson, test, setup, topics, pack, reference, rule, cards, more, profiles,
   'profile-new': profileNew, 'choose-topics': chooseTopics, 'card-new': cardNew,
 };
-const TABS = [['home', t('Сьогодні'), 'tea'], ['topics', t('Теми'), 'talk'], ['reference', t('Довідник'), 'book'], ['cards', t('Картки'), 'cards'], ['more', t('Ще'), 'tune']];
+const TABS = [['home', t('Сьогодні'), 'cat'], ['topics', t('Теми'), 'talk'], ['reference', t('Довідник'), 'book'], ['cards', t('Картки'), 'cards'], ['more', t('Ще'), 'tune']];
 const PARENT = { daily: 'home', pack: 'topics', rule: 'reference', 'card-new': 'cards' };
 const NO_TABS = ['lesson', 'test', 'setup', 'profile-new', 'choose-topics', 'profiles'];
 

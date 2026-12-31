@@ -1,5 +1,5 @@
 import { t, count } from '../i18n.js';
-import { h, btn, icon } from '../ui.js';
+import { h, btn, icon, frieze } from '../ui.js';
 import * as S from '../session.js';
 import { launch } from './lesson.js';
 import { state } from '../state.js';
@@ -30,7 +30,7 @@ export default async function home() {
     h('header.home-top', h('a.avatar', { href: '#/profiles', class: `c${p.color}`, 'aria-label': t('Профіль: {name}. Змінити', { name: p.name }) }, p.name[0].toUpperCase()), h('div', h('b', p.name), h('span', t('рівень {level}', { level: levelName(p.level) })))),
     test && h('a.resume', { href: '#/test' }, h('span', h('b', t('Продовжити тест рівня')), t('Відповідей: {n}', { n: test.test.asked.length })), icon('next')),
     session && !session.finished && h('a.resume', { href: '#/lesson' }, h('span', h('b', t('Продовжити з того самого місця')), session.minutes ? t('Минуло {a} з {b} хв', { a: Math.floor(session.elapsed / 60000), b: session.minutes }) : session.title ?? (session.kind === 'cards' ? t('Картки') : t('Перевірка теми'))), icon('next')),
-    h('section.today', h('div.tile-band'),
+    h('section.today', frieze(),
       h('p.eyebrow', pack ? (pack.isBlock ? t('Далі за програмою') : t('Далі за темою')) : t('Нового поки немає')),
       h('h1', pack ? pack.title : t('Повторення вивченого')),
       pack && h('p', units[0].title),
