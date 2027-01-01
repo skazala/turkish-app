@@ -1,0 +1,3318 @@
+{
+  "format": 1,
+  "phrases": {
+    "k1": {
+      "tr": "Günaydın! Kahvaltı hazır, buyur.",
+      "uk": "Доброго ранку! Сніданок готовий, прошу.",
+      "reviewed": false
+    },
+    "k2": {
+      "tr": "Günaydın! Masada kaç tabak var?",
+      "uk": "Доброго ранку! Скільки тарілок на столі?",
+      "reviewed": false,
+      "gap": "Günaydın! Masa{da} kaç tabak var?"
+    },
+    "k3": {
+      "tr": "On dört. Bu küçük bir kahvaltı.",
+      "uk": "Чотирнадцять. Це маленький сніданок.",
+      "reviewed": false
+    },
+    "k4": {
+      "tr": "Bu ne? Çok güzel kokuyor!",
+      "uk": "Що це? Так гарно пахне!",
+      "reviewed": false
+    },
+    "k5": {
+      "tr": "Menemen. Domates, biber ve yumurta.",
+      "uk": "Менемен. Помідори, перець і яйця.",
+      "reviewed": false
+    },
+    "k6": {
+      "tr": "Peynir çok lezzetli. Zeytinler de!",
+      "uk": "Сир дуже смачний. І оливки!",
+      "reviewed": false
+    },
+    "k7": {
+      "tr": "Bal kaymak da var. Ekmeğin nerede?",
+      "uk": "Ще є мед із каймаком. А де твій хліб?",
+      "reviewed": false
+    },
+    "k8": {
+      "tr": "Ekmeğim yok. Onu Pamuk yiyor!",
+      "uk": "Хліба в мене немає. Його їсть Памук!",
+      "reviewed": false,
+      "gap": "Ekmeğ{im} yok. Onu Pamuk yiyor!"
+    },
+    "k9": {
+      "tr": "Önce kahvaltı, sonra kahve!",
+      "uk": "Спершу сніданок, потім кава!",
+      "reviewed": false
+    },
+    "q1": {
+      "tr": "Çay içiyor musun?",
+      "uk": "Ти п’єш чай?",
+      "reviewed": false
+    },
+    "q2": {
+      "tr": "Yumurta ister misin?",
+      "uk": "Хочеш яйце?",
+      "reviewed": false
+    },
+    "q3": {
+      "tr": "Evet, lütfen. Şeker istemiyorum.",
+      "uk": "Так, будь ласка. Цукру не хочу.",
+      "reviewed": false
+    },
+    "q4": {
+      "tr": "Hayır, teşekkürler. Su içiyorum.",
+      "uk": "Ні, дякую. Я п’ю воду.",
+      "reviewed": false
+    },
+    "q5": {
+      "tr": "Evet, bir tane lütfen.",
+      "uk": "Так, одне, будь ласка.",
+      "reviewed": false
+    },
+    "q6": {
+      "tr": "Hayır, teşekkürler. Yumurta yemiyorum.",
+      "uk": "Ні, дякую. Я не їм яєць.",
+      "reviewed": false
+    },
+    "q7": {
+      "tr": "Biraz daha peynir al!",
+      "uk": "Візьми ще трохи сиру!",
+      "reviewed": false
+    },
+    "q8": {
+      "tr": "Ekmek taze, buyur!",
+      "uk": "Хліб свіжий, пригощайся!",
+      "reviewed": false
+    },
+    "q9": {
+      "tr": "Çok lezzetli, elinize sağlık!",
+      "uk": "Дуже смачно, дякую вашим рукам!",
+      "reviewed": false
+    },
+    "q10": {
+      "tr": "Teşekkürler, çok doydum.",
+      "uk": "Дякую, я вже не можу більше.",
+      "reviewed": false
+    },
+    "q11": {
+      "tr": "Afiyet olsun!",
+      "uk": "На здоров’я!",
+      "reviewed": false
+    },
+    "q12": {
+      "tr": "Afiyet olsun! Yarın da gel!",
+      "uk": "На здоров’я! Приходь і завтра!",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Ne içiyorsun? Çay mı, kahve mi?",
+      "uk": "Що п’єш? Чай чи каву?",
+      "reviewed": false
+    },
+    "c2": {
+      "tr": "Türk kahvesi, lütfen. Orta şekerli.",
+      "uk": "Турецьку каву, будь ласка. Середньо солодку.",
+      "reviewed": false
+    },
+    "c3": {
+      "tr": "Ben çay içiyorum. Bugün yedinci bardak!",
+      "uk": "А я п’ю чай. Сьогодні це сьома склянка!",
+      "reviewed": false
+    },
+    "c4": {
+      "tr": "Yedi mi? Gece uyuyor musun?",
+      "uk": "Сьома? А вночі ти спиш?",
+      "reviewed": false,
+      "gap": "Yedi mi? Gece uyuyor {musun}?"
+    },
+    "c5": {
+      "tr": "Tabii! Çay bizde su gibi.",
+      "uk": "Звісно! Чай у нас як вода.",
+      "reviewed": false
+    },
+    "c6": {
+      "tr": "Kahvenin dibinde ne var? Çamur mu?",
+      "uk": "Що там на дні кави? Болото?",
+      "reviewed": false
+    },
+    "c7": {
+      "tr": "Hayır, telve! Onu içmiyoruz, fal bakıyoruz.",
+      "uk": "Ні, гуща! Її ми не п’ємо, ми на ній ворожимо.",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Fincanımda bir kedi görüyorum!",
+      "uk": "У моїй чашці я бачу кота!",
+      "reviewed": false,
+      "gap": "Fincanım{da} bir kedi görüyorum!"
+    },
+    "c9": {
+      "tr": "Bir fincan kahvenin kırk yıl hatırı vardır.",
+      "uk": "Чашку кави пам’ятають сорок років.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Прислів’я: за маленьку гостинність дякують довго. hatır — «пам’ять про добро», vardır — урочисте «є»."
+    },
+    "r1": {
+      "tr": "Buyurun, ne istersiniz?",
+      "uk": "Прошу, що бажаєте?",
+      "reviewed": false
+    },
+    "r2": {
+      "tr": "Hoş geldiniz! Çay mı, kahve mi?",
+      "uk": "Вітаю! Чай чи каву?",
+      "reviewed": false
+    },
+    "r3": {
+      "tr": "Bir Türk kahvesi, lütfen.",
+      "uk": "Одну турецьку каву, будь ласка.",
+      "reviewed": false
+    },
+    "r4": {
+      "tr": "İki çay, lütfen.",
+      "uk": "Два чаї, будь ласка.",
+      "reviewed": false
+    },
+    "r5": {
+      "tr": "Şekerli mi, sade mi?",
+      "uk": "Із цукром чи без?",
+      "reviewed": false
+    },
+    "r6": {
+      "tr": "Kahveniz nasıl olsun?",
+      "uk": "Яку каву вам зробити?",
+      "reviewed": false
+    },
+    "r7": {
+      "tr": "Orta şekerli, lütfen.",
+      "uk": "Середньо солодку, будь ласка.",
+      "reviewed": false
+    },
+    "r8": {
+      "tr": "Sade, lütfen.",
+      "uk": "Без цукру, будь ласка.",
+      "reviewed": false
+    },
+    "r9": {
+      "tr": "Açık mı, demli mi?",
+      "uk": "Слабкий чи міцний?",
+      "reviewed": false
+    },
+    "r10": {
+      "tr": "Büyük bardak mı, küçük bardak mı?",
+      "uk": "Велику склянку чи маленьку?",
+      "reviewed": false
+    },
+    "r11": {
+      "tr": "Açık, lütfen.",
+      "uk": "Слабкий, будь ласка.",
+      "reviewed": false
+    },
+    "r12": {
+      "tr": "Demli, lütfen.",
+      "uk": "Міцний, будь ласка.",
+      "reviewed": false
+    },
+    "r13": {
+      "tr": "Küçük bardak, lütfen.",
+      "uk": "Маленьку склянку, будь ласка.",
+      "reviewed": false
+    },
+    "r14": {
+      "tr": "Hemen geliyor!",
+      "uk": "Зараз буде!",
+      "reviewed": false
+    },
+    "r15": {
+      "tr": "Yanında lokum da var.",
+      "uk": "До нього є ще й лукум.",
+      "reviewed": false
+    },
+    "l1": {
+      "tr": "Buyurun, menü burada.",
+      "uk": "Прошу, ось меню.",
+      "reviewed": false
+    },
+    "l2": {
+      "tr": "Bugün çorba var mı?",
+      "uk": "Сьогодні є суп?",
+      "reviewed": false
+    },
+    "l3": {
+      "tr": "Mercimek çorbası var, çok sıcak.",
+      "uk": "Є сочевичний суп, дуже гарячий.",
+      "reviewed": false
+    },
+    "l4": {
+      "tr": "Bir mercimek çorbası, bir Adana kebap, lütfen.",
+      "uk": "Один сочевичний суп і один адана-кебаб, будь ласка.",
+      "reviewed": false
+    },
+    "l5": {
+      "tr": "Dikkat! Adana çok acı.",
+      "uk": "Обережно! Адана дуже гострий.",
+      "reviewed": false
+    },
+    "l6": {
+      "tr": "Sorun değil, ben acı seviyorum.",
+      "uk": "Нічого, я люблю гостре.",
+      "reviewed": false,
+      "gap": "Sorun değil, ben acı sev{iyor}um."
+    },
+    "l7": {
+      "tr": "Su! Su nerede? Ağzım yanıyor!",
+      "uk": "Води! Де вода? У роті горить!",
+      "reviewed": false
+    },
+    "l8": {
+      "tr": "Buyurun, ayran. Ateşi o söndürüyor!",
+      "uk": "Прошу, айран. Це він гасить вогонь!",
+      "reviewed": false
+    },
+    "l9": {
+      "tr": "Bu yemek acı mı?",
+      "uk": "Ця страва гостра?",
+      "reviewed": false
+    },
+    "s1": {
+      "tr": "Merhaba, iki kişilik masa var mı?",
+      "uk": "Добрий день, є столик на двох?",
+      "reviewed": false,
+      "gap": "Merhaba, iki kişi{lik} masa var mı?"
+    },
+    "s2": {
+      "tr": "Var, pencerenin yanında.",
+      "uk": "Є, біля вікна.",
+      "reviewed": false
+    },
+    "s3": {
+      "tr": "Şimdi dolu. On dakika bekler misiniz?",
+      "uk": "Зараз усе зайнято. Зачекаєте десять хвилин?",
+      "reviewed": false
+    },
+    "s4": {
+      "tr": "Tamam, bekliyoruz.",
+      "uk": "Добре, чекаємо.",
+      "reviewed": false
+    },
+    "s5": {
+      "tr": "Bahçede yer var mı?",
+      "uk": "А надворі є місце?",
+      "reviewed": false
+    },
+    "s6": {
+      "tr": "Ne yemek istersiniz?",
+      "uk": "Що будете їсти?",
+      "reviewed": false
+    },
+    "s7": {
+      "tr": "Bugün mantı çok güzel.",
+      "uk": "Сьогодні дуже смачні манти.",
+      "reviewed": false
+    },
+    "s8": {
+      "tr": "Bir porsiyon mantı, lütfen.",
+      "uk": "Порцію мантів, будь ласка.",
+      "reviewed": false
+    },
+    "s9": {
+      "tr": "Etsiz bir şey var mı?",
+      "uk": "Є щось без м’яса?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-siz — «без»: et, «м’ясо», etsiz, «без м’яса»."
+    },
+    "s10": {
+      "tr": "Yoğurtlu mu, yoğurtsuz mu?",
+      "uk": "З йогуртом чи без?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-lu — «з чимось», -suz — «без чогось»."
+    },
+    "s11": {
+      "tr": "İçecek ne alırsınız?",
+      "uk": "Що питимете?",
+      "reviewed": false
+    },
+    "s12": {
+      "tr": "Yoğurtlu, lütfen.",
+      "uk": "З йогуртом, будь ласка.",
+      "reviewed": false
+    },
+    "s13": {
+      "tr": "Bir ayran, lütfen.",
+      "uk": "Один айран, будь ласка.",
+      "reviewed": false
+    },
+    "s14": {
+      "tr": "Var. Mercimek köftesi etsiz.",
+      "uk": "Є. Сочевичні котлетки без м’яса.",
+      "reviewed": false
+    },
+    "s15": {
+      "tr": "Zeytinyağlı dolma var.",
+      "uk": "Є долма на оливковій олії.",
+      "reviewed": false
+    },
+    "s16": {
+      "tr": "Tamam, bir porsiyon lütfen.",
+      "uk": "Добре, одну порцію, будь ласка.",
+      "reviewed": false
+    },
+    "s17": {
+      "tr": "Siparişiniz hemen geliyor.",
+      "uk": "Ваше замовлення зараз буде.",
+      "reviewed": false
+    },
+    "s18": {
+      "tr": "Tatlı da ister misiniz?",
+      "uk": "А десерт бажаєте?",
+      "reviewed": false
+    },
+    "s19": {
+      "tr": "Teşekkürler. Hesap da lütfen.",
+      "uk": "Дякую. І рахунок, будь ласка.",
+      "reviewed": false
+    },
+    "s20": {
+      "tr": "Hayır, sadece hesap lütfen.",
+      "uk": "Ні, лише рахунок, будь ласка.",
+      "reviewed": false
+    },
+    "s21": {
+      "tr": "Evet, bir künefe lütfen!",
+      "uk": "Так, одну кюнефе, будь ласка!",
+      "reviewed": false
+    },
+    "y1": {
+      "tr": "Önce Gaziantep’e gidip baklava yiyelim.",
+      "uk": "Спершу поїдьмо до Газіантепа й поїмо баклави.",
+      "reviewed": false,
+      "gap": "Önce Gaziantep’e gid{ip} baklava yiyelim.",
+      "level": "A2",
+      "note": "gidip — «поїхати й…»: -ip з’єднує дві дії. yiyelim — «поїмо разом»."
+    },
+    "y2": {
+      "tr": "Ama baklava burada da var!",
+      "uk": "Але ж баклава і тут є!",
+      "reviewed": false
+    },
+    "y3": {
+      "tr": "Olabilir, ama Antep’inki bambaşka.",
+      "uk": "Може, але антепська зовсім інша.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Antep’inki — «та, що з Антепа»: -ki замінює назву речі. bambaşka — підсилене başka, «геть інша»."
+    },
+    "y4": {
+      "tr": "Peki, Kayseri’de ne yiyeceğiz?",
+      "uk": "А що їстимемо в Кайсері?",
+      "reviewed": false,
+      "gap": "Peki, Kayseri’de ne yi{yeceğ}iz?",
+      "level": "A2",
+      "note": "yiyeceğiz — «ми їстимемо», майбутній час."
+    },
+    "y5": {
+      "tr": "Mantı. Bir kaşığa kırk tane sığarmış!",
+      "uk": "Манти. Кажуть, у ложку вміщається сорок штук!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sığar — «вміщається», -mış додає «кажуть»."
+    },
+    "y6": {
+      "tr": "Kırk mı? Onları kim sayıyor?",
+      "uk": "Сорок? І хто їх рахує?",
+      "reviewed": false
+    },
+    "y7": {
+      "tr": "Kayınvalideler! Sonra Karadeniz’de hamsi yeriz.",
+      "uk": "Свекрухи! А потім на Чорному морі поїмо хамсі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kayınvalide — і «свекруха», і «теща». yeriz — «поїмо», аорист про намір."
+    },
+    "y8": {
+      "tr": "Bu gezi değil, yemek listesi!",
+      "uk": "Це не мандрівка, а список страв!",
+      "reviewed": false
+    },
+    "y9": {
+      "tr": "Antep baklavası dünyaca ünlü.",
+      "uk": "Антепська баклава відома на весь світ.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "dünyaca — «на весь світ», ünlü — «відомий»."
+    },
+    "t1": {
+      "tr": "Hoş geldiniz! Hangisinden istersiniz?",
+      "uk": "Вітаю! Якої бажаєте?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hangisinden — «від якої з них»: вибір із кількох."
+    },
+    "t2": {
+      "tr": "Buyurun, tadına bakın.",
+      "uk": "Прошу, скуштуйте.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tadına bakmak — «куштувати», дослівно «дивитися на смак»."
+    },
+    "t3": {
+      "tr": "Fıstıklı baklava kaç lira?",
+      "uk": "Скільки коштує баклава з фісташками?",
+      "reviewed": false
+    },
+    "t4": {
+      "tr": "Cevizli mi daha güzel, fıstıklı mı?",
+      "uk": "Яка смачніша: з волоськими горіхами чи з фісташками?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "daha güzel — «кращий, смачніший». cevizli — «з волоськими горіхами»."
+    },
+    "t5": {
+      "tr": "Kilosu bin sekiz yüz lira.",
+      "uk": "Кілограм — тисяча вісімсот лір.",
+      "reviewed": false
+    },
+    "t6": {
+      "tr": "Bugün indirim var, kilosu bin beş yüz lira.",
+      "uk": "Сьогодні знижка, кілограм — тисяча п’ятсот лір.",
+      "reviewed": false
+    },
+    "t7": {
+      "tr": "Yarım kilo alayım.",
+      "uk": "Візьму пів кіло.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alayım — «візьму-но я»: так роблять замовлення."
+    },
+    "t8": {
+      "tr": "Biraz pahalı. Altı dilim verir misiniz?",
+      "uk": "Трохи дорого. Дасте шість шматочків?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "verir misiniz? — «чи не дасте?», ввічливе прохання."
+    },
+    "t9": {
+      "tr": "Fıstıklısı daha meşhur.",
+      "uk": "Фісташкова відоміша.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "fıstıklısı — «та, що з фісташками». meşhur — «знаменитий»."
+    },
+    "t10": {
+      "tr": "İkisi de güzel. Karışık yapayım mı?",
+      "uk": "Обидві смачні. Зробити мікс?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ikisi de — «обидві». yapayım mı? — «мені зробити?»."
+    },
+    "t11": {
+      "tr": "Olur, karışık olsun.",
+      "uk": "Гаразд, хай буде мікс.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olsun — «хай буде»."
+    },
+    "t12": {
+      "tr": "Paket mi yapayım, burada mı yersiniz?",
+      "uk": "Запакувати чи їстимете тут?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "paket yapmak — «запакувати із собою»."
+    },
+    "t13": {
+      "tr": "Hediye paketi ister misiniz?",
+      "uk": "Загорнути в подарункову коробку?",
+      "reviewed": false
+    },
+    "t14": {
+      "tr": "Paket yapın, lütfen.",
+      "uk": "Запакуйте, будь ласка.",
+      "reviewed": false
+    },
+    "t15": {
+      "tr": "Burada yiyeceğim.",
+      "uk": "Я їстиму тут.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yiyeceğim — «я їстиму», майбутній час."
+    },
+    "t16": {
+      "tr": "Evet, arkadaşıma götürüyorum.",
+      "uk": "Так, я несу її друзям у гості.",
+      "reviewed": false
+    },
+    "t17": {
+      "tr": "Hayır, hepsini ben yiyeceğim!",
+      "uk": "Ні, я сама все з’їм!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hepsini — «усе це», yiyeceğim — «я з’їм»."
+    },
+    "p1": {
+      "tr": "Önce soğanı doğra ve yağda kavur.",
+      "uk": "Спершу наріж цибулю й підсмаж на олії.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "doğra — «наріж», kavur — «підсмаж»: накази без закінчень."
+    },
+    "p2": {
+      "tr": "Ne kadar yağ koyayım?",
+      "uk": "Скільки олії мені лити?",
+      "reviewed": false,
+      "gap": "Ne kadar yağ koy{ayım}?",
+      "level": "A2",
+      "note": "koyayım — «мені покласти, налити?»."
+    },
+    "p3": {
+      "tr": "Göz kararı, kızım.",
+      "uk": "На око, доню.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "göz — «око», karar — «рішення»: міряють без склянки й ваги."
+    },
+    "p4": {
+      "tr": "Peki, kaç bardak mercimek?",
+      "uk": "Гаразд, а скільки склянок сочевиці?",
+      "reviewed": false
+    },
+    "p5": {
+      "tr": "Bir bardak. Yıkamadan koyma!",
+      "uk": "Одну. Не клади непомитою!",
+      "reviewed": false,
+      "gap": "Bir bardak. Yıka{madan} koyma!",
+      "level": "A2",
+      "note": "yıkamadan — «не помивши»: -madan означає «без цієї дії»."
+    },
+    "p6": {
+      "tr": "Su kaynadı. Şimdi ne yapayım?",
+      "uk": "Вода закипіла. Що мені тепер робити?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kaynadı — «закипіла». ne yapayım? — «що мені робити?»."
+    },
+    "p7": {
+      "tr": "Kısık ateşte yarım saat pişir, arada karıştır.",
+      "uk": "Вари пів години на малому вогні, час від часу помішуй.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kısık ateş — «малий вогонь», arada — «час від часу»."
+    },
+    "p8": {
+      "tr": "Çorba pişti ama tencere simsiyah oldu!",
+      "uk": "Суп зварився, але каструля стала чорна-чорнісінька!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "simsiyah — підсилене siyah, «чорний»."
+    },
+    "p9": {
+      "tr": "Bir su bardağı un, bir çay bardağı yağ.",
+      "uk": "Склянка борошна, чайна склянка олії.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Дві звичні міри в рецептах: su bardağı більша, çay bardağı менша."
+    },
+    "o1": {
+      "tr": "Bana yardım eder misin?",
+      "uk": "Допоможеш мені?",
+      "reviewed": false
+    },
+    "o2": {
+      "tr": "Soğanları doğrar mısın?",
+      "uk": "Наріжеш цибулю?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "doğrar mısın? — «чи не наріжеш?», м’яке прохання."
+    },
+    "o3": {
+      "tr": "Tabii, ne yapayım?",
+      "uk": "Звісно, що мені робити?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapayım — «мені робити»."
+    },
+    "o4": {
+      "tr": "Tabii. İnce mi, kalın mı?",
+      "uk": "Звісно. Тонко чи грубо?",
+      "reviewed": false
+    },
+    "o5": {
+      "tr": "Patatesleri soy, lütfen.",
+      "uk": "Почисти картоплю, будь ласка.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "soymak — «чистити, знімати шкірку»."
+    },
+    "o6": {
+      "tr": "Tencereyi ocağa koy.",
+      "uk": "Постав каструлю на плиту.",
+      "reviewed": false
+    },
+    "o7": {
+      "tr": "İnce ince doğra.",
+      "uk": "Наріж тоненько.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Повтор ince ince підсилює: «тоненько-тоненько»."
+    },
+    "o8": {
+      "tr": "Fark etmez, blenderden geçecek.",
+      "uk": "Байдуже, воно піде в блендер.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "fark etmez — «немає різниці». geçecek — «пройде», майбутній час."
+    },
+    "o9": {
+      "tr": "Tamam, oldu mu?",
+      "uk": "Готово, так добре?",
+      "reviewed": false
+    },
+    "o10": {
+      "tr": "Bu kadar yeter mi?",
+      "uk": "Стільки досить?",
+      "reviewed": false
+    },
+    "o11": {
+      "tr": "Harika! Tadına bak.",
+      "uk": "Чудово! Скуштуй.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tadına bakmak — «куштувати»."
+    },
+    "o12": {
+      "tr": "Biraz daha tuz lazım.",
+      "uk": "Треба ще трохи солі.",
+      "reviewed": false
+    },
+    "o13": {
+      "tr": "Nefis olmuş! Tarifini yazar mısın?",
+      "uk": "Вийшло надзвичайно смачно! Напишеш рецепт?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "nefis — «надзвичайно смачно». olmuş — «вийшло», бо бачимо вже результат."
+    },
+    "o14": {
+      "tr": "Ne kadar koyayım?",
+      "uk": "Скільки мені покласти?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "koyayım — «мені покласти»."
+    },
+    "o15": {
+      "tr": "Bir çay kaşığı yeter.",
+      "uk": "Чайної ложки досить.",
+      "reviewed": false
+    },
+    "o16": {
+      "tr": "Göz kararı işte!",
+      "uk": "Та на око!",
+      "reviewed": false
+    },
+    "g1": {
+      "tr": "Annem aşure yaptı, size de gönderdi.",
+      "uk": "Мама зварила ашуре і вам теж передала.",
+      "reviewed": false,
+      "gap": "Annem aşure yaptı, siz{e} de gönderdi."
+    },
+    "g2": {
+      "tr": "Ne güzel! İçinde neler var?",
+      "uk": "Як гарно! А що в ньому є?",
+      "reviewed": false
+    },
+    "g3": {
+      "tr": "Buğday, nohut, fasulye, kuru kayısı…",
+      "uk": "Пшениця, нут, квасоля, курага…",
+      "reviewed": false
+    },
+    "g4": {
+      "tr": "Nohut mu? Bu tatlı değil mi?",
+      "uk": "Нут? Хіба це не десерт?",
+      "reviewed": false
+    },
+    "g5": {
+      "tr": "Tatlı! Eskiden gemide yapmışlar.",
+      "uk": "Десерт! Кажуть, колись його зварили на кораблі.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yapmışlar — «зробили, як розповідають»: -mış про почуте."
+    },
+    "g6": {
+      "tr": "Kâseyi yıkayıp hemen vereyim.",
+      "uk": "Помию миску й одразу віддам.",
+      "reviewed": false,
+      "gap": "Kâseyi yıka{yıp} hemen vereyim.",
+      "level": "A2",
+      "note": "yıkayıp — «помити й…». vereyim — «віддам-но»."
+    },
+    "g7": {
+      "tr": "Annem dedi ki, kâse boş dönmezmiş.",
+      "uk": "Мама сказала, що миска порожньою не повертається.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "dönmez — «не повертається», -miş передає чужі слова."
+    },
+    "g8": {
+      "tr": "O zaman annene varenik götür, bizim mantımız!",
+      "uk": "Тоді віднеси мамі вареники, це наші манти!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "götür — «віднеси», annene — «твоїй мамі»."
+    },
+    "g9": {
+      "tr": "Aşureyi komşulara dağıtıyoruz.",
+      "uk": "Ашуре ми роздаємо сусідам.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "dağıtmak — «роздавати»."
+    },
+    "v1": {
+      "tr": "Kek yaptım, size de getirdim.",
+      "uk": "Я спекла кекс і вам теж принесла.",
+      "reviewed": false
+    },
+    "v2": {
+      "tr": "Bunu size annem gönderdi.",
+      "uk": "Це вам передала моя мама.",
+      "reviewed": false
+    },
+    "v3": {
+      "tr": "Çok teşekkür ederim, elinize sağlık!",
+      "uk": "Дуже дякую, хай будуть здорові ваші руки!",
+      "reviewed": false
+    },
+    "v4": {
+      "tr": "Ne zahmet ettiniz!",
+      "uk": "Навіщо ж ви так клопоталися!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Ввічлива вдячність за турботу. zahmet — «клопіт»."
+    },
+    "v5": {
+      "tr": "Afiyet olsun! Tabağın acelesi yok.",
+      "uk": "Смачного! Тарілку повернете, коли зручно.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "acele — «поспіх»: з тарілкою поспішати не треба."
+    },
+    "v6": {
+      "tr": "Ne zahmeti, komşuyuz biz.",
+      "uk": "Який там клопіт, ми ж сусіди.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Так скромно відповідають на ne zahmet ettiniz."
+    },
+    "v7": {
+      "tr": "İçeri gelin, çay içelim.",
+      "uk": "Заходьте, вип’ємо чаю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "içelim — «вип’ємо разом»."
+    },
+    "v8": {
+      "tr": "İçinde fındık var mı? Alerjim var.",
+      "uk": "Там є фундук? У мене алергія.",
+      "reviewed": false
+    },
+    "v9": {
+      "tr": "Bugün olmaz, ocakta yemek var.",
+      "uk": "Сьогодні не вийде, у мене їжа на плиті.",
+      "reviewed": false
+    },
+    "v10": {
+      "tr": "Olur, ama çok kalmayayım.",
+      "uk": "Гаразд, але я ненадовго.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kalmayayım — «краще мені не засиджуватися»."
+    },
+    "v11": {
+      "tr": "Buyurun, çay yeni demlendi.",
+      "uk": "Прошу, чай щойно заварився.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "demlenmek — «заварюватися, настоюватися»."
+    },
+    "v12": {
+      "tr": "O zaman yarın bekliyorum!",
+      "uk": "Тоді чекаю завтра!",
+      "reviewed": false
+    },
+    "v13": {
+      "tr": "Yok, rahat rahat yiyin.",
+      "uk": "Немає, їжте спокійно.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "rahat rahat — «спокійно, не хвилюючись»."
+    },
+    "v14": {
+      "tr": "Eyvah, var! Size başka bir şey getireyim.",
+      "uk": "Ой, є! Принесу вам щось інше.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getireyim — «принесу-но»."
+    },
+    "v15": {
+      "tr": "Hiç zahmet etmeyin, teşekkürler!",
+      "uk": "Не турбуйтеся, дякую!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "etmeyin — «не робіть»: ввічлива заборона."
+    },
+    "st1p1": {
+      "tr": "Bugün pazar. Olya, Nuran teyzenin evinde.",
+      "uk": "Сьогодні неділя. Оля в гостях у Нуран-тейзе.",
+      "reviewed": false
+    },
+    "st1p2": {
+      "tr": "Masada peynir, zeytin, bal ve yumurta var.",
+      "uk": "На столі сир, оливки, мед і яйця.",
+      "reviewed": false
+    },
+    "st1p3": {
+      "tr": "Olya çok yiyor, çünkü her şey lezzetli.",
+      "uk": "Оля багато їсть, бо все смачне.",
+      "reviewed": false
+    },
+    "st1p4": {
+      "tr": "Nuran teyze hep soruyor: «Biraz daha?»",
+      "uk": "Нуран-тейзе весь час питає: «Ще трохи?»",
+      "reviewed": false
+    },
+    "st1p5": {
+      "tr": "Olya «hayır» diyor ama tabağı yine dolu.",
+      "uk": "Оля каже «ні», але її тарілка знову повна.",
+      "reviewed": false
+    },
+    "st1p6": {
+      "tr": "Saat on birde çay geliyor.",
+      "uk": "Об одинадцятій з’являється чай.",
+      "reviewed": false
+    },
+    "st1p7": {
+      "tr": "Bir bardak, iki bardak, üç bardak…",
+      "uk": "Склянка, друга, третя…",
+      "reviewed": false
+    },
+    "st1p8": {
+      "tr": "Sonra kapı çalıyor. Emre geliyor.",
+      "uk": "Потім дзвонять у двері. Приходить Емре.",
+      "reviewed": false
+    },
+    "st1p9": {
+      "tr": "«Hadi, lokantaya gidiyoruz! Öğle yemeği!» diyor.",
+      "uk": "«Гайда в ресторанчик! Обід!» — каже він.",
+      "reviewed": false
+    },
+    "st1p10": {
+      "tr": "Olya gülüyor: «Bugün olmaz. Ben şimdi bir balonum!»",
+      "uk": "Оля сміється: «Сьогодні ніяк. Я тепер повітряна кулька!»",
+      "reviewed": false
+    },
+    "st2p1": {
+      "tr": "Olya bir gün komşularına borş pişirmeye karar verdi.",
+      "uk": "Якось Оля вирішила зварити сусідам борщу.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "karar vermek — «вирішити». Те, що вирішили, стоїть у формі -meye."
+    },
+    "st2p2": {
+      "tr": "Pazardan pancar, lahana ve patates aldı.",
+      "uk": "На базарі вона купила буряк, капусту й картоплю.",
+      "reviewed": false
+    },
+    "st2p3": {
+      "tr": "Tarifi yoktu, her şeyi göz kararı koydu.",
+      "uk": "Рецепта не мала, усе поклала на око.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "göz kararı — «на око»."
+    },
+    "st2p4": {
+      "tr": "İki saat sonra bütün apartman güzel kokuyordu.",
+      "uk": "Через дві години смачно пахло на весь будинок.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kokuyordu — «пахло»: тривала дія в минулому."
+    },
+    "st2p5": {
+      "tr": "Olya çorbayı kâselere koyup komşulara dağıttı.",
+      "uk": "Оля розлила борщ по мисках і роздала сусідам.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "koyup — «налити й…». dağıttı — «роздала»."
+    },
+    "st2p6": {
+      "tr": "Ali kırmızı çorbaya bakıp sordu: «Bu tatlı mı?»",
+      "uk": "Алі глянув на червоний суп і спитав: «Це десерт?»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bakıp — «глянути й…»."
+    },
+    "st2p7": {
+      "tr": "Nuran teyze tadına bakıp hemen tarifini istedi.",
+      "uk": "Нуран-тейзе скуштувала й одразу попросила рецепт.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tadına bakıp — «скуштувати й…»."
+    },
+    "st2p8": {
+      "tr": "Ertesi gün kapının önünde yedi kâse vardı.",
+      "uk": "Наступного дня під дверима стояло сім мисок.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ertesi gün — «наступного дня»."
+    },
+    "st2p9": {
+      "tr": "Hiçbiri boş değildi: dolma, pilav, kek, aşure…",
+      "uk": "Жодна не була порожня: долма, плов, кекс, ашуре…",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hiçbiri — «жодна з них»."
+    },
+    "st2p10": {
+      "tr": "Olya o hafta hiç yemek yapmadı.",
+      "uk": "Того тижня Оля зовсім не готувала.",
+      "reviewed": false
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "kahvaltı",
+      "uk": "сніданок",
+      "phrase": "k1",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "tabak",
+      "uk": "тарілка",
+      "phrase": "k2",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "yumurta",
+      "uk": "яйце",
+      "phrase": "k5",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "peynir",
+      "uk": "сир",
+      "phrase": "k6",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "zeytin",
+      "uk": "оливка",
+      "phrase": "k6",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "bal",
+      "uk": "мед",
+      "phrase": "k7",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "ekmek",
+      "uk": "хліб",
+      "phrase": "k8",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "içmek",
+      "uk": "пити",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "orta şekerli",
+      "uk": "середньо солодка (про каву)",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "bardak",
+      "uk": "склянка",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "telve",
+      "uk": "кавова гуща",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "fal",
+      "uk": "ворожіння",
+      "phrase": "c7",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "fincan",
+      "uk": "чашка для кави",
+      "phrase": "c8",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "çorba",
+      "uk": "суп",
+      "phrase": "l2",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "mercimek",
+      "uk": "сочевиця",
+      "phrase": "l3",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "sıcak",
+      "uk": "гарячий",
+      "phrase": "l3",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "acı",
+      "uk": "гострий, гіркий",
+      "phrase": "l5",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "ağız",
+      "uk": "рот",
+      "phrase": "l7",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "ayran",
+      "uk": "айран, солоний напій з йогурту",
+      "phrase": "l8",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "hesap",
+      "uk": "рахунок",
+      "phrase": "s19",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "kaşık",
+      "uk": "ложка",
+      "phrase": "y5",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "tane",
+      "uk": "штука",
+      "phrase": "y5",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "sığmak",
+      "uk": "вміщатися",
+      "phrase": "y5",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "saymak",
+      "uk": "рахувати",
+      "phrase": "y6",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "hamsi",
+      "uk": "хамса",
+      "phrase": "y7",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "gezi",
+      "uk": "мандрівка",
+      "phrase": "y8",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "fıstık",
+      "uk": "фісташка, горішок",
+      "phrase": "t3",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "soğan",
+      "uk": "цибуля",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "doğramak",
+      "uk": "нарізати",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w30": {
+      "tr": "yağ",
+      "uk": "олія, жир",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w31": {
+      "tr": "kaynamak",
+      "uk": "кипіти",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w32": {
+      "tr": "karıştırmak",
+      "uk": "мішати",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w33": {
+      "tr": "pişirmek",
+      "uk": "варити, готувати",
+      "phrase": "p7",
+      "reviewed": false
+    },
+    "w34": {
+      "tr": "tencere",
+      "uk": "каструля",
+      "phrase": "p8",
+      "reviewed": false
+    },
+    "w35": {
+      "tr": "aşure",
+      "uk": "ашуре, солодка страва із зерна й сухофруктів",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w36": {
+      "tr": "göndermek",
+      "uk": "надсилати, передавати",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w37": {
+      "tr": "nohut",
+      "uk": "нут",
+      "phrase": "g3",
+      "reviewed": false
+    },
+    "w38": {
+      "tr": "fasulye",
+      "uk": "квасоля",
+      "phrase": "g3",
+      "reviewed": false
+    },
+    "w39": {
+      "tr": "tatlı",
+      "uk": "десерт, солодкий",
+      "phrase": "g4",
+      "reviewed": false
+    },
+    "w40": {
+      "tr": "kâse",
+      "uk": "миска",
+      "phrase": "g6",
+      "reviewed": false
+    },
+    "w41": {
+      "tr": "boş",
+      "uk": "порожній",
+      "phrase": "g7",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Сніданок на чотирнадцять тарілок",
+      "level": "A1",
+      "scene": "Неділя. Оля вперше снідає в сусідки Нуран. Стола під тарілками не видно.",
+      "minutes": 3,
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7"
+      ],
+      "lines": [
+        {
+          "who": "Нуран",
+          "phrase": "k1"
+        },
+        {
+          "who": "Оля",
+          "phrase": "k2"
+        },
+        {
+          "who": "Нуран",
+          "phrase": "k3"
+        },
+        {
+          "who": "Оля",
+          "phrase": "k4"
+        },
+        {
+          "who": "Нуран",
+          "phrase": "k5"
+        },
+        {
+          "who": "Оля",
+          "phrase": "k6"
+        },
+        {
+          "who": "Нуран",
+          "phrase": "k7"
+        },
+        {
+          "who": "Оля",
+          "phrase": "k8"
+        }
+      ],
+      "fact": {
+        "text": "Слово kahvaltı склалося з kahve, «кава», і altı, «під нею». Так називали те, що з’їдали перед кавою, щоб не пити її натще.",
+        "phrase": "k9"
+      }
+    },
+    {
+      "id": "u2",
+      "title": "Чай чи кава",
+      "level": "A1",
+      "scene": "Після сніданку Оля й Емре сидять у кав’ярні біля моря.",
+      "minutes": 3,
+      "words": [
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ],
+      "lines": [
+        {
+          "who": "Емре",
+          "phrase": "c1"
+        },
+        {
+          "who": "Оля",
+          "phrase": "c2"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c3"
+        },
+        {
+          "who": "Оля",
+          "phrase": "c4"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c5"
+        },
+        {
+          "who": "Оля",
+          "phrase": "c6"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c7"
+        },
+        {
+          "who": "Оля",
+          "phrase": "c8"
+        }
+      ],
+      "fact": {
+        "text": "Звичаї навколо турецької кави ЮНЕСКО внесла до списку нематеріальної спадщини людства 2013 року. Культуру чаю додали 2022 року, спільно з Азербайджаном.",
+        "phrase": "c9"
+      }
+    },
+    {
+      "id": "u3",
+      "title": "Гострий обід",
+      "level": "A1",
+      "scene": "Оля й Емре зайшли пообідати. Меню довге, а Оля голодна.",
+      "minutes": 3,
+      "words": [
+        "w14",
+        "w15",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20"
+      ],
+      "lines": [
+        {
+          "who": "Офіціант",
+          "phrase": "l1"
+        },
+        {
+          "who": "Оля",
+          "phrase": "l2"
+        },
+        {
+          "who": "Офіціант",
+          "phrase": "l3"
+        },
+        {
+          "who": "Оля",
+          "phrase": "l4"
+        },
+        {
+          "who": "Емре",
+          "phrase": "l5"
+        },
+        {
+          "who": "Оля",
+          "phrase": "l6"
+        },
+        {
+          "who": "Оля",
+          "phrase": "l7"
+        },
+        {
+          "who": "Офіціант",
+          "phrase": "l8"
+        }
+      ],
+      "fact": {
+        "text": "Адана-кебаб гострий. Урфа-кебаб з вигляду такий самий, але не пече. Якщо сумніваєшся, запитай в офіціанта.",
+        "phrase": "l9"
+      }
+    },
+    {
+      "id": "u4",
+      "title": "Мандрівка зі смаком",
+      "level": "A2",
+      "scene": "Емре планує подорож країною. Маршрут чомусь складається лише зі страв.",
+      "minutes": 3,
+      "words": [
+        "w21",
+        "w22",
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27"
+      ],
+      "lines": [
+        {
+          "who": "Емре",
+          "phrase": "y1"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y2"
+        },
+        {
+          "who": "Емре",
+          "phrase": "y3"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y4"
+        },
+        {
+          "who": "Емре",
+          "phrase": "y5"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y6"
+        },
+        {
+          "who": "Емре",
+          "phrase": "y7"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y8"
+        }
+      ],
+      "fact": {
+        "text": "Антепська баклава першою з турецьких продуктів отримала захищену назву в Європейському Союзі, у 2013 році. А ідеальні манти в Кайсері такі дрібні, що в ложку має вміститися сорок.",
+        "phrase": "y9"
+      }
+    },
+    {
+      "id": "u5",
+      "title": "Суп на око",
+      "level": "A2",
+      "scene": "Нуран-тейзе диктує рецепт телефоном. Міряє вона без склянки й ваги.",
+      "minutes": 3,
+      "words": [
+        "w28",
+        "w29",
+        "w30",
+        "w31",
+        "w32",
+        "w33",
+        "w34"
+      ],
+      "lines": [
+        {
+          "who": "Нуран",
+          "phrase": "p1"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p2"
+        },
+        {
+          "who": "Нуран",
+          "phrase": "p3"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p4"
+        },
+        {
+          "who": "Нуран",
+          "phrase": "p5"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p6"
+        },
+        {
+          "who": "Нуран",
+          "phrase": "p7"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p8"
+        }
+      ],
+      "fact": {
+        "text": "У домашніх рецептах міряють посудом: su bardağı — звичайна склянка, близько 200 мл, а çay bardağı — чайна, близько 100 мл.",
+        "phrase": "p9"
+      }
+    },
+    {
+      "id": "u6",
+      "title": "Миска не повертається порожньою",
+      "level": "A2",
+      "scene": "Дзвінок у двері. На порозі сусідський хлопчик Алі з мискою в руках.",
+      "minutes": 3,
+      "words": [
+        "w35",
+        "w36",
+        "w37",
+        "w38",
+        "w39",
+        "w40",
+        "w41"
+      ],
+      "lines": [
+        {
+          "who": "Алі",
+          "phrase": "g1"
+        },
+        {
+          "who": "Оля",
+          "phrase": "g2"
+        },
+        {
+          "who": "Алі",
+          "phrase": "g3"
+        },
+        {
+          "who": "Оля",
+          "phrase": "g4"
+        },
+        {
+          "who": "Алі",
+          "phrase": "g5"
+        },
+        {
+          "who": "Оля",
+          "phrase": "g6"
+        },
+        {
+          "who": "Алі",
+          "phrase": "g7"
+        },
+        {
+          "who": "Оля",
+          "phrase": "g8"
+        }
+      ],
+      "fact": {
+        "text": "Ашуре варять у місяць мухаррем і розносять сусідам. За переказом, коли Ноїв ковчег спинився, із решток припасів зварили одну спільну страву.",
+        "phrase": "g9"
+      }
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "k8",
+      "unit": "u1",
+      "q": "Куди подівся Олин хліб?",
+      "options": [
+        "Його їсть кіт",
+        "Він на столі",
+        "Його забула Нуран"
+      ],
+      "optionsLang": "uk",
+      "why": "Onu Pamuk yiyor — «його їсть Памук».",
+      "context": true
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "q9",
+      "unit": "u1",
+      "q": "Сніданок дуже смачний. Що сказати господині?",
+      "options": [
+        "Elinize sağlık!",
+        "Geçmiş olsun!",
+        "Kolay gelsin!"
+      ],
+      "why": "Elinize sağlık дослівно «здоров’я вашим рукам». Так дякують тому, хто готував."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "phrase": "k2",
+      "unit": "u1",
+      "options": [
+        "de",
+        "dan",
+        "ya"
+      ],
+      "why": "«На столі»: після a йде -da."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "k8",
+      "unit": "u1",
+      "options": [
+        "in",
+        "iniz",
+        "ler"
+      ],
+      "why": "«Мій хліб»: ekmeğ-im. Звук k перед голосною стає ğ."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "phrase": "k3",
+      "unit": "u1"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "phrase": "k6",
+      "unit": "u1"
+    },
+    {
+      "id": "e7",
+      "type": "listen",
+      "phrase": "q7",
+      "unit": "u1",
+      "options": [
+        "Візьми ще трохи хліба!",
+        "Сиру більше немає!"
+      ],
+      "optionsTr": [
+        "Biraz daha ekmek al!",
+        "Peynir kalmadı!"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listen",
+      "phrase": "k5",
+      "unit": "u1",
+      "options": [
+        "Менемен. Сир, оливки і яйця.",
+        "Суп. Помідори, перець і сочевиця."
+      ],
+      "optionsTr": [
+        "Menemen. Peynir, zeytin ve yumurta.",
+        "Çorba. Domates, biber ve mercimek."
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "type",
+      "phrase": "k9",
+      "unit": "u1"
+    },
+    {
+      "id": "e10",
+      "type": "say",
+      "phrase": "k4",
+      "unit": "u1",
+      "q": "На столі незнайома страва. Спитай, що це, і похвали запах."
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "q10",
+      "unit": "u1",
+      "q": "Тобі пропонують уже третю добавку. Подякуй і скажи, що ти більше не можеш."
+    },
+    {
+      "id": "e12",
+      "type": "choice",
+      "phrase": "c8",
+      "unit": "u2",
+      "q": "Що Оля побачила в чашці?",
+      "options": [
+        "Кота",
+        "Море",
+        "Серце"
+      ],
+      "optionsLang": "uk",
+      "why": "bir kedi görüyorum — «я бачу кота».",
+      "context": true
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "r5",
+      "unit": "u2",
+      "q": "Тебе питають про каву: «Şekerli mi, sade mi?» Що треба вирішити?",
+      "options": [
+        "Із цукром чи без",
+        "Велику чи малу",
+        "Гарячу чи холодну"
+      ],
+      "optionsLang": "uk",
+      "why": "şekerli — «із цукром», sade — «проста, без цукру»."
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "phrase": "r11",
+      "unit": "u2",
+      "q": "Ти любиш слабкий чай. Що скажеш?",
+      "options": [
+        "Açık, lütfen.",
+        "Demli, lütfen.",
+        "Şekerli, lütfen."
+      ],
+      "why": "açık — «світлий, слабкий», demli — «міцний, добре настояний»."
+    },
+    {
+      "id": "e15",
+      "type": "gap",
+      "phrase": "c4",
+      "unit": "u2",
+      "options": [
+        "musunuz",
+        "misin",
+        "muyum"
+      ],
+      "why": "«Ти спиш?»: після uyuyor питальна частка з «ти» — musun."
+    },
+    {
+      "id": "e16",
+      "type": "gap",
+      "phrase": "c8",
+      "unit": "u2",
+      "options": [
+        "dan",
+        "a",
+        "ın"
+      ],
+      "why": "«У моїй чашці»: fincanım-da."
+    },
+    {
+      "id": "e17",
+      "type": "order",
+      "phrase": "c5",
+      "unit": "u2"
+    },
+    {
+      "id": "e18",
+      "type": "listen",
+      "phrase": "c3",
+      "unit": "u2",
+      "options": [
+        "А я п’ю каву. Сьогодні це друга чашка!",
+        "А я п’ю чай. Сьогодні це перша склянка!"
+      ],
+      "optionsTr": [
+        "Ben kahve içiyorum. Bugün ikinci fincan!",
+        "Ben çay içiyorum. Bugün birinci bardak!"
+      ]
+    },
+    {
+      "id": "e19",
+      "type": "listen",
+      "phrase": "r9",
+      "unit": "u2",
+      "options": [
+        "Гарячий чи холодний?",
+        "Із цукром чи без?"
+      ],
+      "optionsTr": [
+        "Sıcak mı, soğuk mu?",
+        "Şekerli mi, şekersiz mi?"
+      ]
+    },
+    {
+      "id": "e20",
+      "type": "type",
+      "phrase": "r3",
+      "unit": "u2",
+      "accept": [
+        "Türk kahvesi lütfen",
+        "Bir Türk kahvesi alabilir miyim"
+      ]
+    },
+    {
+      "id": "e21",
+      "type": "say",
+      "phrase": "c2",
+      "unit": "u2",
+      "q": "Замов турецьку каву, не дуже солодку й не гірку.",
+      "hint": "«Середньо» — orta."
+    },
+    {
+      "id": "e22",
+      "type": "say",
+      "phrase": "c1",
+      "unit": "u2",
+      "q": "До тебе прийшов друг. Спитай, що він питиме: чай чи каву."
+    },
+    {
+      "id": "e23",
+      "type": "choice",
+      "phrase": "l8",
+      "unit": "u3",
+      "q": "Чим Оля загасила «пожежу» в роті?",
+      "options": [
+        "Айраном",
+        "Супом",
+        "Чаєм"
+      ],
+      "optionsLang": "uk",
+      "why": "Buyurun, ayran. — «Прошу, айран».",
+      "context": true
+    },
+    {
+      "id": "e24",
+      "type": "choice",
+      "phrase": "l5",
+      "unit": "u3",
+      "q": "Друг попереджає: «Adana çok acı». Що не так зі стравою?",
+      "options": [
+        "Вона дуже гостра",
+        "Вона холодна",
+        "Вона дорога"
+      ],
+      "optionsLang": "uk",
+      "why": "acı — «гострий» про страву, «гіркий» про смак."
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "s9",
+      "unit": "u3",
+      "q": "Ти не їси м’яса. Що спитаєш в офіціанта?",
+      "options": [
+        "Etsiz bir şey var mı?",
+        "Sütsüz bir şey var mı?",
+        "Acısız bir şey var mı?"
+      ],
+      "why": "et — «м’ясо», etsiz — «без м’яса»."
+    },
+    {
+      "id": "e26",
+      "type": "gap",
+      "phrase": "l6",
+      "unit": "u3",
+      "options": [
+        "üyor",
+        "ıyor",
+        "uyor"
+      ],
+      "why": "Після e в sev- іде -iyor: sev-iyor-um."
+    },
+    {
+      "id": "e27",
+      "type": "gap",
+      "phrase": "s1",
+      "unit": "u3",
+      "options": [
+        "li",
+        "siz",
+        "ler"
+      ],
+      "why": "«Столик на двох»: iki kişi-lik."
+    },
+    {
+      "id": "e28",
+      "type": "order",
+      "phrase": "l2",
+      "unit": "u3"
+    },
+    {
+      "id": "e29",
+      "type": "order",
+      "phrase": "l3",
+      "unit": "u3"
+    },
+    {
+      "id": "e30",
+      "type": "listen",
+      "phrase": "s3",
+      "unit": "u3",
+      "options": [
+        "Є вільний столик. Проходьте, будь ласка.",
+        "Зараз усе зайнято. Приходьте завтра."
+      ],
+      "optionsTr": [
+        "Boş masa var. Buyurun, geçin.",
+        "Şimdi dolu. Yarın gelin."
+      ]
+    },
+    {
+      "id": "e31",
+      "type": "listen",
+      "phrase": "s18",
+      "unit": "u3",
+      "options": [
+        "А каву бажаєте?",
+        "Ваш десерт готовий."
+      ],
+      "optionsTr": [
+        "Kahve de ister misiniz?",
+        "Tatlınız hazır."
+      ]
+    },
+    {
+      "id": "e32",
+      "type": "type",
+      "phrase": "l9",
+      "unit": "u3",
+      "accept": [
+        "Yemek acı mı",
+        "Bu acı mı"
+      ]
+    },
+    {
+      "id": "e33",
+      "type": "say",
+      "phrase": "l4",
+      "unit": "u3",
+      "q": "Замов одну порцію сочевичного супу й один адана-кебаб."
+    },
+    {
+      "id": "e34",
+      "type": "say",
+      "phrase": "s20",
+      "unit": "u3",
+      "q": "Десерт уже не влізе. Відмовся й попроси рахунок."
+    },
+    {
+      "id": "e35",
+      "type": "choice",
+      "phrase": "y8",
+      "unit": "u4",
+      "q": "Що Оля каже про план подорожі?",
+      "options": [
+        "Він схожий на меню",
+        "Він надто короткий",
+        "Він надто дорогий"
+      ],
+      "optionsLang": "uk",
+      "why": "yemek listesi — «список страв».",
+      "context": true
+    },
+    {
+      "id": "e36",
+      "type": "choice",
+      "phrase": "t2",
+      "unit": "u4",
+      "q": "Продавець каже: «Tadına bakın». Що він пропонує?",
+      "options": [
+        "Скуштувати",
+        "Подивитися на ціну",
+        "Зачекати"
+      ],
+      "optionsLang": "uk",
+      "why": "tadına bakmak дослівно «дивитися на смак», тобто куштувати."
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "t8",
+      "unit": "u4",
+      "q": "Ціла коробка задорога. Як попросити шість шматочків?",
+      "options": [
+        "Altı dilim verir misiniz?",
+        "Altı kilo verir misiniz?",
+        "Altı dilim yer misiniz?"
+      ],
+      "why": "dilim — «шматочок», verir misiniz — «дасте?»."
+    },
+    {
+      "id": "e38",
+      "type": "gap",
+      "phrase": "y1",
+      "unit": "u4",
+      "options": [
+        "ıp",
+        "up",
+        "iyor"
+      ],
+      "why": "-ip з’єднує дві дії; після i в gid- буде -ip."
+    },
+    {
+      "id": "e39",
+      "type": "gap",
+      "phrase": "y4",
+      "unit": "u4",
+      "options": [
+        "yor",
+        "di",
+        "r"
+      ],
+      "why": "«Їстимемо»: майбутній час yi-yeceğ-iz."
+    },
+    {
+      "id": "e40",
+      "type": "order",
+      "phrase": "y8",
+      "unit": "u4"
+    },
+    {
+      "id": "e41",
+      "type": "order",
+      "phrase": "y6",
+      "unit": "u4"
+    },
+    {
+      "id": "e42",
+      "type": "listen",
+      "phrase": "t10",
+      "unit": "u4",
+      "options": [
+        "Обидві дорогі. Дати вам лукуму?",
+        "Фісташкова смачна. Зробити пів кіло?"
+      ],
+      "optionsTr": [
+        "İkisi de pahalı. Lokum vereyim mi?",
+        "Fıstıklısı güzel. Yarım kilo yapayım mı?"
+      ]
+    },
+    {
+      "id": "e43",
+      "type": "listen",
+      "phrase": "t6",
+      "unit": "u4",
+      "options": [
+        "Сьогодні знижки немає, кілограм — дві тисячі лір.",
+        "Завтра знижка, кілограм — тисяча лір."
+      ],
+      "optionsTr": [
+        "Bugün indirim yok, kilosu iki bin lira.",
+        "Yarın indirim var, kilosu bin lira."
+      ]
+    },
+    {
+      "id": "e44",
+      "type": "type",
+      "phrase": "t14",
+      "unit": "u4",
+      "accept": [
+        "Paket lütfen"
+      ]
+    },
+    {
+      "id": "e45",
+      "type": "say",
+      "phrase": "t4",
+      "unit": "u4",
+      "q": "Ти вагаєшся між двома видами баклави. Запитай, яка смачніша."
+    },
+    {
+      "id": "e46",
+      "type": "say",
+      "phrase": "t7",
+      "unit": "u4",
+      "q": "Замов пів кілограма баклави."
+    },
+    {
+      "id": "e47",
+      "type": "choice",
+      "phrase": "p8",
+      "unit": "u5",
+      "q": "Що сталося з каструлею?",
+      "options": [
+        "Вона почорніла",
+        "Вона тріснула",
+        "Вона зникла"
+      ],
+      "optionsLang": "uk",
+      "why": "simsiyah oldu — «стала чорна-чорнісінька».",
+      "context": true
+    },
+    {
+      "id": "e48",
+      "type": "choice",
+      "phrase": "p3",
+      "unit": "u5",
+      "q": "У рецепті написано: «Tuz: göz kararı». Скільки класти солі?",
+      "options": [
+        "На свій смак, не міряючи",
+        "Рівно одну ложку",
+        "Зовсім не класти"
+      ],
+      "optionsLang": "uk",
+      "why": "göz kararı — «на око»."
+    },
+    {
+      "id": "e49",
+      "type": "choice",
+      "phrase": "o10",
+      "unit": "u5",
+      "q": "Ти сиплеш сіль. Як спитати, чи вже досить?",
+      "options": [
+        "Bu kadar yeter mi?",
+        "Bu kadar tuz var mı?",
+        "Bu ne kadar?"
+      ],
+      "why": "yetmek — «вистачати»."
+    },
+    {
+      "id": "e50",
+      "type": "gap",
+      "phrase": "p2",
+      "unit": "u5",
+      "options": [
+        "eyim",
+        "un",
+        "acak"
+      ],
+      "why": "«Мені налити?»: koy-ayım."
+    },
+    {
+      "id": "e51",
+      "type": "gap",
+      "phrase": "p5",
+      "unit": "u5",
+      "options": [
+        "meden",
+        "yan",
+        "mak"
+      ],
+      "why": "«Не помивши»: після a буде -madan."
+    },
+    {
+      "id": "e52",
+      "type": "order",
+      "phrase": "p1",
+      "unit": "u5"
+    },
+    {
+      "id": "e53",
+      "type": "order",
+      "phrase": "p4",
+      "unit": "u5"
+    },
+    {
+      "id": "e54",
+      "type": "listen",
+      "phrase": "p6",
+      "unit": "u5",
+      "options": [
+        "Вода холодна. Що мені тепер робити?",
+        "Суп закипів. Вимкнути?"
+      ],
+      "optionsTr": [
+        "Su soğuk. Şimdi ne yapayım?",
+        "Çorba kaynadı. Kapatayım mı?"
+      ]
+    },
+    {
+      "id": "e55",
+      "type": "listen",
+      "phrase": "o12",
+      "unit": "u5",
+      "options": [
+        "Солі забагато.",
+        "Треба ще трохи цукру."
+      ],
+      "optionsTr": [
+        "Tuz fazla olmuş.",
+        "Biraz daha şeker lazım."
+      ]
+    },
+    {
+      "id": "e56",
+      "type": "type",
+      "phrase": "o14",
+      "unit": "u5",
+      "accept": [
+        "Ne kadar ekleyeyim"
+      ]
+    },
+    {
+      "id": "e57",
+      "type": "say",
+      "phrase": "o3",
+      "unit": "u5",
+      "q": "Господиня просить допомогти на кухні. Погодься й спитай, що робити."
+    },
+    {
+      "id": "e58",
+      "type": "say",
+      "phrase": "o13",
+      "unit": "u5",
+      "q": "Суп надзвичайно смачний. Похвали й попроси рецепт."
+    },
+    {
+      "id": "e59",
+      "type": "choice",
+      "phrase": "g8",
+      "unit": "u6",
+      "q": "Чим Оля наповнила миску?",
+      "options": [
+        "Варениками",
+        "Ашуре",
+        "Мантами з Кайсері"
+      ],
+      "optionsLang": "uk",
+      "why": "annene varenik götür — «віднеси мамі вареники».",
+      "context": true
+    },
+    {
+      "id": "e60",
+      "type": "choice",
+      "phrase": "g7",
+      "unit": "u6",
+      "q": "Мама Алі каже: «Kâse boş dönmez». Що зазвичай роблять?",
+      "options": [
+        "Повертають миску з чимось смачним",
+        "Залишають миску собі",
+        "Миють миску двічі"
+      ],
+      "optionsLang": "uk",
+      "why": "boş — «порожній», dönmez — «не повертається»."
+    },
+    {
+      "id": "e61",
+      "type": "choice",
+      "phrase": "v3",
+      "unit": "u6",
+      "q": "Сусідка принесла кекс, який спекла сама. Що скажеш?",
+      "options": [
+        "Elinize sağlık!",
+        "Başınız sağ olsun!",
+        "İyi yolculuklar!"
+      ],
+      "why": "Başınız sağ olsun кажуть, коли хтось помер. За частування дякують: elinize sağlık."
+    },
+    {
+      "id": "e62",
+      "type": "gap",
+      "phrase": "g1",
+      "unit": "u6",
+      "options": [
+        "i",
+        "den",
+        "de"
+      ],
+      "why": "«Вам»: gönder- вимагає напрямного відмінка, siz-e."
+    },
+    {
+      "id": "e63",
+      "type": "gap",
+      "phrase": "g6",
+      "unit": "u6",
+      "options": [
+        "yip",
+        "madan",
+        "yan"
+      ],
+      "why": "Після a йде -yıp: yıka-yıp."
+    },
+    {
+      "id": "e64",
+      "type": "order",
+      "phrase": "v1",
+      "unit": "u6"
+    },
+    {
+      "id": "e65",
+      "type": "order",
+      "phrase": "g4",
+      "unit": "u6"
+    },
+    {
+      "id": "e66",
+      "type": "listen",
+      "phrase": "v5",
+      "unit": "u6",
+      "options": [
+        "Смачного! Тарілку поверніть сьогодні.",
+        "Смачного! Тарілка теж ваша."
+      ],
+      "optionsTr": [
+        "Afiyet olsun! Tabağı bugün geri getirin.",
+        "Afiyet olsun! Tabak da sizin."
+      ]
+    },
+    {
+      "id": "e67",
+      "type": "listen",
+      "phrase": "v9",
+      "unit": "u6",
+      "options": [
+        "Сьогодні не вийде, у мене гості.",
+        "Гаразд, зараз вимкну плиту."
+      ],
+      "optionsTr": [
+        "Bugün olmaz, misafirim var.",
+        "Olur, şimdi ocağı kapatayım."
+      ]
+    },
+    {
+      "id": "e68",
+      "type": "type",
+      "phrase": "v12",
+      "unit": "u6",
+      "accept": [
+        "O zaman yarın bekliyoruz"
+      ]
+    },
+    {
+      "id": "e69",
+      "type": "say",
+      "phrase": "v7",
+      "unit": "u6",
+      "q": "Сусідка стоїть на порозі. Запроси її зайти на чай."
+    },
+    {
+      "id": "e70",
+      "type": "say",
+      "phrase": "v8",
+      "unit": "u6",
+      "q": "Тобі дають кекс, а в тебе алергія на фундук. Запитай."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "За столом у сусідки",
+      "scene": "Тебе запросили на сніданок. Господиня стежить, щоб тарілка не порожніла.",
+      "partner": "Нуран",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q1",
+              "next": "n2"
+            },
+            {
+              "phrase": "q2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Хліб на столі?"
+          ],
+          "distractorsTr": [
+            "Ekmek masada mı?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q3",
+              "next": "n4"
+            },
+            {
+              "phrase": "q4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q5",
+              "next": "n4"
+            },
+            {
+              "phrase": "q6",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q7",
+              "next": "n5"
+            },
+            {
+              "phrase": "q8",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Чай уже холодний!"
+          ],
+          "distractorsTr": [
+            "Çay artık soğuk!"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q9",
+              "next": "n6"
+            },
+            {
+              "phrase": "q10",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q11",
+              "next": null
+            },
+            {
+              "phrase": "q12",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Ти ще нічого не їси!"
+          ],
+          "distractorsTr": [
+            "Daha hiçbir şey yemiyorsun!"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "У кав’ярні біля моря",
+      "scene": "Ти сідаєш за столик, підходить офіціант.",
+      "partner": "Офіціант",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r1",
+              "next": "n2"
+            },
+            {
+              "phrase": "r2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Перепрошую, ми зачиняємося."
+          ],
+          "distractorsTr": [
+            "Affedersiniz, kapatıyoruz."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r3",
+              "next": "n3"
+            },
+            {
+              "phrase": "r4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r5",
+              "next": "n5"
+            },
+            {
+              "phrase": "r6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Велику чи маленьку?"
+          ],
+          "distractorsTr": [
+            "Büyük mü, küçük mü?"
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r9",
+              "next": "n7"
+            },
+            {
+              "phrase": "r10",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "З лимоном чи без?"
+          ],
+          "distractorsTr": [
+            "Limonlu mu, limonsuz mu?"
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r7",
+              "next": "n6"
+            },
+            {
+              "phrase": "r8",
+              "next": "n6"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r11",
+              "next": "n6"
+            },
+            {
+              "phrase": "r12",
+              "next": "n6"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r13",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r14",
+              "next": null
+            },
+            {
+              "phrase": "r15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Рахунок на столі."
+          ],
+          "distractorsTr": [
+            "Hesap masada."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u3",
+      "level": "A1",
+      "title": "Столик на двох",
+      "scene": "Обідня пора, у ресторані людно.",
+      "partner": "Офіціант",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s1",
+              "next": "n2"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s2",
+              "next": "n4"
+            },
+            {
+              "phrase": "s3",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "У вас є бронювання?"
+          ],
+          "distractorsTr": [
+            "Rezervasyonunuz var mı?"
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s4",
+              "next": "n4"
+            },
+            {
+              "phrase": "s5",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s6",
+              "next": "n5"
+            },
+            {
+              "phrase": "s7",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Кухня вже зачинена."
+          ],
+          "distractorsTr": [
+            "Mutfak kapandı."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s8",
+              "next": "n6"
+            },
+            {
+              "phrase": "s9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s10",
+              "next": "n8"
+            },
+            {
+              "phrase": "s11",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Зробити гостро?"
+          ],
+          "distractorsTr": [
+            "Acılı olsun mu?"
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s14",
+              "next": "n11"
+            },
+            {
+              "phrase": "s15",
+              "next": "n11"
+            }
+          ],
+          "distractors": [
+            "На жаль, усе з м’ясом."
+          ],
+          "distractorsTr": [
+            "Maalesef hepsi etli."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s13",
+              "next": "n10"
+            }
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s16",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s17",
+              "next": "n12"
+            },
+            {
+              "phrase": "s18",
+              "next": "n13"
+            }
+          ],
+          "distractors": [
+            "Рахунок уже на столі."
+          ],
+          "distractorsTr": [
+            "Hesap masada."
+          ]
+        },
+        "n12": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s19",
+              "next": null
+            }
+          ]
+        },
+        "n13": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s20",
+              "next": null
+            },
+            {
+              "phrase": "s21",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl4",
+      "unit": "u4",
+      "level": "A2",
+      "title": "У крамниці баклави",
+      "scene": "Ти в Газіантепі. За склом двадцять видів баклави.",
+      "partner": "Продавець",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t1",
+              "next": "n2"
+            },
+            {
+              "phrase": "t2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Баклава вже скінчилася."
+          ],
+          "distractorsTr": [
+            "Baklava kalmadı."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t3",
+              "next": "n3"
+            },
+            {
+              "phrase": "t4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t5",
+              "next": "n5"
+            },
+            {
+              "phrase": "t6",
+              "next": "n5"
+            }
+          ],
+          "distractors": [
+            "Ціна на коробці."
+          ],
+          "distractorsTr": [
+            "Fiyatı kutunun üstünde."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t9",
+              "next": "n5"
+            },
+            {
+              "phrase": "t10",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Ні в тій, ні в тій горіхів немає."
+          ],
+          "distractorsTr": [
+            "İkisinde de fındık yok."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t7",
+              "next": "n6"
+            },
+            {
+              "phrase": "t8",
+              "next": "n6"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t11",
+              "next": "n6"
+            }
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t12",
+              "next": "n8"
+            },
+            {
+              "phrase": "t13",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Оплата лише готівкою."
+          ],
+          "distractorsTr": [
+            "Sadece nakit alıyoruz."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t14",
+              "next": null
+            },
+            {
+              "phrase": "t15",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t16",
+              "next": null
+            },
+            {
+              "phrase": "t17",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl5",
+      "unit": "u5",
+      "level": "A2",
+      "title": "Двоє на кухні",
+      "scene": "Нуран-тейзе варить вечерю, а ти поруч.",
+      "partner": "Нуран",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o1",
+              "next": "n2"
+            },
+            {
+              "phrase": "o2",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Накриєш на стіл?"
+          ],
+          "distractorsTr": [
+            "Sofrayı kurar mısın?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o3",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o5",
+              "next": "n6"
+            },
+            {
+              "phrase": "o6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Помий посуд."
+          ],
+          "distractorsTr": [
+            "Bulaşıkları yıka."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o7",
+              "next": "n6"
+            },
+            {
+              "phrase": "o8",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Натри на тертці."
+          ],
+          "distractorsTr": [
+            "Rendele."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o9",
+              "next": "n7"
+            },
+            {
+              "phrase": "o10",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o11",
+              "next": "n8"
+            },
+            {
+              "phrase": "o12",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Ой, усе згоріло!"
+          ],
+          "distractorsTr": [
+            "Eyvah, hepsi yandı!"
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o13",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o14",
+              "next": "n10"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o15",
+              "next": null
+            },
+            {
+              "phrase": "o16",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Солі вдома немає."
+          ],
+          "distractorsTr": [
+            "Evde tuz yok."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl6",
+      "unit": "u6",
+      "level": "A2",
+      "title": "Сусідка з кексом",
+      "scene": "Дзвінок у двері. Сусідка тримає теплу тарілку.",
+      "partner": "Сусідка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v1",
+              "next": "n2"
+            },
+            {
+              "phrase": "v2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "У вас є цукор?"
+          ],
+          "distractorsTr": [
+            "Şekeriniz var mı?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v3",
+              "next": "n3"
+            },
+            {
+              "phrase": "v4",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v5",
+              "next": "n4"
+            },
+            {
+              "phrase": "v6",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Із вас сто лір."
+          ],
+          "distractorsTr": [
+            "Yüz lira alayım."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v7",
+              "next": "n5"
+            },
+            {
+              "phrase": "v8",
+              "next": "n6"
+            }
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v9",
+              "next": "n8"
+            },
+            {
+              "phrase": "v10",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Дякую, я не п’ю чаю."
+          ],
+          "distractorsTr": [
+            "Teşekkürler, ben çay içmem."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v13",
+              "next": null
+            },
+            {
+              "phrase": "v14",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Не знаю, я не куштувала."
+          ],
+          "distractorsTr": [
+            "Bilmiyorum, tadına bakmadım."
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v11",
+              "next": null
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v12",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v15",
+              "next": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "phrasebook": [
+    "l9",
+    "s9",
+    "s1",
+    "s19",
+    "r3",
+    "q9",
+    "q10",
+    "o13",
+    "v8",
+    "v4"
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "title": "Ще трохи?",
+      "scene": "Олина тарілка ніяк не порожніє.",
+      "level": "A1",
+      "after": [
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "text": [
+        [
+          "st1p1",
+          "st1p2",
+          "st1p3"
+        ],
+        [
+          "st1p4",
+          "st1p5"
+        ],
+        [
+          "st1p6",
+          "st1p7"
+        ],
+        [
+          "st1p8",
+          "st1p9",
+          "st1p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Чому Олина тарілка знову повна?",
+          "options": [
+            "Нуран-тейзе підкладає ще",
+            "Олі не смакує",
+            "Оля взяла багато сама"
+          ]
+        },
+        {
+          "q": "Що приносять об одинадцятій?",
+          "options": [
+            "Чай",
+            "Суп",
+            "Каву"
+          ]
+        },
+        {
+          "q": "Чому Оля не йде обідати?",
+          "options": [
+            "Вона вже дуже наїлася",
+            "Вона чекає на гостей",
+            "Їй не подобається ресторан"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "title": "Борщ для всього будинку",
+      "scene": "Оля пригощає сусідів. Сусіди не лишаються в боргу.",
+      "level": "A2",
+      "after": [
+        "u4",
+        "u5",
+        "u6"
+      ],
+      "text": [
+        [
+          "st2p1",
+          "st2p2",
+          "st2p3"
+        ],
+        [
+          "st2p4",
+          "st2p5"
+        ],
+        [
+          "st2p6",
+          "st2p7"
+        ],
+        [
+          "st2p8",
+          "st2p9",
+          "st2p10"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Як Оля відміряла продукти?",
+          "options": [
+            "На око",
+            "За рецептом",
+            "Чайною склянкою"
+          ]
+        },
+        {
+          "q": "Що подумав Алі, коли побачив борщ?",
+          "options": [
+            "Що це десерт",
+            "Що це сік",
+            "Що він дуже гострий"
+          ]
+        },
+        {
+          "q": "Чому Оля цілий тиждень не готувала?",
+          "options": [
+            "Сусіди повернули миски з їжею",
+            "У неї зламалася плита",
+            "Вона поїхала в Кайсері"
+          ]
+        }
+      ]
+    }
+  ]
+}

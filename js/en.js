@@ -149,6 +149,8 @@ export default {
 
   'Почути інші варіанти': 'Hear the other options', 'Послухай і повтори вголос, щоб відчути різницю.': 'Listen and repeat aloud to feel the difference.',
 
+  'Цікаво знати': 'Good to know',
+
   // Календар занять
   'Мої заняття': 'My activity', 'Цього тижня: {days}': 'This week: {days}', 'Цього тижня ще не було': 'Nothing yet this week', 'день': 'day', 'дні': 'days', 'днів': 'days',
   'заняття': 'session', 'занять': 'sessions', 'занять не було': 'no activity', 'заняття було, тривалість не записано': 'active, duration not recorded',

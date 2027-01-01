@@ -168,3 +168,4 @@ body:not(.with-tabs) .update { display: none; }
 .calendar { display: flex; gap: 6px; padding: 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); } .year { display: flex; gap: 4px; overflow-x: auto; padding: 0 3px 6px; cursor: pointer; }
 .col { display: grid; grid-template-rows: 16px repeat(7, 18px); gap: 4px; flex: none; width: 18px; } .col small { font-size: .68rem; line-height: 16px; white-space: nowrap; } .col.names { width: auto; } .col.names small { line-height: 18px; }
 .legend { display: flex; align-items: center; justify-content: flex-end; gap: 4px; } .legend small { margin: 0 4px; } .day-about { font-weight: 600; }
+.fact { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: var(--r); background: var(--wash); }

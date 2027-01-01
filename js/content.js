@@ -29,7 +29,7 @@ export async function loadIndex() {
 // Назви блоків і тем мовою інтерфейсу.
 function named(idx) {
   if (lang !== 'en') return idx;
-  for (const e of [...idx.blocks, ...idx.topics]) Object.assign(e, { title: e.title_en ?? e.title, about: e.about_en ?? e.about, ...(e.code && { code: e.code.replace('А', 'A').replace('В', 'B') }) });
+  for (const e of [...idx.blocks, ...idx.topics]) Object.assign(e, { title: e.title_en ?? e.title, about: e.about_en ?? e.about, ...(e.group && { group: e.group_en ?? e.group }), ...(e.code && { code: e.code.replace('А', 'A').replace('В', 'B') }) });
   return idx;
 }
 

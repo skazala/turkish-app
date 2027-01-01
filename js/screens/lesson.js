@@ -11,7 +11,7 @@ import { renderDialogue } from '../dialogue.js';
 import { renderStory } from '../story.js';
 import { goals } from '../mastery.js';
 import { record } from '../activity.js';
-import { phraseRow, wordRow, colored, autoplay, playButtons, unreviewed } from '../parts.js';
+import { phraseRow, wordRow, factBox, colored, autoplay, playButtons, unreviewed } from '../parts.js';
 import { progressRow, loadProgress } from '../profiles.js';
 import { state } from '../state.js';
 import * as audio from '../audio.js';
@@ -164,6 +164,7 @@ export default async function lesson() {
       () => [h('p.task', t('Послухай і зрозумій')), h('h2', u.title), u.scene && h('p.scene', u.scene), u.lines.map((l) => phraseRow(P(l.phrase), { who: l.who, hideUk: true }))],
       rule && (() => [h('p.task', t('Поміть у репліках')), h('h2', rule.title), h('p', nb(rule.short)), h('div.formula', rule.formula.map((f) => h('p.big', colored(f)))),
         (u.notice ?? []).map((id) => phraseRow(P(id))), h('p.note', t('Повна таблиця є в довіднику.'))]),
+      u.fact && (() => [h('p.task', t('Цікаво знати')), factBox(u.fact, pack)]),
       u.words?.length && (() => [h('p.task', t('Слова з цієї частини')), h('p', t('Познач плюсом ті, які хочеш повторювати.')), u.words.map((id) => wordRow(P(id)))]),
     ].filter(Boolean);
     const step = async (i) => {

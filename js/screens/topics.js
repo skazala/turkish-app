@@ -5,7 +5,7 @@ import * as S from '../session.js';
 import * as db from '../db.js';
 import { launch } from './lesson.js';
 import { state } from '../state.js';
-import { header, wordRow, phraseRow, STATUS_NAMES } from '../parts.js';
+import { header, wordRow, phraseRow, factBox, STATUS_NAMES } from '../parts.js';
 import { loadProgress, saveProfile, levelName, isKnown, progressRow } from '../profiles.js';
 import { checkable } from '../exercises.js';
 import { goals, isOpen } from '../mastery.js';
@@ -22,10 +22,12 @@ export async function topics() {
   };
   const mine = idx.topics.filter((t) => p.topics.includes(t.id));
   const rest = idx.topics.filter((t) => !p.topics.includes(t.id));
+  // Теми з полем group стоять під власним заголовком, решта разом.
+  const groups = [...new Set(rest.map((x) => x.group ?? ''))].sort((a, b) => !!a - !!b);
   return h('div.screen', header(t('Теми і програма')),
     h('p.note', t('Порядок вільний: будь-яку тему можна почати зараз.')),
     mine.length > 0 && [h('h2', t('Мої теми')), h('div.list', mine.map(row))],
-    h('h2', mine.length ? t('Інші теми') : t('Теми')), h('div.list', rest.map(row)),
+    groups.map((g) => [h('h2', g || (mine.length ? t('Інші теми') : t('Теми'))), h('div.list', rest.filter((x) => (x.group ?? '') === g).map(row))]),
     h('a.btn.quiet', { href: '#/choose-topics' }, t('Змінити мої теми')),
     h('h2', t('Програма А1–В1')), h('div.list', idx.blocks.map(row)));
 }
@@ -68,6 +70,7 @@ export async function pack(id) {
       h('span', h('b', s.title), h('small', isOpen(s, progress) ? s.scene : t('Краще після частин: {list}', { list: s.after.map((u) => pk.units.findIndex((x) => x.id === u) + 1).join(', ') }))), h('span.status', progress.story[s.ref] ? t('прочитано') : levelName(s.level)), icon('next'))))],
     pk.rules.length > 0 && [h('h2', t('Граматика')), h('div.list', pk.rules.map((r) => h('a.list-row', { href: `#/rule/${r.ref}` }, h('span', h('b', r.title)), icon('next'))))],
     pk.phrasebook?.length > 0 && [h('h2', t('Фрази напохваті')), pk.phrasebook.map((x) => phraseRow(pk.phrases[x]))],
+    pk.units.some((u) => u.fact) && [h('h2', t('Цікаво знати')), pk.units.filter((u) => u.fact).map((u) => factBox(u.fact, pk))],
     h('h2', t('Слова')), Object.values(pk.words).map(wordRow));
 }
 

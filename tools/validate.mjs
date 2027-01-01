@@ -51,6 +51,7 @@ function checkPack(p, bad) {
     u.lines.forEach((l) => phrase(l.phrase, u.id));
     (u.notice ?? []).forEach((x) => phrase(x, u.id));
     (u.words ?? []).forEach((w) => { if (!p.words[w]) bad(`${u.id}: немає слова ${w}`); });
+    if (u.fact) { phrase(u.fact.phrase, `${u.id} fact`); if (!u.fact.text) bad(`${u.id}: факт без тексту`); }
     if (u.rule && !rules.has(u.rule)) bad(`${u.id}: немає правила ${u.rule}`);
   }
   for (const r of p.rules ?? []) {

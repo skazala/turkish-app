@@ -247,6 +247,17 @@
       "about_en": "Lessons, break time, invitations",
       "file": "topics/okul.json",
       "rev": "4cbe1f9d41"
+    },
+    {
+      "id": "mutfak",
+      "title": "Турецька кухня",
+      "title_en": "Turkish cuisine",
+      "group": "Про Туреччину",
+      "group_en": "About Türkiye",
+      "about": "Сніданок, чай і кава, ресторан, страви регіонів, рецепти",
+      "about_en": "Breakfast, tea and coffee, eating out, regional dishes, recipes",
+      "file": "topics/mutfak.json",
+      "rev": "96951a410c"
     }
   ]
 }

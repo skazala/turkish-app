@@ -1,6 +1,6 @@
 import { t } from './i18n.js';
 import { h, icon, iconButton, tr, toast, btn } from './ui.js';
-import { parseMarkup } from './text.js';
+import { parseMarkup, nb } from './text.js';
 import { isIOS } from './device.js';
 import * as audio from './audio.js';
 import { addItem } from './cards.js';
@@ -92,6 +92,9 @@ export function phraseRow(item, { markup, hideUk = false, who } = {}) {
       hideUk && infoButton(uk),
       !who && item.reviewed === false && unreviewed()));
 }
+
+// Факт про країну: пояснення українською й турецьке речення до нього.
+export const factBox = (fact, pack) => h('div.fact', h('p', nb(fact.text)), phraseRow(pack.phrases[fact.phrase]));
 
 export const wordRow = (w) => h('div.word',
   h('div', tr(w.tr, 'word-tr'), h('span.uk', { lang: 'uk' }, w.uk), w.reviewed === false && unreviewed()),

@@ -17,7 +17,7 @@ const shots = process.argv[4];
 const index = JSON.parse(readFileSync(join(import.meta.dirname, '../content/index.json'), 'utf8'));
 const rest = [...index.blocks, ...index.topics].filter((e) => e.file && !['a2-1', 'veteriner'].includes(e.id)).map((e) => e.id);
 const REST = Array.from({ length: Math.ceil(rest.length / 3) }, (_, i) => rest.slice(i * 3, i * 3 + 3));
-const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look', 'scope', 'follow', 'variants', 'days', ...REST.map((_, i) => `rest${i + 1}`)];
+const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look', 'scope', 'follow', 'variants', 'days', 'kitchen', ...REST.map((_, i) => `rest${i + 1}`)];
 if (part === 'all') {
   // Не більше дев'яти браузерів одночасно, щоб не перевантажувати комп'ютер.
   const codes = [], queue = [...PARTS];
@@ -271,6 +271,26 @@ const RUN = {
   await click(page, 'Почати новий', 'dialog[open]');
   await page.waitForSelector('.flash');
   assert.match(await page.locator('.flash').innerText(), /Yarın kontrole gelin/);
+  },
+  async kitchen() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('«Турецька кухня»: група, факт у частині й на сторінці теми');
+  await nav(page, 'topics');
+  assert.match(await page.locator('.screen').innerText(), /Школа й друзі[^]*Про Туреччину\s+Турецька кухня[^]*Програма/);
+  await shot(page, '40-topics');
+  await nav(page, 'pack/mutfak');
+  assert.equal(await page.locator('.fact').count(), 6);
+  await shot(page, '41-kitchen');
+  await click(page, 'Сніданок на чотирнадцять тарілок');
+  await page.waitForSelector('.unit');
+  await shot(page, '42-kitchen-unit');
+  await click(page, 'Далі', '.lesson-foot');
+  assert.match(await page.locator('.unit').innerText(), /Цікаво знати[^]*kahvaltı/);
+  await shot(page, '43-fact');
+  await play(page);
   },
   async days() {
   const { page } = await context();
