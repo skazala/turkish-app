@@ -7,7 +7,7 @@ import { launch } from './lesson.js';
 import { state } from '../state.js';
 import { header, wordRow, phraseRow, STATUS_NAMES } from '../parts.js';
 import { loadProgress, saveProfile, levelName, isKnown, progressRow } from '../profiles.js';
-import { CHECKABLE } from '../exercises.js';
+import { checkable } from '../exercises.js';
 import { goals, isOpen } from '../mastery.js';
 import { go } from '../router.js';
 
@@ -48,7 +48,7 @@ export async function pack(id) {
     toast(t('Уроки тепер будуть звідси'));
     go('home');
   }, { disabled: p.focus === id });
-  const checks = pk.exercises.filter((x) => CHECKABLE.includes(x.type)).length;
+  const checks = pk.exercises.filter(checkable).length;
 
   return h('div.screen', header(title, '#/topics'), h('p', e.about),
     h('div.stack', focus,

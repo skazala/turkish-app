@@ -1297,7 +1297,11 @@
         "Мерте, принеси воду, будь ласка."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Mert, çay iç lütfen.",
+        "Mert, su getir lütfen."
+      ]
     },
     {
       "id": "e8",
@@ -1308,7 +1312,11 @@
         "У шафі. Відчини, будь ласка!"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Masada. Al, lütfen!",
+        "Dolapta. Aç, lütfen!"
+      ]
     },
     {
       "id": "e9",
@@ -1432,7 +1440,11 @@
         "Постав на кухню, будь ласка. Зроби мені чаю."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Masaya koy, lütfen. Sana kahve yapayım.",
+        "Mutfağa koy, lütfen. Bana çay yap."
+      ]
     },
     {
       "id": "e20",
@@ -1443,7 +1455,11 @@
         "Зателефонувати тобі сьогодні?"
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Beni yarın arar mısın?",
+        "Seni bugün arayayım mı?"
+      ]
     },
     {
       "id": "e21",
@@ -1562,7 +1578,11 @@
         "Зустріньмося о десятій. Не поспішай!"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Dokuzda buluşalım. Geç kalmayalım!",
+        "Onda buluşalım. Acele etme!"
+      ]
     },
     {
       "id": "e32",
@@ -1573,7 +1593,11 @@
         "Коли поїмо?"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Ne yiyelim?",
+        "Ne zaman yiyelim?"
+      ]
     },
     {
       "id": "e33",
@@ -1677,7 +1701,11 @@
         "Сумку понесу я. Ви чекайте тут.",
         "Валізу понесіть ви. Я йду вперед."
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Çantayı ben taşıyayım. Siz burada bekleyin.",
+        "Valizi siz taşıyın. Ben önden gideyim."
+      ]
     },
     {
       "id": "e43",
@@ -1687,7 +1715,11 @@
         "Не хвилюйся, він у сумці. Зачинімо двері.",
         "Не забудь, він у кишені. Увімкнімо світло."
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Merak etme, çantada. Kapıları kapatalım.",
+        "Unutma, cebimde. Işıkları açalım."
+      ]
     },
     {
       "id": "e44",
@@ -1753,6 +1785,9 @@
           ],
           "distractors": [
             "Дякую! Я ненадовго."
+          ],
+          "distractorsTr": [
+            "Teşekkürler! Çok kalmayacağım."
           ]
         },
         "n3": {
@@ -1787,6 +1822,9 @@
           ],
           "distractors": [
             "Дякую. А молоко є?"
+          ],
+          "distractorsTr": [
+            "Teşekkürler. Süt var mı?"
           ]
         },
         "n6": {
@@ -1845,6 +1883,9 @@
           ],
           "distractors": [
             "Ні, дякую, я зачекаю на сина."
+          ],
+          "distractorsTr": [
+            "Hayır, teşekkürler, oğlumu bekleyeyim."
           ]
         },
         "n3": {
@@ -1879,6 +1920,9 @@
           ],
           "distractors": [
             "Поставте біля дверей, будь ласка."
+          ],
+          "distractorsTr": [
+            "Kapının yanına koyun, lütfen."
           ]
         },
         "n6": {
@@ -1895,6 +1939,9 @@
           ],
           "distractors": [
             "До побачення!"
+          ],
+          "distractorsTr": [
+            "Hoşça kalın!"
           ]
         },
         "n6b": {
@@ -1962,6 +2009,9 @@
           ],
           "distractors": [
             "Сьогодні я працюю."
+          ],
+          "distractorsTr": [
+            "Bugün çalışıyorum."
           ]
         },
         "n3": {
@@ -2000,6 +2050,9 @@
           ],
           "distractors": [
             "О шостій біля метро."
+          ],
+          "distractorsTr": [
+            "Altıda metronun yanında."
           ]
         },
         "n6": {
@@ -2016,6 +2069,9 @@
           ],
           "distractors": [
             "Я не хочу, йде дощ."
+          ],
+          "distractorsTr": [
+            "İstemiyorum, yağmur yağıyor."
           ]
         },
         "n7": {
@@ -2032,6 +2088,9 @@
           ],
           "distractors": [
             "Зробімо суп."
+          ],
+          "distractorsTr": [
+            "Çorba yapalım."
           ]
         },
         "n8": {

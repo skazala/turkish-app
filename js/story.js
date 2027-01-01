@@ -1,5 +1,5 @@
 import { t } from './i18n.js';
-import { h, btn, replace } from './ui.js';
+import { h, btn, replace, follow } from './ui.js';
 import { lookup } from './content.js';
 import { colored, phraseRow, playItem, unreviewed } from './parts.js';
 import { options } from './exercises.js';
@@ -23,6 +23,7 @@ export function renderStory(x, { saved, onSave, done }) {
       playItem(p);
       replace(opened, phraseRow(p));
       el.closest('p').after(opened);
+      follow(opened);
     };
     const sents = new Map();
     const paragraphs = x.text.map((ids) => h('p', { lang: 'tr' }, ids.map((id) => {
@@ -60,6 +61,7 @@ export function renderStory(x, { saved, onSave, done }) {
         replace(foot, h('p', { role: 'status' }, ok ? t('Правильно!') : t('Ні, правильний варіант зелений.')),
           last && h('p.how', t('Тепер спробуй переказати історію двома-трьома реченнями вголос.')),
           btn('primary', last ? t('Готово') : t('Далі'), () => (last ? done() : ask(i + 1))));
+        follow(foot);
       }, { lang: 'uk' }),
       foot, btn('link', t('Повернутися до тексту'), () => { onSave?.(null); read(); }));
   }

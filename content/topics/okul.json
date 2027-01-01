@@ -1148,7 +1148,8 @@
       ],
       "optionsLang": "uk",
       "why": "Aşağıda — «унизу».",
-      "unit": "o1"
+      "unit": "o1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1204,7 +1205,11 @@
         "Я Еге. Наш клас на третьому поверсі.",
         "Я Еге. Їдальня на другому поверсі."
       ],
-      "unit": "o1"
+      "unit": "o1",
+      "optionsTr": [
+        "Ben Ege. Sınıfımız üçüncü katta.",
+        "Ben Ege. Yemekhane ikinci katta."
+      ]
     },
     {
       "id": "e7",
@@ -1242,7 +1247,8 @@
       ],
       "optionsLang": "uk",
       "why": "Kırk iki — сорок два.",
-      "unit": "o2"
+      "unit": "o2",
+      "context": true
     },
     {
       "id": "e11",
@@ -1256,7 +1262,8 @@
       ],
       "optionsLang": "uk",
       "why": "Her şeyi gördüm — «я все бачила».",
-      "unit": "o2"
+      "unit": "o2",
+      "context": true
     },
     {
       "id": "e12",
@@ -1300,7 +1307,11 @@
         "Десять. Я ще нічого не зробив.",
         "Двадцять. Я вже все зробив."
       ],
-      "unit": "o2"
+      "unit": "o2",
+      "optionsTr": [
+        "On soru. Ben daha hiçbirini yapmadım.",
+        "Yirmi soru. Ben hepsini yaptım."
+      ]
     },
     {
       "id": "e16",
@@ -1330,7 +1341,8 @@
       ],
       "optionsLang": "uk",
       "why": "Kediye gözlük çizmiş — «домалював кішці окуляри».",
-      "unit": "o3"
+      "unit": "o3",
+      "context": true
     },
     {
       "id": "e19",
@@ -1344,7 +1356,8 @@
       ],
       "optionsLang": "uk",
       "why": "Mavi — «синій», üstünde bir kedi — «на ньому кішка».",
-      "unit": "o3"
+      "unit": "o3",
+      "context": true
     },
     {
       "id": "e20",
@@ -1387,7 +1400,11 @@
         "Дивилася, немає. Мабуть, забула в буфеті.",
         "Не дивилася. Мабуть, лишила вдома."
       ],
-      "unit": "o3"
+      "unit": "o3",
+      "optionsTr": [
+        "Baktım, yok. Galiba kantinde unutmuşum.",
+        "Bakmadım. Galiba evde bırakmışım."
+      ]
     },
     {
       "id": "e24",
@@ -1424,7 +1441,8 @@
       ],
       "optionsLang": "uk",
       "why": "Торік він з’їв половину: pastanın yarısını o yedi.",
-      "unit": "o4"
+      "unit": "o4",
+      "context": true
     },
     {
       "id": "e28",
@@ -1438,7 +1456,8 @@
       ],
       "optionsLang": "uk",
       "why": "Bizim evde — «у нас удома».",
-      "unit": "o4"
+      "unit": "o4",
+      "context": true
     },
     {
       "id": "e29",
@@ -1493,7 +1512,11 @@
         "Подарунок дуже гарний, дякую, що ти тут.",
         "Подарунок не забудь, а торт у мене є."
       ],
-      "unit": "o4"
+      "unit": "o4",
+      "optionsTr": [
+        "Hediye çok güzel, geldiğin için teşekkürler.",
+        "Hediyeyi unutma, pasta bende var."
+      ]
     },
     {
       "id": "e34",
@@ -1524,7 +1547,8 @@
       ],
       "optionsLang": "uk",
       "why": "Брат щодня кидає в неї подушками: yastık atıyor.",
-      "unit": "o5"
+      "unit": "o5",
+      "context": true
     },
     {
       "id": "e37",
@@ -1538,7 +1562,8 @@
       ],
       "optionsLang": "uk",
       "why": "Kalecimiz yok — «у нас немає воротаря».",
-      "unit": "o5"
+      "unit": "o5",
+      "context": true
     },
     {
       "id": "e38",
@@ -1581,7 +1606,11 @@
         "Давай, тільки спершу зроблю уроки.",
         "Ні, спершу мені треба додому."
       ],
-      "unit": "o5"
+      "unit": "o5",
+      "optionsTr": [
+        "Olur, ama önce ödevimi yapayım.",
+        "Hayır, önce eve gitmem lazım."
+      ]
     },
     {
       "id": "e42",
@@ -1633,6 +1662,9 @@
           ],
           "distractors": [
             "Привіт! Як тебе звати?"
+          ],
+          "distractorsTr": [
+            "Selam! Adın ne?"
           ]
         },
         "n2": {
@@ -1667,6 +1699,9 @@
           ],
           "distractors": [
             "Чудово! Ми йдемо в бібліотеку. Ти з нами?"
+          ],
+          "distractorsTr": [
+            "Harika! Kütüphaneye gidiyoruz. Bizimle gelir misin?"
           ]
         },
         "n5": {
@@ -1696,6 +1731,9 @@
           ],
           "distractors": [
             "Супер! Але за хвилину дзвінок."
+          ],
+          "distractorsTr": [
+            "Süper! Ama bir dakika sonra zil çalacak."
           ]
         },
         "n7": {
@@ -1712,6 +1750,9 @@
           ],
           "distractors": [
             "Шкода. А завтра?"
+          ],
+          "distractorsTr": [
+            "Yazık. Peki ya yarın?"
           ]
         }
       }
@@ -1748,6 +1789,9 @@
           ],
           "distractors": [
             "Так, задали вірш напам’ять."
+          ],
+          "distractorsTr": [
+            "Evet, bir şiir ezberleyeceğiz."
           ]
         },
         "n3": {
@@ -1782,6 +1826,9 @@
           ],
           "distractors": [
             "Сторінка п’ятнадцять, два завдання."
+          ],
+          "distractorsTr": [
+            "Sayfa on beş, iki soru."
           ]
         },
         "n6": {
@@ -1798,6 +1845,9 @@
           ],
           "distractors": [
             "З географії, і дуже складна."
+          ],
+          "distractorsTr": [
+            "Coğrafyadan, hem de çok zor."
           ]
         },
         "n7": {
@@ -1827,6 +1877,9 @@
           ],
           "distractors": [
             "Добре, до понеділка!"
+          ],
+          "distractorsTr": [
+            "Tamam, pazartesi görüşürüz!"
           ]
         },
         "n9": {
@@ -1843,6 +1896,9 @@
           ],
           "distractors": [
             "Тоді я зараз прийду до тебе."
+          ],
+          "distractorsTr": [
+            "O zaman hemen sana geliyorum."
           ]
         }
       }
@@ -1879,6 +1935,9 @@
           ],
           "distractors": [
             "Коли це сталося?"
+          ],
+          "distractorsTr": [
+            "Bu ne zaman oldu?"
           ]
         },
         "n3": {
@@ -1913,6 +1972,9 @@
           ],
           "distractors": [
             "Такий є, але синій."
+          ],
+          "distractorsTr": [
+            "Böyle bir tane var, ama mavi."
           ]
         },
         "n6": {
@@ -1929,6 +1991,9 @@
           ],
           "distractors": [
             "Спортзал уже зачинили."
+          ],
+          "distractorsTr": [
+            "Spor salonu kapandı."
           ]
         },
         "n7": {
@@ -1983,6 +2048,9 @@
           ],
           "distractors": [
             "Звісно! А хто ще буде?"
+          ],
+          "distractorsTr": [
+            "Tabii! Başka kim gelecek?"
           ]
         },
         "n3": {
@@ -2017,6 +2085,9 @@
           ],
           "distractors": [
             "Супер! Я принесу гітару."
+          ],
+          "distractorsTr": [
+            "Süper! Gitarımı getiririm."
           ]
         },
         "n6": {
@@ -2033,6 +2104,9 @@
           ],
           "distractors": [
             "Тоді прийду в суботу."
+          ],
+          "distractorsTr": [
+            "O zaman cumartesi gelirim."
           ]
         },
         "n7": {
@@ -2078,6 +2152,9 @@
           ],
           "distractors": [
             "Ти сьогодні йдеш на тренування?"
+          ],
+          "distractorsTr": [
+            "Bugün antrenmana gidiyor musun?"
           ]
         },
         "n2": {
@@ -2107,6 +2184,9 @@
           ],
           "distractors": [
             "Пограймо в шахи!"
+          ],
+          "distractorsTr": [
+            "Satranç oynayalım!"
           ]
         },
         "n4": {
@@ -2123,6 +2203,9 @@
           ],
           "distractors": [
             "Тоді ми почнемо без тебе."
+          ],
+          "distractorsTr": [
+            "O zaman sensiz başlarız."
           ]
         },
         "n5": {
@@ -2166,6 +2249,9 @@
           ],
           "distractors": [
             "Біля стадіону, о п’ятій."
+          ],
+          "distractorsTr": [
+            "Stadyumun yanında, saat beşte."
           ]
         }
       }

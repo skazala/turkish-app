@@ -24,6 +24,9 @@ for (const e of list) {
     if (x.ex) rows.push([`${id} приклад`, x.ex.tr, x.ex.uk]);
   }
   for (const r of p.rules ?? []) r.tables.forEach((t, i) => { if (!t.reviewed) t.rows.forEach((row) => rows.push([`${r.id} таблиця ${i + 1}`, row.map(plain).join(' / '), `${r.title}: ${t.caption}`])); });
+  const wrong = (id, uk = [], tr = []) => uk.forEach((x, i) => rows.push([`${id} варіант ${i + 1}`, tr[i], x]));
+  for (const x of p.exercises ?? []) if (x.type === 'listen') wrong(x.id, x.options, x.optionsTr);
+  for (const d of p.dialogues ?? []) for (const [k, n] of Object.entries(d.nodes)) wrong(`${d.id}/${k}`, n.distractors, n.distractorsTr);
   for (const q of p.questions ?? []) {
     if (q.reviewed) continue;
     const trOptions = q.optionsLang !== 'uk';

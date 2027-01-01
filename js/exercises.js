@@ -1,5 +1,5 @@
 import { t } from './i18n.js';
-import { h, btn, replace, add } from './ui.js';
+import { h, btn, replace, add, follow } from './ui.js';
 import { shuffle } from './random.js';
 import { compareAnswer, parseMarkup } from './text.js';
 import { lookup } from './content.js';
@@ -7,7 +7,9 @@ import { phraseRow, playItem, autoplay, colored } from './parts.js';
 import { canHear } from './audio.js';
 
 // Вправи з однозначною відповіддю: з них складається перевірка теми.
-export const CHECKABLE = ['choice', 'gap', 'order', 'listen', 'type'];
+// Запитання за сюжетом історії (context) сюди не входять: вони перевіряють пам'ять на події, а не мову.
+const CHECKABLE = ['choice', 'gap', 'order', 'listen', 'type'];
+export const checkable = (ex) => CHECKABLE.includes(ex.type) && !ex.context && playable(ex);
 export const TALK = ['listen', 'say'];
 export const SECONDS = { choice: 20, gap: 20, order: 35, listen: 25, type: 45, say: 45 };
 
@@ -21,13 +23,27 @@ export function renderExercise(ex, done) {
   return root;
 }
 
-function verdict(root, ok, { why, phrase, text, done }) {
+// Неправильні варіанти вправи на слух теж мають турецький текст: після відповіді їх можна послухати й додати в картки.
+export const wrongItems = (ref, uk = [], tr = []) => uk.map((text, i) => ({ ref: `${ref}~${i}`, uk: text, tr: tr[i], reviewed: false })).filter((x) => x.tr);
+export function moreVariants(items) {
+  const box = h('div.stack.variants');
+  if (items.length) {
+    add(box, btn('quiet', t('Почути інші варіанти'), () => {
+      replace(box, h('p.note', t('Послухай і повтори вголос, щоб відчути різницю.')), items.map((x) => phraseRow(x)));
+      follow(box.parentNode);
+    }));
+  }
+  return box;
+}
+
+function verdict(root, ok, { why, phrase, text, others = [], done }) {
   add(root, h('div.verdict', { class: ok ? 'ok' : 'bad', role: 'status' },
     h('p.verdict-title', text ?? (ok ? t('Правильно') : t('Ще ні'))),
     phrase && phraseRow(phrase),
     why && h('p', why),
+    others.length > 0 && moreVariants(others),
     btn('primary', t('Далі'), () => done(ok))));
-  root.querySelector('.verdict').scrollIntoView({ block: 'end', behavior: 'smooth' });
+  follow(root.querySelector('.verdict'));
 }
 
 // Варіанти: у файлі першим завжди стоїть правильний, на екрані вони перемішані.
@@ -86,7 +102,7 @@ const TYPES = {
   listen(root, ex, done) {
     const p = phraseOf(ex);
     add(root, task(t('Послухай і вибери значення')), listenButtons(p),
-      options([p.uk, ...ex.options], (ok) => verdict(root, ok, { why: ex.why, phrase: p, done })));
+      options([p.uk, ...ex.options], (ok) => verdict(root, ok, { why: ex.why, phrase: p, others: wrongItems(ex.ref, ex.options, ex.optionsTr), done })));
     autoplay(p);
   },
 
@@ -119,6 +135,7 @@ const TYPES = {
       autoplay(p);
       replace(box, phraseRow(p), h('p.task', t('Повтори вголос. Як вийшло?')),
         h('div.row', btn('quiet', t('Ще потренувати'), () => done(false)), btn('primary', t('Вийшло'), () => done(true))));
+      follow(box);
     }));
   },
 };

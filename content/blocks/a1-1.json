@@ -1344,7 +1344,8 @@
       "optionsLang": "uk",
       "why": "Kediler büyük — «коти великі», а птахи küçük.",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1406,7 +1407,11 @@
         "Дякую! Але коти маленькі."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Teşekkürler! Ama çocuklar aç.",
+        "Teşekkürler! Ama kediler küçük."
+      ]
     },
     {
       "id": "e7",
@@ -1417,7 +1422,11 @@
         "Будинки нові."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Arabalar eski.",
+        "Evler yeni."
+      ]
     },
     {
       "id": "e8",
@@ -1481,7 +1490,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e14",
@@ -1521,7 +1531,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e17",
@@ -1567,7 +1578,11 @@
         "Я тут новенький. А ти давня учениця."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Sen yenisin. Ben öğretmenim.",
+        "Ben yeniyim. Sen eski öğrencisin."
+      ]
     },
     {
       "id": "e21",
@@ -1578,7 +1593,11 @@
         "А в мене втоми немає."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Ben de heyecanlıyım.",
+        "Ben yorgun değilim."
+      ]
     },
     {
       "id": "e22",
@@ -1618,7 +1637,8 @@
       "optionsLang": "uk",
       "why": "Kahve değil — «не кава».",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1685,7 +1705,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e31",
@@ -1707,7 +1728,11 @@
         "Кава? Я теж хочу пити!"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Börek mi? Sen de aç mısın?",
+        "Kahve mi? Ben de susadım!"
+      ]
     },
     {
       "id": "e33",
@@ -1718,7 +1743,11 @@
         "Це чай, а не кава?"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Çay mı, simit mi?",
+        "Bu çay mı, kahve mi?"
+      ]
     },
     {
       "id": "e34",
@@ -1763,7 +1792,8 @@
       "optionsLang": "uk",
       "why": "Kitap değil — «не книжки».",
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e38",
@@ -1844,7 +1874,11 @@
         "Ви теж турист?"
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Siz öğrenci değil misiniz?",
+        "Siz de turist misiniz?"
+      ]
     },
     {
       "id": "e45",
@@ -1855,7 +1889,11 @@
         "Ні, я не Марта. Я Дефне."
       ],
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Evet, ben Defne. Siz Marta mısınız?",
+        "Hayır, ben Marta değilim. Ben Defne."
+      ]
     },
     {
       "id": "e46",
@@ -1912,6 +1950,9 @@
           ],
           "distractors": [
             "Привіт! А де Ірем?"
+          ],
+          "distractorsTr": [
+            "Merhaba! İrem nerede?"
           ]
         },
         "n2": {
@@ -1946,6 +1987,9 @@
           ],
           "distractors": [
             "Мені теж приємно. Я вчителька."
+          ],
+          "distractorsTr": [
+            "Ben de memnun oldum. Öğretmenim."
           ]
         },
         "n5": {
@@ -1980,6 +2024,9 @@
           ],
           "distractors": [
             "Чудово! Я тут новенька. А ти?"
+          ],
+          "distractorsTr": [
+            "Harika! Ben burada yeniyim. Ya sen?"
           ]
         },
         "n8": {
@@ -2022,6 +2069,9 @@
           ],
           "distractors": [
             "Добре. Чай готовий!"
+          ],
+          "distractorsTr": [
+            "Tamam. Çay hazır!"
           ]
         }
       }
@@ -2049,6 +2099,9 @@
           ],
           "distractors": [
             "Привіт! Ти вчитель?"
+          ],
+          "distractorsTr": [
+            "Merhaba! Öğretmen misin?"
           ]
         },
         "n2": {
@@ -2091,6 +2144,9 @@
           ],
           "distractors": [
             "Чай не гарячий. Вибач!"
+          ],
+          "distractorsTr": [
+            "Çay sıcak değil. Kusura bakma!"
           ]
         },
         "n5": {
@@ -2107,6 +2163,9 @@
           ],
           "distractors": [
             "Чай чи бублик?"
+          ],
+          "distractorsTr": [
+            "Çay mı, simit mi?"
           ]
         },
         "n6": {
@@ -2171,6 +2230,9 @@
           ],
           "distractors": [
             "Так, дуже смачний. Пригощайся!"
+          ],
+          "distractorsTr": [
+            "Evet, çok güzel. Buyur!"
           ]
         }
       }
@@ -2198,6 +2260,9 @@
           ],
           "distractors": [
             "Добрий день! Ви таксист?"
+          ],
+          "distractorsTr": [
+            "Merhaba! Siz taksici misiniz?"
           ]
         },
         "n2": {
@@ -2232,6 +2297,9 @@
           ],
           "distractors": [
             "Ласкаво просимо! Ви голодні?"
+          ],
+          "distractorsTr": [
+            "Hoş geldiniz! Aç mısınız?"
           ]
         },
         "n5": {
@@ -2274,6 +2342,9 @@
           ],
           "distractors": [
             "Зрозуміло. Ви вчитель?"
+          ],
+          "distractorsTr": [
+            "Anladım. Öğretmen misiniz?"
           ]
         },
         "n8": {
@@ -2316,6 +2387,9 @@
           ],
           "distractors": [
             "Добре. Кава не гаряча!"
+          ],
+          "distractorsTr": [
+            "Tamam. Kahve sıcak değil!"
           ]
         }
       }

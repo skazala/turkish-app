@@ -1182,7 +1182,8 @@
       ],
       "optionsLang": "uk",
       "why": "askı — «вішалка», askıda — «на вішалці».",
-      "unit": "u1"
+      "unit": "u1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1227,7 +1228,11 @@
         "Так, ласкаво просимо! Ви записані?",
         "Так, ласкаво просимо! Ви прийшли самі?"
       ],
-      "unit": "u1"
+      "unit": "u1",
+      "optionsTr": [
+        "Evet, hoş geldiniz! Kaydınız var mı?",
+        "Evet, hoş geldiniz! Yalnız mı geldiniz?"
+      ]
     },
     {
       "id": "e6",
@@ -1237,7 +1242,11 @@
         "Добре. Завтра вільних місць немає.",
         "Добре. Сьогодні є вільне місце."
       ],
-      "unit": "u1"
+      "unit": "u1",
+      "optionsTr": [
+        "Tamam. Yarın boş yer yok.",
+        "Tamam. Bugün boş yer var."
+      ]
     },
     {
       "id": "e7",
@@ -1274,7 +1283,8 @@
       ],
       "optionsLang": "uk",
       "why": "sır — «полива, глазур». Це ж слово означає й «таємниця».",
-      "unit": "u2"
+      "unit": "u2",
+      "context": true
     },
     {
       "id": "e11",
@@ -1318,7 +1328,11 @@
         "У задній кімнаті. Зараз вона холодна.",
         "На кухні. Зараз вона дуже гаряча."
       ],
-      "unit": "u2"
+      "unit": "u2",
+      "optionsTr": [
+        "Arka odada. Şimdi soğuk.",
+        "Mutfakta. Şimdi çok sıcak."
+      ]
     },
     {
       "id": "e15",
@@ -1328,7 +1342,11 @@
         "Є, на полиці лишилося дві банки.",
         "Немає, на полиці лише порожні банки."
       ],
-      "unit": "u2"
+      "unit": "u2",
+      "optionsTr": [
+        "Var, rafta iki kutu kaldı.",
+        "Yok, rafta sadece boş kutular var."
+      ]
     },
     {
       "id": "e16",
@@ -1362,7 +1380,8 @@
       ],
       "optionsLang": "uk",
       "why": "hava kalmasın — «хай не лишиться повітря».",
-      "unit": "u3"
+      "unit": "u3",
+      "context": true
     },
     {
       "id": "e20",
@@ -1406,7 +1425,11 @@
         "З кришкою чи без?",
         "Велику чи маленьку?"
       ],
-      "unit": "u3"
+      "unit": "u3",
+      "optionsTr": [
+        "Kapaklı mı olsun, kapaksız mı?",
+        "Büyük mü olsun, küçük mü?"
+      ]
     },
     {
       "id": "e24",
@@ -1416,7 +1439,11 @@
         "Добре. Не робіть стінки надто товстими.",
         "Добре. Зробіть дно трохи тоншим."
       ],
-      "unit": "u3"
+      "unit": "u3",
+      "optionsTr": [
+        "Güzel. Duvarları çok kalın yapmayın.",
+        "Güzel. Tabanı biraz daha ince yapın."
+      ]
     },
     {
       "id": "e25",
@@ -1453,7 +1480,8 @@
       ],
       "optionsLang": "uk",
       "why": "hızlı kurumuş — «швидко висохла».",
-      "unit": "u4"
+      "unit": "u4",
+      "context": true
     },
     {
       "id": "e29",
@@ -1467,7 +1495,8 @@
       ],
       "optionsLang": "uk",
       "why": "bisküvi — і «печиво», і назва кераміки після першого випалу. pişirim — «випал».",
-      "unit": "u4"
+      "unit": "u4",
+      "context": true
     },
     {
       "id": "e30",
@@ -1498,7 +1527,11 @@
         "Дістали, але вона тріснула.",
         "Ще ні, але вушко вже готове."
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Çıktı, ama çatlamış.",
+        "Daha çıkmadı, ama kulpu hazır."
+      ]
     },
     {
       "id": "e33",
@@ -1508,7 +1541,11 @@
         "Звісно, вона вже холодна.",
         "Ні, вона ще сира."
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Tabii, artık soğudu.",
+        "Hayır, daha yaş."
+      ]
     },
     {
       "id": "e34",
@@ -1542,7 +1579,8 @@
       ],
       "optionsLang": "uk",
       "why": "vazo değil, fil — «не ваза, а слон».",
-      "unit": "u5"
+      "unit": "u5",
+      "context": true
     },
     {
       "id": "e38",
@@ -1556,7 +1594,8 @@
       ],
       "optionsLang": "uk",
       "why": "üç aydır — «вже три місяці»: ay — «місяць».",
-      "unit": "u5"
+      "unit": "u5",
+      "context": true
     },
     {
       "id": "e39",
@@ -1588,7 +1627,11 @@
         "Влаштуймо. Тільки помий свій пензель!",
         "Влаштуймо. Тільки не пролий чай на вазу!"
       ],
-      "unit": "u5"
+      "unit": "u5",
+      "optionsTr": [
+        "Verelim. Ama fırçanı yıka!",
+        "Verelim. Ama vazoya çay dökme!"
+      ]
     },
     {
       "id": "e42",
@@ -1598,7 +1641,11 @@
         "Хвилинку, я мию руки.",
         "Хвилинку, я шукаю губку."
       ],
-      "unit": "u5"
+      "unit": "u5",
+      "optionsTr": [
+        "Bir dakika, ellerimi yıkıyorum.",
+        "Bir dakika, sünger arıyorum."
+      ]
     },
     {
       "id": "e43",
@@ -1658,6 +1705,9 @@
           ],
           "distractors": [
             "Ні, курс на другому поверсі."
+          ],
+          "distractorsTr": [
+            "Hayır, kurs ikinci katta."
           ]
         },
         "n3": {
@@ -1696,6 +1746,9 @@
           ],
           "distractors": [
             "На жаль, ми вже зачиняємося."
+          ],
+          "distractorsTr": [
+            "Maalesef şimdi kapatıyoruz."
           ]
         },
         "n6": {
@@ -1712,6 +1765,9 @@
           ],
           "distractors": [
             "Заняття сьогодні не буде."
+          ],
+          "distractorsTr": [
+            "Bugün ders olmayacak."
           ]
         }
       }
@@ -1752,6 +1808,9 @@
           ],
           "distractors": [
             "Немає. Приходьте завтра."
+          ],
+          "distractorsTr": [
+            "Yok. Yarın gelin."
           ]
         },
         "n3": {
@@ -1768,6 +1827,9 @@
           ],
           "distractors": [
             "Для миски чи для вази?"
+          ],
+          "distractorsTr": [
+            "Kâse için mi, vazo için mi?"
           ]
         },
         "n4": {
@@ -1802,6 +1864,9 @@
           ],
           "distractors": [
             "Добре. У вас є піч удома?"
+          ],
+          "distractorsTr": [
+            "Tamam. Evde fırınınız var mı?"
           ]
         },
         "n7": {
@@ -1827,6 +1892,9 @@
           ],
           "distractors": [
             "Є, але лише зелена."
+          ],
+          "distractorsTr": [
+            "Var, ama sadece yeşil."
           ]
         },
         "n10": {
@@ -1876,6 +1944,9 @@
           ],
           "distractors": [
             "Для кого ця чашка?"
+          ],
+          "distractorsTr": [
+            "Bu fincan kimin için?"
           ]
         },
         "n3": {
@@ -1892,6 +1963,9 @@
           ],
           "distractors": [
             "Ні, круг сьогодні зламався."
+          ],
+          "distractorsTr": [
+            "Hayır, çark bugün bozuldu."
           ]
         },
         "n4": {
@@ -1926,6 +2000,9 @@
           ],
           "distractors": [
             "Добре. Поливу виберемо завтра."
+          ],
+          "distractorsTr": [
+            "Güzel. Sırı yarın seçeriz."
           ]
         },
         "n8": {
@@ -1971,6 +2048,9 @@
           ],
           "distractors": [
             "Ні, випал буде завтра."
+          ],
+          "distractorsTr": [
+            "Hayır, pişirim yarın olacak."
           ]
         },
         "n3": {
@@ -2009,6 +2089,9 @@
           ],
           "distractors": [
             "Ні, спершу її треба пофарбувати."
+          ],
+          "distractorsTr": [
+            "Hayır, önce boyamanız lazım."
           ]
         },
         "n7": {
@@ -2025,6 +2108,9 @@
           ],
           "distractors": [
             "Так, але це коштує дорого."
+          ],
+          "distractorsTr": [
+            "Evet, ama pahalı olur."
           ]
         },
         "n8": {
@@ -2041,6 +2127,9 @@
           ],
           "distractors": [
             "Не треба, їх у нас забагато."
+          ],
+          "distractorsTr": [
+            "Gerek yok, bizde çok var."
           ]
         }
       }
@@ -2081,6 +2170,9 @@
           ],
           "distractors": [
             "Нічого особливого, просто відпочиваю."
+          ],
+          "distractorsTr": [
+            "Özel bir şey değil, sadece dinleniyorum."
           ]
         },
         "n3": {
@@ -2097,6 +2189,9 @@
           ],
           "distractors": [
             "Вона не моя, запитай у Філіз."
+          ],
+          "distractorsTr": [
+            "O benim değil, Filiz’e sor."
           ]
         },
         "n4": {
@@ -2149,6 +2244,9 @@
           ],
           "distractors": [
             "Без кольору. Мама любить білий."
+          ],
+          "distractorsTr": [
+            "Renksiz. Annem beyazı seviyor."
           ]
         },
         "n9": {
@@ -2165,6 +2263,9 @@
           ],
           "distractors": [
             "Ні, це буде глечик."
+          ],
+          "distractorsTr": [
+            "Hayır, bu sürahi olacak."
           ]
         },
         "n10": {
@@ -2181,6 +2282,9 @@
           ],
           "distractors": [
             "Ні, я не п’ю чаю."
+          ],
+          "distractorsTr": [
+            "Hayır, ben çay içmem."
           ]
         }
       }

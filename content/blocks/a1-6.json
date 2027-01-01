@@ -1474,7 +1474,8 @@
       "optionsLang": "uk",
       "why": "Bıyıklarında krema var — «у нього крем на вусах».",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1549,7 +1550,11 @@
         "Заходив, але води не пив."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Girmedim, sadece su içtim.",
+        "Girdim ama su içmedim."
+      ]
     },
     {
       "id": "e8",
@@ -1560,7 +1565,11 @@
         "Бабуся теж ходила вночі на кухню."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Dedem de gece bahçedeydi.",
+        "Babaannem de gece mutfağa gitti."
+      ]
     },
     {
       "id": "e9",
@@ -1630,7 +1639,8 @@
       "optionsLang": "uk",
       "why": "М’яча не було, тож грали кавуном: karpuz vardı.",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e15",
@@ -1719,7 +1729,11 @@
         "Я був дуже худий, з коротким волоссям."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Ben çok uzundum, saçlarım kısaydı.",
+        "Ben çok zayıftım, saçlarım kısaydı."
+      ]
     },
     {
       "id": "e22",
@@ -1730,7 +1744,11 @@
         "Ні, тренером. М’яча в нас не було."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Evet, kaleciydim. Topumuz da vardı.",
+        "Hayır, antrenördüm. Topumuz yoktu."
+      ]
     },
     {
       "id": "e23",
@@ -1785,7 +1803,8 @@
       "optionsLang": "uk",
       "why": "O gün fotoğrafı aldık — «того дня ми забрали фотографію».",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e28",
@@ -1825,7 +1844,8 @@
       ],
       "why": "İki yüz — 200, elli — 50.",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e31",
@@ -1863,7 +1883,11 @@
         "Ні, ми одружилися 15 травня. Був четвер."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Hayır, 5 Mayıs’ta evlendik. Çarşambaydı.",
+        "Hayır, 15 Mayıs’ta evlendik. Perşembeydi."
+      ]
     },
     {
       "id": "e34",
@@ -1874,7 +1898,11 @@
         "Квиток коштує двісті п’ятдесят лір."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Bilet yüz on beş lira.",
+        "Bilet iki yüz elli lira."
+      ]
     },
     {
       "id": "e35",
@@ -1927,7 +1955,8 @@
       "optionsLang": "uk",
       "why": "Він прийшов у суботу, а вечеря була в неділю.",
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e40",
@@ -2015,7 +2044,11 @@
         "Чекав дев’яносто хвилин, а потім з’їв три порції."
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "On dokuz dakika bekledim, sonra dört porsiyon yedim.",
+        "Doksan dakika bekledim, sonra üç porsiyon yedim."
+      ]
     },
     {
       "id": "e47",
@@ -2026,7 +2059,11 @@
         "У ресторані. Вечеря ж була в суботу."
       ],
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Evdeydim. Yemek pazar günüydü.",
+        "Restorandaydım. Yemek cumartesi günüydü."
+      ]
     },
     {
       "id": "e48",
@@ -2091,6 +2128,9 @@
           ],
           "distractors": [
             "Що робиш на наступних вихідних?"
+          ],
+          "distractorsTr": [
+            "Gelecek hafta sonu ne yapıyorsun?"
           ]
         },
         "n2": {
@@ -2129,6 +2169,9 @@
           ],
           "distractors": [
             "Чудово! А вода була холодна?"
+          ],
+          "distractorsTr": [
+            "Harika! Su soğuk muydu?"
           ]
         },
         "n5": {
@@ -2145,6 +2188,9 @@
           ],
           "distractors": [
             "А гості приходили?"
+          ],
+          "distractorsTr": [
+            "Misafirler geldi mi?"
           ]
         },
         "n6": {
@@ -2192,6 +2238,9 @@
           ],
           "distractors": [
             "Чудово! А мені довелося працювати."
+          ],
+          "distractorsTr": [
+            "Harika! Ben ise çalıştım."
           ]
         }
       }
@@ -2219,6 +2268,9 @@
           ],
           "distractors": [
             "Коли в тебе відпустка?"
+          ],
+          "distractorsTr": [
+            "Tatilin ne zaman?"
           ]
         },
         "n2": {
@@ -2253,6 +2305,9 @@
           ],
           "distractors": [
             "А квитки були дорогі?"
+          ],
+          "distractorsTr": [
+            "Biletler pahalı mıydı?"
           ]
         },
         "n5": {
@@ -2287,6 +2342,9 @@
           ],
           "distractors": [
             "Як гарно! А в мене відпустка завтра."
+          ],
+          "distractorsTr": [
+            "Ne güzel! Benim tatilim yarın."
           ]
         }
       }
@@ -2314,6 +2372,9 @@
           ],
           "distractors": [
             "Прошу, що ви знайшли?"
+          ],
+          "distractorsTr": [
+            "Buyurun, ne buldunuz?"
           ]
         },
         "n2": {
@@ -2343,6 +2404,9 @@
           ],
           "distractors": [
             "Як вас звати?"
+          ],
+          "distractorsTr": [
+            "Adınız ne?"
           ]
         },
         "n4": {
@@ -2381,6 +2445,9 @@
           ],
           "distractors": [
             "Річ була дорога?"
+          ],
+          "distractorsTr": [
+            "Pahalı mıydı?"
           ]
         },
         "n7": {
@@ -2415,6 +2482,9 @@
           ],
           "distractors": [
             "На жаль, сьогодні ми вже зачинені."
+          ],
+          "distractorsTr": [
+            "Maalesef bugün kapattık."
           ]
         }
       }

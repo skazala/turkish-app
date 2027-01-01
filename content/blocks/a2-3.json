@@ -1477,7 +1477,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1525,7 +1526,11 @@
         "Це крісло дуже зручне, але дороге."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Bu koltuk çok güzel ve ucuz.",
+        "Bu koltuk çok rahat, ama pahalı."
+      ]
     },
     {
       "id": "e6",
@@ -1588,7 +1593,11 @@
         "Учора було тепліше, ніж сьогодні."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Bugün dünden daha soğuk.",
+        "Dün bugünden daha sıcaktı."
+      ]
     },
     {
       "id": "e11",
@@ -1619,7 +1628,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e14",
@@ -1667,7 +1677,11 @@
         "А чому чай холодний, як лід?"
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Peki, çorba neden deniz gibi tuzlu?",
+        "Peki, çay neden buz gibi?"
+      ]
     },
     {
       "id": "e18",
@@ -1730,7 +1744,11 @@
         "Це не камінь, а печиво."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "O kurabiye değil, ekmek.",
+        "O taş değil, kurabiye."
+      ]
     },
     {
       "id": "e23",
@@ -1761,7 +1779,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1812,7 +1831,11 @@
         "Ні, без молока, але з цукром, будь ласка."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Evet, sütlü ve şekerli, lütfen.",
+        "Hayır, sütsüz ama şekerli, lütfen."
+      ]
     },
     {
       "id": "e30",
@@ -1871,7 +1894,11 @@
         "Кава теж без цукру?"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Pasta da çikolatalı mı?",
+        "Kahve de şekersiz mi?"
+      ]
     },
     {
       "id": "e35",
@@ -1901,7 +1928,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u4",
-      "rule": "r4"
+      "rule": "r4",
+      "context": true
     },
     {
       "id": "e38",
@@ -1948,7 +1976,11 @@
         "У неї вже є дві сільнички."
       ],
       "unit": "u4",
-      "rule": "r4"
+      "rule": "r4",
+      "optionsTr": [
+        "Onun beş şekerliği var.",
+        "Onun iki tuzluğu var."
+      ]
     },
     {
       "id": "e42",
@@ -2012,7 +2044,11 @@
         "Цукорниця повна, візьми цукру."
       ],
       "unit": "u4",
-      "rule": "r4"
+      "rule": "r4",
+      "optionsTr": [
+        "Tuzluk boş, tuz getir.",
+        "Şekerlik dolu, şeker al."
+      ]
     },
     {
       "id": "e47",
@@ -2042,7 +2078,8 @@
         "Він занадто дешевий"
       ],
       "optionsLang": "uk",
-      "unit": "u5"
+      "unit": "u5",
+      "context": true
     },
     {
       "id": "e50",
@@ -2103,7 +2140,11 @@
         "Цей смартфон дешевший, дядечку."
       ],
       "unit": "u5",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Bu tuşlu telefon daha iyi, amca.",
+        "Bu akıllı telefon daha ucuz, amca."
+      ]
     },
     {
       "id": "e55",
@@ -2127,7 +2168,11 @@
         "Не такий, але є легкий чохол."
       ],
       "unit": "u5",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Onun kadar, hem de sağlam bir kılıf var.",
+        "Onun kadar değil, ama hafif bir kılıf var."
+      ]
     },
     {
       "id": "e57",
@@ -2141,7 +2186,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u5",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e58",
@@ -2195,6 +2241,9 @@
           ],
           "distractors": [
             "Прошу, що вам показати з одягу?"
+          ],
+          "distractorsTr": [
+            "Buyurun, size nasıl bir kıyafet göstereyim?"
           ]
         },
         "n2": {
@@ -2229,6 +2278,9 @@
           ],
           "distractors": [
             "Найдешевша модель ось ця. Подобається?"
+          ],
+          "distractorsTr": [
+            "En ucuz model bu. Beğendiniz mi?"
           ]
         },
         "n5": {
@@ -2254,6 +2306,9 @@
           ],
           "distractors": [
             "Тридцять дев’ятий буде завтра."
+          ],
+          "distractorsTr": [
+            "Otuz dokuz numara yarın gelecek."
           ]
         },
         "n9": {
@@ -2294,6 +2349,9 @@
           ],
           "distractors": [
             "Вітаємо! Ви тут їстимете чи візьмете із собою?"
+          ],
+          "distractorsTr": [
+            "Hoş geldiniz! Burada mı yiyeceksiniz, paket mi olsun?"
           ]
         },
         "n2": {
@@ -2328,6 +2386,9 @@
           ],
           "distractors": [
             "З хлібом чи без?"
+          ],
+          "distractorsTr": [
+            "Ekmekli mi, ekmeksiz mi?"
           ]
         },
         "n5": {
@@ -2344,6 +2405,9 @@
           ],
           "distractors": [
             "Є суп із куркою, дуже смачний."
+          ],
+          "distractorsTr": [
+            "Tavuklu çorba var, çok güzel."
           ]
         },
         "n6": {
@@ -2378,6 +2442,9 @@
           ],
           "distractors": [
             "На жаль, уже скінчилося."
+          ],
+          "distractorsTr": [
+            "Maalesef kalmadı."
           ]
         },
         "n7": {
@@ -2414,6 +2481,9 @@
           ],
           "distractors": [
             "Вітаємо! На скільки днів ви приїхали?"
+          ],
+          "distractorsTr": [
+            "Hoş geldiniz! Kaç günlüğüne geldiniz?"
           ]
         },
         "n2": {
@@ -2439,6 +2509,9 @@
           ],
           "distractors": [
             "На жаль, номерів на двох немає."
+          ],
+          "distractorsTr": [
+            "Maalesef iki kişilik oda yok."
           ]
         },
         "n4": {
@@ -2468,6 +2541,9 @@
           ],
           "distractors": [
             "Так, і в ньому теж є балкон."
+          ],
+          "distractorsTr": [
+            "Evet, onun da balkonu var."
           ]
         },
         "n5": {
@@ -2493,6 +2569,9 @@
           ],
           "distractors": [
             "Добре, сніданок о восьмій."
+          ],
+          "distractorsTr": [
+            "Tamam, kahvaltı saat sekizde."
           ]
         },
         "n9": {

@@ -52,6 +52,18 @@ export const iconButton = (name, label, onclick, props = {}) => h('button.icon-b
 export const btn = (cls, text, onclick, props = {}) => h(`button.btn${cls ? '.' + cls : ''}`, { type: 'button', onclick, ...props }, text);
 export const tr = (text, cls = '') => h('span', { lang: 'tr', class: `tr ${cls}` }, text);
 
+// Підтягує сторінку так, щоб новий елемент і його кнопку було видно повністю. Якщо він вищий за екран, видно його початок.
+export function follow(el) {
+  requestAnimationFrame(() => {
+    if (!el?.isConnected) return;
+    const foot = document.querySelector('.lesson-foot, #tabs:not([hidden])');
+    const covered = foot && !foot.contains(el) && !el.contains(foot) ? foot.offsetHeight : 0;
+    const { top, bottom } = el.getBoundingClientRect();
+    const by = Math.min(bottom - (innerHeight - covered - 24), top - 12);
+    if (by > 0) scrollBy({ top: by, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+}
+
 let toastTimer;
 export function toast(text) {
   document.querySelector('.toast')?.remove();

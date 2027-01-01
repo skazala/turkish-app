@@ -147,6 +147,15 @@ export default {
   'опановано': 'mastered', 'Опановано: {title}': 'Mastered: {title}', 'Опановано на рівні {level}': 'Mastered at level {level}', 'До «опановано» на рівні {level}': 'To master level {level}',
   'Вправи без помилок': 'Exercises done right', 'Лишилося приблизно уроків по 20 хвилин: {n}.': 'About this many 20-minute lessons left: {n}.',
 
+  'Почути інші варіанти': 'Hear the other options', 'Послухай і повтори вголос, щоб відчути різницю.': 'Listen and repeat aloud to feel the difference.',
+
+  // Календар занять
+  'Мої заняття': 'My activity', 'Цього тижня: {days}': 'This week: {days}', 'Цього тижня ще не було': 'Nothing yet this week', 'день': 'day', 'дні': 'days', 'днів': 'days',
+  'заняття': 'session', 'занять': 'sessions', 'занять не було': 'no activity', 'заняття було, тривалість не записано': 'active, duration not recorded',
+  'Днів із заняттями за весь час: {n}': 'Active days in total: {n}', 'Менше': 'Less', 'Більше': 'More',
+  'Торкнися дня, щоб побачити подробиці. Що насиченіша клітинка, то довше ти займаєшся.': 'Tap a day for details. The stronger the colour, the longer you studied.',
+  'Поспіль': 'In a row', 'Цього місяця': 'This month', 'За весь час': 'All time', 'Завершено занять': 'Sessions finished', 'Хвилин разом': 'Minutes in total',
+
   // Помилки файлу копії
   'Це не файл копії: його не вдалося прочитати.': 'This isn’t a backup file: it couldn’t be read.', 'Це не файл копії цього додатка.': 'This isn’t a backup file from this app.',
   'Копію зроблено новішою версією додатка. Спершу онови додаток.': 'This backup was made by a newer version. Update the app first.',

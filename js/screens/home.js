@@ -7,12 +7,15 @@ import { defaultMinutes, loadProgress, levelName } from '../profiles.js';
 import { cardsOf } from '../cards.js';
 import { buildQueue } from '../srs.js';
 import { cardLimit } from '../plan.js';
+import { weekStrip } from './activity.js';
+import { loadActivity } from '../activity.js';
 import { go } from '../router.js';
 import * as db from '../db.js';
 
 export default async function home() {
   const p = state.profile;
   const [session, progress, cards, test] = await Promise.all([S.load(p.id), loadProgress(p.id), cardsOf(p.id), db.get('sessions', `${p.id}|test`)]);
+  const active = await loadActivity(p.id, progress);
   const { pack, units } = await S.nextUnits(p, progress);
   let minutes = defaultMinutes(p);
   const mine = S.inScope(pack);
@@ -42,5 +45,6 @@ export default async function home() {
     h('a.daily-btn', { href: '#/daily' }, h('span', h('b', t('Фраза дня')), t('Сленг, вислів, віршик або мем')), icon('next')),
     h('div.quick',
       h('button.quick-btn', { type: 'button', disabled: !hasPast, onclick: () => launch(() => S.createLesson(p, 7)) }, h('b', t('Мало часу?')), h('span', hasPast ? t('7 хвилин повторення') : t('Відкриється після першого уроку'))),
-      h('button.quick-btn', { type: 'button', disabled: !due, onclick: () => launch(() => S.createCardsOnly(p)) }, h('b', t('Лише картки')), h('span', due ? t('{cards} на сьогодні, з усіх тем', { cards: count(due, 'картка', 'картки', 'карток') }) : t('На сьогодні немає')))));
+      h('button.quick-btn', { type: 'button', disabled: !due, onclick: () => launch(() => S.createCardsOnly(p)) }, h('b', t('Лише картки')), h('span', due ? t('{cards} на сьогодні, з усіх тем', { cards: count(due, 'картка', 'картки', 'карток') }) : t('На сьогодні немає')))),
+    weekStrip(active));
 }

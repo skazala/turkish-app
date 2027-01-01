@@ -1184,7 +1184,8 @@
       ],
       "optionsLang": "uk",
       "why": "çalışıyorum — «я працюю».",
-      "unit": "u1"
+      "unit": "u1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1228,7 +1229,11 @@
         "Є місце сьогодні о третій.",
         "Є місце завтра о четвертій."
       ],
-      "unit": "u1"
+      "unit": "u1",
+      "optionsTr": [
+        "Bugün saat üçte yer var.",
+        "Yarın saat dörtte yer var."
+      ]
     },
     {
       "id": "e6",
@@ -1238,7 +1243,11 @@
         "На цей тиждень місць немає. Є в п’ятницю.",
         "У понеділок місць немає. Є цього тижня."
       ],
-      "unit": "u1"
+      "unit": "u1",
+      "optionsTr": [
+        "Bu hafta yer yok. Cuma var.",
+        "Pazartesi yer yok. Bu hafta var."
+      ]
     },
     {
       "id": "e7",
@@ -1286,7 +1295,8 @@
       ],
       "optionsLang": "uk",
       "why": "dün akşam — «учора ввечері», vardı — «була».",
-      "unit": "u2"
+      "unit": "u2",
+      "context": true
     },
     {
       "id": "e12",
@@ -1314,7 +1324,11 @@
         "Одужуйте. Відколи у вас болить?",
         "Одужуйте. У вас нічого не болить?"
       ],
-      "unit": "u2"
+      "unit": "u2",
+      "optionsTr": [
+        "Geçmiş olsun. Ne zamandan beri ağrıyor?",
+        "Geçmiş olsun. Hiçbir yeriniz ağrımıyor mu?"
+      ]
     },
     {
       "id": "e15",
@@ -1324,7 +1338,11 @@
         "Добре, зробимо щеплення.",
         "Добре, аналіз крові не потрібен."
       ],
-      "unit": "u2"
+      "unit": "u2",
+      "optionsTr": [
+        "Tamam, aşı yapıyoruz.",
+        "Tamam, kan testine gerek yok."
+      ]
     },
     {
       "id": "e16",
@@ -1361,7 +1379,8 @@
       ],
       "optionsLang": "uk",
       "why": "çalkalamak — «збовтувати».",
-      "unit": "u3"
+      "unit": "u3",
+      "context": true
     },
     {
       "id": "e20",
@@ -1406,7 +1425,11 @@
         "Пийте цей сироп двічі на день.",
         "Пийте цей сироп раз на три дні."
       ],
-      "unit": "u3"
+      "unit": "u3",
+      "optionsTr": [
+        "Bu şurubu günde iki kez için.",
+        "Bu şurubu üç günde bir için."
+      ]
     },
     {
       "id": "e24",
@@ -1416,7 +1439,11 @@
         "На жаль, закінчилися. Привезуть завтра.",
         "Ще лишилися. Ми працюємо до вечора."
       ],
-      "unit": "u3"
+      "unit": "u3",
+      "optionsTr": [
+        "Maalesef kalmadı. Yarın gelecek.",
+        "Daha var. Akşama kadar açığız."
+      ]
     },
     {
       "id": "e25",
@@ -1450,7 +1477,8 @@
       ],
       "optionsLang": "uk",
       "why": "sadece harf var — «є лише літери».",
-      "unit": "u4"
+      "unit": "u4",
+      "context": true
     },
     {
       "id": "e29",
@@ -1464,7 +1492,8 @@
       ],
       "optionsLang": "uk",
       "why": "bulanık görmek — «бачити нечітко».",
-      "unit": "u4"
+      "unit": "u4",
+      "context": true
     },
     {
       "id": "e30",
@@ -1495,7 +1524,11 @@
         "Ви носите окуляри?",
         "У вас є лінзи з собою?"
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Gözlük kullanıyor musunuz?",
+        "Lensleriniz yanınızda mı?"
+      ]
     },
     {
       "id": "e33",
@@ -1505,7 +1538,11 @@
         "Я випишу вам окуляри.",
         "Я випишу вам таблетки."
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Size bir gözlük yazacağım.",
+        "Size bir hap yazacağım."
+      ]
     },
     {
       "id": "e34",
@@ -1543,7 +1580,8 @@
       ],
       "optionsLang": "uk",
       "why": "üst komşu — «сусід згори», davul — «барабан».",
-      "unit": "u5"
+      "unit": "u5",
+      "context": true
     },
     {
       "id": "e38",
@@ -1557,7 +1595,8 @@
       ],
       "optionsLang": "uk",
       "why": "ağrı saatleri — «години болю».",
-      "unit": "u5"
+      "unit": "u5",
+      "context": true
     },
     {
       "id": "e39",
@@ -1588,7 +1627,11 @@
         "О котрій годині ви лягаєте спати?",
         "Скільки разів ви прокидаєтеся вночі?"
       ],
-      "unit": "u5"
+      "unit": "u5",
+      "optionsTr": [
+        "Saat kaçta yatıyorsunuz?",
+        "Geceleri kaç kez uyanıyorsunuz?"
+      ]
     },
     {
       "id": "e42",
@@ -1598,7 +1641,11 @@
         "Руки у вас болять?",
         "Ноги у вас німіють?"
       ],
-      "unit": "u5"
+      "unit": "u5",
+      "optionsTr": [
+        "Elleriniz ağrıyor mu?",
+        "Ayaklarınızda uyuşma oluyor mu?"
+      ]
     },
     {
       "id": "e43",
@@ -1659,6 +1706,9 @@
           ],
           "distractors": [
             "Яка у вас температура?"
+          ],
+          "distractorsTr": [
+            "Ateşiniz kaç?"
           ]
         },
         "n3": {
@@ -1701,6 +1751,9 @@
           ],
           "distractors": [
             "Лікар сьогодні вже пішов."
+          ],
+          "distractorsTr": [
+            "Doktor bugün çıktı."
           ]
         },
         "n6": {
@@ -1735,6 +1788,9 @@
           ],
           "distractors": [
             "Добре. Передзвоніть, будь ласка, завтра."
+          ],
+          "distractorsTr": [
+            "Tamam. Yarın tekrar arayın, lütfen."
           ]
         }
       }
@@ -1771,6 +1827,9 @@
           ],
           "distractors": [
             "Ви приймаєте якісь ліки?"
+          ],
+          "distractorsTr": [
+            "Kullandığınız bir ilaç var mı?"
           ]
         },
         "n3": {
@@ -1813,6 +1872,9 @@
           ],
           "distractors": [
             "Ви добре спите?"
+          ],
+          "distractorsTr": [
+            "İyi uyuyor musunuz?"
           ]
         },
         "n6": {
@@ -1851,6 +1913,9 @@
           ],
           "distractors": [
             "Зрозуміло. Приходьте за тиждень."
+          ],
+          "distractorsTr": [
+            "Anladım. Bir hafta sonra gelin."
           ]
         }
       }
@@ -1891,6 +1956,9 @@
           ],
           "distractors": [
             "Кашель сухий чи вологий?"
+          ],
+          "distractorsTr": [
+            "Öksürük kuru mu, balgamlı mı?"
           ]
         },
         "n3": {
@@ -1907,6 +1975,9 @@
           ],
           "distractors": [
             "Ці ліки дуже дорогі. Візьмете?"
+          ],
+          "distractorsTr": [
+            "Bu ilaç çok pahalı. Alacak mısınız?"
           ]
         },
         "n5": {
@@ -1945,6 +2016,9 @@
           ],
           "distractors": [
             "Прошу. Приймайте лише на ніч."
+          ],
+          "distractorsTr": [
+            "Buyurun. Sadece gece yatmadan önce alın."
           ]
         },
         "n10": {
@@ -1961,6 +2035,9 @@
           ],
           "distractors": [
             "Нічого, рецепт тут не потрібен."
+          ],
+          "distractorsTr": [
+            "Sorun değil, reçeteye gerek yok."
           ]
         }
       }
@@ -2001,6 +2078,9 @@
           ],
           "distractors": [
             "Ви багато плачете?"
+          ],
+          "distractorsTr": [
+            "Çok ağlıyor musunuz?"
           ]
         },
         "n3": {
@@ -2017,6 +2097,9 @@
           ],
           "distractors": [
             "Які літери ви бачите на екрані?"
+          ],
+          "distractorsTr": [
+            "Ekranda hangi harfleri görüyorsunuz?"
           ]
         },
         "n4": {
@@ -2051,6 +2134,9 @@
           ],
           "distractors": [
             "Вам потрібні нові окуляри."
+          ],
+          "distractorsTr": [
+            "Size yeni gözlük lazım."
           ]
         },
         "n7": {
@@ -2085,6 +2171,9 @@
           ],
           "distractors": [
             "Краплі закрапуйте двічі на день."
+          ],
+          "distractorsTr": [
+            "Damlayı günde iki kez damlatın."
           ]
         }
       }
@@ -2125,6 +2214,9 @@
           ],
           "distractors": [
             "Ви п’єте багато кави?"
+          ],
+          "distractorsTr": [
+            "Çok kahve içiyor musunuz?"
           ]
         },
         "n3": {
@@ -2141,6 +2233,9 @@
           ],
           "distractors": [
             "Ви боїтеся висоти?"
+          ],
+          "distractorsTr": [
+            "Yüksekten korkuyor musunuz?"
           ]
         },
         "n4": {
@@ -2184,6 +2279,9 @@
           ],
           "distractors": [
             "Чи болить у вас спина?"
+          ],
+          "distractorsTr": [
+            "Sırtınız ağrıyor mu?"
           ]
         },
         "n9": {
@@ -2222,6 +2320,9 @@
           ],
           "distractors": [
             "Аналізи добрі, більше не приходьте."
+          ],
+          "distractorsTr": [
+            "Tahliller iyi, bir daha gelmeyin."
           ]
         }
       }

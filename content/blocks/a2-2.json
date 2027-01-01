@@ -1376,7 +1376,8 @@
       "optionsLang": "uk",
       "why": "tatlı yemeyeceğim: суфікс -me заперечує дію.",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1408,7 +1409,11 @@
         "Щовечора бігатиму."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Her sabah yüzeceğim.",
+        "Her akşam koşacağım."
+      ]
     },
     {
       "id": "e5",
@@ -1484,7 +1489,11 @@
         "Повернуся о шостій. Ти теж плаватимеш?"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Yedide kalkacağım. Sen de uyuyacak mısın?",
+        "Altıda döneceğim. Sen de yüzecek misin?"
+      ]
     },
     {
       "id": "e11",
@@ -1515,7 +1524,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e14",
@@ -1550,7 +1560,11 @@
         "А я не хочу купатися в морі."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Ben de dağlara gitmek istiyorum.",
+        "Ben denize girmek istemiyorum."
+      ]
     },
     {
       "id": "e17",
@@ -1623,7 +1637,11 @@
         "Завтра я хочу готувати їсти."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Bugün yemek yemek istemiyorum.",
+        "Yarın yemek yapmak istiyorum."
+      ]
     },
     {
       "id": "e23",
@@ -1654,7 +1672,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1688,7 +1707,11 @@
         "Перед заняттями я бігатиму!"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Dersten sonra uyuyacağım!",
+        "Dersten önce koşacağım!"
+      ]
     },
     {
       "id": "e29",
@@ -1765,7 +1788,11 @@
         "Не приймайте цих ліків після їжі."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Bu ilacı yemekten önce alın.",
+        "Bu ilacı yemekten sonra almayın."
+      ]
     },
     {
       "id": "e35",
@@ -1794,7 +1821,8 @@
         "Гості не прийдуть"
       ],
       "optionsLang": "uk",
-      "unit": "u4"
+      "unit": "u4",
+      "context": true
     },
     {
       "id": "e38",
@@ -1851,7 +1879,11 @@
         "Ні, на годину раніше. Мама нічого не знатиме."
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Evet, yarım saat sonra. Babam her şeyi bilecek.",
+        "Hayır, bir saat önce. Annem hiçbir şey bilmeyecek."
+      ]
     },
     {
       "id": "e43",
@@ -1875,7 +1907,11 @@
         "Після роботи, о восьмій."
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "İşten önce, saat yedide.",
+        "İşten sonra, saat sekizde."
+      ]
     },
     {
       "id": "e45",
@@ -1945,6 +1981,9 @@
           ],
           "distractors": [
             "Де були твої друзі на вихідних?"
+          ],
+          "distractorsTr": [
+            "Arkadaşların hafta sonu neredeydi?"
           ]
         },
         "n2": {
@@ -1987,6 +2026,9 @@
           ],
           "distractors": [
             "Чудово! А коли повернешся?"
+          ],
+          "distractorsTr": [
+            "Harika! Ne zaman döneceksin?"
           ]
         },
         "n6": {
@@ -2021,6 +2063,9 @@
           ],
           "distractors": [
             "Я теж удома. Зателефонувати тобі?"
+          ],
+          "distractorsTr": [
+            "Ben de evdeyim. Seni arayayım mı?"
           ]
         },
         "n9": {
@@ -2055,6 +2100,9 @@
           ],
           "distractors": [
             "На жаль, я не люблю моря."
+          ],
+          "distractorsTr": [
+            "Maalesef denizi sevmiyorum."
           ]
         },
         "n11": {
@@ -2100,6 +2148,9 @@
           ],
           "distractors": [
             "Вітаємо! Звідки ви приїхали?"
+          ],
+          "distractorsTr": [
+            "Hoş geldiniz! Nereden geldiniz?"
           ]
         },
         "n2": {
@@ -2134,6 +2185,9 @@
           ],
           "distractors": [
             "Чудово! Коли хочете поїхати?"
+          ],
+          "distractorsTr": [
+            "Harika! Ne zaman gitmek istiyorsunuz?"
           ]
         },
         "n5": {
@@ -2150,6 +2204,9 @@
           ],
           "distractors": [
             "На п’ятницю є лише одне місце. Берете?"
+          ],
+          "distractorsTr": [
+            "Cuma için sadece bir yer var. Alıyor musunuz?"
           ]
         },
         "n6": {
@@ -2202,6 +2259,9 @@
           ],
           "distractors": [
             "Добре, зателефонуйте завтра."
+          ],
+          "distractorsTr": [
+            "Tamam, yarın arayın."
           ]
         }
       }
@@ -2229,6 +2289,9 @@
           ],
           "distractors": [
             "У неділю я йду на вечірку. Підеш зі мною?"
+          ],
+          "distractorsTr": [
+            "Pazar günü bir partiye gideceğim. Benimle gelecek misin?"
           ]
         },
         "n2": {
@@ -2258,6 +2321,9 @@
           ],
           "distractors": [
             "Приходь до сьомої."
+          ],
+          "distractorsTr": [
+            "Yediden önce gel."
           ]
         },
         "n4": {
@@ -2274,6 +2340,9 @@
           ],
           "distractors": [
             "Ні, після роботи вже пізно."
+          ],
+          "distractorsTr": [
+            "Hayır, işten sonra çok geç."
           ]
         },
         "n5": {
@@ -2308,6 +2377,9 @@
           ],
           "distractors": [
             "Напоїв немає. Принеси соку."
+          ],
+          "distractorsTr": [
+            "İçecek yok. Meyve suyu getir."
           ]
         }
       }

@@ -1360,7 +1360,8 @@
       "optionsLang": "uk",
       "why": "Kapıcı söyledi — «консьєрж сказав». Тому далі söylemiş: сама вона цього не чула.",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1375,7 +1376,8 @@
       "optionsLang": "uk",
       "why": "Papağanım söyledi — «співав мій папуга».",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e3",
@@ -1442,7 +1444,11 @@
         "Виявляється, нараду скасували."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Toplantı bugünmüş.",
+        "Toplantı iptal olmuş."
+      ]
     },
     {
       "id": "e9",
@@ -1453,7 +1459,11 @@
         "Кажуть, його звати Озан. Приїхав з Ізміра."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Adı Orhan’mış. İzmir’e gitmiş.",
+        "Adı Ozan’mış. İzmir’den gelmiş."
+      ]
     },
     {
       "id": "e10",
@@ -1495,7 +1505,8 @@
       "optionsLang": "uk",
       "why": "Pati izleri — «сліди лап». Дефне бачить лише слід, тому каже yapmış.",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e14",
@@ -1524,7 +1535,8 @@
       "optionsLang": "uk",
       "why": "Gözümle gördüm — «бачив на власні очі», тому -DI.",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e16",
@@ -1594,7 +1606,11 @@
         "Фільм почався о десятій, ми були там."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Film dokuzda başladı, biz geç kaldık.",
+        "Film onda başladı, biz de oradaydık."
+      ]
     },
     {
       "id": "e22",
@@ -1605,7 +1621,11 @@
         "Мама, виявляється, написала, а телефон був удома."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Annem gelmiş, ben evde yokmuşum.",
+        "Annem bana yazmış, telefonum evdeymiş."
+      ]
     },
     {
       "id": "e23",
@@ -1642,7 +1662,8 @@
       "optionsLang": "uk",
       "why": "Trende tanışmışlar — «познайомилися в поїзді».",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1657,7 +1678,8 @@
       "optionsLang": "uk",
       "why": "Бурак пропонує співати в машині, а вона перепитує: seninle mi? — «з тобою?».",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e27",
@@ -1730,7 +1752,11 @@
         "Завтра, у Бурсі. Поїдемо поїздом чи машиною?"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Haftaya, Bursa’da. Otobüsle mi gidelim, arabayla mı?",
+        "Yarın, Bursa’da. Trenle mi gidelim, arabayla mı?"
+      ]
     },
     {
       "id": "e33",
@@ -1741,7 +1767,11 @@
         "Візьми ножиці, а не ніж."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Bıçakla kes, makasla değil.",
+        "Makası al, bıçağı değil."
+      ]
     },
     {
       "id": "e34",
@@ -1784,7 +1814,8 @@
       "optionsLang": "uk",
       "why": "Meğer müdür oymuş — «виявляється, це й був директор».",
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e38",
@@ -1799,7 +1830,8 @@
       "optionsLang": "uk",
       "why": "Yasaklamış — «заборонив», і Пинар знає це лише від інших.",
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e39",
@@ -1858,7 +1890,11 @@
         "Не чув. А він суворий?"
       ],
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Duydum. Çok neşeliymiş.",
+        "Duymadım. Sert miymiş?"
+      ]
     },
     {
       "id": "e44",
@@ -1869,7 +1905,11 @@
         "Ні. Але вчора на сходах я познайомився з одним чоловіком."
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Hayır. Ama sabah asansörde müdürü gördüm.",
+        "Hayır. Ama dün merdivende bir adamla tanıştım."
+      ]
     },
     {
       "id": "e45",
@@ -1941,6 +1981,9 @@
           ],
           "distractors": [
             "Є! Кажуть, у під’їзді помили вікна."
+          ],
+          "distractorsTr": [
+            "Var! Apartmanın camlarını silmişler."
           ]
         },
         "n3": {
@@ -1975,6 +2018,9 @@
           ],
           "distractors": [
             "Майстра ще ніхто не викликав."
+          ],
+          "distractorsTr": [
+            "Kimse usta çağırmamış."
           ]
         },
         "n6": {
@@ -1991,6 +2037,9 @@
           ],
           "distractors": [
             "Вода є, але тільки холодна."
+          ],
+          "distractorsTr": [
+            "Su var ama sadece soğuk."
           ]
         },
         "n7": {
@@ -2025,6 +2074,9 @@
           ],
           "distractors": [
             "Зателефонуй господареві квартири."
+          ],
+          "distractorsTr": [
+            "Ev sahibini ara."
           ]
         },
         "n10": {
@@ -2061,6 +2113,9 @@
           ],
           "distractors": [
             "Чуєш, Селін купила машину!"
+          ],
+          "distractorsTr": [
+            "Duydun mu? Selin araba almış!"
           ]
         },
         "n2": {
@@ -2095,6 +2150,9 @@
           ],
           "distractors": [
             "За колегу по роботі."
+          ],
+          "distractorsTr": [
+            "İş arkadaşıyla."
           ]
         },
         "n5": {
@@ -2111,6 +2169,9 @@
           ],
           "distractors": [
             "У школі. Кажуть, стала вчителькою!"
+          ],
+          "distractorsTr": [
+            "Bir okulda. Öğretmen olmuş!"
           ]
         },
         "n6": {
@@ -2136,6 +2197,9 @@
           ],
           "distractors": [
             "Не треба, вона вже їде сюди."
+          ],
+          "distractorsTr": [
+            "Gerek yok, buraya geliyormuş."
           ]
         },
         "n8": {
@@ -2190,6 +2254,9 @@
           ],
           "distractors": [
             "Нараду, кажуть, перенесли на завтра."
+          ],
+          "distractorsTr": [
+            "Toplantı yarına ertelenmiş."
           ]
         },
         "n3": {
@@ -2224,6 +2291,9 @@
           ],
           "distractors": [
             "Секретарка, кажуть, вас шукала."
+          ],
+          "distractorsTr": [
+            "Sekreter sizi aramış."
           ]
         },
         "n6": {
@@ -2253,6 +2323,9 @@
           ],
           "distractors": [
             "Приходьте завтра о дев’ятій."
+          ],
+          "distractorsTr": [
+            "Yarın dokuzda gelin."
           ]
         },
         "n8": {

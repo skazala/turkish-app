@@ -1182,7 +1182,8 @@
       ],
       "optionsLang": "uk",
       "why": "kapının yanında — «біля дверей».",
-      "unit": "u1"
+      "unit": "u1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1226,7 +1227,11 @@
         "Зараз вісімдесят дев’ятий.",
         "Зараз дев’яносто сьомий."
       ],
-      "unit": "u1"
+      "unit": "u1",
+      "optionsTr": [
+        "Sıra seksen dokuzda.",
+        "Sıra doksan yedide."
+      ]
     },
     {
       "id": "e6",
@@ -1236,7 +1241,11 @@
         "Добре. Вам на третій поверх.",
         "Добре. Вам у другий кабінет."
       ],
-      "unit": "u1"
+      "unit": "u1",
+      "optionsTr": [
+        "Tamam. Yeriniz üçüncü katta.",
+        "Tamam. İkinci odaya gidin."
+      ]
     },
     {
       "id": "e7",
@@ -1318,7 +1327,11 @@
         "Паспорт і бланк у вас із собою?",
         "Паспорт і фотографії у вас удома?"
       ],
-      "unit": "u2"
+      "unit": "u2",
+      "optionsTr": [
+        "Pasaportunuz ve formunuz yanınızda mı?",
+        "Pasaportunuz ve fotoğraflarınız evde mi?"
+      ]
     },
     {
       "id": "e15",
@@ -1328,7 +1341,11 @@
         "Ваше прізвище змінилося?",
         "Ви знаєте свою адресу?"
       ],
-      "unit": "u2"
+      "unit": "u2",
+      "optionsTr": [
+        "Soyadınız değişti mi?",
+        "Adresinizi biliyor musunuz?"
+      ]
     },
     {
       "id": "e16",
@@ -1362,7 +1379,8 @@
       ],
       "optionsLang": "uk",
       "why": "öğle — «полудень», öğleden önce — «до обіду».",
-      "unit": "u3"
+      "unit": "u3",
+      "context": true
     },
     {
       "id": "e20",
@@ -1410,7 +1428,11 @@
         "Ваш документ готовий.",
         "У вас один зайвий документ."
       ],
-      "unit": "u3"
+      "unit": "u3",
+      "optionsTr": [
+        "Belgeniz hazır.",
+        "Bir belgeniz fazla."
+      ]
     },
     {
       "id": "e24",
@@ -1420,7 +1442,11 @@
         "Ваш паспорт надто старий. Принесіть новий.",
         "Ваше фото дуже гарне. Принесіть ще одне."
       ],
-      "unit": "u3"
+      "unit": "u3",
+      "optionsTr": [
+        "Pasaportunuz çok eski. Yeni bir pasaport getirin.",
+        "Fotoğrafınız çok güzel. Bir tane daha getirin."
+      ]
     },
     {
       "id": "e25",
@@ -1454,7 +1480,8 @@
       ],
       "optionsLang": "uk",
       "why": "sayaç — «лічильник», fatura — «рахунок».",
-      "unit": "u4"
+      "unit": "u4",
+      "context": true
     },
     {
       "id": "e29",
@@ -1500,7 +1527,11 @@
         "Договір оренди у вас удома?",
         "Рахунок за газ у вас із собою?"
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Kira sözleşmeniz evde mi?",
+        "Gaz faturanız yanınızda mı?"
+      ]
     },
     {
       "id": "e33",
@@ -1510,7 +1541,11 @@
         "Чудово, бригада приїде сьогодні до обіду.",
         "Чудово, бригада приїде завтра після обіду."
       ],
-      "unit": "u4"
+      "unit": "u4",
+      "optionsTr": [
+        "Harika, ekip bugün öğleden önce gelecek.",
+        "Harika, ekip yarın öğleden sonra gelecek."
+      ]
     },
     {
       "id": "e34",
@@ -1547,7 +1582,8 @@
       ],
       "optionsLang": "uk",
       "why": "dışarıdan — «знадвору». Zile basmayın — «у дзвінок не дзвоніть».",
-      "unit": "u5"
+      "unit": "u5",
+      "context": true
     },
     {
       "id": "e38",
@@ -1591,7 +1627,11 @@
         "Бригада вже виїхала. Чекайте вдома.",
         "Бригада ще не виїхала. Чекайте надворі."
       ],
-      "unit": "u5"
+      "unit": "u5",
+      "optionsTr": [
+        "Ekibimiz yola çıktı. Evde bekleyin.",
+        "Ekibimiz daha yola çıkmadı. Dışarıda bekleyin."
+      ]
     },
     {
       "id": "e42",
@@ -1601,7 +1641,11 @@
         "Майстер може прийти завтра о п’ятій.",
         "Майстер прийшов сьогодні о п’ятій."
       ],
-      "unit": "u5"
+      "unit": "u5",
+      "optionsTr": [
+        "Usta yarın beşte gelebilir.",
+        "Usta bugün beşte geldi."
+      ]
     },
     {
       "id": "e43",
@@ -1664,6 +1708,9 @@
           ],
           "distractors": [
             "Де ваш паспорт?"
+          ],
+          "distractorsTr": [
+            "Pasaportunuz nerede?"
           ]
         },
         "n3": {
@@ -1680,6 +1727,9 @@
           ],
           "distractors": [
             "Ви вже спізнилися. Зачекайте тут."
+          ],
+          "distractorsTr": [
+            "Geç kaldınız. Burada bekleyin."
           ]
         },
         "n4": {
@@ -1714,6 +1764,9 @@
           ],
           "distractors": [
             "Добре. Візьміть номерок біля дверей."
+          ],
+          "distractorsTr": [
+            "Tamam. Kapının yanından numara alın."
           ]
         },
         "n7": {
@@ -1748,6 +1801,9 @@
           ],
           "distractors": [
             "На касі. Каса на другому поверсі."
+          ],
+          "distractorsTr": [
+            "Vezneden. Vezne ikinci katta."
           ]
         }
       }
@@ -1788,6 +1844,9 @@
           ],
           "distractors": [
             "Скільки вам років?"
+          ],
+          "distractorsTr": [
+            "Kaç yaşındasınız?"
           ]
         },
         "n3": {
@@ -1804,6 +1863,9 @@
           ],
           "distractors": [
             "Ви приїхали сьогодні?"
+          ],
+          "distractorsTr": [
+            "Bugün mü geldiniz?"
           ]
         },
         "n4": {
@@ -1851,6 +1913,9 @@
           ],
           "distractors": [
             "Чудово. Оплата на касі, будь ласка."
+          ],
+          "distractorsTr": [
+            "Çok güzel. Ödemeyi vezneye yapın, lütfen."
           ]
         },
         "n8": {
@@ -1867,6 +1932,9 @@
           ],
           "distractors": [
             "Не біда, бланк уже не потрібен."
+          ],
+          "distractorsTr": [
+            "Sorun değil, artık forma gerek yok."
           ]
         }
       }
@@ -1903,6 +1971,9 @@
           ],
           "distractors": [
             "Ваші документи вже готові. Забирайте."
+          ],
+          "distractorsTr": [
+            "Belgeleriniz hazır. Alabilirsiniz."
           ]
         },
         "n3": {
@@ -1937,6 +2008,9 @@
           ],
           "distractors": [
             "Немає підпису. Підпишіть, будь ласка, тут."
+          ],
+          "distractorsTr": [
+            "İmza yok. Lütfen burayı imzalayın."
           ]
         },
         "n6": {
@@ -1975,6 +2049,9 @@
           ],
           "distractors": [
             "Ні, завтра ми не працюємо."
+          ],
+          "distractorsTr": [
+            "Hayır, yarın çalışmıyoruz."
           ]
         },
         "n9": {
@@ -1991,6 +2068,9 @@
           ],
           "distractors": [
             "Так, але принесіть дві копії."
+          ],
+          "distractorsTr": [
+            "Evet, ama iki kopya getirin."
           ]
         },
         "n10": {
@@ -2007,6 +2087,9 @@
           ],
           "distractors": [
             "Заповніть удома, приходьте завтра."
+          ],
+          "distractorsTr": [
+            "Evde doldurun, yarın gelin."
           ]
         }
       }
@@ -2043,6 +2126,9 @@
           ],
           "distractors": [
             "Ви хочете закрити договір?"
+          ],
+          "distractorsTr": [
+            "Aboneliğinizi kapatmak mı istiyorsunuz?"
           ]
         },
         "n3": {
@@ -2072,6 +2158,9 @@
           ],
           "distractors": [
             "Ви живете там самі?"
+          ],
+          "distractorsTr": [
+            "Orada yalnız mı yaşıyorsunuz?"
           ]
         },
         "n6": {
@@ -2088,6 +2177,9 @@
           ],
           "distractors": [
             "Надішліть фото на нашу пошту."
+          ],
+          "distractorsTr": [
+            "Fotoğrafı e-postayla gönderin."
           ]
         },
         "n7": {
@@ -2126,6 +2218,9 @@
           ],
           "distractors": [
             "Запитайте, будь ласка, у сусідів."
+          ],
+          "distractorsTr": [
+            "Komşularınıza sorun, lütfen."
           ]
         },
         "n10": {
@@ -2142,6 +2237,9 @@
           ],
           "distractors": [
             "Бригада вже була у вас сьогодні."
+          ],
+          "distractorsTr": [
+            "Ekibimiz bugün size geldi."
           ]
         }
       }
@@ -2182,6 +2280,9 @@
           ],
           "distractors": [
             "Коли ви купили котел?"
+          ],
+          "distractorsTr": [
+            "Kombiyi ne zaman aldınız?"
           ]
         },
         "n3": {
@@ -2198,6 +2299,9 @@
           ],
           "distractors": [
             "Перевірте плиту й увімкніть світло."
+          ],
+          "distractorsTr": [
+            "Ocağı kontrol edin ve ışığı açın."
           ]
         },
         "n4": {
@@ -2241,6 +2345,9 @@
           ],
           "distractors": [
             "Майстер прийде наступного тижня."
+          ],
+          "distractorsTr": [
+            "Usta gelecek hafta gelecek."
           ]
         },
         "n8": {
@@ -2257,6 +2364,9 @@
           ],
           "distractors": [
             "Добре. Повертайтеся в дім і чекайте."
+          ],
+          "distractorsTr": [
+            "Tamam. Eve dönün ve bekleyin."
           ]
         }
       }

@@ -6,7 +6,7 @@ import { cardsOf } from './cards.js';
 import { buildQueue } from './srs.js';
 import { planLesson, begin, cardLimit, pickItems } from './plan.js';
 import { goals, isOpen, STORY_SECONDS, DIALOGUE_SECONDS } from './mastery.js';
-import { SECONDS, TALK, CHECKABLE, playable } from './exercises.js';
+import { SECONDS, TALK, checkable, playable } from './exercises.js';
 
 export const CHECK_SIZE = 5;
 export const CHECK_PASS = 4;
@@ -95,7 +95,7 @@ export async function createCardsOnly(profile) {
 // Перевірка на 5 запитань, якою закривають знайому тему.
 export async function createCheck(profile, packId) {
   const pack = await content.getPack(packId);
-  const pool = pack.exercises.filter((x) => CHECKABLE.includes(x.type) && playable(x)).map((x) => ({ ref: x.ref, est: 1 }));
+  const pool = pack.exercises.filter(checkable).map((x) => ({ ref: x.ref, est: 1 }));
   const items = pickItems(pool, 100).slice(0, CHECK_SIZE).map((x) => x.ref);
   return save(begin({ id: profile.id, profileId: profile.id, kind: 'check', pack: packId, sections: [{ type: 'exercises', items }], startedAt: Date.now(), stats: { right: 0, wrong: 0, cards: 0 } }));
 }

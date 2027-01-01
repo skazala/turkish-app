@@ -1442,7 +1442,8 @@
       "optionsLang": "uk",
       "why": "Кіт сидить на фото з таким виглядом, ніби він головний.",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1504,7 +1505,11 @@
         "А наш дідусь теж тут?"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Deden de orada mı?",
+        "Dedemiz de burada mı?"
+      ]
     },
     {
       "id": "e7",
@@ -1538,7 +1543,11 @@
         "Скільки років твоїй сестрі?"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Deden kaç yaşında?",
+        "Kız kardeşin kaç yaşında?"
+      ]
     },
     {
       "id": "e10",
@@ -1569,7 +1578,8 @@
       "optionsLang": "uk",
       "why": "Koltuğunda — «у його кріслі».",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e13",
@@ -1584,7 +1594,8 @@
       "optionsLang": "uk",
       "why": "Arıyor — «шукає».",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e14",
@@ -1656,7 +1667,11 @@
         "Ні, Мурат удома."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Evet, Murat’ın.",
+        "Hayır, Murat evde."
+      ]
     },
     {
       "id": "e20",
@@ -1667,7 +1682,11 @@
         "Айше шукає рукавички?"
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Bu gözlük Ayşe’nin mi?",
+        "Ayşe eldivenlerini mi arıyor?"
+      ]
     },
     {
       "id": "e21",
@@ -1722,7 +1741,8 @@
       "optionsLang": "uk",
       "why": "Велосипеда Джан не знайшов, зате описав хвіст Паші.",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1794,7 +1814,11 @@
         "У моєї тітки двоє дітей."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Dayımın iki kedisi var.",
+        "Teyzemin iki çocuğu var."
+      ]
     },
     {
       "id": "e32",
@@ -1805,7 +1829,11 @@
         "Біля дверей стоїть дідусева машина."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Dedemin bisikleti evde.",
+        "Kapının yanında dedemin arabası var."
+      ]
     },
     {
       "id": "e33",
@@ -1859,7 +1887,8 @@
       "optionsLang": "uk",
       "why": "Kedinin — «котові», onun değil — «не його».",
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e38",
@@ -1931,7 +1960,11 @@
         "Де татів чай?"
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Annemin kahvesi nerede?",
+        "Babamın çayı nerede?"
+      ]
     },
     {
       "id": "e44",
@@ -1942,7 +1975,11 @@
         "Бабусю, перед котом уже три тарілки!"
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Babaanne, Can’ın üç tabak çorbası var!",
+        "Babaanne, kedinin önünde üç tabak var!"
+      ]
     },
     {
       "id": "e45",
@@ -2011,6 +2048,9 @@
           ],
           "distractors": [
             "У тебе є діти?"
+          ],
+          "distractorsTr": [
+            "Çocuğun var mı?"
           ]
         },
         "n2": {
@@ -2049,6 +2089,9 @@
           ],
           "distractors": [
             "Як гарно! А скільки років сестрі?"
+          ],
+          "distractorsTr": [
+            "Ne güzel! Ablan kaç yaşında?"
           ]
         },
         "n5": {
@@ -2083,6 +2126,9 @@
           ],
           "distractors": [
             "А машина в тебе є?"
+          ],
+          "distractorsTr": [
+            "Peki, araban var mı?"
           ]
         },
         "n8": {
@@ -2112,6 +2158,9 @@
           ],
           "distractors": [
             "Як гарно! А в нас удома немає тварин."
+          ],
+          "distractorsTr": [
+            "Ne güzel! Bizim evde hayvan yok."
           ]
         }
       }
@@ -2139,6 +2188,9 @@
           ],
           "distractors": [
             "Перепрошую, це ваш столик?"
+          ],
+          "distractorsTr": [
+            "Affedersiniz, bu masa sizin mi?"
           ]
         },
         "n2": {
@@ -2181,6 +2233,9 @@
           ],
           "distractors": [
             "Прошу. А ваш ключ на столі."
+          ],
+          "distractorsTr": [
+            "Rica ederim. Anahtarınız masada."
           ]
         },
         "n5": {
@@ -2197,6 +2252,9 @@
           ],
           "distractors": [
             "А де ж тоді ваше?"
+          ],
+          "distractorsTr": [
+            "O zaman sizinki nerede?"
           ]
         },
         "n6": {
@@ -2240,6 +2298,9 @@
           ],
           "distractors": [
             "Гаразд, зачекайте тут."
+          ],
+          "distractorsTr": [
+            "Tamam, burada bekleyin."
           ]
         }
       }
@@ -2267,6 +2328,9 @@
           ],
           "distractors": [
             "Вітаю! А Еліф із тобою?"
+          ],
+          "distractorsTr": [
+            "Hoş geldin! Elif yanında mı?"
           ]
         },
         "n2": {
@@ -2301,6 +2365,9 @@
           ],
           "distractors": [
             "Чай на столі чи на кухні?"
+          ],
+          "distractorsTr": [
+            "Çay masada mı, mutfakta mı?"
           ]
         },
         "n5": {
@@ -2335,6 +2402,9 @@
           ],
           "distractors": [
             "Смачного! Це тарілка Еліф."
+          ],
+          "distractorsTr": [
+            "Afiyet olsun! Bu Elif’in tabağı."
           ]
         },
         "n8": {
@@ -2369,6 +2439,9 @@
           ],
           "distractors": [
             "У нас удома сьогодні тихо."
+          ],
+          "distractorsTr": [
+            "Bugün evimiz çok sessiz."
           ]
         }
       }

@@ -1418,7 +1418,8 @@
       "optionsLang": "uk",
       "why": "Pazar karşıda — «базар навпроти».",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1470,7 +1471,8 @@
       "optionsLang": "uk",
       "why": "Liman — «порт».",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e6",
@@ -1481,7 +1483,11 @@
         "Перепрошую, коли їде цей автобус?"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Affedersiniz, bu otobüs nereden geliyor?",
+        "Affedersiniz, bu otobüs ne zaman gidiyor?"
+      ]
     },
     {
       "id": "e7",
@@ -1523,7 +1529,11 @@
         "Ти купуєш мені подарунок."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Kendime bir hediye alıyorum.",
+        "Sen bana bir hediye alıyorsun."
+      ]
     },
     {
       "id": "e11",
@@ -1554,7 +1564,8 @@
       "optionsLang": "uk",
       "why": "Домашні тут лише помідори: peynir marketten.",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e14",
@@ -1629,7 +1640,11 @@
         "Автобус їде з Анкари."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Uçak Ankara’ya gidiyor.",
+        "Otobüs Ankara’dan geliyor."
+      ]
     },
     {
       "id": "e20",
@@ -1640,7 +1655,11 @@
         "У якому селі?"
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Hangi köye?",
+        "Hangi köyde?"
+      ]
     },
     {
       "id": "e21",
@@ -1689,7 +1708,8 @@
       "optionsLang": "uk",
       "why": "Paşa’ya yatak — «ліжко для Паші».",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1764,7 +1784,11 @@
         "Мені не подобається ні червона, ні синя."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Maviyi değil, kırmızıyı beğeniyorum.",
+        "Ne kırmızıyı ne maviyi beğeniyorum."
+      ]
     },
     {
       "id": "e32",
@@ -1775,7 +1799,11 @@
         "Завтра знижка. Віддам цю сумку за пів ціни."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Bugün indirim yok. Bu çanta pahalı.",
+        "Yarın indirim var. Bu çantayı yarı fiyatına vereceğim."
+      ]
     },
     {
       "id": "e33",
@@ -1841,7 +1869,8 @@
       "optionsLang": "uk",
       "why": "O benim babam — «він мій тато».",
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e39",
@@ -1929,7 +1958,11 @@
         "Лишенько! Сумка в таксі, воно їде в порт!"
       ],
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Eyvah! Çanta limanda, otobüs oraya gidiyor!",
+        "Eyvah! Çanta takside, limana gidiyor!"
+      ]
     },
     {
       "id": "e46",
@@ -1940,7 +1973,11 @@
         "Скільки хвилин від музею до парку?"
       ],
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Parktan müzeye kaç durak var?",
+        "Müzeden parka kaç dakika?"
+      ]
     },
     {
       "id": "e47",
@@ -2014,6 +2051,9 @@
           ],
           "distractors": [
             "Ні, він їде в гараж."
+          ],
+          "distractorsTr": [
+            "Hayır, garaja gidiyor."
           ]
         },
         "n3": {
@@ -2052,6 +2092,9 @@
           ],
           "distractors": [
             "Дві зупинки, але там затори."
+          ],
+          "distractorsTr": [
+            "İki durak, ama orada trafik var."
           ]
         },
         "n6": {
@@ -2068,6 +2111,9 @@
           ],
           "distractors": [
             "П’ятий. Він уже тут."
+          ],
+          "distractorsTr": [
+            "Beş numara. Şimdi burada."
           ]
         },
         "n7": {
@@ -2093,6 +2139,9 @@
           ],
           "distractors": [
             "Прошу. Ваша зупинка наступна."
+          ],
+          "distractorsTr": [
+            "Rica ederim. Sizin durağınız sonraki."
           ]
         }
       }
@@ -2120,6 +2169,9 @@
           ],
           "distractors": [
             "Вітаю! Ми вже зачиняємося."
+          ],
+          "distractorsTr": [
+            "Hoş geldiniz! Şimdi kapatıyoruz."
           ]
         },
         "n2": {
@@ -2149,6 +2201,9 @@
           ],
           "distractors": [
             "Є білий колір, є синій. Який вам показати?"
+          ],
+          "distractorsTr": [
+            "Beyazı var, mavisi var. Hangisini göstereyim?"
           ]
         },
         "n4": {
@@ -2183,6 +2238,9 @@
           ],
           "distractors": [
             "Сімсот лір. Оплата лише карткою."
+          ],
+          "distractorsTr": [
+            "Yedi yüz lira. Sadece kartla."
           ]
         },
         "n7": {
@@ -2221,6 +2279,9 @@
           ],
           "distractors": [
             "Для вас знайдеться інший колір."
+          ],
+          "distractorsTr": [
+            "Size başka bir renk var."
           ]
         },
         "n10": {
@@ -2237,6 +2298,9 @@
           ],
           "distractors": [
             "Пакета, на жаль, немає."
+          ],
+          "distractorsTr": [
+            "Maalesef poşet yok."
           ]
         }
       }
@@ -2264,6 +2328,9 @@
           ],
           "distractors": [
             "Прошу, де ваша валіза?"
+          ],
+          "distractorsTr": [
+            "Buyurun, valiziniz nerede?"
           ]
         },
         "n2": {
@@ -2293,6 +2360,9 @@
           ],
           "distractors": [
             "Цей готель зачинений."
+          ],
+          "distractorsTr": [
+            "Bu otel kapalı."
           ]
         },
         "n4": {
@@ -2309,6 +2379,9 @@
           ],
           "distractors": [
             "А звідки прилітає ваш літак?"
+          ],
+          "distractorsTr": [
+            "Uçağınız nereden geliyor?"
           ]
         },
         "n5": {
@@ -2361,6 +2434,9 @@
           ],
           "distractors": [
             "Гаразд. Чекаю на вас тут."
+          ],
+          "distractorsTr": [
+            "Tamam. Sizi burada bekliyorum."
           ]
         }
       }

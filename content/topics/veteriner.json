@@ -2386,7 +2386,11 @@
         "Є місце о п’ятій.",
         "О четвертій місць немає."
       ],
-      "unit": "v1"
+      "unit": "v1",
+      "optionsTr": [
+        "Saat beşte yer var.",
+        "Saat dörtte yer yok."
+      ]
     },
     {
       "id": "x4",
@@ -2396,7 +2400,11 @@
         "Сьогодні є місце о десятій.",
         "Завтра місць немає. Приходьте сьогодні."
       ],
-      "unit": "v1"
+      "unit": "v1",
+      "optionsTr": [
+        "Bugün saat onda yer var.",
+        "Yarın yer yok. Bugün gelin."
+      ]
     },
     {
       "id": "x5",
@@ -2453,7 +2461,11 @@
         "Вона кашляє?",
         "Вона багато спить?"
       ],
-      "unit": "v2"
+      "unit": "v2",
+      "optionsTr": [
+        "Öksürüyor mu?",
+        "Çok uyuyor mu?"
+      ]
     },
     {
       "id": "x11",
@@ -2463,7 +2475,11 @@
         "Температури немає. Не хвилюйтеся.",
         "У неї температура. Це серйозно."
       ],
-      "unit": "v2"
+      "unit": "v2",
+      "optionsTr": [
+        "Ateşi yok. Merak etmeyin.",
+        "Ateşi var. Bu ciddi."
+      ]
     },
     {
       "id": "x12",
@@ -2540,7 +2556,11 @@
         "Давайте ці ліки раз на два дні.",
         "Давайте ці ліки тричі на день."
       ],
-      "unit": "v3"
+      "unit": "v3",
+      "optionsTr": [
+        "Bu ilacı iki günde bir verin.",
+        "Bu ilacı günde üç kez verin."
+      ]
     },
     {
       "id": "x20",
@@ -2550,7 +2570,11 @@
         "Приходьте на контроль завтра.",
         "Приходьте на контроль через місяць."
       ],
-      "unit": "v3"
+      "unit": "v3",
+      "optionsTr": [
+        "Yarın kontrole gelin.",
+        "Bir ay sonra kontrole gelin."
+      ]
     },
     {
       "id": "x21",
@@ -2614,7 +2638,11 @@
         "Собака зараз із вами?",
         "У вас є запис на щеплення?"
       ],
-      "unit": "v4"
+      "unit": "v4",
+      "optionsTr": [
+        "Köpek şimdi yanınızda mı?",
+        "Aşı randevunuz var mı?"
+      ]
     },
     {
       "id": "x28",
@@ -2624,7 +2652,11 @@
         "Сьогодні погуляйте й викупайте.",
         "Сьогодні не годуйте й не купайте."
       ],
-      "unit": "v4"
+      "unit": "v4",
+      "optionsTr": [
+        "Bugün gezdirin ve yıkayın.",
+        "Bugün mama vermeyin, banyo yaptırmayın."
+      ]
     },
     {
       "id": "x29",
@@ -2795,7 +2827,11 @@
         "Учора вночі кіт тричі кашляв.",
         "Сьогодні вранці кіт блював двічі."
       ],
-      "unit": "v5"
+      "unit": "v5",
+      "optionsTr": [
+        "Dün gece üç kez öksürdü.",
+        "Bu sabah iki kez kustu."
+      ]
     },
     {
       "id": "e110",
@@ -2805,7 +2841,11 @@
         "П’є дуже мало води.",
         "Їсть дуже багато корму."
       ],
-      "unit": "v5"
+      "unit": "v5",
+      "optionsTr": [
+        "Çok az su içiyor.",
+        "Çok mama yiyor."
+      ]
     },
     {
       "id": "e111",
@@ -2815,7 +2855,11 @@
         "Блює і чухається.",
         "Кашляє і кульгає."
       ],
-      "unit": "v5"
+      "unit": "v5",
+      "optionsTr": [
+        "Kusuyor ve kaşınıyor.",
+        "Öksürüyor ve topallıyor."
+      ]
     },
     {
       "id": "e112",
@@ -2825,7 +2869,11 @@
         "Вухо болить.",
         "Лапа болить."
       ],
-      "unit": "v5"
+      "unit": "v5",
+      "optionsTr": [
+        "Kulağı ağrıyor.",
+        "Patisi ağrıyor."
+      ]
     },
     {
       "id": "e113",
@@ -2936,7 +2984,11 @@
         "У калі знайшли кров.",
         "Паразитів немає."
       ],
-      "unit": "v6"
+      "unit": "v6",
+      "optionsTr": [
+        "Dışkıda kan bulduk.",
+        "Parazit yok."
+      ]
     },
     {
       "id": "e124",
@@ -2946,7 +2998,11 @@
         "Зробімо УЗД.",
         "Зробімо аналіз крові."
       ],
-      "unit": "v6"
+      "unit": "v6",
+      "optionsTr": [
+        "Ultrason çekelim.",
+        "Kan testi yapalım."
+      ]
     },
     {
       "id": "e125",
@@ -2956,7 +3012,11 @@
         "Сьогодні після обіду. Зателефонуйте нам.",
         "Завтра вранці. Ми вам напишемо."
       ],
-      "unit": "v6"
+      "unit": "v6",
+      "optionsTr": [
+        "Bugün öğleden sonra. Bizi arayın.",
+        "Yarın sabah. Size yazarız."
+      ]
     },
     {
       "id": "e126",
@@ -3050,7 +3110,11 @@
         "За два-три дні приходьте на контроль.",
         "За тиждень він оклигає."
       ],
-      "unit": "v7"
+      "unit": "v7",
+      "optionsTr": [
+        "İki üç gün içinde kontrole gelin.",
+        "Bir hafta içinde kendine gelecek."
+      ]
     },
     {
       "id": "e136",
@@ -3060,7 +3124,11 @@
         "Сьогодні йому гірше.",
         "Сьогодні він удома."
       ],
-      "unit": "v7"
+      "unit": "v7",
+      "optionsTr": [
+        "Bugün daha kötü.",
+        "Bugün evde."
+      ]
     },
     {
       "id": "e137",
@@ -3070,7 +3138,11 @@
         "Зараз дам таблетки, а потім зроблю укол.",
         "Зараз зроблю аналіз, а потім дам краплі."
       ],
-      "unit": "v7"
+      "unit": "v7",
+      "optionsTr": [
+        "Şimdi hap vereceğim, sonra iğne yapacağım.",
+        "Şimdi tahlil yapacağım, sonra damla vereceğim."
+      ]
     },
     {
       "id": "e138",
@@ -3171,7 +3243,11 @@
         "Може трохи менше їсти, це нормально.",
         "Може трохи чхати, це нормально."
       ],
-      "unit": "v8"
+      "unit": "v8",
+      "optionsTr": [
+        "Biraz az yiyebilir, bu normal.",
+        "Biraz hapşırabilir, bu normal."
+      ]
     },
     {
       "id": "e148",
@@ -3181,7 +3257,11 @@
         "Зробимо щеплення перед операцією.",
         "Зробимо щеплення сьогодні ввечері."
       ],
-      "unit": "v8"
+      "unit": "v8",
+      "optionsTr": [
+        "Ameliyattan önce aşı yaparız.",
+        "Bu akşam aşı yaparız."
+      ]
     },
     {
       "id": "e149",
@@ -3191,7 +3271,11 @@
         "Спершу зробимо аналіз на паразитів.",
         "Спершу дамо ліки від температури й болю."
       ],
-      "unit": "v8"
+      "unit": "v8",
+      "optionsTr": [
+        "Önce parazit testi yapacağız.",
+        "Önce ateş ve ağrı için ilaç vereceğiz."
+      ]
     },
     {
       "id": "e150",
@@ -3282,7 +3366,11 @@
         "Постійно чухає вухо.",
         "Постійно знімає комір."
       ],
-      "unit": "v9"
+      "unit": "v9",
+      "optionsTr": [
+        "Kulağını sürekli kaşıyor.",
+        "Yakalığını sürekli çıkarıyor."
+      ]
     },
     {
       "id": "e159",
@@ -3292,7 +3380,11 @@
         "Операція буде завтра.",
         "Операція була довга."
       ],
-      "unit": "v9"
+      "unit": "v9",
+      "optionsTr": [
+        "Ameliyat yarın olacak.",
+        "Ameliyat uzun sürdü."
+      ]
     },
     {
       "id": "e160",
@@ -3302,7 +3394,11 @@
         "Можете забрати завтра. Ми знімемо комір.",
         "Можете забрати ввечері. Ми знімемо шви."
       ],
-      "unit": "v9"
+      "unit": "v9",
+      "optionsTr": [
+        "Yarın alabilirsiniz. Yakalığı çıkaracağız.",
+        "Akşam alabilirsiniz. Dikişleri alacağız."
+      ]
     },
     {
       "id": "e161",
@@ -3356,6 +3452,9 @@
           ],
           "distractors": [
             "Скільки років вашій тварині?"
+          ],
+          "distractorsTr": [
+            "Hayvanınız kaç yaşında?"
           ]
         },
         "n3": {
@@ -3394,6 +3493,9 @@
           ],
           "distractors": [
             "Сьогодні ми не працюємо."
+          ],
+          "distractorsTr": [
+            "Bugün çalışmıyoruz."
           ]
         },
         "n6": {
@@ -3410,6 +3512,9 @@
           ],
           "distractors": [
             "Лікаря сьогодні немає."
+          ],
+          "distractorsTr": [
+            "Bugün doktor yok."
           ]
         },
         "n7": {
@@ -3448,6 +3553,9 @@
           ],
           "distractors": [
             "Є місце в неділю вдень."
+          ],
+          "distractorsTr": [
+            "Pazar günü öğleden sonra yer var."
           ]
         },
         "n10": {
@@ -3464,6 +3572,9 @@
           ],
           "distractors": [
             "За автовокзалом."
+          ],
+          "distractorsTr": [
+            "Otogarın arkasında."
           ]
         },
         "n11": {
@@ -3500,6 +3611,9 @@
           ],
           "distractors": [
             "Як звати вашу тварину?"
+          ],
+          "distractorsTr": [
+            "Hayvanınızın adı ne?"
           ]
         },
         "n2": {
@@ -3533,6 +3647,9 @@
           ],
           "distractors": [
             "Скільки їй років?"
+          ],
+          "distractorsTr": [
+            "Kaç yaşında?"
           ]
         },
         "n4": {
@@ -3562,6 +3679,9 @@
           ],
           "distractors": [
             "Чи п’є воду?"
+          ],
+          "distractorsTr": [
+            "Su içiyor mu?"
           ]
         },
         "n6": {
@@ -3628,6 +3748,9 @@
           ],
           "distractors": [
             "Ліки сьогодні не потрібні."
+          ],
+          "distractorsTr": [
+            "Bugün ilaca gerek yok."
           ]
         },
         "n2": {
@@ -3666,6 +3789,9 @@
           ],
           "distractors": [
             "Давайте на ніч."
+          ],
+          "distractorsTr": [
+            "Gece yatmadan önce verin."
           ]
         },
         "n4": {
@@ -3682,6 +3808,9 @@
           ],
           "distractors": [
             "Два тижні, щодня."
+          ],
+          "distractorsTr": [
+            "İki hafta, her gün."
           ]
         },
         "n5": {
@@ -3720,6 +3849,9 @@
           ],
           "distractors": [
             "Спробуйте завтра."
+          ],
+          "distractorsTr": [
+            "Yarın deneyin."
           ]
         },
         "n7": {
@@ -3736,6 +3868,9 @@
           ],
           "distractors": [
             "Приходьте завтра вранці."
+          ],
+          "distractorsTr": [
+            "Yarın sabah gelin."
           ]
         },
         "n8": {
@@ -3785,6 +3920,9 @@
           ],
           "distractors": [
             "Скільки років тварині?"
+          ],
+          "distractorsTr": [
+            "Hayvanınız kaç yaşında?"
           ]
         },
         "n3": {
@@ -3827,6 +3965,9 @@
           ],
           "distractors": [
             "Сьогодні вакцини немає."
+          ],
+          "distractorsTr": [
+            "Bugün aşı kalmadı."
           ]
         },
         "n6": {
@@ -3843,6 +3984,9 @@
           ],
           "distractors": [
             "Без паспорта не можна."
+          ],
+          "distractorsTr": [
+            "Karnesiz olmaz."
           ]
         },
         "n7": {
@@ -3877,6 +4021,9 @@
           ],
           "distractors": [
             "Сьогодні безкоштовно."
+          ],
+          "distractorsTr": [
+            "Bugün ücretsiz."
           ]
         },
         "n10": {
@@ -3913,6 +4060,9 @@
           ],
           "distractors": [
             "Добрий день. У вас є запис?"
+          ],
+          "distractorsTr": [
+            "İyi günler. Randevunuz var mı?"
           ]
         },
         "n2": {
@@ -3942,6 +4092,9 @@
           ],
           "distractors": [
             "Скільки йому років?"
+          ],
+          "distractorsTr": [
+            "Kaç yaşında?"
           ]
         },
         "n3b": {
@@ -3958,6 +4111,9 @@
           ],
           "distractors": [
             "Де він спить?"
+          ],
+          "distractorsTr": [
+            "Nerede uyuyor?"
           ]
         },
         "n4": {
@@ -4013,6 +4169,9 @@
           ],
           "distractors": [
             "Чи п’є він воду?"
+          ],
+          "distractorsTr": [
+            "Su içiyor mu?"
           ]
         },
         "n8": {
@@ -4055,6 +4214,9 @@
           ],
           "distractors": [
             "Приходьте завтра вранці."
+          ],
+          "distractorsTr": [
+            "Yarın sabah gelin."
           ]
         },
         "n11": {
@@ -4100,6 +4262,9 @@
           ],
           "distractors": [
             "Так, зробимо рентген."
+          ],
+          "distractorsTr": [
+            "Evet, röntgen çekeceğiz."
           ]
         },
         "n3": {
@@ -4142,6 +4307,9 @@
           ],
           "distractors": [
             "Через тиждень. Приходьте вранці."
+          ],
+          "distractorsTr": [
+            "Bir hafta sonra. Sabah gelin."
           ]
         },
         "n6": {
@@ -4158,6 +4326,9 @@
           ],
           "distractors": [
             "Сьогодні безкоштовно."
+          ],
+          "distractorsTr": [
+            "Bugün ücretsiz."
           ]
         },
         "n7": {
@@ -4174,6 +4345,9 @@
           ],
           "distractors": [
             "Ні, сьогодні закінчимо."
+          ],
+          "distractorsTr": [
+            "Hayır, bugün bitireceğiz."
           ]
         },
         "n7b": {
@@ -4190,6 +4364,9 @@
           ],
           "distractors": [
             "Зробімо операцію."
+          ],
+          "distractorsTr": [
+            "Ameliyat yapalım."
           ]
         },
         "n8": {
@@ -4237,6 +4414,9 @@
           ],
           "distractors": [
             "Так, приходьте завтра."
+          ],
+          "distractorsTr": [
+            "Evet, yarın gelin."
           ]
         },
         "n11": {
@@ -4286,6 +4466,9 @@
           ],
           "distractors": [
             "Ні, вистачить одного уколу."
+          ],
+          "distractorsTr": [
+            "Hayır, bir iğne yeter."
           ]
         },
         "n2b": {
@@ -4302,6 +4485,9 @@
           ],
           "distractors": [
             "Пів року."
+          ],
+          "distractorsTr": [
+            "Altı ay."
           ]
         },
         "n3": {
@@ -4331,6 +4517,9 @@
           ],
           "distractors": [
             "Ні, у клініці немає місця."
+          ],
+          "distractorsTr": [
+            "Hayır, klinikte yer yok."
           ]
         },
         "n5": {
@@ -4347,6 +4536,9 @@
           ],
           "distractors": [
             "Так, буде пронос."
+          ],
+          "distractorsTr": [
+            "Evet, ishal olacak."
           ]
         },
         "n6": {
@@ -4385,6 +4577,9 @@
           ],
           "distractors": [
             "Сьогодні зовсім не годуйте."
+          ],
+          "distractorsTr": [
+            "Bugün hiç mama vermeyin."
           ]
         },
         "n9": {
@@ -4401,6 +4596,9 @@
           ],
           "distractors": [
             "Розчиніть у молоці."
+          ],
+          "distractorsTr": [
+            "Sütte eritin."
           ]
         },
         "n10": {
@@ -4417,6 +4615,9 @@
           ],
           "distractors": [
             "Приходьте до сьомої."
+          ],
+          "distractorsTr": [
+            "Yediden önce gelin."
           ]
         },
         "n11": {
@@ -4462,6 +4663,9 @@
           ],
           "distractors": [
             "Як його звати?"
+          ],
+          "distractorsTr": [
+            "Adı ne?"
           ]
         },
         "n3": {
@@ -4504,6 +4708,9 @@
           ],
           "distractors": [
             "Ще зарано, зателефонуйте за рік."
+          ],
+          "distractorsTr": [
+            "Daha çok erken, bir yıl sonra arayın."
           ]
         },
         "n6": {
@@ -4520,6 +4727,9 @@
           ],
           "distractors": [
             "Це не страшно, зробимо щеплення сьогодні."
+          ],
+          "distractorsTr": [
+            "Önemli değil, aşıyı bugün yaparız."
           ]
         },
         "n7": {
@@ -4576,6 +4786,9 @@
           ],
           "distractors": [
             "Ні, однієї досить."
+          ],
+          "distractorsTr": [
+            "Hayır, bir aşı yeter."
           ]
         },
         "n9": {
@@ -4592,6 +4805,9 @@
           ],
           "distractors": [
             "Є місце о восьмій ранку."
+          ],
+          "distractorsTr": [
+            "Sabah sekizde yer var."
           ]
         },
         "n10": {
@@ -4608,6 +4824,9 @@
           ],
           "distractors": [
             "Через пів року."
+          ],
+          "distractorsTr": [
+            "Altı ay sonra."
           ]
         },
         "n12": {
@@ -4624,6 +4843,9 @@
           ],
           "distractors": [
             "Так, увечері після шостої."
+          ],
+          "distractorsTr": [
+            "Evet, akşam altıdan sonra."
           ]
         },
         "n11": {
@@ -4669,6 +4891,9 @@
           ],
           "distractors": [
             "Операція почнеться ввечері."
+          ],
+          "distractorsTr": [
+            "Ameliyat akşam başlayacak."
           ]
         },
         "n3": {
@@ -4698,6 +4923,9 @@
           ],
           "distractors": [
             "Через тиждень, після контролю."
+          ],
+          "distractorsTr": [
+            "Bir hafta sonra, kontrolden sonra."
           ]
         },
         "n5": {
@@ -4714,6 +4942,9 @@
           ],
           "distractors": [
             "Ні, купіть в аптеці."
+          ],
+          "distractorsTr": [
+            "Hayır, eczaneden alın."
           ]
         },
         "n6": {
@@ -4739,6 +4970,9 @@
           ],
           "distractors": [
             "Завтра вранці."
+          ],
+          "distractorsTr": [
+            "Yarın sabah."
           ]
         },
         "n8": {

@@ -1380,7 +1380,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1432,7 +1433,11 @@
         "Співає, а потім читає газету."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Dans eder, sonra haberleri izler.",
+        "Şarkı söyler, sonra gazete okur."
+      ]
     },
     {
       "id": "e6",
@@ -1505,7 +1510,11 @@
         "Що ти зазвичай їси на обід?"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Öğlen genelde ne zaman yersin?",
+        "Öğlen genelde ne yersin?"
+      ]
     },
     {
       "id": "e12",
@@ -1536,7 +1545,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e15",
@@ -1598,7 +1608,11 @@
         "Я не їм ні м’яса, ні риби."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Balık yemem, et yerim.",
+        "Ne et yerim ne balık."
+      ]
     },
     {
       "id": "e20",
@@ -1658,7 +1672,11 @@
         "Уранці я не їм нічого з тіста."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Akşamları hiçbir şey içmem.",
+        "Sabahları hamur işi yemem."
+      ]
     },
     {
       "id": "e25",
@@ -1689,7 +1707,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e28",
@@ -1736,7 +1755,11 @@
         "Засунете ще й валізу, будь ласка?"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Pencereyi de açar mısınız, lütfen?",
+        "Valizi de çeker misiniz, lütfen?"
+      ]
     },
     {
       "id": "e32",
@@ -1812,7 +1835,11 @@
         "Нальєте чаю?"
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Kahve içiyor musunuz?",
+        "Çay koyar mısınız?"
+      ]
     },
     {
       "id": "e38",
@@ -1841,7 +1868,8 @@
         "Новий офіціант"
       ],
       "optionsLang": "uk",
-      "unit": "u4"
+      "unit": "u4",
+      "context": true
     },
     {
       "id": "e41",
@@ -1916,7 +1944,11 @@
         "Нурі-бей приходить щодня о дев’ятій."
       ],
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Nuri Bey her hafta saat onda gelir.",
+        "Nuri Bey her gün saat dokuzda gelir."
+      ]
     },
     {
       "id": "e47",
@@ -1927,7 +1959,11 @@
         "Це близнюк не п’є. А я Нурі!"
       ],
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Nuri içer. Ben onun komşusuyum!",
+        "İkizim içmez. Ben Nuri’yim!"
+      ]
     },
     {
       "id": "e48",
@@ -1995,6 +2031,9 @@
           ],
           "distractors": [
             "Що ти робиш сьогодні ввечері?"
+          ],
+          "distractorsTr": [
+            "Bu akşam ne yapıyorsun?"
           ]
         },
         "n2": {
@@ -2033,6 +2072,9 @@
           ],
           "distractors": [
             "Справді? А де ти його купуєш?"
+          ],
+          "distractorsTr": [
+            "Gerçekten mi? Onu nereden alırsın?"
           ]
         },
         "n7": {
@@ -2049,6 +2091,9 @@
           ],
           "distractors": [
             "Як гарно! А ти вмієш плавати?"
+          ],
+          "distractorsTr": [
+            "Ne güzel! Yüzme biliyor musun?"
           ]
         },
         "n8": {
@@ -2112,6 +2157,9 @@
           ],
           "distractors": [
             "Добрий вечір! Ви вже від’їжджаєте?"
+          ],
+          "distractorsTr": [
+            "İyi akşamlar! Ayrılıyor musunuz?"
           ]
         },
         "n2": {
@@ -2141,6 +2189,9 @@
           ],
           "distractors": [
             "Майстер уже у вашій кімнаті."
+          ],
+          "distractorsTr": [
+            "Usta şu an odanızda."
           ]
         },
         "n4": {
@@ -2175,6 +2226,9 @@
           ],
           "distractors": [
             "Добре. Майстер прийде завтра вранці."
+          ],
+          "distractorsTr": [
+            "Tamam. Usta yarın sabah gelecek."
           ]
         },
         "n9": {
@@ -2200,6 +2254,9 @@
           ],
           "distractors": [
             "На жаль, вільних кімнат немає."
+          ],
+          "distractorsTr": [
+            "Maalesef boş oda yok."
           ]
         },
         "n10": {
@@ -2236,6 +2293,9 @@
           ],
           "distractors": [
             "Вітаю! Допоможеш мені на кухні?"
+          ],
+          "distractorsTr": [
+            "Hoş geldin! Mutfakta bana yardım eder misin?"
           ]
         },
         "n2": {
@@ -2274,6 +2334,9 @@
           ],
           "distractors": [
             "Тоді налити тобі води?"
+          ],
+          "distractorsTr": [
+            "O zaman su koyayım mı?"
           ]
         },
         "n5": {
@@ -2290,6 +2353,9 @@
           ],
           "distractors": [
             "Велику чашку чи малу?"
+          ],
+          "distractorsTr": [
+            "Büyük fincan mı, küçük fincan mı?"
           ]
         },
         "n6": {
@@ -2306,6 +2372,9 @@
           ],
           "distractors": [
             "Тоді зробити тобі салат?"
+          ],
+          "distractorsTr": [
+            "O zaman salata yapayım mı?"
           ]
         },
         "n7": {

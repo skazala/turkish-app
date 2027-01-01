@@ -263,6 +263,27 @@ test('урок теми бере матеріал лише з неї, урок �
   assert.deepEqual(pick(null), refs);
 });
 
+test('календар: час із записів, давні дні з карток і вправ, дні поспіль', async () => {
+  const { activeDays, streak } = await import('../js/activity.js');
+  const at = (m, d) => +new Date(2026, m, d, 12);
+  const days = activeDays({ unit: {}, dlg: {}, story: {}, ex: { a: { ref: 'a', at: at(11, 28) } }, day: { '2026-12-30': { ref: '2026-12-30', lessons: 2, ms: 21 * 60000 } } },
+    [...Array(80).fill({ at: at(11, 29) }), { at: at(11, 30) }, { at: at(11, 20) }]);
+  assert.deepEqual(days, { '2026-12-28': { lessons: 0, minutes: 0, level: 1 }, '2026-12-29': { lessons: 0, minutes: 0, level: 2 }, '2026-12-30': { lessons: 2, minutes: 21, level: 3 }, '2026-12-20': { lessons: 0, minutes: 0, level: 1 } });
+  assert.equal(streak(days, new Date(2026, 11, 30, 23)), 3);
+  assert.equal(streak(days, new Date(2026, 11, 31, 9)), 3, 'сьогодні ще попереду');
+  assert.equal(streak(days, new Date(2027, 0, 1)), 0);
+});
+
+test('у перевірці теми немає запитань за сюжетом, а запитань вистачає', async () => {
+  const { checkable } = await import('../js/exercises.js');
+  const index = read('index.json');
+  for (const e of [...index.blocks, ...index.topics].filter((x) => x.file)) {
+    const ok = read(e.file).exercises.filter((x) => x.type !== 'listen' && checkable(x));
+    assert.ok(ok.length >= 15, `${e.id}: ${ok.length}`);
+    assert.ok(ok.every((x) => !x.context));
+  }
+});
+
 test('перший довгий урок теми бере другу частину, коли вправ обмаль', () => {
   const units = ['u0', 'u1', 'u2'].map((ref) => ({ ref, minutes: 3 }));
   const few = units.flatMap((u) => Array.from({ length: 8 }, (_, i) => ({ ref: `${u.ref}/${i}`, unit: u.ref, est: 25 })));

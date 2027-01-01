@@ -17,7 +17,7 @@ const shots = process.argv[4];
 const index = JSON.parse(readFileSync(join(import.meta.dirname, '../content/index.json'), 'utf8'));
 const rest = [...index.blocks, ...index.topics].filter((e) => e.file && !['a2-1', 'veteriner'].includes(e.id)).map((e) => e.id);
 const REST = Array.from({ length: Math.ceil(rest.length / 3) }, (_, i) => rest.slice(i * 3, i * 3 + 3));
-const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look', 'scope', ...REST.map((_, i) => `rest${i + 1}`)];
+const PARTS = ['lesson', 'cards', 'profiles', 'backup', 'offline', 'quiet', 'texts', 'vet', 'look', 'scope', 'follow', 'variants', 'days', ...REST.map((_, i) => `rest${i + 1}`)];
 if (part === 'all') {
   // Не більше дев'яти браузерів одночасно, щоб не перевантажувати комп'ютер.
   const codes = [], queue = [...PARTS];
@@ -193,7 +193,124 @@ async function walkPack(page, id) {
   await shot(page, `27-${id}-goals`);
 }
 
+// Найнижча потрібна кнопка видна повністю, коли прокручування закінчилося.
+const inView = async (page, sel, what) => {
+  const ok = await page.waitForFunction((sel) => { const el = [...document.querySelectorAll(sel)].at(-1); if (!el) return false; const r = el.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }, sel, { timeout: 2500 }).then(() => true, () => false);
+  assert.ok(ok, `${what}: кнопку не видно без прокручування`);
+};
 const RUN = {
+  async follow() {
+  for (const [size, viewport] of Object.entries({ планшет: { width: 1000, height: 750 }, телефон: { width: 390, height: 844 }, малий: { width: 360, height: 640 } })) {
+    step(`розмова й історія самі прокручуються: ${size}`);
+    const { c, page } = await context({ viewport });
+    await page.goto(URL0);
+    await page.waitForSelector('#name');
+    await newProfile(page, 'Перший');
+    for (const [list, sel] of [['dialogues', '.dlg-stage'], ['stories', '.story']]) {
+      const pack = JSON.parse(readFileSync(join(site, 'content/topics/veteriner.json'), 'utf8'));
+      await nav(page, 'pack/veteriner');
+      await click(page, pack[list].at(-1).title);
+      await page.waitForSelector(sel);
+      if (list === 'stories') {
+        await page.locator('.sent').last().click();
+        await inView(page, '.story-text .phrase .phrase-tools', 'переклад речення');
+        await click(page, 'До запитань');
+      }
+      for (let i = 0; i < 60 && !(await page.locator('.finish').count()); i++) {
+        const log = await page.locator('.dlg-line').count();
+        const option = page.locator(`${sel} .option[data-ok]:enabled, .dlg-stage .option-row .option`).first();
+        const primary = page.locator(`${sel} .btn.primary`).filter({ hasNotText: 'Слухати' });
+        if (await primary.count()) {
+          if (log || list === 'stories') await inView(page, `${sel} .btn.primary`, `${size}, крок ${i}`);
+          if (size === 'планшет' && (await page.locator('.verdict').count())) await shot(page, '30-dialogue-end');
+          await primary.last().click();
+        } else await option.click();
+        await page.waitForTimeout(40);
+        const more = page.locator('.dlg-stage .variants > .btn');
+        if (size !== 'телефон' && (await more.count())) {
+          await more.click();
+          assert.equal(await page.locator('.dlg-stage .variants .phrase').count(), 2);
+          await page.evaluate(() => { window.spoken = []; });
+          await page.locator('.dlg-stage .variants [aria-label="Слухати"]').last().click();
+          assert.ok((await page.evaluate(() => window.spoken.at(-1).text)).length > 3);
+        }
+      }
+      assert.ok(await page.locator('.finish').count(), 'дійшли до кінця');
+    }
+    await c.close();
+  }
+  },
+  async variants() {
+  const { page } = await context({ viewport: { width: 1000, height: 750 } });
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('після вправи на слух можна почути й інші варіанти');
+  await page.evaluate(async () => {
+    const S = await import('./js/session.js');
+    const { state } = await import('./js/state.js');
+    await S.createPractice(state.profile, ['veteriner/x20'], 'Проба');
+    location.hash = '#/lesson';
+  });
+  await page.locator('.option[data-ok]').click();
+  await click(page, 'Почути інші варіанти');
+  assert.deepEqual(await page.locator('.variants .phrase-tr').allTextContents(), ['Yarın kontrole gelin.', 'Bir ay sonra kontrole gelin.']);
+  await inView(page, '.verdict > .btn.primary', 'після варіантів');
+  await shot(page, '35-variants');
+  await page.locator('.variants [aria-label="Слухати"]').last().click();
+  assert.equal(await page.evaluate(() => window.spoken.at(-1).text), 'Bir ay sonra kontrole gelin.');
+  await page.locator('.variants [aria-label="Додати в картки"]').first().click();
+  await page.waitForTimeout(150);
+  const cards = (await dbAll(page, 'cards')).filter((x) => x.src === 'veteriner/x20~0');
+  assert.deepEqual(cards.map((x) => x.snap.tr), ['Yarın kontrole gelin.', 'Yarın kontrole gelin.']);
+  await nav(page, 'cards');
+  assert.match(await page.locator('.screen').innerText(), /Yarın kontrole gelin/);
+  await shot(page, '36-variant-card');
+  await nav(page, 'home');
+  await click(page, 'Лише картки');
+  await click(page, 'Почати новий', 'dialog[open]');
+  await page.waitForSelector('.flash');
+  assert.match(await page.locator('.flash').innerText(), /Yarın kontrole gelin/);
+  },
+  async days() {
+  const { page } = await context();
+  await page.goto(URL0);
+  await page.waitForSelector('#name');
+  await newProfile(page, 'Перший');
+  step('календар занять');
+  assert.match(await page.locator('.week').innerText(), /ще не було/);
+  await nav(page, 'pack/a2-1');
+  await click(page, 'Уже знаю');
+  await page.waitForSelector('.exercise');
+  const asked = (await dbAll(page, 'sessions')).find((x) => x.kind === 'check').sections[0].items;
+  const story = JSON.parse(readFileSync(join(site, 'content/blocks/a2-1.json'), 'utf8')).exercises.filter((x) => x.context).map((x) => `a2-1/${x.id}`);
+  assert.ok(asked.length === 5 && asked.every((x) => !story.includes(x)));
+  await play(page);
+  await nav(page, 'home');
+  assert.match(await page.locator('.week').innerText(), /1 день/);
+  await page.locator('.week').scrollIntoViewIfNeeded();
+  await shot(page, '31-home-week');
+  // Минулі дні: як у людини, що займається кілька місяців.
+  await page.evaluate(async () => {
+    const { progressRow } = await import('./js/profiles.js');
+    const { dayKey } = await import('./js/daily.js');
+    const { state } = await import('./js/state.js');
+    const db = await import('./js/db.js');
+    for (let i = 1; i < 120; i++) if (i < 5 || i % 7 < 4) { const d = new Date(); d.setDate(d.getDate() - i); await db.put('progress', progressRow(state.profile.id, 'day', dayKey(d), { lessons: 1 + (i % 2), ms: (5 + (i * 7) % 33) * 60000 })); }
+  });
+  await nav(page, 'activity');
+  await page.waitForSelector('.year');
+  assert.match(await page.locator('.stats').innerText(), /5 днів/);
+  await page.waitForTimeout(200);
+  assert.ok(await page.evaluate(() => { const g = document.querySelector('.year').getBoundingClientRect(), c = document.querySelector('.cell.now').getBoundingClientRect(); return c.right <= g.right + 1; }), 'сьогодні видно одразу');
+  await page.locator('.cell.l2').last().click();
+  assert.match(await page.locator('.day-about').innerText(), /занят.*хв/);
+  await shot(page, '32-activity');
+  await page.evaluate(() => window.appTheme.set('dark'));
+  await shot(page, '33-activity-dark');
+  await page.setViewportSize({ width: 1000, height: 750 });
+  await shot(page, '34-activity-tablet');
+  },
   async scope() {
   const { page } = await context();
   await page.goto(URL0);

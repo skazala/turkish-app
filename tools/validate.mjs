@@ -68,14 +68,18 @@ function checkPack(p, bad) {
     for (const k of TYPES) if (!kinds.includes(k)) bad(`${u.id}: немає вправи ${k}`);
     if (kinds.length < 8) bad(`${u.id}: вправ менше восьми`);
   }
+  const translated = (id, uk, tr) => { if (tr?.length !== uk?.length || tr.some((x) => !x || /[а-яіїєґ]/i.test(x))) bad(`${id}: неправильні варіанти без турецького тексту`); };
   for (const x of p.exercises ?? []) {
     own(x.id);
     if (x.type === 'order' && (p.phrases[x.phrase]?.tr.split(/\s+/).length ?? 0) < 3) bad(`${x.id}: закоротке речення для order`);
     if (x.type === 'choice' && !x.q) bad(`${x.id}: немає запитання`);
+    // Українські варіанти без турецького тексту в запитанні: відповідь можна знати лише з історії.
+    if (x.type === 'choice' && x.optionsLang === 'uk' && !x.context && !/«[^»]*[a-zçğıöşü]{2}[^»]*»/i.test(x.q)) bad(`${x.id}: запитання за сюжетом потребує "context": true`);
     if (!TYPES.includes(x.type)) bad(`${x.id}: невідомий тип ${x.type}`);
     if (!units.has(x.unit)) bad(`${x.id}: немає частини ${x.unit}`);
     if (x.rule && !rules.has(x.rule)) bad(`${x.id}: немає правила ${x.rule}`);
     if (x.type !== 'choice' || x.phrase) phrase(x.phrase, x.id);
+    if (x.type === 'listen') translated(x.id, x.options, x.optionsTr);
     if (['choice', 'gap', 'listen'].includes(x.type)) {
       if (!(x.options?.length >= 2)) bad(`${x.id}: замало варіантів`);
       const p0 = p.phrases[x.phrase];
@@ -92,6 +96,7 @@ function checkPack(p, bad) {
       seen.add(n);
       const node = d.nodes[n];
       if (!node) return bad(`${d.id}: немає вузла ${n}`);
+      if (node.distractors) translated(`${d.id}/${n}`, node.distractors, node.distractorsTr);
       const list = node.who === 'me' ? node.options : node.variants;
       if (!list?.length) return bad(`${d.id}/${n}: порожній вузол`);
       if (node.who === 'them' && list.length < 2) bad(`${d.id}/${n}: співрозмовнику треба щонайменше 2 відповіді`);

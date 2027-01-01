@@ -1,5 +1,5 @@
 import { t } from '../i18n.js';
-import { h, btn, iconButton, replace, tr, ask, badge } from '../ui.js';
+import { h, btn, iconButton, replace, tr, ask, badge, follow } from '../ui.js';
 import * as S from '../session.js';
 import * as db from '../db.js';
 import { lookup, packOf, getPacks } from '../content.js';
@@ -10,6 +10,7 @@ import { renderExercise, gapLine, listenButtons } from '../exercises.js';
 import { renderDialogue } from '../dialogue.js';
 import { renderStory } from '../story.js';
 import { goals } from '../mastery.js';
+import { record } from '../activity.js';
 import { phraseRow, wordRow, colored, autoplay, playButtons, unreviewed } from '../parts.js';
 import { progressRow, loadProgress } from '../profiles.js';
 import { state } from '../state.js';
@@ -140,6 +141,7 @@ export default async function lesson() {
       replace(prompt, h('p.do', t('Чи легко було згадати?')), h('p.note', t('Від цього залежить, коли картка повернеться. Якщо не вийшло, натисни «Знову».')));
       replace(foot, h('div.rates', [[Rating.Again, t('Знову'), 'again'], [Rating.Hard, t('Важко'), 'hard'], [Rating.Good, t('Добре'), 'good'], [Rating.Easy, t('Легко'), 'easy']]
         .map(([r, name, cls]) => h(`button.rate.${cls}`, { type: 'button', onclick: (e) => grade(r, e) }, h('b', name), h('small', formatInterval(gaps[r]))))));
+      follow(answer);
     }
 
     let graded = false;
@@ -214,6 +216,7 @@ export default async function lesson() {
 
   async function finish() {
     root.querySelector('.lesson-top').hidden = true;
+    await record(pid, s);
     await S.drop(pid);
     const mastered = await newlyMastered();
     const { right, wrong, cards } = s.stats;

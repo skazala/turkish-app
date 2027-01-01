@@ -1344,7 +1344,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1444,7 +1445,11 @@
         "Чудово! А що їдять діти?"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Harika! Çocuklar nerede?",
+        "Harika! Çocuklar ne yiyor?"
+      ]
     },
     {
       "id": "e10",
@@ -1455,7 +1460,11 @@
         "Читаю повідомлення."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Kitap yazıyorum.",
+        "Mesaj okuyorum."
+      ]
     },
     {
       "id": "e11",
@@ -1486,7 +1495,8 @@
       "optionsLang": "uk",
       "why": "Çünkü — «бо»: sen mesaj yazıyorsun.",
       "unit": "u2",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e14",
@@ -1586,7 +1596,11 @@
         "Не знаю. Він турецькою, я не дивлюся!"
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Biliyorum. Film Fransızca, anlıyorum!",
+        "Bilmiyorum. Film Türkçe, izlemiyorum!"
+      ]
     },
     {
       "id": "e22",
@@ -1597,7 +1611,11 @@
         "Ні, завтра не прийду."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Evet, yarın çalışıyorum.",
+        "Hayır, yarın gelmiyorum."
+      ]
     },
     {
       "id": "e23",
@@ -1628,7 +1646,8 @@
       "optionsLang": "uk",
       "why": "Çalışmıyor про річ означає «не працює».",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1723,7 +1742,11 @@
         "Відходить о пів на четверту."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Saat dörtte kalkıyor.",
+        "Üç buçukta kalkıyor."
+      ]
     },
     {
       "id": "e34",
@@ -1734,7 +1757,11 @@
         "Автобус відходить о пів на п’яту."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Otobüs beşte kalkıyor.",
+        "Otobüs dört buçukta kalkıyor."
+      ]
     },
     {
       "id": "e35",
@@ -1764,7 +1791,8 @@
       ],
       "optionsLang": "uk",
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e38",
@@ -1854,7 +1882,11 @@
         "Я сплю. А ти чому не спиш?"
       ],
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Ben uyumuyorum. Sen de uyumuyorsun!",
+        "Ben uyuyorum. Sen neden uyumuyorsun?"
+      ]
     },
     {
       "id": "e46",
@@ -1865,7 +1897,11 @@
         "Встаю об одинадцятій."
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Saat onda yatıyorum.",
+        "Saat on birde kalkıyorum."
+      ]
     },
     {
       "id": "e47",
@@ -1908,6 +1944,9 @@
           ],
           "distractors": [
             "Привіт! Ти де?"
+          ],
+          "distractorsTr": [
+            "Selam! Neredesin?"
           ]
         },
         "n2": {
@@ -1950,6 +1989,9 @@
           ],
           "distractors": [
             "А я працюю. Ти теж не спиш?"
+          ],
+          "distractorsTr": [
+            "Ben çalışıyorum. Sen de mi uyumuyorsun?"
           ]
         },
         "n5": {
@@ -1992,6 +2034,9 @@
           ],
           "distractors": [
             "Зрозуміло. Завтра неділя?"
+          ],
+          "distractorsTr": [
+            "Anladım. Yarın pazar mı?"
           ]
         },
         "n8": {
@@ -2034,6 +2079,9 @@
           ],
           "distractors": [
             "Ні, я не знаю."
+          ],
+          "distractorsTr": [
+            "Hayır, bilmiyorum."
           ]
         }
       }
@@ -2074,6 +2122,9 @@
           ],
           "distractors": [
             "Відходить о другій. Швидше!"
+          ],
+          "distractorsTr": [
+            "Saat ikide kalkıyor. Çabuk!"
           ]
         },
         "n3": {
@@ -2099,6 +2150,9 @@
           ],
           "distractors": [
             "Пів на другу."
+          ],
+          "distractorsTr": [
+            "Saat bir buçuk."
           ]
         },
         "n5": {
@@ -2133,6 +2187,9 @@
           ],
           "distractors": [
             "Відчиняється о п’ятій."
+          ],
+          "distractorsTr": [
+            "Saat beşte açılıyor."
           ]
         },
         "n8": {
@@ -2149,6 +2206,9 @@
           ],
           "distractors": [
             "Автобуса сьогодні теж немає."
+          ],
+          "distractorsTr": [
+            "Bugün otobüs de yok."
           ]
         },
         "n9": {
@@ -2185,6 +2245,9 @@
           ],
           "distractors": [
             "О котрій починається урок?"
+          ],
+          "distractorsTr": [
+            "Ders saat kaçta başlıyor?"
           ]
         },
         "n2": {
@@ -2227,6 +2290,9 @@
           ],
           "distractors": [
             "Зрозуміло. А вранці читаєш?"
+          ],
+          "distractorsTr": [
+            "Anladım. Sabahları kitap okuyor musun?"
           ]
         },
         "n5": {
@@ -2269,6 +2335,9 @@
           ],
           "distractors": [
             "Я ні! А о котрій обідаєш?"
+          ],
+          "distractorsTr": [
+            "Ben değil! Öğle yemeğini saat kaçta yiyorsun?"
           ]
         },
         "n8": {
@@ -2311,6 +2380,9 @@
           ],
           "distractors": [
             "Зрозуміло. Я теж працюю!"
+          ],
+          "distractorsTr": [
+            "Anladım. Ben de çalışıyorum!"
           ]
         }
       }

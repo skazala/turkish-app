@@ -1357,7 +1357,8 @@
       "optionsLang": "uk",
       "why": "Yapamam — «не можу». Так він відповідає на запитання про ранній підйом.",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e2",
@@ -1372,7 +1373,8 @@
       "optionsLang": "uk",
       "why": "Fal bakamam — «ворожити не вмію». У Туреччині ворожать на кавовій гущі.",
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e3",
@@ -1459,7 +1461,11 @@
         "Ти не вмієш водити машину?"
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Araba alabilir misin?",
+        "Araba kullanamıyor musun?"
+      ]
     },
     {
       "id": "e10",
@@ -1470,7 +1476,11 @@
         "Добре. Меню перекласти можу."
       ],
       "unit": "u1",
-      "rule": "r1"
+      "rule": "r1",
+      "optionsTr": [
+        "Biraz. Menüyü okuyamıyorum.",
+        "İyi. Menüyü çevirebiliyorum."
+      ]
     },
     {
       "id": "e11",
@@ -1504,7 +1514,8 @@
       "optionsLang": "uk",
       "why": "Hepsini yedim — «я все з’їв».",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e14",
@@ -1519,7 +1530,8 @@
       "optionsLang": "uk",
       "why": "Ekleyip pişir — «додай і туши».",
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "context": true
     },
     {
       "id": "e15",
@@ -1589,7 +1601,11 @@
         "Поїм і прийду."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Gelip duş alacağım.",
+        "Yemek yiyip geleceğim."
+      ]
     },
     {
       "id": "e21",
@@ -1600,7 +1616,11 @@
         "Ні, не клади! Помий яйця й почекай."
       ],
       "unit": "u2",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Evet, kapat! Yumurtaları kırıp tuz at.",
+        "Hayır, kapatma! Yumurtaları yıkayıp bekle."
+      ]
     },
     {
       "id": "e22",
@@ -1642,7 +1662,8 @@
       "optionsLang": "uk",
       "why": "Щойно він чує про pastane, то вже боїться запізнитися: yoksa geç kalacağız.",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e26",
@@ -1657,7 +1678,8 @@
       "optionsLang": "uk",
       "why": "Hem sıcak hem de yakın — «і тепло, і близько».",
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "context": true
     },
     {
       "id": "e27",
@@ -1730,7 +1752,11 @@
         "Холодно, але сонячно. Зніми шапку, інакше спітнієш."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Sıcak ama rüzgârlı. Şapkanı al, yoksa üşürsün.",
+        "Soğuk ama güneşli. Şapkanı çıkar, yoksa terlersin."
+      ]
     },
     {
       "id": "e33",
@@ -1741,7 +1767,11 @@
         "Я не п’ю ні чаю, ні кави."
       ],
       "unit": "u3",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Hem çay hem de kahve içeceğim.",
+        "Ne çay ne de kahve içiyorum."
+      ]
     },
     {
       "id": "e34",
@@ -1783,7 +1813,8 @@
       "optionsLang": "uk",
       "why": "Burada kalabilir — «може лишитися тут», а сидять вони на сходах.",
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e38",
@@ -1798,7 +1829,8 @@
       "optionsLang": "uk",
       "why": "Çok geniş — «надто широкий».",
       "unit": "u4",
-      "rule": "r1"
+      "rule": "r1",
+      "context": true
     },
     {
       "id": "e39",
@@ -1855,7 +1887,11 @@
         "Не бійся, стіну вже пофарбували!"
       ],
       "unit": "u4",
-      "rule": "r3"
+      "rule": "r3",
+      "optionsTr": [
+        "Dikkat et, yoksa merdivenden düşeceksin!",
+        "Korkma, duvarı çoktan boyadılar!"
+      ]
     },
     {
       "id": "e44",
@@ -1866,7 +1902,11 @@
         "Ох, і важкий, і великий! Гукнімо когось і підіймаймо."
       ],
       "unit": "u4",
-      "rule": "r2"
+      "rule": "r2",
+      "optionsTr": [
+        "Of, ağır ama küçük! Oturup dinlenelim.",
+        "Of, hem ağır hem de büyük! Birini çağırıp çıkaralım."
+      ]
     },
     {
       "id": "e45",
@@ -1928,6 +1968,9 @@
           ],
           "distractors": [
             "Вибачте, сьогодні ми зачинені."
+          ],
+          "distractorsTr": [
+            "Kusura bakmayın, bugün kapalıyız."
           ]
         },
         "n3": {
@@ -1966,6 +2009,9 @@
           ],
           "distractors": [
             "Ні, цей стіл для працівників."
+          ],
+          "distractorsTr": [
+            "Hayır, bu masa çalışanlar için."
           ]
         },
         "n6": {
@@ -1982,6 +2028,9 @@
           ],
           "distractors": [
             "Дякую. Ще п’ять хвилин, будь ласка."
+          ],
+          "distractorsTr": [
+            "Teşekkürler. Beş dakika daha, lütfen."
           ]
         },
         "n7": {
@@ -1998,6 +2047,9 @@
           ],
           "distractors": [
             "Тоді зателефонуйте завтра."
+          ],
+          "distractorsTr": [
+            "O zaman yarın arayın."
           ]
         },
         "n8": {
@@ -2032,6 +2084,9 @@
           ],
           "distractors": [
             "Можна, але тільки надворі."
+          ],
+          "distractorsTr": [
+            "Olur, ama sadece dışarıda."
           ]
         }
       }
@@ -2068,6 +2123,9 @@
           ],
           "distractors": [
             "Ідіть прямо й поверніть праворуч."
+          ],
+          "distractorsTr": [
+            "Düz gidip sağa dönün."
           ]
         },
         "n3": {
@@ -2102,6 +2160,9 @@
           ],
           "distractors": [
             "Година, краще візьміть таксі."
+          ],
+          "distractorsTr": [
+            "Bir saat sürer, taksiye binin."
           ]
         },
         "n6": {
@@ -2118,6 +2179,9 @@
           ],
           "distractors": [
             "Сядьте на автобус і вийдіть на кінцевій."
+          ],
+          "distractorsTr": [
+            "Otobüse binip son durakta inin."
           ]
         },
         "n7": {
@@ -2143,6 +2207,9 @@
           ],
           "distractors": [
             "Ні, сьогодні він зачинений."
+          ],
+          "distractorsTr": [
+            "Hayır, bugün kapalı."
           ]
         }
       }
@@ -2170,6 +2237,9 @@
           ],
           "distractors": [
             "Зможеш сьогодні ввечері мені зателефонувати?"
+          ],
+          "distractorsTr": [
+            "Bu akşam beni arayabilir misin?"
           ]
         },
         "n2": {
@@ -2212,6 +2282,9 @@
           ],
           "distractors": [
             "Тоді краще зустріньмося завтра."
+          ],
+          "distractorsTr": [
+            "O zaman yarın buluşalım."
           ]
         },
         "n3b": {
@@ -2228,6 +2301,9 @@
           ],
           "distractors": [
             "Тоді краще зустріньмося завтра."
+          ],
+          "distractorsTr": [
+            "O zaman yarın buluşalım."
           ]
         },
         "n4": {
@@ -2244,6 +2320,9 @@
           ],
           "distractors": [
             "Шкода. Тоді підемо без тебе."
+          ],
+          "distractorsTr": [
+            "Yazık. O zaman sensiz gideriz."
           ]
         },
         "n5": {
@@ -2282,6 +2361,9 @@
           ],
           "distractors": [
             "Шкода! Тоді іншим разом."
+          ],
+          "distractorsTr": [
+            "Yazık! O zaman başka sefere."
           ]
         }
       }
