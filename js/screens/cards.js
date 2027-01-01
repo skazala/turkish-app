@@ -1,7 +1,7 @@
 import { t, count } from '../i18n.js';
 import { h, btn, replace, tr, toast, ask, iconButton } from '../ui.js';
 import { cardsOf, addOwn, removeNote, resolve, KIND_NAMES } from '../cards.js';
-import { header, playButtons, unreviewed } from '../parts.js';
+import { header, playButtons } from '../parts.js';
 import { buildQueue, formatInterval, State, isDue } from '../srs.js';
 import { state } from '../state.js';
 import { allPacks, getPack } from '../content.js';
@@ -25,7 +25,7 @@ export async function cards() {
     replace(list, found.map(([src, cs]) => {
       const c = resolve(cs[0]);
       return h('div.word', h('div', tr(c.tr, 'word-tr'), h('span.uk', c.uk),
-        h('small', cs.map((x) => `${KIND_NAMES[x.kind]}: ${x.fsrs.state === State.New ? t('нова') : isDue(x, Date.now()) ? t('сьогодні') : t('через {time}', { time: formatInterval(x.due - Date.now()) })}`).join(' · ')), c.unreviewed && unreviewed()),
+        h('small', cs.map((x) => `${KIND_NAMES[x.kind]}: ${x.fsrs.state === State.New ? t('нова') : isDue(x, Date.now()) ? t('сьогодні') : t('через {time}', { time: formatInterval(x.due - Date.now()) })}`).join(' · '))),
       h('div.word-tools', playButtons(c), iconButton('close', t('Видалити картку'), async () => {
         if (!(await ask(t('Видалити картку?'), `${c.tr} — ${c.uk}`, [[t('Видалити'), true, 'danger'], [t('Скасувати'), null]]))) return;
         await removeNote(all, src);

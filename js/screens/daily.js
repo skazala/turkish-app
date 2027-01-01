@@ -2,7 +2,7 @@ import { t, locale } from '../i18n.js';
 import { h, btn } from '../ui.js';
 import { state } from '../state.js';
 import { todayPhrase, KINDS } from '../daily.js';
-import { header, playItem, playButtons, addButton, phraseRow, showFull, unreviewed } from '../parts.js';
+import { header, playItem, playButtons, addButton, phraseRow, showFull } from '../parts.js';
 import { iconButton } from '../ui.js';
 import { stop } from '../audio.js';
 import { nb } from '../text.js';
@@ -13,7 +13,7 @@ export default async function daily() {
   const { item, past } = await todayPhrase(state.profile);
   const root = h('div.screen', header(t('Фраза дня'), '#/home'),
     h('article.daily', { class: item.kind, 'data-ref': item.ref },
-      h('p.daily-kind', KINDS[item.kind], item.reviewed === false && unreviewed()),
+      h('p.daily-kind', KINDS[item.kind]),
       item.pic && h('p.daily-pic', { 'aria-hidden': 'true' }, item.pic),
       h('p.daily-tr', { lang: 'tr' }, item.tr),
       h('p.daily-uk', item.uk),

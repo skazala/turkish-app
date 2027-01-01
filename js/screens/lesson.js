@@ -11,7 +11,7 @@ import { renderDialogue } from '../dialogue.js';
 import { renderStory } from '../story.js';
 import { goals } from '../mastery.js';
 import { record } from '../activity.js';
-import { phraseRow, wordRow, factBox, colored, autoplay, playButtons, unreviewed } from '../parts.js';
+import { phraseRow, wordRow, factBox, colored, autoplay, playButtons } from '../parts.js';
 import { progressRow, loadProgress } from '../profiles.js';
 import { state } from '../state.js';
 import * as audio from '../audio.js';
@@ -134,8 +134,7 @@ export default async function lesson() {
         card.kind !== 'tr' && h('p.big', c.gap && card.kind === 'gap' ? colored(c.gap) : tr(c.tr)),
         card.kind !== 'uk' && card.kind !== 'gap' && h('p.uk.lead', c.uk),
         card.kind !== 'tr' && h('div.listen', playButtons(c)),
-        c.ex && phraseRow({ ...c.ex }),
-        c.unreviewed && unreviewed());
+        c.ex && phraseRow({ ...c.ex }));
       if (card.kind === 'uk' || card.kind === 'gap') autoplay(c);
       const gaps = intervals(card.fsrs, Date.now());
       replace(prompt, h('p.do', t('Чи легко було згадати?')), h('p.note', t('Від цього залежить, коли картка повернеться. Якщо не вийшло, натисни «Знову».')));

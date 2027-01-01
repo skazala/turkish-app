@@ -1,7 +1,7 @@
 import { t } from './i18n.js';
 import { h, btn, replace, follow } from './ui.js';
 import { lookup } from './content.js';
-import { colored, phraseRow, playItem, unreviewed } from './parts.js';
+import { colored, phraseRow, playItem } from './parts.js';
 import { options } from './exercises.js';
 import * as audio from './audio.js';
 
@@ -46,7 +46,6 @@ export function renderStory(x, { saved, onSave, done }) {
       h('p.note', t('Торкнися речення, щоб почути його й побачити переклад.')),
       h('div.listen', btn('primary', t('Слухати все'), all(false)), btn('quiet', t('Повільно'), all(true))),
       h('div.story-text', paragraphs),
-      items.some((p) => p.reviewed === false) && unreviewed(),
       h('div.lesson-foot', btn('primary', t('До запитань'), () => { halt(); ask(0); })));
   }
 

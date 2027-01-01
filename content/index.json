@@ -62,7 +62,7 @@
       "about": "Напрямний -(y)A, вихідний -DAn, знахідний -(y)I",
       "about_en": "Dative -(y)A, ablative -DAn, accusative -(y)I",
       "file": "blocks/a1-5.json",
-      "rev": "a65b7137d5"
+      "rev": "051efba4fa"
     },
     {
       "id": "a1-6",
@@ -128,7 +128,7 @@
       "about": "Минулий -mIş, відмінність від -DI, ile",
       "about_en": "Past -mIş and how it differs from -DI, ile",
       "file": "blocks/a2-5.json",
-      "rev": "6f8fbe0d4f"
+      "rev": "01f27ee75e"
     },
     {
       "id": "a2-6",
@@ -257,7 +257,7 @@
       "about": "Сніданок, чай і кава, ресторан, страви регіонів, рецепти",
       "about_en": "Breakfast, tea and coffee, eating out, regional dishes, recipes",
       "file": "topics/mutfak.json",
-      "rev": "96951a410c"
+      "rev": "68af107980"
     }
   ]
 }

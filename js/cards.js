@@ -17,7 +17,6 @@ function snapshot(item) {
   }
   if (item.ex) snap.ex = item.ex;
   if (item.gap) snap.gap = item.gap;
-  if (!item.reviewed) snap.unreviewed = true;
   return snap;
 }
 

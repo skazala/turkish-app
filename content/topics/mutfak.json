@@ -38,10 +38,10 @@
       "reviewed": false
     },
     "k8": {
-      "tr": "Ekmeğim yok. Onu Pamuk yiyor!",
-      "uk": "Хліба в мене немає. Його їсть Памук!",
+      "tr": "Ekmeğim yok. Onu kediniz yiyor!",
+      "uk": "Хліба в мене немає. Його їсть ваш кіт!",
       "reviewed": false,
-      "gap": "Ekmeğ{im} yok. Onu Pamuk yiyor!"
+      "gap": "Ekmeğ{im} yok. Onu kediniz yiyor!"
     },
     "k9": {
       "tr": "Önce kahvaltı, sonra kahve!",
@@ -1562,12 +1562,12 @@
       "unit": "u1",
       "q": "Куди подівся Олин хліб?",
       "options": [
-        "Його їсть кіт",
+        "Його їсть кіт Нуран",
         "Він на столі",
         "Його забула Нуран"
       ],
       "optionsLang": "uk",
-      "why": "Onu Pamuk yiyor — «його їсть Памук».",
+      "why": "Onu kediniz yiyor — «його їсть ваш кіт».",
       "context": true
     },
     {

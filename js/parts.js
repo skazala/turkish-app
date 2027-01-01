@@ -38,8 +38,6 @@ export const playButtons = (item) => [
 
 export const colored = (markup) => h('span.tr', { lang: 'tr' }, parseMarkup(markup).map((p) => (p.c ? h('span', { class: `sfx c${p.c}` }, p.text) : p.text)));
 
-export const unreviewed = () => h('span.unreviewed', { title: t('Носій мови ще не перевірив цей текст') }, t('не вичитано'));
-
 export function levelMark(item) {
   if (!item.level || levelIndex(item.level) <= levelIndex(state.profile.level)) return null;
   return h('span.level-mark', levelName(item.level));
@@ -82,22 +80,21 @@ export function phraseRow(item, { markup, hideUk = false, who } = {}) {
   const harder = levelMark(item);
   const uk = h('div', { hidden: hideUk }, h('p.uk', { lang: 'uk' }, item.uk), harder && item.note && h('p.note', item.note));
   return h('div.phrase', { 'data-ref': item.ref },
-    who && h('p.who', who, item.reviewed === false && unreviewed()),
+    who && h('p.who', who),
     h('p.phrase-tr', markup || item.mark ? colored(markup ?? item.mark) : tr(item.tr), harder),
     uk,
     h('div.phrase-tools',
       playButtons(item),
       item.ref && addButton(item),
       iconButton('show', t('Показати на весь екран'), () => showFull(item)),
-      hideUk && infoButton(uk),
-      !who && item.reviewed === false && unreviewed()));
+      hideUk && infoButton(uk)));
 }
 
 // Факт про країну: пояснення українською й турецьке речення до нього.
 export const factBox = (fact, pack) => h('div.fact', h('p', nb(fact.text)), phraseRow(pack.phrases[fact.phrase]));
 
 export const wordRow = (w) => h('div.word',
-  h('div', tr(w.tr, 'word-tr'), h('span.uk', { lang: 'uk' }, w.uk), w.reviewed === false && unreviewed()),
+  h('div', tr(w.tr, 'word-tr'), h('span.uk', { lang: 'uk' }, w.uk)),
   h('div.word-tools', iconButton('play', t('Слухати'), () => playItem(w)), addButton(w)));
 
 export const header = (title, back) => h('header.bar', back && h('a.icon-btn', { href: back, 'aria-label': t('Назад') }, icon('back')), h('h1', title));

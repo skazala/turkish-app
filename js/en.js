@@ -32,7 +32,7 @@ export default {
   // Фрази та звук
   'Слухати': 'Listen', 'Повільно': 'Slow', 'Слухати повільно': 'Listen slowly', 'Показати на весь екран': 'Show full screen',
   'Переклад': 'Translation', 'Додати в картки': 'Add to cards', 'Додано в картки': 'Added to cards', 'Уже в картках': 'In your cards', 'Уже є в картках': 'Already in your cards',
-  'не вичитано': 'not proofread', 'Носій мови ще не перевірив цей текст': 'A native speaker hasn’t checked this text yet',
+  'Про тексти': 'About the texts', 'Турецькі тексти ще не вичитав носій мови, тому в них можуть бути помилки.': 'A native speaker hasn’t proofread the Turkish texts yet, so they may contain mistakes.',
   'На цьому пристрої немає турецького голосу. Як додати, написано в розділі «Ще».': 'This device has no Turkish voice. See More → Sound for how to add one.',
   'Звук не запустився. Як виправити, написано в розділі «Ще».': 'The sound didn’t start. See More → Sound for how to fix it.',
   'Не чути? Вимкни беззвучний режим iPhone.': 'Can’t hear it? Turn off Silent Mode on your iPhone.',

@@ -96,11 +96,10 @@ button { cursor: pointer; touch-action: manipulation; }
 .phrase-tr { font-size: 1.22rem; line-height: 1.35; font-weight: 550; }
 .who { display: flex; align-items: center; font-size: .84rem; color: var(--soft); }
 .phrase-tools { display: flex; align-items: center; flex-wrap: wrap; margin-left: -10px; }
-.unreviewed { display: inline-block; margin-left: auto; padding: 1px 8px; border-radius: 99px; background: var(--warn-wash); color: var(--warn); font-size: .74rem; }
 .level-mark { margin-left: 8px; padding: 1px 7px; border-radius: 6px; background: var(--wash); color: var(--cobalt); font-size: .78rem; vertical-align: middle; }
 .sfx { font-weight: 750; } .c1.sfx { color: var(--c1); } .c2.sfx { color: var(--c2); } .c3.sfx { color: var(--c3); } .c4.sfx { color: var(--c4); }
 .word { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line); }
-.word > div:first-child { min-width: 0; } .word .word-tr { display: block; font-weight: 600; } .word small { display: block; } .word .unreviewed { margin-left: 8px; } .word-tools { display: flex; flex: none; }
+.word > div:first-child { min-width: 0; } .word .word-tr { display: block; font-weight: 600; } .word small { display: block; } .word-tools { display: flex; flex: none; }
 
 .lesson { min-height: 100dvh; padding-top: calc(16px + env(safe-area-inset-top)); }
 .lesson-top { display: flex; align-items: center; gap: 8px; } .grow { flex: 1; } .section-name { font-size: .86rem; color: var(--soft); }
@@ -155,7 +154,7 @@ body:not(.with-tabs) .update { display: none; }
 @media (max-width: 360px) { .map-row { grid-template-columns: 1fr repeat(3, 56px); } .dot { font-size: .62rem; } }
 @media (prefers-reduced-motion: no-preference) { .progress i { transition: width .4s; } }
 
-.story { display: flex; flex-direction: column; gap: 12px; flex: 1; } .story .unreviewed { margin-left: 0; align-self: flex-start; }
+.story { display: flex; flex-direction: column; gap: 12px; flex: 1; }
 .story-text { display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: var(--r); background: var(--surface); border: 1px solid var(--line); font-size: 1.2rem; line-height: 1.65; }
 .story-text .phrase { font-size: 1rem; line-height: 1.45; background: var(--ground); } .sent { cursor: pointer; border-radius: 6px; } .sent.on { background: var(--wash); box-shadow: 0 0 0 3px var(--wash); }
 .goals { display: flex; flex-direction: column; gap: 10px; } .goal { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; } .goal .progress { grid-column: 1 / -1; } .goal .status { max-width: none; white-space: nowrap; }

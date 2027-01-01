@@ -1,7 +1,7 @@
 import { t } from '../i18n.js';
 import { h, btn, replace, tr } from '../ui.js';
 import { allPacks, getPack, getIndex, lookup } from '../content.js';
-import { header, colored, phraseRow, unreviewed } from '../parts.js';
+import { header, colored, phraseRow } from '../parts.js';
 import { matchRule, nb } from '../text.js';
 import * as S from '../session.js';
 import { launch } from './lesson.js';
@@ -37,7 +37,7 @@ export async function rule(packId, id) {
     h('h2', t('Формула')), h('div.formula', r.formula.map((f) => h('p.big', colored(f)))), r.formulaNote && h('p.note', r.formulaNote),
     h('h2', t('Форми')), r.tables.map((t) => h('figure.table', t.caption && h('figcaption', t.caption), h('div.table-scroll', h('table',
       h('thead', h('tr', t.head.map((c) => h('th', { scope: 'col' }, c)))),
-      h('tbody', t.rows.map((row) => h('tr', row.map((c, i) => h(i ? 'td' : 'th', i ? {} : { scope: 'row' }, colored(c)))))))), t.reviewed === false && unreviewed())),
+      h('tbody', t.rows.map((row) => h('tr', row.map((c, i) => h(i ? 'td' : 'th', i ? {} : { scope: 'row' }, colored(c)))))))))),
     r.exceptions?.length > 0 && [h('h2', t('Винятки')), h('ul', r.exceptions.map((x) => h('li', colored(x))))],
     h('h2', t('Приклади')), r.examples.map((x) => phraseRow(lookup(`${packId}/${x}`))),
     r.confused?.length > 0 && [h('h2', t('З чим плутають')), r.confused.map((c) => h('p', nb(c.text), ' ', c.rule && lookup(c.rule) && h('a', { href: `#/rule/${c.rule}` }, t('Відкрити'))))],

@@ -104,6 +104,7 @@ export async function more() {
     h('div.stack', btn('primary', t('Зберегти у файл'), async () => { const r = await saveToFile(); if (r === 'downloaded') toast(t('Файл збережено в завантаженнях')); }), btn('quiet', t('Відновити з файлу'), () => file.click()), file),
     h('h2', t('Звук')), voice,
     h('h2', t('Без мережі')), downloads,
+    h('h2', t('Про тексти')), h('p.note', t('Турецькі тексти ще не вичитав носій мови, тому в них можуть бути помилки.')),
     h('h2', t('Видалення')), btn('danger', t('Видалити цей профіль'), async () => {
       const cards = (await db.byProfile('cards', p.id)).length;
       if (!(await ask(t('Видалити профіль «{name}»?', { name: p.name }), t('Зникнуть {cards} і весь прогрес. Повернути їх можна буде лише з файлу копії.', { cards: count(cards, 'картка', 'картки', 'карток') }), [[t('Видалити назавжди'), true, 'danger'], [t('Скасувати'), null]]))) return;
