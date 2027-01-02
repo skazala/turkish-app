@@ -33,7 +33,7 @@ if (shots) mkdirSync(shots, { recursive: true });
 // Працюємо з копією, щоб перевірити й оновлення додатка.
 const site = mkdtempSync(join(tmpdir(), 'turkish-app-'));
 cpSync(join(import.meta.dirname, '..'), site, { recursive: true, filter: (p) => !/(\/\.git|node_modules|\/export)(\/|$)/.test(p) });
-const port = (name === 'webkit' ? 8190 : 8090) + PARTS.indexOf(part);
+const port = Number(process.env.E2E_PORT) || ((name === 'webkit' ? 8190 : 8090) + PARTS.indexOf(part));
 let server;
 const up = () => new Promise((ok) => { server = spawn('node', [join(site, 'tools/serve.mjs')], { env: { ...process.env, PORT: port } }); server.stdout.once('data', ok); server.stderr.once('data', (d) => { console.error(String(d)); process.exit(1); }); });
 process.on('exit', () => { server?.kill(); rmSync(site, { recursive: true, force: true }); });
@@ -231,7 +231,9 @@ const RUN = {
           await more.click();
           assert.equal(await page.locator('.dlg-stage .variants .phrase').count(), 2);
           await page.evaluate(() => { window.spoken = []; });
-          await page.locator('.dlg-stage .variants [aria-label="Слухати"]').last().click();
+          await inView(page, `${sel} .btn.primary`, `${size}, крок ${i}, інші варіанти`);
+          // Натискаємо без миші Playwright: вона сама прокручує сторінку перед натисканням.
+          await page.locator('.dlg-stage .variants [aria-label="Слухати"]').last().evaluate((b) => b.click());
           assert.ok((await page.evaluate(() => window.spoken.at(-1).text)).length > 3);
         }
       }
@@ -279,11 +281,15 @@ const RUN = {
   await newProfile(page, 'Перший');
   step('«Турецька кухня»: група, факт у частині й на сторінці теми');
   await nav(page, 'topics');
-  assert.match(await page.locator('.screen').innerText(), /Школа й друзі[^]*Про Туреччину\s+Турецька кухня[^]*Програма/);
+  assert.match(await page.locator('.screen').innerText(), /Школа й друзі[^]*Про Туреччину\s+Турецька кухня[^]*Історія та культура[^]*Програма/);
   await shot(page, '40-topics');
   await nav(page, 'pack/mutfak');
   assert.equal(await page.locator('.fact').count(), 6);
   await shot(page, '41-kitchen');
+  await nav(page, 'pack/tarih');
+  assert.equal(await page.locator('.fact').count(), 6);
+  await shot(page, '44-history');
+  await nav(page, 'pack/mutfak');
   await click(page, 'Сніданок на чотирнадцять тарілок');
   await page.waitForSelector('.unit');
   await shot(page, '42-kitchen-unit');
@@ -400,6 +406,8 @@ const RUN = {
   assert.ok(await page.locator('.quick-btn').first().isDisabled(), '«Мало часу?» закрито, доки нема що повторювати');
 
   step('урок на 15 хвилин: нова частина, пауза, продовження');
+  // У вихідні типова тривалість 30 хвилин, тому обираємо 15 явно.
+  await page.locator('input[name=minutes][value="15"]').check({ force: true });
   await click(page, 'Почати урок');
   await page.waitForSelector('.unit');
   await page.locator('.phrase [aria-label="Слухати"]').first().click();

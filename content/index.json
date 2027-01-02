@@ -258,6 +258,17 @@
       "about_en": "Breakfast, tea and coffee, eating out, regional dishes, recipes",
       "file": "topics/mutfak.json",
       "rev": "68af107980"
+    },
+    {
+      "id": "tarih",
+      "title": "Історія та культура",
+      "title_en": "History and culture",
+      "group": "Про Туреччину",
+      "group_en": "About Türkiye",
+      "about": "Базар і синє око, Свята Софія, театр тіней, давні камені, абетка, День Республіки",
+      "about_en": "The bazaar and the blue eye, Hagia Sophia, shadow theatre, ancient stones, the alphabet, Republic Day",
+      "file": "topics/tarih.json",
+      "rev": "26fb3ba93b"
     }
   ]
 }

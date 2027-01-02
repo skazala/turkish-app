@@ -30,7 +30,7 @@ export function moreVariants(items) {
   if (items.length) {
     add(box, btn('quiet', t('Почути інші варіанти'), () => {
       replace(box, h('p.note', t('Послухай і повтори вголос, щоб відчути різницю.')), items.map((x) => phraseRow(x)));
-      follow(box.parentNode);
+      follow(box.parentNode.lastElementChild); // кнопка під варіантами
     }));
   }
   return box;
