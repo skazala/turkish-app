@@ -281,7 +281,7 @@ const RUN = {
   await newProfile(page, 'Перший');
   step('«Турецька кухня»: група, факт у частині й на сторінці теми');
   await nav(page, 'topics');
-  assert.match(await page.locator('.screen').innerText(), /Школа й друзі[^]*Про Туреччину\s+Турецька кухня[^]*Історія та культура[^]*Програма/);
+  assert.match(await page.locator('.screen').innerText(), /Школа й друзі[^]*Про Туреччину\s+Турецька кухня[^]*Історія та культура[^]*Видатні люди[^]*Програма/);
   await shot(page, '40-topics');
   await nav(page, 'pack/mutfak');
   assert.equal(await page.locator('.fact').count(), 6);
@@ -289,6 +289,9 @@ const RUN = {
   await nav(page, 'pack/tarih');
   assert.equal(await page.locator('.fact').count(), 6);
   await shot(page, '44-history');
+  await nav(page, 'pack/unluler');
+  assert.equal(await page.locator('.fact').count(), 6);
+  await shot(page, '45-people');
   await nav(page, 'pack/mutfak');
   await click(page, 'Сніданок на чотирнадцять тарілок');
   await page.waitForSelector('.unit');

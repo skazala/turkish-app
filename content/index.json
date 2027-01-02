@@ -269,6 +269,17 @@
       "about_en": "The bazaar and the blue eye, Hagia Sophia, shadow theatre, ancient stones, the alphabet, Republic Day",
       "file": "topics/tarih.json",
       "rev": "26fb3ba93b"
+    },
+    {
+      "id": "unluler",
+      "title": "Видатні люди",
+      "title_en": "Famous people",
+      "group": "Про Туреччину",
+      "group_en": "About Türkiye",
+      "about": "Бариш Манчо, Сабіха Гекчен, Мімар Сінан, Ататюрк, Орхан Памук, Азіз Санджар",
+      "about_en": "Barış Manço, Sabiha Gökçen, Mimar Sinan, Atatürk, Orhan Pamuk, Aziz Sancar",
+      "file": "topics/unluler.json",
+      "rev": "3105002839"
     }
   ]
 }

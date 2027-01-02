@@ -1,0 +1,3861 @@
+{
+  "format": 1,
+  "phrases": {
+    "k1": {
+      "tr": "Bu ev kimin?",
+      "uk": "Чий це будинок?",
+      "reviewed": false,
+      "gap": "Bu ev kim{in}?"
+    },
+    "k2": {
+      "tr": "Barış Manço’nun. Çok ünlü bir şarkıcı.",
+      "uk": "Бариша Манчо. Це дуже відомий співак.",
+      "reviewed": false
+    },
+    "k3": {
+      "tr": "Saçı uzun, bıyığı da uzun!",
+      "uk": "Волосся довге, і вуса довгі!",
+      "reviewed": false
+    },
+    "k4": {
+      "tr": "Annem onu çok seviyor. Ben de!",
+      "uk": "Моя мама його дуже любить. І я!",
+      "reviewed": false
+    },
+    "k5": {
+      "tr": "Çocuklar da onu dinliyor mu?",
+      "uk": "А діти його теж слухають?",
+      "reviewed": false,
+      "gap": "Çocuklar da onu dinl{iyor} mu?"
+    },
+    "k6": {
+      "tr": "Tabii! Onun müziği yediden yetmiş yediye.",
+      "uk": "Звісно! Його музика для всіх від семи до сімдесяти семи.",
+      "reviewed": false
+    },
+    "k7": {
+      "tr": "Komşum yetmiş sekiz yaşında. O dinlemiyor mu?",
+      "uk": "Моїй сусідці сімдесят вісім. То вона не слухає?",
+      "reviewed": false
+    },
+    "k8": {
+      "tr": "O dinlemiyor, şarkı söylüyor!",
+      "uk": "Вона не слухає, вона співає!",
+      "reviewed": false
+    },
+    "k9": {
+      "tr": "Barış Manço’nun evi şimdi müze.",
+      "uk": "Будинок Бариша Манчо тепер музей.",
+      "reviewed": false
+    },
+    "q1": {
+      "tr": "Hangi müziği seviyorsun?",
+      "uk": "Яку музику ти любиш?",
+      "reviewed": false
+    },
+    "q2": {
+      "tr": "Şimdi ne dinliyorsun?",
+      "uk": "Що ти зараз слухаєш?",
+      "reviewed": false
+    },
+    "q3": {
+      "tr": "Rock müzik seviyorum.",
+      "uk": "Я люблю рок.",
+      "reviewed": false
+    },
+    "q4": {
+      "tr": "Türkçe şarkılar seviyorum.",
+      "uk": "Я люблю пісні турецькою.",
+      "reviewed": false
+    },
+    "q5": {
+      "tr": "Türkçe bir şarkı dinliyorum.",
+      "uk": "Слухаю пісню турецькою.",
+      "reviewed": false
+    },
+    "q6": {
+      "tr": "Hiçbir şey. Kulaklığım bozuk.",
+      "uk": "Нічого. Мої навушники зламані.",
+      "reviewed": false
+    },
+    "q7": {
+      "tr": "Ben de! Hangi şarkıcıyı seviyorsun?",
+      "uk": "Я теж! А кого зі співаків любиш?",
+      "reviewed": false
+    },
+    "q8": {
+      "tr": "Çok güzel! Konsere gidiyor musun?",
+      "uk": "Чудово! А на концерти ходиш?",
+      "reviewed": false
+    },
+    "q9": {
+      "tr": "Al, benim kulaklığım var.",
+      "uk": "Візьми, у мене є навушники.",
+      "reviewed": false
+    },
+    "q10": {
+      "tr": "Gel, birlikte dinliyoruz!",
+      "uk": "Іди сюди, послухаємо разом!",
+      "reviewed": false
+    },
+    "q11": {
+      "tr": "Barış Manço’yu seviyorum.",
+      "uk": "Люблю Бариша Манчо.",
+      "reviewed": false
+    },
+    "q12": {
+      "tr": "Bilmiyorum. Sen kimi seviyorsun?",
+      "uk": "Не знаю. А ти кого любиш?",
+      "reviewed": false
+    },
+    "q13": {
+      "tr": "Evet, cumartesi günü gidiyorum.",
+      "uk": "Так, іду в суботу.",
+      "reviewed": false
+    },
+    "q14": {
+      "tr": "Hayır, biletler çok pahalı.",
+      "uk": "Ні, квитки дуже дорогі.",
+      "reviewed": false
+    },
+    "q15": {
+      "tr": "Teşekkürler! Bu şarkının adı ne?",
+      "uk": "Дякую! Як називається ця пісня?",
+      "reviewed": false
+    },
+    "q16": {
+      "tr": "Annem de onu çok seviyor!",
+      "uk": "Моя мама теж його дуже любить!",
+      "reviewed": false
+    },
+    "q17": {
+      "tr": "Sesi çok güzel, değil mi?",
+      "uk": "Гарний у нього голос, правда?",
+      "reviewed": false
+    },
+    "q18": {
+      "tr": "Ben eski şarkıları seviyorum.",
+      "uk": "Я люблю старі пісні.",
+      "reviewed": false
+    },
+    "q19": {
+      "tr": "Ben en çok kendimi dinliyorum!",
+      "uk": "Найбільше я слухаю себе!",
+      "reviewed": false
+    },
+    "q20": {
+      "tr": "Harika! Ben de geliyorum!",
+      "uk": "Чудово! Я теж іду!",
+      "reviewed": false
+    },
+    "q21": {
+      "tr": "Güzel! Bana fotoğraf gönder!",
+      "uk": "Гарно! Надішли мені фото!",
+      "reviewed": false
+    },
+    "q22": {
+      "tr": "Parkta konser var. Bilet yok!",
+      "uk": "У парку є концерт. Без квитків!",
+      "reviewed": false
+    },
+    "q23": {
+      "tr": "Doğru. Evde dinliyoruz!",
+      "uk": "Правда. Слухаємо вдома!",
+      "reviewed": false
+    },
+    "q24": {
+      "tr": "Bilmiyorum ama çok güzel!",
+      "uk": "Не знаю, але дуже гарна!",
+      "reviewed": false
+    },
+    "q25": {
+      "tr": "Bak, adı ekranda.",
+      "uk": "Дивись, назва на екрані.",
+      "reviewed": false
+    },
+    "c1": {
+      "tr": "Sabiha Gökçen kim? Havalimanının adı bu.",
+      "uk": "Хто така Сабіха Гекчен? Так називається аеропорт.",
+      "reviewed": false
+    },
+    "c2": {
+      "tr": "Çok ünlü bir kadın pilottu.",
+      "uk": "Дуже відома льотчиця.",
+      "reviewed": false
+    },
+    "c3": {
+      "tr": "Yani gökyüzünde çalıştı!",
+      "uk": "Тобто вона працювала в небі!",
+      "reviewed": false,
+      "gap": "Yani gökyüzünde çalış{tı}!"
+    },
+    "c4": {
+      "tr": "Evet. Soyadında da «gök» var!",
+      "uk": "Так. У її прізвищі теж є «gök», небо!",
+      "reviewed": false
+    },
+    "c5": {
+      "tr": "Ben uçaktan korkuyorum.",
+      "uk": "А я боюся літаків.",
+      "reviewed": false,
+      "gap": "Ben uçak{tan} korkuyorum."
+    },
+    "c6": {
+      "tr": "Sen pilot değilsin, yolcusun!",
+      "uk": "Ти ж не пілот, а пасажирка!",
+      "reviewed": false
+    },
+    "c7": {
+      "tr": "Ben pencere yanında oturmuyorum!",
+      "uk": "Я біля вікна не сідаю!",
+      "reviewed": false
+    },
+    "c8": {
+      "tr": "Tamam, pencere benim. Kahve senin!",
+      "uk": "Гаразд, вікно моє. А кава твоя!",
+      "reviewed": false
+    },
+    "c9": {
+      "tr": "Havalimanı şehirden uzak.",
+      "uk": "Аеропорт далеко від міста.",
+      "reviewed": false
+    },
+    "r1": {
+      "tr": "Merhaba, nereye uçuyorsunuz?",
+      "uk": "Добрий день, куди летите?",
+      "reviewed": false
+    },
+    "r2": {
+      "tr": "Hoş geldiniz. Pasaportunuz, lütfen.",
+      "uk": "Вітаю. Ваш паспорт, будь ласка.",
+      "reviewed": false
+    },
+    "r3": {
+      "tr": "Ankara’ya uçuyorum.",
+      "uk": "Лечу до Анкари.",
+      "reviewed": false
+    },
+    "r4": {
+      "tr": "Buyurun, pasaportum burada.",
+      "uk": "Прошу, ось мій паспорт.",
+      "reviewed": false
+    },
+    "r5": {
+      "tr": "Bir dakika, pasaportum çantamda.",
+      "uk": "Хвилинку, паспорт у сумці.",
+      "reviewed": false
+    },
+    "r6": {
+      "tr": "Kaç valiziniz var?",
+      "uk": "Скільки у вас валіз?",
+      "reviewed": false
+    },
+    "r7": {
+      "tr": "Bu valiz sizin mi?",
+      "uk": "Ця валіза ваша?",
+      "reviewed": false
+    },
+    "r8": {
+      "tr": "Bir valizim var.",
+      "uk": "У мене одна валіза.",
+      "reviewed": false
+    },
+    "r9": {
+      "tr": "Valizim yok, sadece çantam var.",
+      "uk": "Валізи немає, лише сумка.",
+      "reviewed": false
+    },
+    "r10": {
+      "tr": "Evet, benim.",
+      "uk": "Так, моя.",
+      "reviewed": false
+    },
+    "r11": {
+      "tr": "Hayır, benim değil.",
+      "uk": "Ні, не моя.",
+      "reviewed": false
+    },
+    "r12": {
+      "tr": "Pencere yanı mı, koridor mu?",
+      "uk": "Біля вікна чи біля проходу?",
+      "reviewed": false
+    },
+    "r13": {
+      "tr": "Tamam. Yeriniz on iki A.",
+      "uk": "Гаразд. Ваше місце дванадцять A.",
+      "reviewed": false
+    },
+    "r14": {
+      "tr": "Pencere yanı, lütfen.",
+      "uk": "Біля вікна, будь ласка.",
+      "reviewed": false
+    },
+    "r15": {
+      "tr": "Koridor, lütfen.",
+      "uk": "Біля проходу, будь ласка.",
+      "reviewed": false
+    },
+    "r16": {
+      "tr": "Teşekkürler. Hangi kapı?",
+      "uk": "Дякую. Який вихід на посадку?",
+      "reviewed": false
+    },
+    "r17": {
+      "tr": "Buyurun, biniş kartınız.",
+      "uk": "Прошу, ваш посадковий талон.",
+      "reviewed": false
+    },
+    "r18": {
+      "tr": "Maalesef sadece orta koltuk var.",
+      "uk": "На жаль, є лише середнє місце.",
+      "reviewed": false
+    },
+    "r19": {
+      "tr": "Beş numaralı kapı.",
+      "uk": "Вихід номер п’ять.",
+      "reviewed": false
+    },
+    "r20": {
+      "tr": "On numara. Uçak bir saat sonra.",
+      "uk": "Номер десять. Літак за годину.",
+      "reviewed": false
+    },
+    "l1": {
+      "tr": "Bu cami çok yüksek! Kim yaptı?",
+      "uk": "Яка висока мечеть! Хто її збудував?",
+      "reviewed": false
+    },
+    "l2": {
+      "tr": "Mimar Sinan. Çok büyük bir mimardı.",
+      "uk": "Мімар Сінан. Це був видатний архітектор.",
+      "reviewed": false
+    },
+    "l3": {
+      "tr": "O zaman kaç yaşındaydı?",
+      "uk": "А скільки років йому тоді було?",
+      "reviewed": false,
+      "gap": "O zaman kaç yaş{ın}daydı?"
+    },
+    "l4": {
+      "tr": "Yaklaşık seksen yaşındaydı.",
+      "uk": "Десь вісімдесят.",
+      "reviewed": false
+    },
+    "l5": {
+      "tr": "Seksen mi? Dedem bu yaşta bahçede uyuyor!",
+      "uk": "Вісімдесят? Мій дідусь у такому віці спить у саду!",
+      "reviewed": false
+    },
+    "l6": {
+      "tr": "Sinan «Bu benim ustalık eserim» dedi.",
+      "uk": "Сінан сказав: «Це моя робота майстра».",
+      "reviewed": false
+    },
+    "l7": {
+      "tr": "Ben de dün bir dolap yaptım. Kapısı yok!",
+      "uk": "А я вчора зробила шафу. Дверцят немає!",
+      "reviewed": false,
+      "gap": "Ben de dün bir dolap yap{tı}m. Kapısı yok!"
+    },
+    "l8": {
+      "tr": "O senin çıraklık eserin!",
+      "uk": "А це твоя робота учениці!",
+      "reviewed": false
+    },
+    "l9": {
+      "tr": "Selimiye Camii Edirne’de.",
+      "uk": "Мечеть Селіміє в Едірне.",
+      "reviewed": false
+    },
+    "s1": {
+      "tr": "Affedersiniz, Selimiye Camii nerede?",
+      "uk": "Перепрошую, де мечеть Селіміє?",
+      "reviewed": false
+    },
+    "s2": {
+      "tr": "Merhaba, cami buraya yakın mı?",
+      "uk": "Добрий день, мечеть звідси близько?",
+      "reviewed": false
+    },
+    "s3": {
+      "tr": "Düz gidin, sonra sağa.",
+      "uk": "Ідіть прямо, потім праворуч.",
+      "reviewed": false
+    },
+    "s4": {
+      "tr": "Bakın, minareler orada!",
+      "uk": "Погляньте, он мінарети!",
+      "reviewed": false
+    },
+    "s5": {
+      "tr": "Evet, çok yakın. Beş dakika.",
+      "uk": "Так, дуже близько. П’ять хвилин.",
+      "reviewed": false
+    },
+    "s6": {
+      "tr": "Biraz uzak. Otobüs var.",
+      "uk": "Далеченько. Є автобус.",
+      "reviewed": false
+    },
+    "s7": {
+      "tr": "Yürüyerek kaç dakika?",
+      "uk": "Скільки хвилин пішки?",
+      "reviewed": false
+    },
+    "s8": {
+      "tr": "Teşekkürler! Giriş ücretli mi?",
+      "uk": "Дякую! Вхід платний?",
+      "reviewed": false
+    },
+    "s9": {
+      "tr": "Harika, yürüyorum.",
+      "uk": "Чудово, піду пішки.",
+      "reviewed": false
+    },
+    "s10": {
+      "tr": "Hangi otobüs gidiyor?",
+      "uk": "Який автобус туди їде?",
+      "reviewed": false
+    },
+    "s11": {
+      "tr": "Sorun değil, yürüyorum.",
+      "uk": "Нічого, піду пішки.",
+      "reviewed": false
+    },
+    "s12": {
+      "tr": "Yaklaşık on dakika.",
+      "uk": "Хвилин десять.",
+      "reviewed": false
+    },
+    "s13": {
+      "tr": "On beş dakika ama yol güzel.",
+      "uk": "П’ятнадцять хвилин, зате дорога гарна.",
+      "reviewed": false
+    },
+    "s14": {
+      "tr": "Hayır, ücretsiz.",
+      "uk": "Ні, безкоштовний.",
+      "reviewed": false
+    },
+    "s15": {
+      "tr": "Ücretsiz ama ayakkabılar dışarıda!",
+      "uk": "Безкоштовний, але взуття лишають зовні!",
+      "reviewed": false
+    },
+    "s16": {
+      "tr": "Üç numara. Durak karşıda.",
+      "uk": "Третій номер. Зупинка навпроти.",
+      "reviewed": false
+    },
+    "s17": {
+      "tr": "Mavi otobüs. Bakın, geliyor!",
+      "uk": "Синій автобус. Дивіться, уже їде!",
+      "reviewed": false
+    },
+    "s18": {
+      "tr": "İyi gezmeler!",
+      "uk": "Гарної прогулянки!",
+      "reviewed": false
+    },
+    "s19": {
+      "tr": "Yolda güzel bir pastane var.",
+      "uk": "По дорозі є гарна кондитерська.",
+      "reviewed": false
+    },
+    "y1": {
+      "tr": "Eskiden Türklerin soyadı yok muymuş?",
+      "uk": "Кажуть, колись у турків не було прізвищ?",
+      "reviewed": false,
+      "gap": "Eskiden Türklerin soyadı yok muy{muş}?",
+      "level": "A2",
+      "note": "yok muymuş? — «невже не було?»: -muş показує, що ми про це чули."
+    },
+    "y2": {
+      "tr": "Evet, 1934’e kadar çoğunun yokmuş.",
+      "uk": "Так, до 1934 року в більшості не було.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-e kadar — «до», çoğu — «більшість із них»."
+    },
+    "y3": {
+      "tr": "Peki, postacı insanları nasıl buluyormuş?",
+      "uk": "А як же листоноша знаходив людей?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "buluyormuş — «знаходив, як розповідають»."
+    },
+    "y4": {
+      "tr": "Herhâlde sormuş: «Uzun Ali’nin evi nerede?»",
+      "uk": "Мабуть, питав: «Де дім довгого Алі?»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "herhâlde — «мабуть». sormuş — «спитав»: ми лише здогадуємося."
+    },
+    "y5": {
+      "tr": "Mustafa Kemal hangi soyadını almış?",
+      "uk": "А яке прізвище взяв Мустафа Кемаль?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "almış — «узяв, як відомо з розповідей»."
+    },
+    "y6": {
+      "tr": "Meclis ona «Atatürk» soyadını vermiş.",
+      "uk": "Парламент дав йому прізвище «Ататюрк».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Meclis — «парламент», vermiş — «дав»."
+    },
+    "y7": {
+      "tr": "Başka biri de bu soyadını alabilir mi?",
+      "uk": "А хтось інший може взяти це прізвище?",
+      "reviewed": false,
+      "gap": "Başka biri de bu soyadını al{abil}ir mi?",
+      "level": "A2",
+      "note": "alabilir mi? — «чи може взяти?»."
+    },
+    "y8": {
+      "tr": "Hayır, bu soyadı sadece onun.",
+      "uk": "Ні, це прізвище лише його.",
+      "reviewed": false
+    },
+    "y9": {
+      "tr": "O zaman ben «Baklavacı» soyadını alacağım!",
+      "uk": "Тоді я візьму прізвище «Баклавджи»!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "-cı позначає професію: baklavacı — «той, хто робить баклаву»."
+    },
+    "y10": {
+      "tr": "Atatürk Türkiye’nin ilk cumhurbaşkanı.",
+      "uk": "Ататюрк — перший президент Туреччини.",
+      "reviewed": false
+    },
+    "t1": {
+      "tr": "Adınızı ve soyadınızı alabilir miyim?",
+      "uk": "Можна ваше ім’я та прізвище?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "Дослівно «чи можу взяти?»: так ввічливо питають дані."
+    },
+    "t2": {
+      "tr": "Kart için adınız ve soyadınız, lütfen.",
+      "uk": "Для картки — ваше ім’я та прізвище, будь ласка.",
+      "reviewed": false
+    },
+    "t3": {
+      "tr": "Tabii, yazayım mı?",
+      "uk": "Звісно, мені написати?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazayım mı? — «мені написати?»."
+    },
+    "t4": {
+      "tr": "Soyadım biraz zor, yavaş söyleyeyim.",
+      "uk": "Моє прізвище трохи складне, скажу повільно.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "söyleyeyim — «скажу-но»."
+    },
+    "t5": {
+      "tr": "İyi olur, buyurun kalem.",
+      "uk": "Буде добре, ось ручка.",
+      "reviewed": false
+    },
+    "t6": {
+      "tr": "Gerek yok, pasaportunuzu görebilir miyim?",
+      "uk": "Не треба, можна ваш паспорт?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gerek yok — «немає потреби». görebilir miyim? — «можна побачити?»."
+    },
+    "t7": {
+      "tr": "Harf harf söyler misiniz?",
+      "uk": "Скажете по літерах?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "harf harf — «літера за літерою»."
+    },
+    "t8": {
+      "tr": "Merak etmeyin, benimki de zor.",
+      "uk": "Не хвилюйтеся, моє теж складне.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "benimki — «моє»: -ki замінює назву речі."
+    },
+    "t9": {
+      "tr": "Tamam, harf harf söylüyorum.",
+      "uk": "Добре, кажу по літерах.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "harf harf — «літера за літерою»."
+    },
+    "t10": {
+      "tr": "İşte, böyle yazılıyor.",
+      "uk": "Ось, пишеться так.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazılıyor — «пишеться»."
+    },
+    "t11": {
+      "tr": "Buyurun, pasaportum.",
+      "uk": "Прошу, мій паспорт.",
+      "reviewed": false
+    },
+    "t12": {
+      "tr": "Çok güzel bir soyadı! Anlamı ne?",
+      "uk": "Дуже гарне прізвище! Що воно означає?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "anlam — «значення»."
+    },
+    "t13": {
+      "tr": "Doğru yazıyor muyum?",
+      "uk": "Я все правильно пишу?",
+      "reviewed": false
+    },
+    "t14": {
+      "tr": "Anlamını ben de bilmiyorum.",
+      "uk": "Значення навіть я не знаю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "anlamını bilmek — «знати його значення»."
+    },
+    "t15": {
+      "tr": "Dedemden kalma bir soyadı.",
+      "uk": "Це прізвище дісталося від діда.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kalma — «той, що лишився від»."
+    },
+    "t16": {
+      "tr": "Evet, tam böyle.",
+      "uk": "Так, саме так.",
+      "reviewed": false
+    },
+    "t17": {
+      "tr": "Bir harf yanlış, düzeltir misiniz?",
+      "uk": "Одна літера неправильна, виправите?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "düzeltmek — «виправляти»."
+    },
+    "t18": {
+      "tr": "Olsun, kulağa hoş geliyor.",
+      "uk": "Дарма, звучить приємно.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kulağa hoş gelmek — «бути приємним на слух»."
+    },
+    "t19": {
+      "tr": "Araştırın, belki ilginç bir hikâyesi var.",
+      "uk": "Пошукайте, може, у нього цікава історія.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "araştırmak — «досліджувати, шукати відомості»."
+    },
+    "t20": {
+      "tr": "Harika, kartınız hazır.",
+      "uk": "Чудово, ваша картка готова.",
+      "reviewed": false
+    },
+    "t21": {
+      "tr": "Kartınızı yarın alabilirsiniz.",
+      "uk": "Картку зможете забрати завтра.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alabilirsiniz — «можете взяти»."
+    },
+    "t22": {
+      "tr": "Hemen düzeltiyorum.",
+      "uk": "Зараз виправлю.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "düzeltmek — «виправляти»."
+    },
+    "t23": {
+      "tr": "Pardon, gözlüğümü takayım!",
+      "uk": "Вибачте, надягну окуляри!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "takayım — «надягну-но»."
+    },
+    "p1": {
+      "tr": "Bu müzeyi bir yazar kurmuş: Orhan Pamuk.",
+      "uk": "Цей музей заснував письменник: Орхан Памук.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kurmak — «засновувати», kurmuş — «заснував, як відомо»."
+    },
+    "p2": {
+      "tr": "«Pamuk» mu? Gömleğim de pamuk!",
+      "uk": "«Памук»? У мене й сорочка бавовняна!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "pamuk — «бавовна»."
+    },
+    "p3": {
+      "tr": "Önce romanı yazmış, sonra müzeyi açmış.",
+      "uk": "Спершу написав роман, а потім відкрив музей.",
+      "reviewed": false,
+      "gap": "Önce romanı yazmış, sonra müzeyi aç{mış}.",
+      "level": "A2",
+      "note": "-mış: Емре розповідає те, що знає від інших."
+    },
+    "p4": {
+      "tr": "Duvarda binlerce sigara izmariti var!",
+      "uk": "На стіні тисячі недопалків!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "binlerce — «тисячі», izmarit — «недопалок»."
+    },
+    "p5": {
+      "tr": "Romanda âşık bir adam onları biriktiriyor.",
+      "uk": "У романі їх збирає закоханий чоловік.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "biriktirmek — «збирати, накопичувати». âşık — «закоханий»."
+    },
+    "p6": {
+      "tr": "Çok romantik ama biraz da tuhaf!",
+      "uk": "Дуже романтично, але й трохи дивно!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tuhaf — «дивний»."
+    },
+    "p7": {
+      "tr": "Sen de otobüs biletlerini biriktiriyorsun.",
+      "uk": "А ти збираєш автобусні квитки.",
+      "reviewed": false,
+      "gap": "Sen de otobüs biletler{i}ni biriktiriyorsun.",
+      "level": "A2",
+      "note": "biriktirmek — «збирати, накопичувати»."
+    },
+    "p8": {
+      "tr": "O başka! Ben sadece atmayı unutuyorum.",
+      "uk": "То інше! Я просто забуваю їх викинути.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "atmayı unutmak — «забувати викинути»."
+    },
+    "p9": {
+      "tr": "Müzede seksen üç vitrin var.",
+      "uk": "У музеї вісімдесят три вітрини.",
+      "reviewed": false
+    },
+    "o1": {
+      "tr": "Bugünlerde ne okuyorsun?",
+      "uk": "Що ти читаєш останнім часом?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bugünlerde — «цими днями, останнім часом»."
+    },
+    "o2": {
+      "tr": "Bana bir kitap önerir misin?",
+      "uk": "Порадиш мені книжку?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "önermek — «радити»."
+    },
+    "o3": {
+      "tr": "Bir roman okuyorum ama çok yavaş.",
+      "uk": "Читаю роман, але дуже повільно.",
+      "reviewed": false
+    },
+    "o4": {
+      "tr": "Hiçbir şey, vaktim yok.",
+      "uk": "Нічого, не маю часу.",
+      "reviewed": false
+    },
+    "o5": {
+      "tr": "Nasıl kitaplar seversin?",
+      "uk": "А які книжки ти любиш?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "seversin — аорист: «любиш узагалі»."
+    },
+    "o6": {
+      "tr": "Tabii! Bu kitap çok güzel.",
+      "uk": "Звісно! Ось ця книжка дуже гарна.",
+      "reviewed": false
+    },
+    "o7": {
+      "tr": "Konusu ne?",
+      "uk": "Про що він?",
+      "reviewed": false
+    },
+    "o8": {
+      "tr": "Olsun, yavaş yavaş biter.",
+      "uk": "Нічого, помалу дочитаєш.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yavaş yavaş — «помалу», biter — «закінчиться»."
+    },
+    "o9": {
+      "tr": "Yatmadan önce on sayfa yeter.",
+      "uk": "Досить десяти сторінок перед сном.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yatmadan önce — «перед тим як лягти»."
+    },
+    "o10": {
+      "tr": "Yolda sesli kitap dinleyebilirsin.",
+      "uk": "У дорозі можеш слухати аудіокнижки.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "dinleyebilirsin — «можеш слухати»."
+    },
+    "o11": {
+      "tr": "Kısa ve komik kitaplar.",
+      "uk": "Короткі й смішні.",
+      "reviewed": false
+    },
+    "o12": {
+      "tr": "Polisiye severim.",
+      "uk": "Люблю детективи.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "polisiye — «детектив» (жанр)."
+    },
+    "o13": {
+      "tr": "Ödünç alabilir miyim?",
+      "uk": "Можна позичити?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ödünç almak — «брати в борг, позичати»."
+    },
+    "o14": {
+      "tr": "Sonu mutlu mu?",
+      "uk": "А кінець щасливий?",
+      "reviewed": false
+    },
+    "o15": {
+      "tr": "Bir aşk hikâyesi. Sonunu söylemem!",
+      "uk": "Історія кохання. Кінця не розкажу!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "söylemem — «не скажу», аорист у запереченні."
+    },
+    "o16": {
+      "tr": "Haklısın, deneyeceğim.",
+      "uk": "Твоя правда, спробую.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "haklı — «той, хто має рацію». denemek — «пробувати»."
+    },
+    "o17": {
+      "tr": "O zaman sana bir tane getireyim.",
+      "uk": "Тоді принесу тобі одну.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "getireyim — «принесу-но»."
+    },
+    "o18": {
+      "tr": "Olur ama geri ver!",
+      "uk": "Добре, але поверни!",
+      "reviewed": false
+    },
+    "o19": {
+      "tr": "Tabii, acelem yok.",
+      "uk": "Звісно, мені не терміново.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "acele — «поспіх»."
+    },
+    "o20": {
+      "tr": "Söylemem, kendin oku!",
+      "uk": "Не скажу, прочитай!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kendin — «ти сам чи сама»."
+    },
+    "g1": {
+      "tr": "Güneşte çok kaldım, burnum domates gibi!",
+      "uk": "Я пересиділа на сонці, ніс як помідор!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "gibi — «як, наче»."
+    },
+    "g2": {
+      "tr": "Hücrelerin şimdi kendini tamir ediyor.",
+      "uk": "Твої клітини зараз самі себе лагодять.",
+      "reviewed": false,
+      "gap": "Hücrelerin şimdi kendini tamir ed{iyor}.",
+      "level": "A2",
+      "note": "hücre — «клітина», kendini — «себе»."
+    },
+    "g3": {
+      "tr": "Nereden biliyorsun?",
+      "uk": "Звідки ти знаєш?",
+      "reviewed": false
+    },
+    "g4": {
+      "tr": "Bunu Aziz Sancar araştırmış ve Nobel almış.",
+      "uk": "Це дослідив Азіз Санджар і отримав Нобелівську премію.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "araştırmak — «досліджувати»."
+    },
+    "g5": {
+      "tr": "Yani hücrelerin içinde tamirci mi var?",
+      "uk": "Тобто в клітинах є майстер?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tamirci — «майстер із ремонту»: tamir і -ci."
+    },
+    "g6": {
+      "tr": "Evet! Bozuk parçayı kesip yenisini koyuyor.",
+      "uk": "Так! Вирізає пошкоджений шматок і ставить новий.",
+      "reviewed": false,
+      "gap": "Evet! Bozuk parçayı kes{ip} yenisini koyuyor.",
+      "level": "A2",
+      "note": "kesip — «вирізати й…». yenisi — «новий замість нього»."
+    },
+    "g7": {
+      "tr": "Harika! Telefonumu da tamir edebilir mi?",
+      "uk": "Чудово! А мій телефон він полагодить?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "tamir edebilir mi? — «чи може полагодити?»."
+    },
+    "g8": {
+      "tr": "Hayır ama sen güneş kremi alabilirsin!",
+      "uk": "Ні, зате ти можеш купити сонцезахисний крем!",
+      "reviewed": false,
+      "level": "A2",
+      "note": "alabilirsin — «можеш купити»."
+    },
+    "g9": {
+      "tr": "Aziz Sancar Nobel Ödülü’nü 2015’te aldı.",
+      "uk": "Азіз Санджар отримав Нобелівську премію 2015 року.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "ödül — «нагорода, премія»."
+    },
+    "v1": {
+      "tr": "Hoş geldiniz, neyiniz var?",
+      "uk": "Вітаю, що вас турбує?",
+      "reviewed": false
+    },
+    "v2": {
+      "tr": "Buyurun, nasıl yardımcı olabilirim?",
+      "uk": "Прошу, чим можу допомогти?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yardımcı olabilirim — «можу допомогти»."
+    },
+    "v3": {
+      "tr": "Omuzlarım yandı, çok acıyor.",
+      "uk": "У мене обгоріли плечі, дуже болить.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yanmak — «горіти, обгорати». acımak — «боліти, пекти»."
+    },
+    "v4": {
+      "tr": "Güneş kremi arıyorum.",
+      "uk": "Шукаю сонцезахисний крем.",
+      "reviewed": false
+    },
+    "v5": {
+      "tr": "Bu kremi günde iki kez sürün.",
+      "uk": "Мастіть цим кремом двічі на день.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "sürmek — «мазати», günde iki kez — «двічі на день»."
+    },
+    "v6": {
+      "tr": "Geçmiş olsun! Ateşiniz var mı?",
+      "uk": "Одужуйте! Температура є?",
+      "reviewed": false
+    },
+    "v7": {
+      "tr": "Yüz için mi, vücut için mi?",
+      "uk": "Для обличчя чи для тіла?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "için — «для»."
+    },
+    "v8": {
+      "tr": "Bunu öneririm, elli faktör.",
+      "uk": "Раджу цей, фактор п’ятдесят.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "öneririm — «раджу»."
+    },
+    "v9": {
+      "tr": "Kaç gün süreyim?",
+      "uk": "Скільки днів мастити?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "süreyim — «мені мастити»."
+    },
+    "v10": {
+      "tr": "Hayır, ateşim yok.",
+      "uk": "Ні, температури немає.",
+      "reviewed": false
+    },
+    "v11": {
+      "tr": "Biraz var, başım da ağrıyor.",
+      "uk": "Трохи є, і голова болить.",
+      "reviewed": false
+    },
+    "v12": {
+      "tr": "İkisi için de.",
+      "uk": "І для того, і для того.",
+      "reviewed": false
+    },
+    "v13": {
+      "tr": "Çocuklar da kullanabilir mi?",
+      "uk": "А дітям можна?",
+      "reviewed": false,
+      "level": "A2",
+      "note": "kullanabilir mi? — «чи може користуватися?»."
+    },
+    "v14": {
+      "tr": "Üç gün yeter.",
+      "uk": "Трьох днів досить.",
+      "reviewed": false
+    },
+    "v15": {
+      "tr": "Kızarıklık geçene kadar.",
+      "uk": "Доки не мине почервоніння.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "geçene kadar — «доки не мине»."
+    },
+    "v16": {
+      "tr": "İyi. Bol su için, gölgede kalın.",
+      "uk": "Добре. Пийте багато води, будьте в затінку.",
+      "reviewed": false
+    },
+    "v17": {
+      "tr": "O zaman soğuk su ve krem yeter.",
+      "uk": "Тоді досить холодної води й крему.",
+      "reviewed": false
+    },
+    "v18": {
+      "tr": "O zaman bugün doktora gidin.",
+      "uk": "Тоді сьогодні ж ідіть до лікаря.",
+      "reviewed": false
+    },
+    "v19": {
+      "tr": "Bir doktora görünseniz iyi olur.",
+      "uk": "Вам краще показатися лікареві.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "görünseniz iyi olur — «добре було б показатися», м’яка порада."
+    },
+    "v20": {
+      "tr": "O zaman büyük şişeyi alın.",
+      "uk": "Тоді візьміть велику пляшку.",
+      "reviewed": false
+    },
+    "v21": {
+      "tr": "Bu krem ikisine de uygun.",
+      "uk": "Цей крем підходить для обох.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "uygun — «відповідний», вимагає -a/-e."
+    },
+    "v22": {
+      "tr": "Evet, çocuklar için de uygun.",
+      "uk": "Так, дітям теж підходить.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "uygun — «відповідний, придатний»."
+    },
+    "v23": {
+      "tr": "Çocuklar için başka bir krem var.",
+      "uk": "Для дітей є інший крем.",
+      "reviewed": false
+    },
+    "st1p1": {
+      "tr": "Bugün Emre’nin doğum günü.",
+      "uk": "Сьогодні в Емре день народження.",
+      "reviewed": false
+    },
+    "st1p2": {
+      "tr": "Olya büyük bir pasta yapıyor.",
+      "uk": "Оля робить великий торт.",
+      "reviewed": false
+    },
+    "st1p3": {
+      "tr": "Pasta çok yüksek, bir kule gibi!",
+      "uk": "Торт дуже високий, як вежа!",
+      "reviewed": false
+    },
+    "st1p4": {
+      "tr": "Olya «Bu benim ustalık eserim» diyor.",
+      "uk": "Оля каже: «Це моя робота майстрині».",
+      "reviewed": false
+    },
+    "st1p5": {
+      "tr": "Akşam herkes geliyor ve şarkı söylüyor.",
+      "uk": "Увечері всі приходять і співають.",
+      "reviewed": false
+    },
+    "st1p6": {
+      "tr": "Sonra komşu kapıyı çalıyor. Olya korkuyor.",
+      "uk": "Потім у двері стукає сусідка. Оля лякається.",
+      "reviewed": false
+    },
+    "st1p7": {
+      "tr": "Komşu soruyor: «Neden beni çağırmıyorsunuz?»",
+      "uk": "Сусідка питає: «А чому ви мене не кличете?»",
+      "reviewed": false
+    },
+    "st1p8": {
+      "tr": "Komşu yetmiş sekiz yaşında ama sesi harika.",
+      "uk": "Сусідці сімдесят вісім, але голос чудовий.",
+      "reviewed": false
+    },
+    "st1p9": {
+      "tr": "Herkes onu dinliyor. Kimse pastaya bakmıyor.",
+      "uk": "Усі слухають її. На торт ніхто не дивиться.",
+      "reviewed": false
+    },
+    "st1p10": {
+      "tr": "Ama kedi pastaya bakıyor…",
+      "uk": "Але на торт дивиться кіт…",
+      "reviewed": false
+    },
+    "st1p11": {
+      "tr": "Kule artık çok kısa!",
+      "uk": "Вежа тепер дуже низька!",
+      "reviewed": false
+    },
+    "st2p1": {
+      "tr": "Olya sokaktan küçük bir kedi aldı.",
+      "uk": "Оля забрала з вулиці маленького кота.",
+      "reviewed": false
+    },
+    "st2p2": {
+      "tr": "Kedinin pasaportu için bir ad lazımdı.",
+      "uk": "Для котячого паспорта потрібне було ім’я.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "lazım — «потрібно», lazımdı — «було потрібно»."
+    },
+    "st2p3": {
+      "tr": "Olya bütün gece düşündü ama karar veremedi.",
+      "uk": "Оля думала цілу ніч, але не змогла вирішити.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "karar veremedi — «не змогла вирішити»."
+    },
+    "st2p4": {
+      "tr": "Sabah arkadaşlarına sordu.",
+      "uk": "Уранці вона спитала друзів.",
+      "reviewed": false
+    },
+    "st2p5": {
+      "tr": "Emre «Sinan olsun, hep yükseğe çıkıyor» dedi.",
+      "uk": "Емре сказав: «Хай буде Сінан, він завжди лізе вгору».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "olsun — «хай буде»."
+    },
+    "st2p6": {
+      "tr": "Komşusu «Pamuk olsun, bembeyaz» dedi.",
+      "uk": "Сусідка сказала: «Хай буде Памук, він білий-білісінький».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "bembeyaz — підсилене beyaz. pamuk — «бавовна»."
+    },
+    "st2p7": {
+      "tr": "Olya iki adı da yüksek sesle söyledi.",
+      "uk": "Оля вимовила вголос обидва імені.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yüksek sesle — «уголос», iki adı da — «обидва імені»."
+    },
+    "st2p8": {
+      "tr": "Kedi hiçbirine cevap vermedi.",
+      "uk": "Кіт не відгукнувся на жодне.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "hiçbiri — «жодне з них». cevap vermek — «відповідати»."
+    },
+    "st2p9": {
+      "tr": "Sonra Olya dolabı açıp «Peynir nerede?» dedi.",
+      "uk": "Потім Оля відчинила шафку й сказала: «А де сир?»",
+      "reviewed": false,
+      "level": "A2",
+      "note": "açıp — «відчинити й…»."
+    },
+    "st2p10": {
+      "tr": "Kedi hemen koşup geldi.",
+      "uk": "Кіт одразу прибіг.",
+      "reviewed": false,
+      "level": "A2",
+      "note": "koşup geldi — дослівно «побіг і прийшов»."
+    },
+    "st2p11": {
+      "tr": "Şimdi pasaportunda «Peynir» yazıyor.",
+      "uk": "Тепер у його паспорті написано «Пейнір».",
+      "reviewed": false,
+      "level": "A2",
+      "note": "yazıyor — тут «написано»."
+    }
+  },
+  "words": {
+    "w1": {
+      "tr": "ünlü",
+      "uk": "відомий",
+      "phrase": "k2",
+      "reviewed": false
+    },
+    "w2": {
+      "tr": "şarkıcı",
+      "uk": "співак, співачка",
+      "phrase": "k2",
+      "reviewed": false
+    },
+    "w3": {
+      "tr": "saç",
+      "uk": "волосся",
+      "phrase": "k3",
+      "reviewed": false
+    },
+    "w4": {
+      "tr": "bıyık",
+      "uk": "вуса",
+      "phrase": "k3",
+      "reviewed": false
+    },
+    "w5": {
+      "tr": "dinlemek",
+      "uk": "слухати",
+      "phrase": "k5",
+      "reviewed": false
+    },
+    "w6": {
+      "tr": "komşu",
+      "uk": "сусід, сусідка",
+      "phrase": "k7",
+      "reviewed": false
+    },
+    "w7": {
+      "tr": "şarkı söylemek",
+      "uk": "співати",
+      "phrase": "k8",
+      "reviewed": false
+    },
+    "w8": {
+      "tr": "havalimanı",
+      "uk": "аеропорт",
+      "phrase": "c1",
+      "reviewed": false
+    },
+    "w9": {
+      "tr": "kadın",
+      "uk": "жінка",
+      "phrase": "c2",
+      "reviewed": false
+    },
+    "w10": {
+      "tr": "gökyüzü",
+      "uk": "небо",
+      "phrase": "c3",
+      "reviewed": false
+    },
+    "w11": {
+      "tr": "soyadı",
+      "uk": "прізвище",
+      "phrase": "c4",
+      "reviewed": false
+    },
+    "w12": {
+      "tr": "uçak",
+      "uk": "літак",
+      "phrase": "c5",
+      "reviewed": false
+    },
+    "w13": {
+      "tr": "korkmak",
+      "uk": "боятися",
+      "phrase": "c5",
+      "reviewed": false
+    },
+    "w14": {
+      "tr": "yolcu",
+      "uk": "пасажир",
+      "phrase": "c6",
+      "reviewed": false
+    },
+    "w15": {
+      "tr": "yüksek",
+      "uk": "високий",
+      "phrase": "l1",
+      "reviewed": false
+    },
+    "w16": {
+      "tr": "mimar",
+      "uk": "архітектор",
+      "phrase": "l2",
+      "reviewed": false
+    },
+    "w17": {
+      "tr": "yaş",
+      "uk": "вік",
+      "phrase": "l3",
+      "reviewed": false
+    },
+    "w18": {
+      "tr": "dede",
+      "uk": "дідусь",
+      "phrase": "l5",
+      "reviewed": false
+    },
+    "w19": {
+      "tr": "ustalık",
+      "uk": "майстерність",
+      "phrase": "l6",
+      "reviewed": false
+    },
+    "w20": {
+      "tr": "eser",
+      "uk": "твір, робота",
+      "phrase": "l6",
+      "reviewed": false
+    },
+    "w21": {
+      "tr": "dolap",
+      "uk": "шафа",
+      "phrase": "l7",
+      "reviewed": false
+    },
+    "w22": {
+      "tr": "eskiden",
+      "uk": "колись, раніше",
+      "phrase": "y1",
+      "reviewed": false
+    },
+    "w23": {
+      "tr": "çoğu",
+      "uk": "більшість",
+      "phrase": "y2",
+      "reviewed": false
+    },
+    "w24": {
+      "tr": "postacı",
+      "uk": "листоноша",
+      "phrase": "y3",
+      "reviewed": false
+    },
+    "w25": {
+      "tr": "bulmak",
+      "uk": "знаходити",
+      "phrase": "y3",
+      "reviewed": false
+    },
+    "w26": {
+      "tr": "Meclis",
+      "uk": "парламент",
+      "phrase": "y6",
+      "reviewed": false
+    },
+    "w27": {
+      "tr": "vermek",
+      "uk": "давати",
+      "phrase": "y6",
+      "reviewed": false
+    },
+    "w28": {
+      "tr": "cumhurbaşkanı",
+      "uk": "президент",
+      "phrase": "y10",
+      "reviewed": false
+    },
+    "w29": {
+      "tr": "yazar",
+      "uk": "письменник, письменниця",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w30": {
+      "tr": "kurmak",
+      "uk": "засновувати",
+      "phrase": "p1",
+      "reviewed": false
+    },
+    "w31": {
+      "tr": "pamuk",
+      "uk": "бавовна",
+      "phrase": "p2",
+      "reviewed": false
+    },
+    "w32": {
+      "tr": "roman",
+      "uk": "роман",
+      "phrase": "p3",
+      "reviewed": false
+    },
+    "w33": {
+      "tr": "âşık",
+      "uk": "закоханий",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w34": {
+      "tr": "biriktirmek",
+      "uk": "збирати, накопичувати",
+      "phrase": "p5",
+      "reviewed": false
+    },
+    "w35": {
+      "tr": "tuhaf",
+      "uk": "дивний",
+      "phrase": "p6",
+      "reviewed": false
+    },
+    "w36": {
+      "tr": "güneş",
+      "uk": "сонце",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w37": {
+      "tr": "burun",
+      "uk": "ніс",
+      "phrase": "g1",
+      "reviewed": false
+    },
+    "w38": {
+      "tr": "hücre",
+      "uk": "клітина",
+      "phrase": "g2",
+      "reviewed": false
+    },
+    "w39": {
+      "tr": "tamir etmek",
+      "uk": "лагодити",
+      "phrase": "g2",
+      "reviewed": false
+    },
+    "w40": {
+      "tr": "araştırmak",
+      "uk": "досліджувати",
+      "phrase": "g4",
+      "reviewed": false
+    },
+    "w41": {
+      "tr": "parça",
+      "uk": "шматок, частина",
+      "phrase": "g6",
+      "reviewed": false
+    },
+    "w42": {
+      "tr": "ödül",
+      "uk": "нагорода, премія",
+      "phrase": "g9",
+      "reviewed": false
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Співак від семи до сімдесяти семи",
+      "level": "A1",
+      "scene": "Оля й Емре біля будинку-музею співака Бариша Манчо в Стамбулі.",
+      "minutes": 3,
+      "words": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7"
+      ],
+      "lines": [
+        {
+          "who": "Оля",
+          "phrase": "k1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "k2"
+        },
+        {
+          "who": "Оля",
+          "phrase": "k3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "k4"
+        },
+        {
+          "who": "Оля",
+          "phrase": "k5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "k6"
+        },
+        {
+          "who": "Оля",
+          "phrase": "k7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "k8"
+        }
+      ],
+      "fact": {
+        "text": "Телепрограма Бариша Манчо називалася «7’den 77’ye», тобто «від семи до сімдесяти семи», для всіх. Вона виходила щонеділі з 1988 до 1998 року. Його будинок у районі Мода тепер музей.",
+        "phrase": "k9"
+      }
+    },
+    {
+      "id": "u2",
+      "title": "Ім’я на аеропорту",
+      "level": "A1",
+      "scene": "Оля й Емре чекають на літак у стамбульському аеропорту Сабіха Гекчен.",
+      "minutes": 3,
+      "words": [
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14"
+      ],
+      "lines": [
+        {
+          "who": "Оля",
+          "phrase": "c1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c2"
+        },
+        {
+          "who": "Оля",
+          "phrase": "c3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c4"
+        },
+        {
+          "who": "Оля",
+          "phrase": "c5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c6"
+        },
+        {
+          "who": "Оля",
+          "phrase": "c7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "c8"
+        }
+      ],
+      "fact": {
+        "text": "Книга рекордів Гіннеса називає Сабіху Гекчен першою у світі бойовою льотчицею. Вона осиротіла дитиною, і її взяв на виховання Ататюрк. Аеропорт із її іменем відкрили в січні 2001 року.",
+        "phrase": "c9"
+      }
+    },
+    {
+      "id": "u3",
+      "title": "Робота майстра",
+      "level": "A1",
+      "scene": "Оля й Емре приїхали до Едірне подивитися на мечеть Селіміє.",
+      "minutes": 3,
+      "words": [
+        "w15",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21"
+      ],
+      "lines": [
+        {
+          "who": "Оля",
+          "phrase": "l1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "l2"
+        },
+        {
+          "who": "Оля",
+          "phrase": "l3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "l4"
+        },
+        {
+          "who": "Оля",
+          "phrase": "l5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "l6"
+        },
+        {
+          "who": "Оля",
+          "phrase": "l7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "l8"
+        }
+      ],
+      "fact": {
+        "text": "Сінан сам оцінив три свої мечеті: Шехзаде назвав роботою учня, Сулейманіє — підмайстра, а Селіміє — майстра. Селіміє зводили з 1568 до 1575 року.",
+        "phrase": "l9"
+      }
+    },
+    {
+      "id": "u4",
+      "title": "Прізвище для кожного",
+      "level": "A2",
+      "scene": "Емре розповідає Олі, звідки в Туреччині взялися прізвища.",
+      "minutes": 3,
+      "words": [
+        "w22",
+        "w23",
+        "w24",
+        "w25",
+        "w26",
+        "w27",
+        "w28"
+      ],
+      "lines": [
+        {
+          "who": "Оля",
+          "phrase": "y1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "y2"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "y4"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "y6"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "y8"
+        },
+        {
+          "who": "Оля",
+          "phrase": "y9"
+        }
+      ],
+      "fact": {
+        "text": "Закон про прізвища ухвалили 21 червня 1934 року. У листопаді парламент окремим законом дав Мустафі Кемалю прізвище Ататюрк, «батько турків». Більше ніхто не має права його носити.",
+        "phrase": "y10"
+      }
+    },
+    {
+      "id": "u5",
+      "title": "Музей із роману",
+      "level": "A2",
+      "scene": "Емре привів Олю до Музею невинності в Стамбулі. Його створив письменник Орхан Памук.",
+      "minutes": 3,
+      "words": [
+        "w29",
+        "w30",
+        "w31",
+        "w32",
+        "w33",
+        "w34",
+        "w35"
+      ],
+      "lines": [
+        {
+          "who": "Емре",
+          "phrase": "p1"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p2"
+        },
+        {
+          "who": "Емре",
+          "phrase": "p3"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p4"
+        },
+        {
+          "who": "Емре",
+          "phrase": "p5"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p6"
+        },
+        {
+          "who": "Емре",
+          "phrase": "p7"
+        },
+        {
+          "who": "Оля",
+          "phrase": "p8"
+        }
+      ],
+      "fact": {
+        "text": "Орхан Памук отримав Нобелівську премію з літератури 2006 року. Його Музей невинності відкрився 2012-го. Вітрин у ньому стільки, скільки розділів у романі: вісімдесят три.",
+        "phrase": "p9"
+      }
+    },
+    {
+      "id": "u6",
+      "title": "Майстер усередині клітини",
+      "level": "A2",
+      "scene": "Оля обгоріла на сонці. Емре згадує науковця Азіза Санджара.",
+      "minutes": 3,
+      "words": [
+        "w36",
+        "w37",
+        "w38",
+        "w39",
+        "w40",
+        "w41",
+        "w42"
+      ],
+      "lines": [
+        {
+          "who": "Оля",
+          "phrase": "g1"
+        },
+        {
+          "who": "Емре",
+          "phrase": "g2"
+        },
+        {
+          "who": "Оля",
+          "phrase": "g3"
+        },
+        {
+          "who": "Емре",
+          "phrase": "g4"
+        },
+        {
+          "who": "Оля",
+          "phrase": "g5"
+        },
+        {
+          "who": "Емре",
+          "phrase": "g6"
+        },
+        {
+          "who": "Оля",
+          "phrase": "g7"
+        },
+        {
+          "who": "Емре",
+          "phrase": "g8"
+        }
+      ],
+      "fact": {
+        "text": "Азіз Санджар народився в містечку Савур на південному сході Туреччини. Його батьки не мали освіти, але дуже її цінували. 2015 року він розділив Нобелівську премію з хімії з двома колегами: вони дослідили, як клітини лагодять пошкоджену ДНК.",
+        "phrase": "g9"
+      }
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "phrase": "k8",
+      "unit": "u1",
+      "q": "Що робить Олина сусідка, якій сімдесят вісім?",
+      "options": [
+        "Співає",
+        "Слухає радіо",
+        "Грає на гітарі"
+      ],
+      "optionsLang": "uk",
+      "why": "şarkı söylüyor — «співає».",
+      "context": true
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "phrase": "k6",
+      "unit": "u1",
+      "q": "Про концерт кажуть: «Yediden yetmiş yediye». Для кого він?",
+      "options": [
+        "Для людей будь-якого віку",
+        "Лише для дітей",
+        "З сьомої години вечора"
+      ],
+      "optionsLang": "uk",
+      "why": "Дослівно «від семи до сімдесяти семи», тобто для всіх."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "phrase": "q15",
+      "unit": "u1",
+      "q": "Тобі сподобалася пісня. Як спитати її назву?",
+      "options": [
+        "Bu şarkının adı ne?",
+        "Bu şarkının saati kaç?",
+        "Bu şarkıcı nerede?"
+      ],
+      "why": "şarkı-nın ad-ı — «назва пісні»."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "phrase": "k1",
+      "unit": "u1",
+      "options": [
+        "de",
+        "den",
+        "e"
+      ],
+      "why": "«Чий?» — kim-in."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "phrase": "k5",
+      "unit": "u1",
+      "options": [
+        "uyor",
+        "ıyor",
+        "üyor"
+      ],
+      "why": "«Слухають»: dinle- втрачає e, далі -iyor."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "phrase": "k4",
+      "unit": "u1"
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "phrase": "q14",
+      "unit": "u1"
+    },
+    {
+      "id": "e8",
+      "type": "listen",
+      "phrase": "k3",
+      "unit": "u1",
+      "options": [
+        "Волосся коротке, зате вуса довгі!",
+        "Волосся довге, а вусів немає!"
+      ],
+      "optionsTr": [
+        "Saçı kısa ama bıyığı uzun!",
+        "Saçı uzun ama bıyığı yok!"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listen",
+      "phrase": "q13",
+      "unit": "u1",
+      "options": [
+        "Так, іду в неділю.",
+        "Ні, у суботу працюю."
+      ],
+      "optionsTr": [
+        "Evet, pazar günü gidiyorum.",
+        "Hayır, cumartesi günü çalışıyorum."
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "type",
+      "phrase": "q4",
+      "unit": "u1",
+      "accept": [
+        "Türkçe şarkıları seviyorum"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "say",
+      "phrase": "q1",
+      "unit": "u1",
+      "q": "Спитай друга, яку музику він любить."
+    },
+    {
+      "id": "e12",
+      "type": "say",
+      "phrase": "q10",
+      "unit": "u1",
+      "q": "Запроси подругу послухати музику разом."
+    },
+    {
+      "id": "e13",
+      "type": "choice",
+      "phrase": "c8",
+      "unit": "u2",
+      "q": "Про що домовилися Оля й Емре?",
+      "options": [
+        "Він сидить біля вікна, вона п’є каву",
+        "Вона сидить біля вікна",
+        "Вони їдуть автобусом"
+      ],
+      "optionsLang": "uk",
+      "why": "pencere benim — «вікно моє», kahve senin — «кава твоя».",
+      "context": true
+    },
+    {
+      "id": "e14",
+      "type": "choice",
+      "phrase": "r17",
+      "unit": "u2",
+      "q": "На стійці кажуть: «Buyurun, biniş kartınız». Що тобі дають?",
+      "options": [
+        "Посадковий талон",
+        "Паспорт",
+        "Банківську картку"
+      ],
+      "optionsLang": "uk",
+      "why": "binmek — «сідати в транспорт», biniş kartı — «посадковий талон»."
+    },
+    {
+      "id": "e15",
+      "type": "choice",
+      "phrase": "r11",
+      "unit": "u2",
+      "q": "Питають, чи це твоя валіза. Вона чужа. Що скажеш?",
+      "options": [
+        "Hayır, benim değil.",
+        "Evet, benim.",
+        "Hayır, valizim büyük."
+      ],
+      "why": "benim değil — «не моя»."
+    },
+    {
+      "id": "e16",
+      "type": "gap",
+      "phrase": "c3",
+      "unit": "u2",
+      "options": [
+        "du",
+        "di",
+        "ti"
+      ],
+      "why": "Після ı та глухого ş в çalış- іде -tı."
+    },
+    {
+      "id": "e17",
+      "type": "gap",
+      "phrase": "c5",
+      "unit": "u2",
+      "options": [
+        "ta",
+        "a",
+        "ı"
+      ],
+      "why": "korkmak вимагає -dan: uçak-tan, «боятися літака»."
+    },
+    {
+      "id": "e18",
+      "type": "order",
+      "phrase": "c6",
+      "unit": "u2"
+    },
+    {
+      "id": "e19",
+      "type": "order",
+      "phrase": "r9",
+      "unit": "u2"
+    },
+    {
+      "id": "e20",
+      "type": "listen",
+      "phrase": "r19",
+      "unit": "u2",
+      "options": [
+        "Вихід номер п’ятнадцять.",
+        "Вихід номер чотири."
+      ],
+      "optionsTr": [
+        "On beş numaralı kapı.",
+        "Dört numaralı kapı."
+      ]
+    },
+    {
+      "id": "e21",
+      "type": "listen",
+      "phrase": "r18",
+      "unit": "u2",
+      "options": [
+        "Є місце лише біля вікна.",
+        "На жаль, літак повний."
+      ],
+      "optionsTr": [
+        "Sadece pencere yanı var.",
+        "Maalesef uçak dolu."
+      ]
+    },
+    {
+      "id": "e22",
+      "type": "type",
+      "phrase": "r14",
+      "unit": "u2"
+    },
+    {
+      "id": "e23",
+      "type": "say",
+      "phrase": "r3",
+      "unit": "u2",
+      "q": "Тебе питають, куди летиш. Скажи, що до Анкари."
+    },
+    {
+      "id": "e24",
+      "type": "say",
+      "phrase": "c5",
+      "unit": "u2",
+      "q": "Зізнайся другові, що боїшся літаків."
+    },
+    {
+      "id": "e25",
+      "type": "choice",
+      "phrase": "l8",
+      "unit": "u3",
+      "q": "Як Емре назвав Олину шафу?",
+      "options": [
+        "Роботою учениці",
+        "Роботою майстра",
+        "Старою шафою"
+      ],
+      "optionsLang": "uk",
+      "why": "çırak — «учень майстра», çıraklık eseri — «учнівська робота».",
+      "context": true
+    },
+    {
+      "id": "e26",
+      "type": "choice",
+      "phrase": "s15",
+      "unit": "u3",
+      "q": "Тобі кажуть: «Ayakkabılar dışarıda!» Що треба зробити?",
+      "options": [
+        "Лишити взуття зовні",
+        "Купити взуття",
+        "Вийти надвір"
+      ],
+      "optionsLang": "uk",
+      "why": "ayakkabı — «взуття», dışarıda — «зовні»."
+    },
+    {
+      "id": "e27",
+      "type": "choice",
+      "phrase": "s8",
+      "unit": "u3",
+      "q": "Як спитати, чи вхід платний?",
+      "options": [
+        "Giriş ücretli mi?",
+        "Giriş nerede?",
+        "Giriş kapalı mı?"
+      ],
+      "why": "ücretli — «платний», ücretsiz — «безкоштовний»."
+    },
+    {
+      "id": "e28",
+      "type": "gap",
+      "phrase": "l3",
+      "unit": "u3",
+      "options": [
+        "un",
+        "a",
+        "lar"
+      ],
+      "why": "«Якого він був віку»: yaş-ın-da-ydı."
+    },
+    {
+      "id": "e29",
+      "type": "gap",
+      "phrase": "l7",
+      "unit": "u3",
+      "options": [
+        "dı",
+        "du",
+        "ti"
+      ],
+      "why": "Після a та глухого p в yap- іде -tı."
+    },
+    {
+      "id": "e30",
+      "type": "order",
+      "phrase": "l1",
+      "unit": "u3"
+    },
+    {
+      "id": "e31",
+      "type": "order",
+      "phrase": "s19",
+      "unit": "u3"
+    },
+    {
+      "id": "e32",
+      "type": "listen",
+      "phrase": "s3",
+      "unit": "u3",
+      "options": [
+        "Ідіть прямо, потім ліворуч.",
+        "Ідіть назад, потім праворуч."
+      ],
+      "optionsTr": [
+        "Düz gidin, sonra sola.",
+        "Geri gidin, sonra sağa."
+      ]
+    },
+    {
+      "id": "e33",
+      "type": "listen",
+      "phrase": "s6",
+      "unit": "u3",
+      "options": [
+        "Дуже близько. Автобуса немає.",
+        "Далеченько. Є метро."
+      ],
+      "optionsTr": [
+        "Çok yakın. Otobüs yok.",
+        "Biraz uzak. Metro var."
+      ]
+    },
+    {
+      "id": "e34",
+      "type": "type",
+      "phrase": "s10",
+      "unit": "u3"
+    },
+    {
+      "id": "e35",
+      "type": "say",
+      "phrase": "s1",
+      "unit": "u3",
+      "q": "Зупини перехожого й спитай, де мечеть Селіміє."
+    },
+    {
+      "id": "e36",
+      "type": "say",
+      "phrase": "s7",
+      "unit": "u3",
+      "q": "Спитай, скільки хвилин іти пішки."
+    },
+    {
+      "id": "e37",
+      "type": "choice",
+      "phrase": "y9",
+      "unit": "u4",
+      "q": "Яке прізвище вибрала б собі Оля?",
+      "options": [
+        "Пов’язане з баклавою",
+        "Таке, як в Емре",
+        "Ататюрк"
+      ],
+      "optionsLang": "uk",
+      "why": "baklavacı — «той, хто робить баклаву».",
+      "context": true
+    },
+    {
+      "id": "e38",
+      "type": "choice",
+      "phrase": "t7",
+      "unit": "u4",
+      "q": "У бібліотеці просять: «Harf harf söyler misiniz?» Чого від тебе хочуть?",
+      "options": [
+        "Сказати прізвище по літерах",
+        "Говорити голосніше",
+        "Написати листа"
+      ],
+      "optionsLang": "uk",
+      "why": "harf — «літера», harf harf — «літера за літерою»."
+    },
+    {
+      "id": "e39",
+      "type": "choice",
+      "phrase": "t17",
+      "unit": "u4",
+      "q": "У твоєму прізвищі помилка. Як попросити виправити?",
+      "options": [
+        "Bir harf yanlış, düzeltir misiniz?",
+        "Bir harf doğru, düzeltir misiniz?",
+        "Bir harf yanlış, okur musunuz?"
+      ],
+      "why": "yanlış — «неправильний», düzeltmek — «виправляти»."
+    },
+    {
+      "id": "e40",
+      "type": "gap",
+      "phrase": "y1",
+      "unit": "u4",
+      "options": [
+        "miş",
+        "acak",
+        "ar"
+      ],
+      "why": "Ми про це чули від інших: yok muy-muş."
+    },
+    {
+      "id": "e41",
+      "type": "gap",
+      "phrase": "y7",
+      "unit": "u4",
+      "options": [
+        "ama",
+        "acak",
+        "ıyor"
+      ],
+      "why": "«Може взяти»: al-abil-ir."
+    },
+    {
+      "id": "e42",
+      "type": "order",
+      "phrase": "y6",
+      "unit": "u4"
+    },
+    {
+      "id": "e43",
+      "type": "order",
+      "phrase": "y8",
+      "unit": "u4"
+    },
+    {
+      "id": "e44",
+      "type": "listen",
+      "phrase": "t21",
+      "unit": "u4",
+      "options": [
+        "Картку можете забрати зараз.",
+        "Картку ми надішлемо завтра."
+      ],
+      "optionsTr": [
+        "Kartınızı şimdi alabilirsiniz.",
+        "Kartınızı yarın göndeririz."
+      ]
+    },
+    {
+      "id": "e45",
+      "type": "listen",
+      "phrase": "t6",
+      "unit": "u4",
+      "options": [
+        "Не треба, я вже все записав.",
+        "Так треба, можна вашу картку?"
+      ],
+      "optionsTr": [
+        "Gerek yok, hepsini yazdım.",
+        "Evet gerekli, kartınızı görebilir miyim?"
+      ]
+    },
+    {
+      "id": "e46",
+      "type": "type",
+      "phrase": "t16",
+      "unit": "u4",
+      "accept": [
+        "Evet tam olarak böyle"
+      ]
+    },
+    {
+      "id": "e47",
+      "type": "say",
+      "phrase": "t4",
+      "unit": "u4",
+      "q": "У тебе питають прізвище. Попередь, що воно складне і ти скажеш його повільно."
+    },
+    {
+      "id": "e48",
+      "type": "say",
+      "phrase": "t12",
+      "unit": "u4",
+      "q": "Ти чуєш гарне прізвище. Похвали й спитай, що воно означає."
+    },
+    {
+      "id": "e49",
+      "type": "choice",
+      "phrase": "p8",
+      "unit": "u5",
+      "q": "Чому в Олі стільки автобусних квитків?",
+      "options": [
+        "Вона забуває їх викинути",
+        "Вона закохана у водія",
+        "Вона готує музей"
+      ],
+      "optionsLang": "uk",
+      "why": "atmayı unutuyorum — «забуваю викинути».",
+      "context": true
+    },
+    {
+      "id": "e50",
+      "type": "choice",
+      "phrase": "o13",
+      "unit": "u5",
+      "q": "Друг бачить твою книжку й питає: «Ödünç alabilir miyim?» Чого він хоче?",
+      "options": [
+        "Позичити її",
+        "Купити її",
+        "Подарувати її"
+      ],
+      "optionsLang": "uk",
+      "why": "ödünç almak — «брати на якийсь час, позичати»."
+    },
+    {
+      "id": "e51",
+      "type": "choice",
+      "phrase": "o2",
+      "unit": "u5",
+      "q": "Як попросити друга порадити книжку?",
+      "options": [
+        "Bana bir kitap önerir misin?",
+        "Bana bir kitap yazar mısın?",
+        "Sana bir kitap önereyim mi?"
+      ],
+      "why": "önermek — «радити»; bana — «мені», sana — «тобі»."
+    },
+    {
+      "id": "e52",
+      "type": "gap",
+      "phrase": "p3",
+      "unit": "u5",
+      "options": [
+        "miş",
+        "acak",
+        "ar"
+      ],
+      "why": "«Відкрив, як розповідають»: aç-mış."
+    },
+    {
+      "id": "e53",
+      "type": "gap",
+      "phrase": "p7",
+      "unit": "u5",
+      "options": [
+        "e",
+        "de",
+        "den"
+      ],
+      "why": "«Збирати (що?) квитки»: biletler-i, далі -ni."
+    },
+    {
+      "id": "e54",
+      "type": "order",
+      "phrase": "p6",
+      "unit": "u5"
+    },
+    {
+      "id": "e55",
+      "type": "order",
+      "phrase": "o3",
+      "unit": "u5"
+    },
+    {
+      "id": "e56",
+      "type": "listen",
+      "phrase": "o9",
+      "unit": "u5",
+      "options": [
+        "Досить однієї сторінки вранці.",
+        "Перед сном не читай."
+      ],
+      "optionsTr": [
+        "Sabah bir sayfa yeter.",
+        "Yatmadan önce okuma."
+      ]
+    },
+    {
+      "id": "e57",
+      "type": "listen",
+      "phrase": "o18",
+      "unit": "u5",
+      "options": [
+        "Добре, не повертай.",
+        "Не дам, я ще читаю."
+      ],
+      "optionsTr": [
+        "Olur, geri verme.",
+        "Olmaz, hâlâ okuyorum."
+      ]
+    },
+    {
+      "id": "e58",
+      "type": "type",
+      "phrase": "o7",
+      "unit": "u5"
+    },
+    {
+      "id": "e59",
+      "type": "say",
+      "phrase": "o1",
+      "unit": "u5",
+      "q": "Спитай друга, що він читає останнім часом."
+    },
+    {
+      "id": "e60",
+      "type": "say",
+      "phrase": "o16",
+      "unit": "u5",
+      "q": "Тобі радять читати перед сном. Погодься й пообіцяй спробувати."
+    },
+    {
+      "id": "e61",
+      "type": "choice",
+      "phrase": "g8",
+      "unit": "u6",
+      "q": "Що Емре радить Олі?",
+      "options": [
+        "Купити сонцезахисний крем",
+        "Полагодити телефон",
+        "Більше бути на сонці"
+      ],
+      "optionsLang": "uk",
+      "why": "güneş kremi — «сонцезахисний крем».",
+      "context": true
+    },
+    {
+      "id": "e62",
+      "type": "choice",
+      "phrase": "v5",
+      "unit": "u6",
+      "q": "Аптекар каже: «Günde iki kez sürün». Як користуватися кремом?",
+      "options": [
+        "Мастити двічі на день",
+        "Мастити раз на два дні",
+        "Пити двічі на день"
+      ],
+      "optionsLang": "uk",
+      "why": "günde — «на день», iki kez — «двічі», sürmek — «мазати»."
+    },
+    {
+      "id": "e63",
+      "type": "choice",
+      "phrase": "v3",
+      "unit": "u6",
+      "q": "В аптеці треба пояснити, що в тебе обгоріли плечі. Що скажеш?",
+      "options": [
+        "Omuzlarım yandı, çok acıyor.",
+        "Omuzlarım çok geniş.",
+        "Ayaklarım üşüdü, çok soğuk."
+      ],
+      "why": "omuz — «плече», yanmak — «обгорати»."
+    },
+    {
+      "id": "e64",
+      "type": "gap",
+      "phrase": "g2",
+      "unit": "u6",
+      "options": [
+        "ıyor",
+        "uyor",
+        "üyor"
+      ],
+      "why": "Після ed- іде -iyor."
+    },
+    {
+      "id": "e65",
+      "type": "gap",
+      "phrase": "g6",
+      "unit": "u6",
+      "options": [
+        "ıp",
+        "up",
+        "üp"
+      ],
+      "why": "Після e в kes- буде -ip."
+    },
+    {
+      "id": "e66",
+      "type": "order",
+      "phrase": "g5",
+      "unit": "u6"
+    },
+    {
+      "id": "e67",
+      "type": "order",
+      "phrase": "g7",
+      "unit": "u6"
+    },
+    {
+      "id": "e68",
+      "type": "listen",
+      "phrase": "v16",
+      "unit": "u6",
+      "options": [
+        "Погано. Лежіть і не пийте кави.",
+        "Добре. Тепер можна йти на сонце."
+      ],
+      "optionsTr": [
+        "Kötü. Yatın ve kahve içmeyin.",
+        "İyi. Şimdi güneşe çıkabilirsiniz."
+      ]
+    },
+    {
+      "id": "e69",
+      "type": "listen",
+      "phrase": "v23",
+      "unit": "u6",
+      "options": [
+        "Дітям цей крем не можна.",
+        "Крем для дітей скінчився."
+      ],
+      "optionsTr": [
+        "Bu krem çocuklar için uygun değil.",
+        "Çocuk kremi kalmadı."
+      ]
+    },
+    {
+      "id": "e70",
+      "type": "type",
+      "phrase": "v4",
+      "unit": "u6"
+    },
+    {
+      "id": "e71",
+      "type": "say",
+      "phrase": "v13",
+      "unit": "u6",
+      "q": "Ти купуєш крем. Спитай, чи можна ним користуватися дітям."
+    },
+    {
+      "id": "e72",
+      "type": "say",
+      "phrase": "g1",
+      "unit": "u6",
+      "q": "Поскаржся другові: ти забагато часу на сонці, і ніс як помідор."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dl1",
+      "unit": "u1",
+      "level": "A1",
+      "title": "Що в навушниках?",
+      "scene": "Ти в автобусі поруч із новим знайомим.",
+      "partner": "Дженк",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q1",
+              "next": "n2"
+            },
+            {
+              "phrase": "q2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Куди ти їдеш?"
+          ],
+          "distractorsTr": [
+            "Nereye gidiyorsun?"
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q3",
+              "next": "n4"
+            },
+            {
+              "phrase": "q4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q5",
+              "next": "n4"
+            },
+            {
+              "phrase": "q6",
+              "next": "n5"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q7",
+              "next": "n6"
+            },
+            {
+              "phrase": "q8",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Я не люблю музики."
+          ],
+          "distractorsTr": [
+            "Ben müzik sevmiyorum."
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q9",
+              "next": "n8"
+            },
+            {
+              "phrase": "q10",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Мені виходити."
+          ],
+          "distractorsTr": [
+            "Ben iniyorum."
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q11",
+              "next": "n9"
+            },
+            {
+              "phrase": "q12",
+              "next": "n10"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q13",
+              "next": "n11"
+            },
+            {
+              "phrase": "q14",
+              "next": "n12"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "q15",
+              "next": "n13"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q16",
+              "next": null
+            },
+            {
+              "phrase": "q17",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Хто це?"
+          ],
+          "distractorsTr": [
+            "O kim?"
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q18",
+              "next": null
+            },
+            {
+              "phrase": "q19",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Я люблю футбол."
+          ],
+          "distractorsTr": [
+            "Ben futbol seviyorum."
+          ]
+        },
+        "n11": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q20",
+              "next": null
+            },
+            {
+              "phrase": "q21",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "У суботу я працюю."
+          ],
+          "distractorsTr": [
+            "Cumartesi çalışıyorum."
+          ]
+        },
+        "n12": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q22",
+              "next": null
+            },
+            {
+              "phrase": "q23",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Квитки дешеві."
+          ],
+          "distractorsTr": [
+            "Biletler ucuz."
+          ]
+        },
+        "n13": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "q24",
+              "next": null
+            },
+            {
+              "phrase": "q25",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Це не пісня, а реклама."
+          ],
+          "distractorsTr": [
+            "Bu şarkı değil, reklam."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl2",
+      "unit": "u2",
+      "level": "A1",
+      "title": "Реєстрація на рейс",
+      "scene": "Ти біля стійки в аеропорту, валіза поруч.",
+      "partner": "Працівниця",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r1",
+              "next": "n2"
+            },
+            {
+              "phrase": "r2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Літак уже полетів."
+          ],
+          "distractorsTr": [
+            "Uçak gitti."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r3",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r4",
+              "next": "n4"
+            },
+            {
+              "phrase": "r5",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r6",
+              "next": "n5"
+            },
+            {
+              "phrase": "r7",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Валіза дуже важка."
+          ],
+          "distractorsTr": [
+            "Valiz çok ağır."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r8",
+              "next": "n7"
+            },
+            {
+              "phrase": "r9",
+              "next": "n7"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r10",
+              "next": "n7"
+            },
+            {
+              "phrase": "r11",
+              "next": "n7"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r12",
+              "next": "n8"
+            },
+            {
+              "phrase": "r13",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Їжа в літаку платна."
+          ],
+          "distractorsTr": [
+            "Uçakta yemek ücretli."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r14",
+              "next": "n10"
+            },
+            {
+              "phrase": "r15",
+              "next": "n10"
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "r16",
+              "next": "n11"
+            }
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r17",
+              "next": null
+            },
+            {
+              "phrase": "r18",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Зачекайте тут."
+          ],
+          "distractorsTr": [
+            "Burada bekleyin."
+          ]
+        },
+        "n11": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "r19",
+              "next": null
+            },
+            {
+              "phrase": "r20",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Двері зачинено."
+          ],
+          "distractorsTr": [
+            "Kapı kapalı."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl3",
+      "unit": "u3",
+      "level": "A1",
+      "title": "Як пройти до мечеті?",
+      "scene": "Ти в центрі Едірне. Назустріч іде перехожа.",
+      "partner": "Перехожа",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s1",
+              "next": "n2"
+            },
+            {
+              "phrase": "s2",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s3",
+              "next": "n4"
+            },
+            {
+              "phrase": "s4",
+              "next": "n4"
+            }
+          ],
+          "distractors": [
+            "Я теж не знаю."
+          ],
+          "distractorsTr": [
+            "Ben de bilmiyorum."
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s5",
+              "next": "n5"
+            },
+            {
+              "phrase": "s6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Мечеть в іншому місті."
+          ],
+          "distractorsTr": [
+            "Cami başka şehirde."
+          ]
+        },
+        "n4": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s7",
+              "next": "n7"
+            },
+            {
+              "phrase": "s8",
+              "next": "n8"
+            }
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s9",
+              "next": "n10"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "s10",
+              "next": "n9"
+            },
+            {
+              "phrase": "s11",
+              "next": "n10"
+            }
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s12",
+              "next": null
+            },
+            {
+              "phrase": "s13",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Дві години."
+          ],
+          "distractorsTr": [
+            "İki saat."
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s14",
+              "next": null
+            },
+            {
+              "phrase": "s15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Так, сто лір."
+          ],
+          "distractorsTr": [
+            "Evet, yüz lira."
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s16",
+              "next": null
+            },
+            {
+              "phrase": "s17",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Автобуси не ходять."
+          ],
+          "distractorsTr": [
+            "Otobüs yok."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "s18",
+              "next": null
+            },
+            {
+              "phrase": "s19",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Там зачинено."
+          ],
+          "distractorsTr": [
+            "Orası kapalı."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl4",
+      "unit": "u4",
+      "level": "A2",
+      "title": "Картка в бібліотеку",
+      "scene": "Ти записуєшся до бібліотеки. Прізвище доведеться пояснити.",
+      "partner": "Бібліотекарка",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t1",
+              "next": "n2"
+            },
+            {
+              "phrase": "t2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Бібліотека зачиняється."
+          ],
+          "distractorsTr": [
+            "Kütüphane kapanıyor."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t3",
+              "next": "n3"
+            },
+            {
+              "phrase": "t4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t5",
+              "next": "n5"
+            },
+            {
+              "phrase": "t6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Пишіть олівцем на стіні."
+          ],
+          "distractorsTr": [
+            "Duvara yazın."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t7",
+              "next": "n7"
+            },
+            {
+              "phrase": "t8",
+              "next": "n7"
+            }
+          ],
+          "distractors": [
+            "Тоді картки не буде."
+          ],
+          "distractorsTr": [
+            "O zaman kart yok."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t10",
+              "next": "n8"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t11",
+              "next": "n8"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t9",
+              "next": "n8"
+            }
+          ]
+        },
+        "n8": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t12",
+              "next": "n9"
+            },
+            {
+              "phrase": "t13",
+              "next": "n10"
+            }
+          ],
+          "distractors": [
+            "Такого імені немає."
+          ],
+          "distractorsTr": [
+            "Böyle bir ad yok."
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t14",
+              "next": "n11"
+            },
+            {
+              "phrase": "t15",
+              "next": "n11"
+            }
+          ]
+        },
+        "n10": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "t16",
+              "next": "n12"
+            },
+            {
+              "phrase": "t17",
+              "next": "n13"
+            }
+          ]
+        },
+        "n11": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t18",
+              "next": null
+            },
+            {
+              "phrase": "t19",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Тоді змініть його."
+          ],
+          "distractorsTr": [
+            "O zaman değiştirin."
+          ]
+        },
+        "n12": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t20",
+              "next": null
+            },
+            {
+              "phrase": "t21",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Картка коштує сто лір."
+          ],
+          "distractorsTr": [
+            "Kart yüz lira."
+          ]
+        },
+        "n13": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "t22",
+              "next": null
+            },
+            {
+              "phrase": "t23",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Це не моя помилка."
+          ],
+          "distractorsTr": [
+            "Bu benim hatam değil."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl5",
+      "unit": "u5",
+      "level": "A2",
+      "title": "Розмова про книжки",
+      "scene": "Подруга побачила в тебе на столі книжку.",
+      "partner": "Дефне",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o1",
+              "next": "n2"
+            },
+            {
+              "phrase": "o2",
+              "next": "n3"
+            }
+          ],
+          "distractors": [
+            "Прибери зі стола."
+          ],
+          "distractorsTr": [
+            "Masayı topla."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o3",
+              "next": "n4"
+            },
+            {
+              "phrase": "o4",
+              "next": "n5"
+            }
+          ]
+        },
+        "n3": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o5",
+              "next": "n6"
+            },
+            {
+              "phrase": "o6",
+              "next": "n7"
+            }
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o7",
+              "next": "n8"
+            },
+            {
+              "phrase": "o8",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Я вже дивилася цей фільм."
+          ],
+          "distractorsTr": [
+            "Bu filmi izledim."
+          ]
+        },
+        "n5": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o9",
+              "next": "n9"
+            },
+            {
+              "phrase": "o10",
+              "next": "n9"
+            }
+          ],
+          "distractors": [
+            "Я теж не вмію читати."
+          ],
+          "distractorsTr": [
+            "Ben de okuyamıyorum."
+          ]
+        },
+        "n6": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o11",
+              "next": "n10"
+            },
+            {
+              "phrase": "o12",
+              "next": "n10"
+            }
+          ],
+          "distractors": [
+            "Я не люблю книжок."
+          ],
+          "distractorsTr": [
+            "Kitap sevmem."
+          ]
+        },
+        "n7": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "o13",
+              "next": "n11"
+            },
+            {
+              "phrase": "o14",
+              "next": "n12"
+            }
+          ],
+          "distractors": [
+            "Вона надто важка."
+          ],
+          "distractorsTr": [
+            "Çok ağır."
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o15",
+              "next": null
+            }
+          ]
+        },
+        "n9": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o16",
+              "next": null
+            }
+          ]
+        },
+        "n10": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o17",
+              "next": null
+            }
+          ]
+        },
+        "n11": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o18",
+              "next": null
+            },
+            {
+              "phrase": "o19",
+              "next": null
+            }
+          ]
+        },
+        "n12": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "o20",
+              "next": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dl6",
+      "unit": "u6",
+      "level": "A2",
+      "title": "В аптеці після пляжу",
+      "scene": "Ти заходиш в аптеку просто з пляжу.",
+      "partner": "Аптекар",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v1",
+              "next": "n2"
+            },
+            {
+              "phrase": "v2",
+              "next": "n2"
+            }
+          ],
+          "distractors": [
+            "Закрийте двері, дме."
+          ],
+          "distractorsTr": [
+            "Kapıyı kapatın, esiyor."
+          ]
+        },
+        "n2": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v3",
+              "next": "n3"
+            },
+            {
+              "phrase": "v4",
+              "next": "n4"
+            }
+          ]
+        },
+        "n3": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v5",
+              "next": "n5"
+            },
+            {
+              "phrase": "v6",
+              "next": "n6"
+            }
+          ],
+          "distractors": [
+            "Це від холоду."
+          ],
+          "distractorsTr": [
+            "Bu soğuktan."
+          ]
+        },
+        "n4": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v7",
+              "next": "n7"
+            },
+            {
+              "phrase": "v8",
+              "next": "n8"
+            }
+          ],
+          "distractors": [
+            "Кремів уже немає."
+          ],
+          "distractorsTr": [
+            "Krem kalmadı."
+          ]
+        },
+        "n5": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v9",
+              "next": "n9"
+            }
+          ]
+        },
+        "n6": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v10",
+              "next": "n10"
+            },
+            {
+              "phrase": "v11",
+              "next": "n11"
+            }
+          ]
+        },
+        "n7": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v12",
+              "next": "n12"
+            }
+          ]
+        },
+        "n8": {
+          "who": "me",
+          "options": [
+            {
+              "phrase": "v13",
+              "next": "n13"
+            }
+          ]
+        },
+        "n9": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v14",
+              "next": null
+            },
+            {
+              "phrase": "v15",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Цілий рік."
+          ],
+          "distractorsTr": [
+            "Bütün yıl."
+          ]
+        },
+        "n10": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v16",
+              "next": null
+            },
+            {
+              "phrase": "v17",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Тоді йдіть на пляж."
+          ],
+          "distractorsTr": [
+            "O zaman plaja gidin."
+          ]
+        },
+        "n11": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v18",
+              "next": null
+            },
+            {
+              "phrase": "v19",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Це нічого, плавайте далі."
+          ],
+          "distractorsTr": [
+            "Bir şey değil, yüzmeye devam edin."
+          ]
+        },
+        "n12": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v20",
+              "next": null
+            },
+            {
+              "phrase": "v21",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Вибирайте щось одне."
+          ],
+          "distractorsTr": [
+            "Birini seçin."
+          ]
+        },
+        "n13": {
+          "who": "them",
+          "variants": [
+            {
+              "phrase": "v22",
+              "next": null
+            },
+            {
+              "phrase": "v23",
+              "next": null
+            }
+          ],
+          "distractors": [
+            "Дітям на сонце не можна."
+          ],
+          "distractorsTr": [
+            "Çocuklar güneşe çıkamaz."
+          ]
+        }
+      }
+    }
+  ],
+  "phrasebook": [
+    "q1",
+    "q15",
+    "r14",
+    "r16",
+    "s1",
+    "s7",
+    "t4",
+    "t17",
+    "o2",
+    "v3"
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "title": "Найвищий торт",
+      "scene": "В Емре день народження. Оля вирішила всіх здивувати.",
+      "level": "A1",
+      "after": [
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "text": [
+        [
+          "st1p1",
+          "st1p2",
+          "st1p3",
+          "st1p4"
+        ],
+        [
+          "st1p5",
+          "st1p6",
+          "st1p7"
+        ],
+        [
+          "st1p8",
+          "st1p9"
+        ],
+        [
+          "st1p10",
+          "st1p11"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Який торт зробила Оля?",
+          "options": [
+            "Високий, як вежа",
+            "Маленький і круглий",
+            "У формі літака"
+          ]
+        },
+        {
+          "q": "Чому прийшла сусідка?",
+          "options": [
+            "Вона теж хотіла на свято",
+            "Їй заважав шум",
+            "Вона шукала кота"
+          ]
+        },
+        {
+          "q": "Чому вежа стала низькою?",
+          "options": [
+            "Торт їв кіт",
+            "Торт упав",
+            "Торт з’їли гості"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "title": "Паспорт для кота",
+      "scene": "Олин новий кіт досі без імені, а паспорт уже чекає.",
+      "level": "A2",
+      "after": [
+        "u4",
+        "u5",
+        "u6"
+      ],
+      "text": [
+        [
+          "st2p1",
+          "st2p2",
+          "st2p3",
+          "st2p4"
+        ],
+        [
+          "st2p5",
+          "st2p6"
+        ],
+        [
+          "st2p7",
+          "st2p8"
+        ],
+        [
+          "st2p9",
+          "st2p10",
+          "st2p11"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Навіщо коту ім’я?",
+          "options": [
+            "Для паспорта",
+            "Для виставки",
+            "Для музею"
+          ]
+        },
+        {
+          "q": "Чому Емре запропонував ім’я Сінан?",
+          "options": [
+            "Кіт завжди лізе вгору",
+            "Кіт білий",
+            "Кіт старий"
+          ]
+        },
+        {
+          "q": "Як кіт сам обрав ім’я?",
+          "options": [
+            "Прибіг на слово «сир»",
+            "Натиснув лапою на паспорт",
+            "Відгукнувся на «Памук»"
+          ]
+        }
+      ]
+    }
+  ]
+}
